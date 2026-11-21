@@ -1,0 +1,12 @@
+diff --git a/chrome/browser/resources/side_panel/bookmarks/power_bookmarks_list_header.ts b/chrome/browser/resources/side_panel/bookmarks/power_bookmarks_list_header.ts
+index b0a13d01dd4bd6ee7e7753e06525b17f20567f6f..4b03824820141edd59efd4a5a217aedf2db75550 100644
+--- a/chrome/browser/resources/side_panel/bookmarks/power_bookmarks_list_header.ts
++++ b/chrome/browser/resources/side_panel/bookmarks/power_bookmarks_list_header.ts
+@@ -114,6 +114,7 @@ export class PowerBookmarksListHeaderElement extends CrLitElement {
+       label: loadTimeData.getString('sortReverseAlphabetically'),
+       lowerLabel: loadTimeData.getString('sortReverseAlphabetically'),
+     },
++    { sortOrder: SortOrder.kCustom, label: loadTimeData.getString('sortCustom'), lowerLabel: loadTimeData.getString('sortCustomLower'), },
+   ];
+   protected accessor webuiRoundedIconsEnabled_: boolean =
+       loadTimeData.getBoolean('webuiRoundedIconsEnabled');

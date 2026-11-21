@@ -1,0 +1,36 @@
+diff --git a/components/optimization_guide/core/optimization_guide_features.cc b/components/optimization_guide/core/optimization_guide_features.cc
+index d9cc43fb19b2790569f1e101aa35fcce5ff50ab1..cd017e9f94c1ef3ed08a08a344bac27d3a1e2634 100644
+--- a/components/optimization_guide/core/optimization_guide_features.cc
++++ b/components/optimization_guide/core/optimization_guide_features.cc
+@@ -47,7 +47,7 @@ constexpr auto enabled_by_default_mobile_only =
+ 
+ // Enables the syncing of the Optimization Hints component, which provides
+ // hints for what optimizations can be applied on a page load.
+-BASE_FEATURE(kOptimizationHints, base::FEATURE_ENABLED_BY_DEFAULT);
++BASE_OVERRIDDEN_FEATURE(kOptimizationHints, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ // Enables the prediction of optimization targets.
+ BASE_FEATURE(kOptimizationTargetPrediction, base::FEATURE_ENABLED_BY_DEFAULT);
+@@ -72,9 +72,9 @@ BASE_FEATURE(kBuildTFLiteModelExecutionTaskOnLoadingThread,
+ 
+ // Killswitch for fetching on search results from a remote Optimization Guide
+ // Service.
+-BASE_FEATURE(kOptimizationGuideFetchingForSRP,
++BASE_OVERRIDDEN_FEATURE(kOptimizationGuideFetchingForSRP,
+              "OptimizationHintsFetchingSRP",
+-             base::FEATURE_ENABLED_BY_DEFAULT);
++             base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ // Kill switch for disabling model quality logging.
+ BASE_FEATURE(kModelQualityLogging, base::FEATURE_ENABLED_BY_DEFAULT);
+@@ -87,8 +87,8 @@ BASE_FEATURE(kOptimizationGuidePredictionModelKillswitch,
+              base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ // Whether to enable model execution.
+-BASE_FEATURE(kOptimizationGuideModelExecution,
+-             base::FEATURE_ENABLED_BY_DEFAULT);
++BASE_OVERRIDDEN_FEATURE(kOptimizationGuideModelExecution,
++             base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ // Whether the on device service is launched after a delay on startup to log
+ // metrics.

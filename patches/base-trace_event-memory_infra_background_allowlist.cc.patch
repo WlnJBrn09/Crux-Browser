@@ -1,0 +1,14 @@
+diff --git a/base/trace_event/memory_infra_background_allowlist.cc b/base/trace_event/memory_infra_background_allowlist.cc
+index 30cb05ad8b27022884a7f1f00eaa775d6e670c8c..fe58a3bf8aa239c24fc7ef418275b9d4c4814d7b 100644
+--- a/base/trace_event/memory_infra_background_allowlist.cc
++++ b/base/trace_event/memory_infra_background_allowlist.cc
+@@ -387,6 +387,9 @@ bool IsMemoryDumpProviderInAllowlist(const char* mdp_name) {
+ }
+ 
+ bool IsMemoryAllocatorDumpNameInAllowlist(const std::string& name) {
++  if (IsMemoryAllocatorDumpNameInBraveAllowlist(name)) {
++    return true;
++  }
+   // Global dumps that are of hex digits are all allowed for background use.
+   if (base::StartsWith(name, "global/", CompareCase::SENSITIVE)) {
+     for (size_t i = strlen("global/"); i < name.size(); i++) {

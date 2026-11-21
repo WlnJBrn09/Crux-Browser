@@ -1,0 +1,14 @@
+diff --git a/chrome/browser/favicon/favicon_utils.cc b/chrome/browser/favicon/favicon_utils.cc
+index 407648984eadba6c656140604b2b455a424c1df0..745476bb23a4cbd07cd39cb825543913c80dd047 100644
+--- a/chrome/browser/favicon/favicon_utils.cc
++++ b/chrome/browser/favicon/favicon_utils.cc
+@@ -175,6 +175,9 @@ bool ShouldThemifyFavicon(GURL url) {
+ }
+ 
+ bool ShouldThemifyFaviconForEntry(content::NavigationEntry* entry) {
++  if (auto brave_themify = ShouldThemifyFaviconForEntryBraveImpl(entry)) {
++    return *brave_themify;
++  }
+   const GURL& virtual_url = entry->GetVirtualURL();
+   const GURL& actual_url = entry->GetURL();
+ 

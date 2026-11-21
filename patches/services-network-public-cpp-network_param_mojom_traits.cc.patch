@@ -1,0 +1,12 @@
+diff --git a/services/network/public/cpp/network_param_mojom_traits.cc b/services/network/public/cpp/network_param_mojom_traits.cc
+index 5dd435139d84fbc04bc86b1a558d6c4d3859b147..55454786efb2ea15f8a3ad59a3f392371f23b6f1 100644
+--- a/services/network/public/cpp/network_param_mojom_traits.cc
++++ b/services/network/public/cpp/network_param_mojom_traits.cc
+@@ -55,6 +55,7 @@ bool StructTraits<network::mojom::HostPortPairDataView, net::HostPortPair>::
+     return false;
+   }
+   *out = net::HostPortPair(std::move(host), data.port());
++  BRAVE_STRUCT_TRAITS_HOST_PORT_PAIR_READ
+   return true;
+ }
+ 

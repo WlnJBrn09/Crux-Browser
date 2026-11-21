@@ -1,0 +1,13 @@
+diff --git a/build/android/gyp/proguard.py b/build/android/gyp/proguard.py
+index 47ed71a31efe3976b1ea4628245c782fcb45d87d..3b4df85503662a9ecf88e427502b542cca595b4b 100755
+--- a/build/android/gyp/proguard.py
++++ b/build/android/gyp/proguard.py
+@@ -533,8 +533,6 @@ def _OptimizeWithR8(options, config_paths, libraries, dynamic_config_data):
+             ]
+         cmd += [
+             '--no-data-resources',
+-            '--map-id-template',
+-            f'{options.source_file} ({options.package_name})',
+             '--source-file-template',
+             options.source_file,
+             '--output',

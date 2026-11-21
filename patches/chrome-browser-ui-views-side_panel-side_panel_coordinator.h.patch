@@ -1,0 +1,21 @@
+diff --git a/chrome/browser/ui/views/side_panel/side_panel_coordinator.h b/chrome/browser/ui/views/side_panel/side_panel_coordinator.h
+index 26a8f2949c82929901bae4496dbd76a18f666359..8da3868a3e5cb762d8805f8ef2348c054236d658 100644
+--- a/chrome/browser/ui/views/side_panel/side_panel_coordinator.h
++++ b/chrome/browser/ui/views/side_panel/side_panel_coordinator.h
+@@ -36,7 +36,7 @@ class View;
+ // Existence and value of registries' active_entry() determines which entry is
+ // visible for a given tab where the order of precedence is contextual
+ // registry's active_entry() then global registry's.
+-class SidePanelCoordinator final : public SidePanelUIBase,
++class SidePanelCoordinator : public SidePanelUIBase,
+                                    public views::ViewObserver {
+  public:
+   explicit SidePanelCoordinator(BrowserWindowInterface* browser);
+@@ -69,6 +69,7 @@ class SidePanelCoordinator final : public SidePanelUIBase,
+   void DisableAnimationsForTesting() override;
+ 
+  private:
++  friend class BraveSidePanelCoordinator;
+   // Returns the corresponding entry for `entry_key` or a nullptr if this key is
+   // not registered in the currently observed registries. This looks through the
+   // active contextual registry first, then the global registry.

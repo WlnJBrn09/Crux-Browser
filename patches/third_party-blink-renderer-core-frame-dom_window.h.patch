@@ -1,0 +1,12 @@
+diff --git a/third_party/blink/renderer/core/frame/dom_window.h b/third_party/blink/renderer/core/frame/dom_window.h
+index 46bc10e624633d5eedae8cf55e82776e88ecbcc7..f7cdbc3843cd7e7868d102cd5736a03c73b97e6d 100644
+--- a/third_party/blink/renderer/core/frame/dom_window.h
++++ b/third_party/blink/renderer/core/frame/dom_window.h
+@@ -193,6 +193,7 @@ class CORE_EXPORT DOMWindow : public WindowProperties, public DOMOriginUtils {
+ 
+   void DisconnectFromFrame() { frame_ = nullptr; }
+ 
++  BRAVE_DOM_WINDOW_H
+  private:
+   void DoPostMessage(scoped_refptr<SerializedScriptValue> message,
+                      const MessagePortArray&,

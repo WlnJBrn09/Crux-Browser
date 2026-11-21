@@ -1,0 +1,29 @@
+diff --git a/components/browsing_data/core/browsing_data_utils.cc b/components/browsing_data/core/browsing_data_utils.cc
+index f7f199c48fd54b209c23f8d55acd4f481731eb3e..7b5a2a71260ca6e9ebcda02e4755045dbf6bd355 100644
+--- a/components/browsing_data/core/browsing_data_utils.cc
++++ b/components/browsing_data/core/browsing_data_utils.cc
+@@ -370,6 +370,11 @@ const char* GetTimePeriodPreferenceName() {
+ bool GetDeletionPreferenceFromDataType(BrowsingDataType data_type,
+                                        std::string* out_pref) {
+   switch (data_type) {
++#if BUILDFLAG(ENABLE_AI_CHAT)
++    case BrowsingDataType::BRAVE_AI_CHAT:
++      *out_pref = prefs::kDeleteBraveLeoHistory;
++      return true;
++#endif
+     case BrowsingDataType::HISTORY:
+       *out_pref = prefs::kDeleteBrowsingHistory;
+       return true;
+@@ -406,6 +411,12 @@ bool GetDeletionPreferenceFromDataType(BrowsingDataType data_type,
+ 
+ std::optional<BrowsingDataType> GetDataTypeFromDeletionPreference(
+     const std::string& pref_name) {
++  #if BUILDFLAG(ENABLE_AI_CHAT)
++  if (auto data_type =
++          GetAIChatDataTypeFromDeletionPreference(pref_name)) {
++    return data_type;
++  }
++  #endif
+   using DataTypeMap = base::flat_map<std::string, BrowsingDataType>;
+   static base::NoDestructor<DataTypeMap> preference_to_datatype(
+       std::initializer_list<DataTypeMap::value_type>{

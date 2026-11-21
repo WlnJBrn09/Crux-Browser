@@ -1,0 +1,39 @@
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#ifndef BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TABS_HOVERCARD_TAB_HOVER_CARD_BUBBLE_VIEW_H_
+#define BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TABS_HOVERCARD_TAB_HOVER_CARD_BUBBLE_VIEW_H_
+
+// Inject a protected method that will have access to the private members of the
+// base class. Then, we can call this method from the subclass' override.
+#include "ui/gfx/image/image_skia.h"
+
+namespace views {
+class LabelButton;
+}  // namespace views
+
+class TabHoverCardBubbleView;
+
+#include <chrome/browser/ui/views/tabs/hovercard/tab_hover_card_bubble_view.h>  // IWYU pragma: export
+
+class TabHoverCardBubbleView : public TabHoverCardBubbleView_ChromiumImpl {
+  METADATA_HEADER(TabHoverCardBubbleView, TabHoverCardBubbleView_ChromiumImpl)
+
+ public:
+  using TabHoverCardBubbleView_ChromiumImpl::
+      TabHoverCardBubbleView_ChromiumImpl;
+
+  TabHoverCardBubbleView(const TabHoverCardBubbleView&) = delete;
+  TabHoverCardBubbleView& operator=(const TabHoverCardBubbleView&) = delete;
+
+  void UpdateCardContent(const HoverCardAnchorTarget* anchor_target) override;
+  void SetTargetTabImage(gfx::ImageSkia preview_image) override;
+  void SetPlaceholderImage() override;
+
+  // Accessor used by tests.
+  views::LabelButton* GetContainerLabelForTesting();
+};
+
+#endif  // BRAVE_CHROMIUM_SRC_CHROME_BROWSER_UI_VIEWS_TABS_HOVERCARD_TAB_HOVER_CARD_BUBBLE_VIEW_H_

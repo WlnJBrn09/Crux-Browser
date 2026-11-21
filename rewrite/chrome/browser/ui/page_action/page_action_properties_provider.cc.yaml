@@ -1,0 +1,73 @@
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this file,
+# You can obtain one at https://mozilla.org/MPL/2.0/.
+
+substitutions:
+  - description:
+      'Insert Brave page actions, with chip priorities, before
+      kActionVirtualCardEnroll'
+    regex:
+      pattern: 'kActionVirtualCardEnroll,'
+      replace: |-
+        kActionShowPartitionedStorage,
+                {
+                    .histogram_name = "PartitionedStorage",
+                    .type = PageActionIconType::kBravePartitionedStorage,
+                    .priority = page_actions::PageActionPriorityCategory::
+                        kSecurityTrustAndPermissions,
+                },
+            },
+            {
+                kActionShowPsstIcon,
+                {
+                   .histogram_name = "PsstIcon",
+                   .type = PageActionIconType::kBravePsst,
+                   .priority = page_actions::PageActionPriorityCategory::
+                       kProactiveSuggestion,
+                },
+            },
+            {
+                kActionShowSpeedreader,
+                {
+                    .histogram_name = "Speedreader",
+                    .type = PageActionIconType::kBraveSpeedreader,
+                    .priority = page_actions::PageActionPriorityCategory::kQuietUtility,
+                },
+            },
+            {
+                kActionShowWaybackMachine,
+                {
+                    .histogram_name = "WaybackMachine",
+                    .type = PageActionIconType::kBraveWaybackMachine,
+                    .priority = page_actions::PageActionPriorityCategory::
+                        kProactiveSuggestion,
+                },
+            },
+            {
+                kActionShowPlaylistPageAction,
+                {
+                    .histogram_name = "Playlist",
+                    .type = PageActionIconType::kBravePlaylist,
+                    .priority = page_actions::PageActionPriorityCategory::kQuietUtility,
+                },
+            },
+            {
+                kActionShowOnionLocation,
+                {
+                    .histogram_name = "OnionLocation",
+                    .type = PageActionIconType::kBraveOnionLocation,
+                    .priority = page_actions::PageActionPriorityCategory::
+                        kSecurityTrustAndPermissions,
+                },
+            },
+            {
+                kActionShowBraveNews,
+                {
+                    .histogram_name = "BraveNews",
+                    .type = PageActionIconType::kBraveNews,
+                    .priority = page_actions::PageActionPriorityCategory::kQuietUtility,
+                },
+            },
+            {
+                kActionVirtualCardEnroll,

@@ -1,0 +1,20 @@
+diff --git a/chrome/installer/mac/signing/pipeline.py b/chrome/installer/mac/signing/pipeline.py
+index f110da104113d781ca1f307e61d74845e722322b..f255f9cb304c75da8d5c3fda587fedf508e5aca1 100644
+--- a/chrome/installer/mac/signing/pipeline.py
++++ b/chrome/installer/mac/signing/pipeline.py
+@@ -908,6 +908,9 @@ async def sign_all(
+                 ),
+                 timeout=60 * 60 * 2,
+             )
++        elif 'dest_dir' in locals():
++            # Copy the notarized app to the orig_paths.output dir where the user expects it.
++            commands.copy_files(dest_dir, orig_paths.output)
+ 
+ 
+ async def _sign_and_maybe_notarize_distributions(
+@@ -1193,3 +1196,5 @@ async def _package_and_maybe_notarize_distributions(
+         for path in staple_paths:
+             notarize.staple(path)
+     _tag_pkg_distributions(pkgs_to_tag, tag_tool=tag_tool)
++
++from brave_chromium_utils import inline_file; inline_file("//brave/chromium_src/chrome/installer/mac/signing/pipeline.py", globals(), locals())

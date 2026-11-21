@@ -1,0 +1,21 @@
+diff --git a/ios/web/public/test/BUILD.gn b/ios/web/public/test/BUILD.gn
+index 91560a2df4ecee7bc5a5f8eb87633e11f42159d7..4552a1d9325013424d375b6df1e89a8ec3c9325f 100644
+--- a/ios/web/public/test/BUILD.gn
++++ b/ios/web/public/test/BUILD.gn
+@@ -2,6 +2,8 @@
+ # Use of this source code is governed by a BSD-style license that can be
+ # found in the LICENSE file.
+ 
++import("//brave/ios/web/sources.gni")
++
+ source_set("test") {
+   testonly = true
+ 
+@@ -99,6 +101,7 @@ source_set("test_fixture") {
+     # please contact sdefresne@ or rohitrao@ to check with them.
+     "//ios/chrome/test:ios_chrome_unit_test_suite",
+   ]
++  visibility += brave_ios_web_test_fixture_visibility
+ 
+   sources = [
+     "web_test.h",

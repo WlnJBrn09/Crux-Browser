@@ -1,0 +1,49 @@
+diff --git a/components/feed/feed_feature_list.cc b/components/feed/feed_feature_list.cc
+index 556a5f64ccf320fa6f9e5c67752830134d201f14..de73fb24602d451d8423a53a13fb580d437b4216 100644
+--- a/components/feed/feed_feature_list.cc
++++ b/components/feed/feed_feature_list.cc
+@@ -17,7 +17,13 @@ namespace feed {
+ // InterestFeedV2 takes precedence over InterestFeedContentSuggestions.
+ // InterestFeedV2 is cached in ChromeCachedFlags. If the default value here is
+ // changed, please update the cached one's default value in CachedFeatureFlags.
+-BASE_FEATURE(kInterestFeedV2, base::FEATURE_ENABLED_BY_DEFAULT);
++BASE_OVERRIDDEN_FEATURE(kInterestFeedV2, 
++#if BUILDFLAG(IS_ANDROID)
++  base::FEATURE_DISABLED_BY_DEFAULT
++#else
++  base::FEATURE_ENABLED_BY_DEFAULT
++#endif
++);
+ 
+ BASE_FEATURE(kDiscoFeedEndpoint, base::FEATURE_ENABLED_BY_DEFAULT);
+ BASE_FEATURE(kXsurfaceMetricsReporting, base::FEATURE_DISABLED_BY_DEFAULT);
+@@ -44,7 +50,13 @@ BASE_FEATURE(kFeedSignedOutViewDemotion, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ BASE_FEATURE(kRefreshFeedOnRestart, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+-BASE_FEATURE(kFeedContainment, base::FEATURE_ENABLED_BY_DEFAULT);
++BASE_OVERRIDDEN_FEATURE(kFeedContainment, 
++#if BUILDFLAG(IS_ANDROID)
++  base::FEATURE_DISABLED_BY_DEFAULT
++#else
++  base::FEATURE_ENABLED_BY_DEFAULT
++#endif
++);
+ 
+ // See b/577835384.
+ BASE_FEATURE(kFeedContainmentClipFirstCard, base::FEATURE_DISABLED_BY_DEFAULT);
+@@ -56,7 +68,13 @@ BASE_FEATURE(kFeedStreaming, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ BASE_FEATURE(kFeedAudioOverviews, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+-BASE_FEATURE(kAndroidOpenIncognitoAsWindow, base::FEATURE_ENABLED_BY_DEFAULT);
++BASE_OVERRIDDEN_FEATURE(kAndroidOpenIncognitoAsWindow, 
++#if BUILDFLAG(IS_ANDROID)
++  base::FEATURE_DISABLED_BY_DEFAULT
++#else
++  base::FEATURE_ENABLED_BY_DEFAULT
++#endif
++);
+ 
+ BASE_FEATURE(kWideScreenFeedForFoldables, base::FEATURE_DISABLED_BY_DEFAULT);
+ 

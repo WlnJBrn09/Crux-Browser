@@ -1,0 +1,36 @@
+diff --git a/services/network/public/cpp/features.cc b/services/network/public/cpp/features.cc
+index 75b177504275f4c564a5a67b87cd884f2c31069c..affd0d64e510229b155fb4e560a737341ae9902f 100644
+--- a/services/network/public/cpp/features.cc
++++ b/services/network/public/cpp/features.cc
+@@ -243,7 +243,7 @@ BASE_FEATURE_PARAM(bool,
+ // of vulnerable local devices.
+ //
+ // Spec: https://wicg.github.io/local-network-access/
+-BASE_FEATURE(kLocalNetworkAccessChecksWebSockets,
++BASE_OVERRIDDEN_FEATURE(kLocalNetworkAccessChecksWebSockets,
+              base::FEATURE_ENABLED_BY_DEFAULT);
+ 
+ // Enables Local Network Access checks for WebTransport.
+@@ -400,7 +400,7 @@ BASE_FEATURE(kAllowSameOriginCredentialsWithDisableWebSecurity,
+ 
+ // https://github.com/patcg-individual-drafts/topics
+ // Kill switch for the Topics API.
+-BASE_FEATURE(kBrowsingTopics, base::FEATURE_DISABLED_BY_DEFAULT);
++BASE_OVERRIDDEN_FEATURE(kBrowsingTopics, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ BASE_FEATURE(kIncreaseCookieAccessCacheSize, base::FEATURE_ENABLED_BY_DEFAULT);
+ 
+@@ -425,10 +425,10 @@ BASE_FEATURE(kCSPScriptSrcHashesInV1,
+ BASE_FEATURE(kCSPEmbeddedEnforcementTrustedTypes,
+              base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+-BASE_FEATURE(kCacheSharingForPervasiveResources,
+-             base::FEATURE_ENABLED_BY_DEFAULT);
++BASE_OVERRIDDEN_FEATURE(kCacheSharingForPervasiveResources,
++             base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+-BASE_FEATURE(kPervasiveSharedDictionaries, base::FEATURE_ENABLED_BY_DEFAULT);
++BASE_OVERRIDDEN_FEATURE(kPervasiveSharedDictionaries, base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ BASE_FEATURE(kSendSameSiteLaxForFedCM, base::FEATURE_DISABLED_BY_DEFAULT);
+ 

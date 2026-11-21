@@ -1,0 +1,13 @@
+diff --git a/components/browser_ui/settings/android/java/src/org/chromium/components/browser_ui/settings/SettingsUtils.java b/components/browser_ui/settings/android/java/src/org/chromium/components/browser_ui/settings/SettingsUtils.java
+index 3f9e0fd1e4c3e34c83e8f5bdbc0329a14b349711..33b342547329d6eddd74cd909e777eb590f4b244 100644
+--- a/components/browser_ui/settings/android/java/src/org/chromium/components/browser_ui/settings/SettingsUtils.java
++++ b/components/browser_ui/settings/android/java/src/org/chromium/components/browser_ui/settings/SettingsUtils.java
+@@ -147,7 +147,7 @@ public class SettingsUtils {
+      * @param preference The preference to start from.
+      * @param visiblePreferences The list to add visible preferences to.
+      */
+-    private static void addVisiblePreferences(
++    static void addVisiblePreferences(
+             Preference preference, ArrayList<Preference> visiblePreferences) {
+         visiblePreferences.add(preference);
+         if (preference instanceof PreferenceGroup preferenceGroup) {

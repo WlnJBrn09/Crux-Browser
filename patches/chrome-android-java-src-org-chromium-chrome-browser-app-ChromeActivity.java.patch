@@ -1,0 +1,21 @@
+diff --git a/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java b/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java
+index f86cf7a03b8923663eea8a275ddc60133846c3fd..4a9e55e29e21b1c4de2880368672958907d4268e 100644
+--- a/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java
++++ b/chrome/android/java/src/org/chromium/chrome/browser/app/ChromeActivity.java
+@@ -741,7 +741,7 @@ public abstract class ChromeActivity extends AsyncInitializationActivity
+             var modalDialogManager = getModalDialogManager();
+             assert modalDialogManager != null;
+             SnackbarManager snackbarManager =
+-                    new SnackbarManager(
++                    new org.chromium.chrome.browser.ui.messages.snackbar.BraveSnackbarManager(
+                             this,
+                             mBottomContainer,
+                             windowAndroid,
+@@ -3652,6 +3652,7 @@ public abstract class ChromeActivity extends AsyncInitializationActivity
+      */
+     public void onExitVr() {}
+ 
++    public void onTabStateInitializedHandler() {}
+     private void clearToolbarResourceCache() {
+         View v = findViewById(R.id.control_container);
+         try {

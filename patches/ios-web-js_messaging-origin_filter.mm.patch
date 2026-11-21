@@ -1,0 +1,41 @@
+diff --git a/ios/web/js_messaging/origin_filter.mm b/ios/web/js_messaging/origin_filter.mm
+index 07b6ecbb55a129de4269ed8cdf9340cd691c20bc..8795fc4fbb3aa308a2f3ceb167f5dbf3a5d14f2c 100644
+--- a/ios/web/js_messaging/origin_filter.mm
++++ b/ios/web/js_messaging/origin_filter.mm
+@@ -24,6 +24,36 @@ NSArray<NSString*>* GetOriginList(web::OriginFilter filter) {
+     case web::OriginFilter::kSyncTabContext:
+       return @[ base::SysUTF8ToNSString(
+           sync_tab_context::GetAllowedTabContextOrigin().Serialize()) ];
++    case web::OriginFilter::kYouTube:
++      return @[
++        @"https://youtube.com",
++        @"https://www.youtube.com",
++        @"https://m.youtube.com",
++      ];
++    case web::OriginFilter::kBraveSearch:
++      return @[
++        @"https://safesearch.brave.com",
++        @"https://safesearch.brave.software",
++        @"https://safesearch.bravesoftware.com",
++        @"https://search-dev-local.brave.com",
++        @"https://search.brave.com",
++        @"https://search.brave.software",
++        @"https://search.bravesoftware.com",
++      ];
++    case web::OriginFilter::kBraveTalk:
++      return @[
++        @"https://talk.brave.com",
++        @"https://talk.bravesoftware.com",
++        @"https://talk.brave.software",
++        @"https://dev2.talk.brave.software",
++        @"https://dev3.talk.brave.software",
++      ];
++    case web::OriginFilter::kBraveAccount:
++      return @[
++        @"https://account.brave.com",
++        @"https://account.bravesoftware.com",
++        @"https://account.brave.software",
++      ];
+   }
+ }
+ 

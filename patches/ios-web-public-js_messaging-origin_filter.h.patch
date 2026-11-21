@@ -1,0 +1,15 @@
+diff --git a/ios/web/public/js_messaging/origin_filter.h b/ios/web/public/js_messaging/origin_filter.h
+index 9374c2cfc15edcf31ee35848b36d289160a5007e..d99915ad254c9a5aa20c95694e1580f9257e1a94 100644
+--- a/ios/web/public/js_messaging/origin_filter.h
++++ b/ios/web/public/js_messaging/origin_filter.h
+@@ -12,6 +12,10 @@ namespace web {
+ // The origin filter to restrict the script injection.
+ enum class OriginFilter {
+   kPublic = 0,
++  kYouTube,
++  kBraveSearch,
++  kBraveTalk,
++  kBraveAccount,
+   // A temporary origin filter to use for test. Once a real filter has been
+   // added, remove the temporary origin and use the new origins in tests.
+   // TODO(crbug.com/481255908): Remove the placeholder filter.

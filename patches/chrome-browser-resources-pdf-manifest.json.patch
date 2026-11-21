@@ -1,0 +1,12 @@
+diff --git a/chrome/browser/resources/pdf/manifest.json b/chrome/browser/resources/pdf/manifest.json
+index b8d7585cfc25c0d01dd883630f5de462b682466b..0844e173f6db98725c06804379560936f7c080a2 100644
+--- a/chrome/browser/resources/pdf/manifest.json
++++ b/chrome/browser/resources/pdf/manifest.json
+@@ -16,6 +16,7 @@
+     {"fileSystem": ["write"]}
+   ],
+   "host_permissions": [
++    "chrome://theme/*",
+     "chrome://resources/*"
+   ],
+   "mime_types": [

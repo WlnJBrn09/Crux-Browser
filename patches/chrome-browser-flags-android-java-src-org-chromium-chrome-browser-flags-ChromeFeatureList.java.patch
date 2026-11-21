@@ -1,0 +1,13 @@
+diff --git a/chrome/browser/flags/android/java/src/org/chromium/chrome/browser/flags/ChromeFeatureList.java b/chrome/browser/flags/android/java/src/org/chromium/chrome/browser/flags/ChromeFeatureList.java
+index eda73900db5318177126724bbddd4ea0e0ac22fe..29547dff0bfbc00d1ff3f8f770933f3b291c6e18 100644
+--- a/chrome/browser/flags/android/java/src/org/chromium/chrome/browser/flags/ChromeFeatureList.java
++++ b/chrome/browser/flags/android/java/src/org/chromium/chrome/browser/flags/ChromeFeatureList.java
+@@ -1803,7 +1803,7 @@ public abstract class ChromeFeatureList {
+     public static final MutableFlagWithSafeDefault sAndroidTabDeclutterArchiveOnDesktop =
+             newMutableFlagWithSafeDefault(ANDROID_TAB_DECLUTTER_ARCHIVE_ON_DESKTOP, false);
+     public static final MutableFlagWithSafeDefault sAndroidTipsNotifications =
+-            newMutableFlagWithSafeDefault(ANDROID_TIPS_NOTIFICATIONS, true);
++            newMutableFlagWithSafeDefault(ANDROID_TIPS_NOTIFICATIONS, false);
+     public static final MutableFlagWithSafeDefault sAndroidTipsNotificationsV2 =
+             newMutableFlagWithSafeDefault(ANDROID_TIPS_NOTIFICATIONS_V2, false);
+     public static final MutableFlagWithSafeDefault sAndroidUnifiedKeyboardShortcuts =

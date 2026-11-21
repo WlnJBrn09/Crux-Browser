@@ -1,0 +1,12 @@
+diff --git a/services/network/public/cpp/network_param_mojom_traits.h b/services/network/public/cpp/network_param_mojom_traits.h
+index 6776dea2a4142b9f6305ce3f31c71d242f95dc7b..646d21e5e1b90493852f2edff1584402d2e2403b 100644
+--- a/services/network/public/cpp/network_param_mojom_traits.h
++++ b/services/network/public/cpp/network_param_mojom_traits.h
+@@ -73,6 +73,7 @@ class COMPONENT_EXPORT(NETWORK_CPP_NETWORK_PARAM)
+     return host_port_pair.port();
+   }
+ 
++  BRAVE_STRUCT_TRAITS_HOST_PORT_PAIR
+   static bool Read(network::mojom::HostPortPairDataView data,
+                    net::HostPortPair* out);
+ };

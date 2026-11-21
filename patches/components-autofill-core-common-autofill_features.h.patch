@@ -1,0 +1,22 @@
+diff --git a/components/autofill/core/common/autofill_features.h b/components/autofill/core/common/autofill_features.h
+index b8e0d71cbc458809f8cfb2cb16af9dd34da4d338..5fff2e7306e9098b3ea8725c2521f8e4f129ee2e 100644
+--- a/components/autofill/core/common/autofill_features.h
++++ b/components/autofill/core/common/autofill_features.h
+@@ -110,7 +110,7 @@ COMPONENT_EXPORT(AUTOFILL)
+ BASE_DECLARE_FEATURE_PARAM(std::string,
+                            kAutofillAiSavePromptSurveyDeclinedTriggerId);
+ COMPONENT_EXPORT(AUTOFILL)
+-DECLARE_FEATURE_WITH_MOBILE_COUNTRY_RESTRICTION(kAutofillAiServerModel);
++BASE_DECLARE_FEATURE(kAutofillAiServerModel);
+ COMPONENT_EXPORT(AUTOFILL)
+ BASE_DECLARE_FEATURE_PARAM(base::TimeDelta, kAutofillAiServerModelCacheAge);
+ COMPONENT_EXPORT(AUTOFILL)
+@@ -168,7 +168,7 @@ COMPONENT_EXPORT(AUTOFILL)
+ DECLARE_FEATURE_WITH_MOBILE_COUNTRY_RESTRICTION(
+     kAutofillAiWalletVehicleRegistration);
+ COMPONENT_EXPORT(AUTOFILL)
+-DECLARE_FEATURE_WITH_MOBILE_COUNTRY_RESTRICTION(kAutofillAiWithDataSchema);
++BASE_DECLARE_FEATURE(kAutofillAiWithDataSchema);
+ COMPONENT_EXPORT(AUTOFILL)
+ BASE_DECLARE_FEATURE(kAutofillAllowFillingModifiedInitialValues);
+ COMPONENT_EXPORT(AUTOFILL)

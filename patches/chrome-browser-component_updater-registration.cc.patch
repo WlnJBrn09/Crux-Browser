@@ -1,0 +1,21 @@
+diff --git a/chrome/browser/component_updater/registration.cc b/chrome/browser/component_updater/registration.cc
+index 78a34df1df1f1f0118c55b6601e5fdf8e2a45de6..7379bd7544ac3e3a67b01a03ff672d463bc7a93e 100644
+--- a/chrome/browser/component_updater/registration.cc
++++ b/chrome/browser/component_updater/registration.cc
+@@ -143,6 +143,7 @@ void DeleteOldComponents(const base::FilePath& user_data_dir) {
+ }  // namespace
+ 
+ void RegisterComponentsForUpdate() {
++  [&]() -> void {
+   auto* const cus = g_browser_process->component_updater();
+ 
+ #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC)
+@@ -244,6 +245,8 @@ void RegisterComponentsForUpdate() {
+         FROM_HERE, {base::TaskPriority::BEST_EFFORT, base::MayBlock()},
+         base::BindOnce(&DeleteOldComponents, path));
+   }
++  }();
++  RegisterBraveComponentsForUpdate();
+ }
+ 
+ }  // namespace component_updater

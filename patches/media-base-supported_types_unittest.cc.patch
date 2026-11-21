@@ -1,0 +1,27 @@
+diff --git a/media/base/supported_types_unittest.cc b/media/base/supported_types_unittest.cc
+index e2fc4bd0851d9571c2fb9922f6992bd059843f9e..fb2c300d3279d50951bde2764dbe9b6420b9bf59 100644
+--- a/media/base/supported_types_unittest.cc
++++ b/media/base/supported_types_unittest.cc
+@@ -67,9 +67,10 @@ TEST(SupportedTypesTest, IsDecoderSupportedVideoTypeBasics) {
+                                            VIDEO_CODEC_PROFILE_UNKNOWN,
+                                            kUnspecifiedLevel, kColorSpace}));
+ #else
+-  EXPECT_FALSE(IsDecoderSupportedVideoType({VideoCodec::kHEVC,
+-                                            VIDEO_CODEC_PROFILE_UNKNOWN,
+-                                            kUnspecifiedLevel, kColorSpace}));
++  EXPECT_EQ(IsDecoderSupportedVideoType({VideoCodec::kHEVC,
++                                         VIDEO_CODEC_PROFILE_UNKNOWN,
++                                         kUnspecifiedLevel, kColorSpace}),
++            FFmpegSupportsHEVC());
+ #endif
+ }
+ 
+@@ -559,7 +560,7 @@ TEST(SupportedTypesTest, IsDecoderBuiltInVideoCodec) {
+   EXPECT_FALSE(IsDecoderBuiltInVideoCodec(VideoCodec::kMPEG4));
+   EXPECT_FALSE(IsDecoderBuiltInVideoCodec(VideoCodec::kVC1));
+   EXPECT_FALSE(IsDecoderBuiltInVideoCodec(VideoCodec::kMPEG2));
+-  EXPECT_FALSE(IsDecoderBuiltInVideoCodec(VideoCodec::kHEVC));
++  EXPECT_EQ(IsDecoderBuiltInVideoCodec(VideoCodec::kHEVC), FFmpegSupportsHEVC());
+   EXPECT_FALSE(IsDecoderBuiltInVideoCodec(VideoCodec::kDolbyVision));
+ }
+ 

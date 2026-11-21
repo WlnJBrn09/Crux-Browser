@@ -1,0 +1,13 @@
+diff --git a/chrome/browser/extensions/chrome_content_verifier_delegate.cc b/chrome/browser/extensions/chrome_content_verifier_delegate.cc
+index 9bcc6129b14e02b13428b553a0731f98dba93b3f..5fa21840ad32bf1b4bd0bba319e61fbe2d68663a 100644
+--- a/chrome/browser/extensions/chrome_content_verifier_delegate.cc
++++ b/chrome/browser/extensions/chrome_content_verifier_delegate.cc
+@@ -103,7 +103,7 @@ ChromeContentVerifierDelegate::GetDefaultMode() {
+ #endif  // BUILDFLAG(PLATFORM_CFM)
+ 
+   VerifyInfo::Mode experiment_value;
+-#if BUILDFLAG(GOOGLE_CHROME_BRANDING)
++#if defined(OFFICIAL_BUILD)
+   experiment_value = VerifyInfo::Mode::ENFORCE_STRICT;
+ #else
+   experiment_value = VerifyInfo::Mode::NONE;

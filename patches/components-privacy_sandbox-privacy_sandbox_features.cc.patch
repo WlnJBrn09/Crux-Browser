@@ -1,0 +1,15 @@
+diff --git a/components/privacy_sandbox/privacy_sandbox_features.cc b/components/privacy_sandbox/privacy_sandbox_features.cc
+index 578d3d012f03824ced4ae88be31172ba1b54c55e..7703b961d8383f4568f0433dd630527e7d045e26 100644
+--- a/components/privacy_sandbox/privacy_sandbox_features.cc
++++ b/components/privacy_sandbox/privacy_sandbox_features.cc
+@@ -8,8 +8,8 @@
+ 
+ namespace privacy_sandbox {
+ 
+-BASE_FEATURE(kEnforcePrivacySandboxAttestations,
+-             base::FEATURE_ENABLED_BY_DEFAULT);
++BASE_OVERRIDDEN_FEATURE(kEnforcePrivacySandboxAttestations,
++             base::FEATURE_DISABLED_BY_DEFAULT);
+ 
+ BASE_FEATURE(kDefaultAllowPrivacySandboxAttestations,
+              base::FEATURE_DISABLED_BY_DEFAULT);

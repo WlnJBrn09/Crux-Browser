@@ -1,0 +1,21 @@
+diff --git a/chrome/browser/ui/views/infobars/infobar_view.h b/chrome/browser/ui/views/infobars/infobar_view.h
+index 7a41c397a3d1374c02f84da14cbcbdc9101134e9..ebf5a54b2c2cbbd6327e62dd21c00965bdafb2c3 100644
+--- a/chrome/browser/ui/views/infobars/infobar_view.h
++++ b/chrome/browser/ui/views/infobars/infobar_view.h
+@@ -139,6 +139,7 @@ class InfoBarView : public infobars::InfoBar,
+   void AddViewBeforeCloseButton(std::unique_ptr<views::View> view);
+ 
+  private:
++  friend class WebDiscoveryInfoBarView;
+   FRIEND_TEST_ALL_PREFIXES(InfoBarViewTest, GetDrawSeparator);
+ 
+   // Recalculates the layout of the infobar's contents, ensuring that views are
+@@ -163,7 +164,7 @@ class InfoBarView : public infobars::InfoBar,
+   // Callback used by the link created by CreateLink().
+   void LinkClicked(const ui::Event& event);
+ 
+-  void CloseButtonPressed();
++  virtual void CloseButtonPressed();
+ 
+   // The optional icon at the left edge of the InfoBar.
+   raw_ptr<views::ImageView> icon_ = nullptr;
