@@ -19,33 +19,29 @@
 namespace brave_tabs {
 
 void RegisterBraveProfilePrefs(PrefRegistrySimple* registry) {
-  registry->RegisterIntegerPref(kTabHoverMode, TabHoverMode::CARD);
-  registry->RegisterBooleanPref(kVerticalTabsEnabled, false);
-  registry->RegisterBooleanPref(kVerticalTabsCollapsed, false);
+  registry->RegisterIntegerPref(kCruxTabMode,
+                                static_cast<int>(CruxTabMode::kCruxVertical));
+  registry->RegisterIntegerPref(kTabHoverMode, TabHoverMode::TOOLTIP);
+  registry->RegisterBooleanPref(kVerticalTabsEnabled, true);
+  registry->RegisterBooleanPref(kVerticalTabsCollapsed, true);
   registry->RegisterBooleanPref(kVerticalTabsExpandedStatePerWindow, false);
-#if BUILDFLAG(IS_WIN)
-  // On Windows, we show window title by default
-  // https://github.com/brave/brave-browser/issues/30027
-  registry->RegisterBooleanPref(kVerticalTabsShowTitleOnWindow, true);
-#else
   registry->RegisterBooleanPref(kVerticalTabsShowTitleOnWindow, false);
-#endif
 
 #if !BUILDFLAG(IS_ANDROID)
   if (base::FeatureList::IsEnabled(tabs::kBraveVerticalTabHideCompletely)) {
     registry->RegisterBooleanPref(kVerticalTabsHideCompletelyWhenCollapsed,
-                                  false);
+                                  true);
   }
   registry->RegisterBooleanPref(kVerticalTabsOnRight, false);
 #endif
 
   registry->RegisterBooleanPref(kVerticalTabsFloatingEnabled, true);
   registry->RegisterBooleanPref(kVerticalTabsShowToggleButton, true);
-  registry->RegisterIntegerPref(kVerticalTabsExpandedWidth, 220);
+  registry->RegisterIntegerPref(kVerticalTabsExpandedWidth, 200);
   registry->RegisterBooleanPref(kVerticalTabsShowScrollbar, false);
   registry->RegisterBooleanPref(kShowHorizontalTabScrollButtons, false);
 
-  registry->RegisterBooleanPref(kSharedPinnedTab, false);
+  registry->RegisterBooleanPref(kSharedPinnedTab, true);
 
   if (base::FeatureList::IsEnabled(tabs::kBraveTreeTab)) {
     registry->RegisterBooleanPref(kTreeTabsEnabled, false);

@@ -38,6 +38,44 @@ export class SettingsBraveAppearanceTabsElement extends SettingsBraveAppearanceT
 
   static get properties() {
     return {
+      cruxTabModes_: {
+        readOnly: true,
+        type: Array,
+        value() {
+          return [
+            {
+              value: 0,
+              name: loadTimeData.getString(
+                'appearanceSettingsCruxTabModeVertical',
+              ),
+            },
+            {
+              value: 1,
+              name: loadTimeData.getString(
+                'appearanceSettingsCruxTabModeHorizontal',
+              ),
+            },
+            {
+              value: 2,
+              name: loadTimeData.getString(
+                'appearanceSettingsCruxTabModeSafari',
+              ),
+            },
+            {
+              value: 3,
+              name: loadTimeData.getString(
+                'appearanceSettingsCruxTabModeClassic',
+              ),
+            },
+            {
+              value: 4,
+              name: loadTimeData.getString(
+                'appearanceSettingsCruxTabModeClassicVertical',
+              ),
+            },
+          ]
+        },
+      },
       tabMinWidthModes_: {
         readOnly: true,
         type: Array,
@@ -129,6 +167,7 @@ export class SettingsBraveAppearanceTabsElement extends SettingsBraveAppearanceT
     }
   }
 
+  declare private cruxTabModes_: Array<{value: number, name: string}>
   declare private tabMinWidthModes_: Array<{
     value: number,
     name: string,
@@ -163,6 +202,52 @@ export class SettingsBraveAppearanceTabsElement extends SettingsBraveAppearanceT
       'brave.tabs.scrollable_horizontal_tab_strip':
           'scrollableHorizontalTabStripPref_',
     })
+  }
+
+  private onCruxTabModeChange_(e: Event) {
+    const target = e.target as { pref?: PrefObject<number> } | null
+    const mode = target?.pref?.value ?? 0
+    const setPref = (key: string, value: boolean) => {
+      chrome.settingsPrivate.setPref(key, value)
+    }
+
+    switch (mode) {
+      case 0: // Crux Vertical: hidden at edge, pops out on hover
+        setPref(this.verticalTabsEnabledPrefKey_, true)
+        setPref('brave.tabs.vertical_tabs_collapsed', true)
+        setPref('brave.tabs.vertical_tabs_hide_completely_when_collapsed', true)
+        setPref(this.floatingModePrefKey_, true)
+        setPref('brave.focus_mode.enabled', false)
+        setPref('brave.tabs.compact_horizontal_tabs', false)
+        break
+      case 1: // Crux Horizontal: classic horizontal, auto-hides & pops down on hover
+        setPref(this.verticalTabsEnabledPrefKey_, false)
+        setPref('brave.focus_mode.enabled', true)
+        setPref('brave.tabs.compact_horizontal_tabs', false)
+        break
+      case 2: // Safari: compact single-density horizontal strip
+        setPref(this.verticalTabsEnabledPrefKey_, false)
+        setPref('brave.focus_mode.enabled', false)
+        setPref('brave.tabs.compact_horizontal_tabs', true)
+        break
+      case 3: // Classic: normal horizontal, no hiding
+        setPref(this.verticalTabsEnabledPrefKey_, false)
+        setPref('brave.focus_mode.enabled', false)
+        setPref('brave.tabs.compact_horizontal_tabs', false)
+        break
+      case 4: // Classic Vertical: always visible vertical rail, no hiding
+        setPref(this.verticalTabsEnabledPrefKey_, true)
+        setPref('brave.tabs.vertical_tabs_collapsed', false)
+        setPref('brave.tabs.vertical_tabs_hide_completely_when_collapsed', false)
+        setPref(this.floatingModePrefKey_, false)
+        setPref('brave.focus_mode.enabled', false)
+        setPref('brave.tabs.compact_horizontal_tabs', false)
+        break
+    }
+  }
+
+  private onOpenExtensionsClick_() {
+    OpenWindowProxyImpl.getInstance().openUrl('chrome://extensions')
   }
 
   // On macOS the tab strip can't be switched while the window is fullscreen,

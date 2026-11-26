@@ -6,7 +6,7 @@
 import("//brave/components/brave_origin/buildflags/buildflags.gni")
 
 declare_args() {
-  enable_brave_rewards = !is_brave_origin_branded
+  enable_brave_rewards = false
 
   # These are public, non-secret endpoints and custodian fee addresses. They
   # are defaulted here so they don't need to be supplied via the build
@@ -34,6 +34,9 @@ declare_args() {
   zebpay_sandbox_oauth_url = "https://braveconnect.zebpay.co"
 }
 
+assert(!enable_brave_rewards,
+       "enable_brave_rewards is permanently disabled in Crux Browser")
+
 # These args have public defaults above, so these asserts now only guard
 # against a custom build explicitly overriding one back to empty.
 #
@@ -53,7 +56,7 @@ if (is_official_build) {
   # These args are currently used by "components/brave_adaptive_captcha" when
   # rewards is disabled. They are not needed for Brave Origin builds, which
   # ship with rewards (and adaptive captcha) disabled.
-  if (!is_brave_origin_branded) {
+  if (enable_brave_rewards) {
     assert(rewards_grant_dev_endpoint != "")
     assert(rewards_grant_staging_endpoint != "")
     assert(rewards_grant_prod_endpoint != "")

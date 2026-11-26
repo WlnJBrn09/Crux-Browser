@@ -4,5 +4,8 @@
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 declare_args() {
-  deprecate_ipfs = !is_android && !is_ios
+  deprecate_ipfs = true
 }
+
+assert(deprecate_ipfs,
+       "IPFS deprecation is permanently enforced in Crux Browser")

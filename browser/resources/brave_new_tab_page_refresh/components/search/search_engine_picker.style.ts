@@ -15,10 +15,15 @@ export const style = scoped.css`
   }
 
   .engine-picker-button {
-    padding: 7px;
-    border-radius: 4px;
+    padding: 6px;
+    border-radius: 3px;
+    filter: grayscale(1);
+    opacity: 0.55;
+    transition: filter 120ms ease, opacity 120ms ease, background-color 120ms ease;
 
     &:hover {
+      filter: none;
+      opacity: 1;
       background-color: ${color.container.highlight};
     }
 

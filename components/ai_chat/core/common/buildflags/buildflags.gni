@@ -6,8 +6,11 @@
 import("//brave/components/brave_origin/buildflags/buildflags.gni")
 
 declare_args() {
-  enable_ai_chat = !is_brave_origin_branded
+  enable_ai_chat = false
 }
+
+assert(!enable_ai_chat,
+       "enable_ai_chat is permanently disabled in Crux Browser")
 
 declare_args() {
   enable_brave_ai_chat_agent_profile = enable_ai_chat && !is_android

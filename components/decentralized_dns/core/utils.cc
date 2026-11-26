@@ -17,14 +17,14 @@ namespace decentralized_dns {
 
 void RegisterLocalStatePrefs(PrefRegistrySimple* registry) {
   registry->RegisterIntegerPref(kUnstoppableDomainsResolveMethod,
-                                static_cast<int>(ResolveMethodTypes::ASK));
+                                static_cast<int>(ResolveMethodTypes::DISABLED));
   registry->RegisterIntegerPref(kENSResolveMethod,
-                                static_cast<int>(ResolveMethodTypes::ASK));
+                                static_cast<int>(ResolveMethodTypes::DISABLED));
   registry->RegisterIntegerPref(
       kEnsOffchainResolveMethod,
-      static_cast<int>(EnsOffchainResolveMethod::kAsk));
+      static_cast<int>(EnsOffchainResolveMethod::kDisabled));
   registry->RegisterIntegerPref(kSnsResolveMethod,
-                                static_cast<int>(ResolveMethodTypes::ASK));
+                                static_cast<int>(ResolveMethodTypes::DISABLED));
 
   // Register prefs for migration.
   // Added 12/2023 to reset SNS pref to re-opt in with updated interstitial.

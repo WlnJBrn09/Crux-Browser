@@ -103,7 +103,7 @@ export function SettingsModal(props: Props) {
       case 'top-sites':
         return getString(S.NEW_TAB_TOP_SITES_SETTINGS_TITLE)
       case 'news':
-        return getString(S.BRAVE_NEWS_SETTINGS_TITLE)
+        return ''
       case 'clock':
         return getString(S.NEW_TAB_CLOCK_SETTINGS_TITLE)
       case 'widgets':

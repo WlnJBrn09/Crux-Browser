@@ -5,9 +5,31 @@
   id="tabs"
   page-title="$i18n{appearanceSettingsTabsSection}">
 
+<!-- Crux Tab Mode -->
+<div class="cr-row first settings-box">
+  <div class="flex">
+    <div class="label">$i18n{appearanceSettingsCruxTabMode}</div>
+    <div class="secondary">$i18n{appearanceSettingsCruxTabModeDesc}</div>
+  </div>
+  <settings-dropdown-menu
+    pref-key="brave.tabs.crux_tab_mode"
+    menu-options="[[cruxTabModes_]]"
+    on-settings-control-change="onCruxTabModeChange_">
+  </settings-dropdown-menu>
+</div>
+
+<!-- Extensions / Plugins moved from top toolbar into Settings -->
+<cr-link-row
+  class="cr-row"
+  label="$i18n{appearanceSettingsCruxExtensionsLabel}"
+  sub-label="$i18n{appearanceSettingsCruxExtensionsSubLabel}"
+  on-click="onOpenExtensionsClick_"
+  external>
+</cr-link-row>
+
 <!-- Vertical Tab strip -->
 <settings-toggle-button
-  class="cr-row first"
+  class="cr-row"
   pref-key="[[verticalTabsEnabledPrefKey_]]"
   label="$i18n{appearanceSettingsTabsUseVerticalTabs}"
   no-set-pref

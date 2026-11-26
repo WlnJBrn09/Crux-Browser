@@ -14,50 +14,29 @@
 namespace {
 
 constexpr AcceleratorMapping kBraveAcceleratorMap[] = {
-    // Ctr+Shift+S (Cmd+Shift+S on Mac)
+    // Ctrl+Shift+S (Cmd+Shift+S on Mac)
     {ui::VKEY_S, ui::EF_PLATFORM_ACCELERATOR | ui::EF_SHIFT_DOWN,
      IDC_SHARING_HUB_SCREENSHOT},
     {ui::VKEY_M, ui::EF_CONTROL_DOWN, IDC_TOGGLE_TAB_MUTE},
-    // Ctrl+B(or Cmd+B)
+    // Ctrl+B (or Cmd+B)
     {ui::VKEY_B, ui::EF_PLATFORM_ACCELERATOR, IDC_TOGGLE_SIDEBAR},
-    // Ctrl+Alt+T (Cmd+Alt+T on Mac)
+    // Ctrl+Alt+T (Cmd+Alt+T on Mac) — Split View
     {ui::VKEY_T, ui::EF_PLATFORM_ACCELERATOR | ui::EF_ALT_DOWN,
      IDC_NEW_SPLIT_TAB},
-#if BUILDFLAG(IS_MAC)
-    // Command-Option-N
-    {ui::VKEY_N, ui::EF_ALT_DOWN | ui::EF_PLATFORM_ACCELERATOR,
-     IDC_NEW_OFFTHERECORD_WINDOW_TOR},
-#else
-    // Alt-Shift-N
-    {ui::VKEY_N, ui::EF_ALT_DOWN | ui::EF_SHIFT_DOWN,
-     IDC_NEW_OFFTHERECORD_WINDOW_TOR},
+    // Ctrl+Alt+V (Cmd+Alt+V on Mac) — Toggle Vertical Tab Rail
+    {ui::VKEY_V, ui::EF_PLATFORM_ACCELERATOR | ui::EF_ALT_DOWN,
+     IDC_TOGGLE_VERTICAL_TABS_EXPANDED},
 #if BUILDFLAG(ENABLE_COMMANDER)
-    // Open Command with Ctrl+Space
-    {ui::VKEY_SPACE, ui::EF_CONTROL_DOWN, IDC_COMMANDER}
-#endif
+    // Ctrl+Space — Command Palette
+    {ui::VKEY_SPACE, ui::EF_CONTROL_DOWN, IDC_COMMANDER},
 #endif
 };
 
 }  // namespace
 
-// Our own version of GetAcceleratorList(). This removes the upstream
-// accelerator for new split tab on Windows and Linux, as it conflicts with our
-// existing Tor shortcut (see `kBraveAcceleratorMap`) and adds our own
-// accelerators.
 std::vector<AcceleratorMapping> GetAcceleratorList() {
   std::vector<AcceleratorMapping> accelerator_list(
       GetAcceleratorList_ChromiumImpl());
-
-  // Remove the upstream accelerator for new split tab on Windows and Linux, as
-  // it conflicts with our existing Tor shortcut (see `kBraveAcceleratorMap`
-  // above)
-#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX)
-  std::erase_if(accelerator_list, [](const AcceleratorMapping& m) {
-    return m.keycode == ui::VKEY_N &&
-           m.modifiers == (ui::EF_SHIFT_DOWN | ui::EF_ALT_DOWN) &&
-           m.command_id == IDC_NEW_SPLIT_TAB;
-  });
-#endif
 
   size_t brave_entries_start = accelerator_list.size();
   base::Extend(accelerator_list, base::span(kBraveAcceleratorMap));

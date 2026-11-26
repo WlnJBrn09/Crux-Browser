@@ -19,12 +19,7 @@
 
 StartupTabs BraveStartupTabProviderImpl::GetDistributionFirstRunTabs(
     StartupBrowserCreator* browser_creator) const {
-  StartupTabs tabs =
-      StartupTabProviderImpl::GetDistributionFirstRunTabs(browser_creator);
-  if (first_run::IsChromeFirstRun()) {
-    tabs.emplace_back(GURL(kWelcomeURL));
-  }
-  return tabs;
+  return StartupTabProviderImpl::GetDistributionFirstRunTabs(browser_creator);
 }
 
 StartupTabs BraveStartupTabProviderImpl::GetCommandLineTabs(

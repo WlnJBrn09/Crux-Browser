@@ -376,8 +376,14 @@ const PrefsUtil::TypedPrefMap& BravePrefsUtil::GetAllowlistedKeys() {
       settings_api::PrefType::kBoolean;
 
 #if defined(TOOLKIT_VIEWS)
-  // Vertical tab strip prefs
+  // Crux tab modes & vertical tab strip prefs
+  (*s_brave_allowlist)[brave_tabs::kCruxTabMode] =
+      settings_api::PrefType::kNumber;
   (*s_brave_allowlist)[brave_tabs::kVerticalTabsEnabled] =
+      settings_api::PrefType::kBoolean;
+  (*s_brave_allowlist)[brave_tabs::kVerticalTabsCollapsed] =
+      settings_api::PrefType::kBoolean;
+  (*s_brave_allowlist)["brave.focus_mode.enabled"] =
       settings_api::PrefType::kBoolean;
   (*s_brave_allowlist)[brave_tabs::kVerticalTabsFloatingEnabled] =
       settings_api::PrefType::kBoolean;

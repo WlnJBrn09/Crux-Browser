@@ -27,6 +27,14 @@ export function Clock() {
     })
   }, [clockFormat])
 
+  const dateFormatter = React.useMemo(() => {
+    return new Intl.DateTimeFormat(undefined, {
+      weekday: 'short',
+      month: 'short',
+      day: 'numeric',
+    })
+  }, [])
+
   React.useEffect(() => {
     if (!showClock) {
       return
@@ -40,20 +48,23 @@ export function Clock() {
   }
 
   return (
-    <>
-      {formatter.formatToParts(time).map((item) => {
-        if (item.type === 'dayPeriod') {
-          return (
-            <span
-              className='day-period'
-              key='day-period'
-            >
-              {item.value}
-            </span>
-          )
-        }
-        return item.value
-      })}
-    </>
+    <span className='clock-stack'>
+      <span className='clock-date'>{dateFormatter.format(time)}</span>
+      <span className='clock-time'>
+        {formatter.formatToParts(time).map((item) => {
+          if (item.type === 'dayPeriod') {
+            return (
+              <span
+                className='day-period'
+                key='day-period'
+              >
+                {item.value}
+              </span>
+            )
+          }
+          return item.value
+        })}
+      </span>
+    </span>
   )
 }

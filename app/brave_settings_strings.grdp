@@ -206,6 +206,33 @@
       Invalid URL filter
     </message>
   </if>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE" desc="The label for selecting the Crux browser tab layout mode">
+    Tab mode
+  </message>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_DESC" desc="Description of available Crux browser tab layout modes">
+    Crux Vertical (default), Crux Horizontal, Safari, Classic, or Classic Vertical
+  </message>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_VERTICAL" desc="Label for the Crux Vertical auto-hiding left tab strip mode">
+    Crux Vertical (auto-hide on left)
+  </message>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_HORIZONTAL" desc="Label for the Crux Horizontal auto-hiding top tab strip mode">
+    Crux Horizontal (auto-hide on top)
+  </message>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_SAFARI" desc="Label for the Safari compact horizontal tab strip mode">
+    Safari (compact horizontal)
+  </message>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_CLASSIC" desc="Label for the Classic horizontal tab strip mode">
+    Classic (horizontal)
+  </message>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_TAB_MODE_CLASSIC_VERTICAL" desc="Label for the Classic Vertical always-visible tab strip mode">
+    Classic Vertical (always visible)
+  </message>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_EXTENSIONS_LABEL" desc="Label for the Settings row that opens extensions management">
+    Extensions &amp; Plugins
+  </message>
+  <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_CRUX_EXTENSIONS_SUB_LABEL" desc="Sub-label explaining that extensions are managed from Settings rather than the top toolbar">
+    Manage installed extensions (hidden from top toolbar)
+  </message>
   <message name="IDS_SETTINGS_APPEARANCE_SETTINGS_TABS_SHOW_VERTICAL_TABS" desc="The label for showing tabs vertically">
     Use vertical tabs
   </message>

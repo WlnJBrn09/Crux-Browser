@@ -46,6 +46,7 @@
 #include "chrome/browser/ui/layout_constants.h"
 #include "chrome/browser/ui/ui_features.h"
 #include "chrome/browser/ui/views/bookmarks/bookmark_bubble_view.h"
+#include "chrome/browser/ui/views/extensions/extensions_toolbar_desktop.h"
 #include "chrome/browser/ui/views/frame/browser_view.h"
 #include "chrome/browser/ui/views/profiles/avatar_toolbar_button.h"
 #include "chrome/browser/ui/views/tabs/shared/tab_strip_combo_button.h"
@@ -248,6 +249,12 @@ void BraveToolbarView::Init() {
   if (toolbar_divider_) {
     auto view = RemoveChildViewT(toolbar_divider_.get());
     toolbar_divider_ = nullptr;
+  }
+
+  // Hide the extensions/plugins puzzle button from the top toolbar;
+  // extensions are managed under Settings.
+  if (auto* extensions_container = extensions_container_for_testing()) {
+    extensions_container->SetVisible(false);
   }
 
   // Track changes in profile count
@@ -620,6 +627,11 @@ void BraveToolbarView::Layout(PassKey) {
   LayoutGuard guard(static_cast<BraveLocationBarView*>(location_bar_view_));
   if (!location_bar_is_wide_.GetValue()) {
     guard.set_ignore_layout(true);
+  }
+
+  if (auto* extensions_container = extensions_container_for_testing();
+      extensions_container && extensions_container->GetVisible()) {
+    extensions_container->SetVisible(false);
   }
 
   LayoutSuperclass<ToolbarView>(this);

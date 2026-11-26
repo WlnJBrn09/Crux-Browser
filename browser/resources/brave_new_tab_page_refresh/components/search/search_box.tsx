@@ -6,8 +6,6 @@
 import * as React from 'react'
 import Icon from '@brave/nala/react/icon'
 
-import { braveSearchHost } from '../../state/search_store'
-
 import { useSearchState } from '../../context/search_context'
 import { useSearchInputState } from './search_input_state'
 import { getString } from '../../lib/strings'
@@ -35,8 +33,6 @@ export function SearchBox(props: Props) {
   React.useEffect(() => {
     document.body.classList.toggle('search-box-expanded', expanded)
   }, [expanded])
-
-  const engineHost = inputState.searchEngine?.host
 
   function focusInput() {
     inputRef.current?.focus()
@@ -71,11 +67,7 @@ export function SearchBox(props: Props) {
           <input
             ref={inputRef}
             type='text'
-            placeholder={
-              engineHost === braveSearchHost
-                ? getString(S.NEW_TAB_SEARCH_BOX_PLACEHOLDER_TEXT_BRAVE)
-                : getString(S.NEW_TAB_SEARCH_BOX_PLACEHOLDER_TEXT)
-            }
+            placeholder={getString(S.NEW_TAB_CRUX_SEARCH_PLACEHOLDER)}
             tabIndex={1}
             value={inputState.query}
             onFocus={() => inputState.setActiveInput()}

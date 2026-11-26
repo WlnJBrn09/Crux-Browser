@@ -92,10 +92,9 @@ P3AService::~P3AService() = default;
 
 void P3AService::RegisterPrefs(PrefRegistrySimple* registry, bool first_run) {
   MessageManager::RegisterPrefs(registry);
-  registry->RegisterBooleanPref(kP3AEnabled,
-                                !BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED));
-  // New users are shown the P3A notice via the welcome page.
-  registry->RegisterBooleanPref(kP3ANoticeAcknowledged, first_run);
+  registry->RegisterBooleanPref(kP3AEnabled, false);
+  // P3A is disabled by default; suppress the onboarding notice.
+  registry->RegisterBooleanPref(kP3ANoticeAcknowledged, true);
 
   registry->RegisterDictionaryPref(kCustomAttributesDictPref);
   registry->RegisterDictionaryPref(kDynamicMetricsDictPref);

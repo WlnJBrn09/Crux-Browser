@@ -6,6 +6,8 @@
 import("//brave/components/brave_origin/buildflags/buildflags.gni")
 
 declare_args() {
-  enable_brave_education =
-      (is_win || is_mac || is_linux) && !is_brave_origin_branded
+  enable_brave_education = false
 }
+
+assert(!enable_brave_education,
+       "enable_brave_education is permanently disabled in Crux Browser")

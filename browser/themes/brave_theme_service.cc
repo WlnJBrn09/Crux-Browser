@@ -57,9 +57,10 @@ void BraveThemeService::MigrateBrowserColorSchemeFromBraveDarkModePrefs(
 
   auto* prefs = profile->GetPrefs();
 
-  // New profile will start with system mode.
+  // New profile starts in dark mode to match the minimal obsidian canvas.
   if (profile->IsNewProfile()) {
     prefs->SetBoolean(dark_mode::kBraveDarkModeMigrated, true);
+    SetBrowserColorScheme(BrowserColorScheme::kDark);
     return;
   }
 

@@ -18,7 +18,7 @@ inline constexpr char kHasSeenWelcomePage[] = "browser.has_seen_welcome_page";
 }  // namespace
 
 void RegisterProfilePrefs(PrefRegistrySimple* registry) {
-  registry->RegisterBooleanPref(kHasSeenBraveWelcomePage, false);
+  registry->RegisterBooleanPref(kHasSeenBraveWelcomePage, true);
 }
 
 void MigratePrefs(PrefService* prefs) {

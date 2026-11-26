@@ -20,9 +20,9 @@ inline constexpr SkColor kPrivateFrame = SkColorSetRGB(0x1F, 0x16, 0x29);
 inline constexpr SkColor kPrivateTorFrame = SkColorSetRGB(0x22, 0x15, 0x27);
 
 inline constexpr SkColor kBraveNewTabBackgroundDark =
-    SkColorSetRGB(0x33, 0x36, 0x39);
+    SkColorSetRGB(0x0E, 0x0F, 0x11);
 inline constexpr SkColor kBraveNewTabBackgroundLight =
-    SkColorSetRGB(0x6B, 0x70, 0x84);
+    SkColorSetRGB(0xF5, 0xF5, 0xF3);
 
 inline constexpr SkAlpha kBraveDisabledControlAlpha = 0x66;  // 40%
 

@@ -13,7 +13,7 @@ namespace dark_mode {
 void RegisterBraveDarkModeLocalStatePrefs(PrefRegistrySimple* registry) {
   registry->RegisterIntegerPref(
       kBraveDarkMode,
-      static_cast<int>(BraveDarkModeType::BRAVE_DARK_MODE_TYPE_DEFAULT));
+      static_cast<int>(BraveDarkModeType::BRAVE_DARK_MODE_TYPE_DARK));
 }
 
 }  // namespace dark_mode

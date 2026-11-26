@@ -201,6 +201,34 @@
     Ask anything, find anything...
   </message>
 
+  <message name="IDS_NEW_TAB_CRUX_SEARCH_PLACEHOLDER" desc="Placeholder text for the Crux New Tab search and URL input" formatter_data="webui=BraveNewTabPage">
+    Search or enter URL...
+  </message>
+
+  <message name="IDS_NEW_TAB_CRUX_SETTINGS_ARIA_LABEL" desc="Accessible label for the New Tab settings button" formatter_data="webui=BraveNewTabPage">
+    New Tab Settings
+  </message>
+
+  <message name="IDS_NEW_TAB_CRUX_SHORTCUTS_ARIA_LABEL" desc="Accessible label for the keyboard shortcuts legend on the New Tab page" formatter_data="webui=BraveNewTabPage">
+    Keyboard shortcuts
+  </message>
+
+  <message name="IDS_NEW_TAB_CRUX_SHORTCUT_COMMANDS" desc="Short label for the Command Palette keyboard shortcut on the New Tab page" formatter_data="webui=BraveNewTabPage">
+    Commands
+  </message>
+
+  <message name="IDS_NEW_TAB_CRUX_SHORTCUT_URL" desc="Short label for focusing the URL bar on the New Tab page" formatter_data="webui=BraveNewTabPage">
+    URL
+  </message>
+
+  <message name="IDS_NEW_TAB_CRUX_SHORTCUT_SPLIT" desc="Short label for opening Split View on the New Tab page" formatter_data="webui=BraveNewTabPage">
+    Split
+  </message>
+
+  <message name="IDS_NEW_TAB_CRUX_SHORTCUT_TABS" desc="Short label for toggling the vertical tab rail on the New Tab page" formatter_data="webui=BraveNewTabPage">
+    Tabs
+  </message>
+
   <message name="IDS_NEW_TAB_SEARCH_CUSTOMIZE_ENGINE_LIST_TEXT" desc="Label for the customize list action" formatter_data="webui=BraveNewTabPage">
     Customize list
   </message>

@@ -6,5 +6,7 @@
 import("//brave/components/brave_origin/buildflags/buildflags.gni")
 
 declare_args() {
-  enable_tor = !is_ios && !is_android && !is_brave_origin_branded
+  enable_tor = false
 }
+
+assert(!enable_tor, "enable_tor is permanently disabled in Crux Browser")

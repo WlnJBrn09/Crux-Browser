@@ -15,6 +15,15 @@ namespace brave_tabs {
 
 enum TabHoverMode { TOOLTIP = 0, CARD = 1, CARD_WITH_PREVIEW = 2 };
 
+enum class CruxTabMode {
+  kCruxVertical = 0,
+  kCruxHorizontal = 1,
+  kSafari = 2,
+  kClassic = 3,
+  kClassicVertical = 4,
+};
+
+inline constexpr char kCruxTabMode[] = "brave.tabs.crux_tab_mode";
 inline constexpr char kTabHoverMode[] = "brave.tabs.hover_mode";
 
 inline constexpr char kVerticalTabsEnabled[] =

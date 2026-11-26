@@ -61,9 +61,6 @@ BraveBrowserMainExtraParts::BraveBrowserMainExtraParts() = default;
 BraveBrowserMainExtraParts::~BraveBrowserMainExtraParts() = default;
 
 void BraveBrowserMainExtraParts::PreProfileInit() {
-  // Early initialize referrals
-  g_brave_browser_process->brave_referrals_service();
-
 #if BUILDFLAG(ENABLE_BRAVE_ADS)
   // Initialize ads stats helper
   g_brave_browser_process->ads_brave_stats_helper();

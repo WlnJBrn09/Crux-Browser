@@ -25,7 +25,7 @@ export const style = scoped.css`
     margin: 0 auto;
     overflow: visible;
     width: calc(100vw - 32px);
-    max-width: 416px;
+    max-width: 640px;
 
     transition-property: overlay, max-width, inset-block-start;
     transition-duration: var(--self-transition-duration);
@@ -38,7 +38,7 @@ export const style = scoped.css`
     }
 
     &:popover-open::backdrop {
-      background: rgba(0, 0, 0, 0.2);
+      background: rgba(0, 0, 0, 0.35);
 
       @starting-style {
         background: rgba(0, 0, 0, 0);
@@ -47,8 +47,8 @@ export const style = scoped.css`
   }
 
   &.expanded .search-container {
-    inset-block-start: 27vh;
-    max-width: 540px;
+    inset-block-start: 24vh;
+    max-width: 680px;
   }
 
   .input-container {
@@ -56,15 +56,16 @@ export const style = scoped.css`
 
     display: flex;
     align-items: center;
-    gap: 8px;
-    padding: 8px;
-    border-radius: 12px;
-    background: ${color.container.background};
-    box-shadow: ${effect.elevation['03']};
-    color: ${color.text.primary};
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: 1px solid var(--zen-hairline, rgba(255, 255, 255, 0.1));
+    background: var(--zen-input-bg, ${color.container.background});
+    color: var(--zen-fg, ${color.text.primary});
+    transition: border-color 120ms ease, background 120ms ease;
 
     &:hover, &:focus-within {
-      box-shadow: ${effect.elevation['04']};
+      border-color: var(--zen-hairline-strong, rgba(255, 255, 255, 0.24));
     }
   }
 
@@ -119,9 +120,10 @@ export const style = scoped.css`
     visibility: hidden;
     opacity: 0;
 
-    border-radius: 16px;
-    background: ${color.container.background};
-    box-shadow: ${effect.elevation['01']};
+    border-radius: 4px;
+    border: 1px solid var(--zen-hairline, rgba(255, 255, 255, 0.1));
+    background: var(--zen-input-bg, ${color.container.background});
+    box-shadow: ${effect.elevation['02']};
 
     transition: opacity var(--self-transition-duration);
   }

@@ -375,25 +375,7 @@ bool IsDisabledItemForGuest(SidebarItem::BuiltInItemType type) {
 
 SidebarService::ShowSidebarOption GetDefaultShowSidebarOption(
     version_info::Channel channel) {
-#if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
   return ShowSidebarOption::kShowNever;
-#else
-  if (!base::CommandLine::ForCurrentProcess()->HasSwitch(
-          switches::kDontShowSidebarOnNonStable) &&
-      channel != version_info::Channel::STABLE) {
-    return ShowSidebarOption::kShowAlways;
-  }
-
-  if (!g_browser_process) {
-    CHECK_IS_TEST();
-    return ShowSidebarOption::kShowAlways;
-  }
-
-  return g_browser_process->local_state()->GetBoolean(
-             kTargetUserForSidebarEnabledTest)
-             ? ShowSidebarOption::kShowAlways
-             : ShowSidebarOption::kShowNever;
-#endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
 }
 
 views::BubbleBorder::Arrow GetBubbleArrowForSidebar(PrefService* prefs) {

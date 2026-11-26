@@ -409,7 +409,7 @@ void RegisterProfilePrefsForMigration(
   // Added 2026-07
 #if !BUILDFLAG(IS_ANDROID)
   registry->RegisterBooleanPref(::bookmarks::prefs::kAlwaysShowBookmarkBarOnNTP,
-                                true);
+                                false);
 #endif
 
   // Added 10/2026.
@@ -431,12 +431,11 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
   registry->RegisterBooleanPref(kBraveAutofillPrivateWindows, true);
   registry->RegisterBooleanPref(kBravePasswordManagerFillEnabled, true);
   // appearance
-  registry->RegisterBooleanPref(kShowBookmarksButton, true);
+  registry->RegisterBooleanPref(kShowBookmarksButton, false);
 
-  registry->RegisterBooleanPref(kShowSidePanelButton,
-                                !BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED));
+  registry->RegisterBooleanPref(kShowSidePanelButton, false);
   registry->RegisterBooleanPref(kShowScreenshotButton, false);
-  registry->RegisterBooleanPref(kLocationBarIsWide, false);
+  registry->RegisterBooleanPref(kLocationBarIsWide, true);
   registry->RegisterBooleanPref(kTabMuteIndicatorNotClickable, false);
 
   brave_sync::Prefs::RegisterProfilePrefs(registry);
@@ -496,10 +495,10 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
   registry->RegisterBooleanPref(kImportDialogPayments, true);
 
   // New Tab Page
-  registry->RegisterBooleanPref(kNewTabPageShowClock, false);
+  registry->RegisterBooleanPref(kNewTabPageShowClock, true);
   registry->RegisterStringPref(kNewTabPageClockFormat, "");
-  registry->RegisterBooleanPref(kNewTabPageShowStats, true);
-  registry->RegisterBooleanPref(kNewTabPageShowRewards, true);
+  registry->RegisterBooleanPref(kNewTabPageShowStats, false);
+  registry->RegisterBooleanPref(kNewTabPageShowRewards, false);
 
 #if BUILDFLAG(ENABLE_BRAVE_TALK)
   registry->RegisterBooleanPref(brave_talk::prefs::kNewTabPageShowBraveTalk,
@@ -617,7 +616,7 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
 #if defined(TOOLKIT_VIEWS)
   bookmarks::prefs::RegisterProfilePrefs(registry);
   if (base::FeatureList::IsEnabled(darker_theme::features::kBraveDarkerTheme)) {
-    registry->RegisterBooleanPref(darker_theme::prefs::kBraveDarkerMode, false);
+    registry->RegisterBooleanPref(darker_theme::prefs::kBraveDarkerMode, true);
   }
 #endif  // defined(TOOLKIT_VIEWS)
 
@@ -633,7 +632,7 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
 #endif
 
 #if defined(TOOLKIT_VIEWS)
-  registry->RegisterBooleanPref(prefs::kPinShareMenuButton, true);
+  registry->RegisterBooleanPref(prefs::kPinShareMenuButton, false);
   registry->RegisterBooleanPref(prefs::kPinPwaInstallButton, true);
 #endif  // defined(TOOLKIT_VIEWS)
 

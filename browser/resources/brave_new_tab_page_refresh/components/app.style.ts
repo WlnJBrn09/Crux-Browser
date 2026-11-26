@@ -3,141 +3,57 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-import { color, effect, font } from '@brave/nala/tokens/css/variables'
+import { color, font } from '@brave/nala/tokens/css/variables'
 import { scoped } from '$web-common/scoped_css'
 
 export const narrowBreakpoint = '900px'
 export const threeColumnBreakpoint = '1275px'
 export const horizontalContentPadding = 24
 
-const captionMinHeight = 30
-
-const topControlsNarrowBreakpoint = '1075px'
-const topControlsWideBreakpoint = threeColumnBreakpoint
-
 export const style = scoped.css`
   & {
     --search-transition-duration: 120ms;
-    --top-controls-text-shadow: rgba(0, 0, 0, 0.33) 0 1px 2px;
+    --zen-bg: #f5f5f3;
+    --zen-fg: #141518;
+    --zen-muted: rgba(20, 21, 24, 0.54);
+    --zen-hairline: rgba(20, 21, 24, 0.1);
+    --zen-hairline-strong: rgba(20, 21, 24, 0.24);
+    --zen-surface: rgba(20, 21, 24, 0.04);
+    --zen-input-bg: #ffffff;
 
-    /* As of CR146, scrollbars for elements slotted into shadow DOM trees
-     * sometimes do not respect the user's color scheme. Adding a rule for
-     * "color-scheme" ensures that scrollbars are consistent.
-     */
     @media (prefers-color-scheme: dark) {
       color-scheme: dark;
+      --zen-bg: #0e0f11;
+      --zen-fg: #eceef2;
+      --zen-muted: rgba(236, 238, 242, 0.48);
+      --zen-hairline: rgba(236, 238, 242, 0.1);
+      --zen-hairline-strong: rgba(236, 238, 242, 0.24);
+      --zen-surface: rgba(236, 238, 242, 0.05);
+      --zen-input-bg: #15171b;
     }
   }
 
-  @keyframes background-scroll-fade {
-    from {
-      background: rgba(0, 0, 0, 0);
-      backdrop-filter: blur(0);
-    }
-    50% {
-      backdrop-filter: blur(0);
-    }
-    to {
-      background: rgba(0, 0, 0, 0.65);
-      backdrop-filter: blur(32px);
-    }
-  }
-
-  .background-filter {
-    position: fixed;
-    inset: 0;
-    z-index: 1;
-
-    animation: linear background-scroll-fade both;
-    animation-timeline: scroll();
-    animation-range: 0px 100vh;
-  }
-
-  .settings {
-    --leo-icon-size: 18px;
-
-    position: absolute;
-    z-index: 2;
-    inset-block-start: 0;
-    inset-inline-end: 0;
-    margin: 24px;
-
-    padding: 8px;
-    border-radius: 50%;
-    color: #fff;
-    opacity: .9;
-    filter: drop-shadow(var(--top-controls-text-shadow));
-
-    &:hover {
-      background: rgba(255, 255, 255, .3);
-      box-shadow: ${effect.elevation['01']};
-      cursor: pointer;
-    }
-
-    @container (width < ${topControlsNarrowBreakpoint}) {
-      margin: 12px;
-    }
-  }
-
-  .clock {
-    position: absolute;
-    z-index: 2;
-    inset-block-start: 0;
-    inset-inline-start: 0;
-    margin: 24px;
-
-    padding: 8px;
-    font: ${font.large.semibold};
-    font-size: 56px;
-    font-weight: 500;
-    line-height: 100%;
-    text-shadow: var(--top-controls-text-shadow);
-
-    color: #fff;
-    opacity: .9;
-
-    display: flex;
-    align-items: flex-start;
-    gap: 0;
-
-    .day-period {
-      font-size: 14px;
-      font-weight: 700;
-      line-height: 14px;
-      margin-top: 7px;
-    }
-
-    .ntp-top-sites-wide & {
-      @container (width < ${topControlsWideBreakpoint}) {
-        font-size: 16px;
-
-        .day-period {
-          display: none;
-        }
-      }
-    }
-
-    @container (width < ${topControlsNarrowBreakpoint}) {
-      margin: 12px;
-      font-size: 16px;
-
-      .day-period {
-        display: none;
-      }
-    }
-  }
-
-  main {
+  .zen-canvas {
     container-type: inline-size;
-    view-timeline-name: --ntp-main-view-timeline;
     position: relative;
     z-index: 2;
+    min-height: 100vh;
+    background: var(--zen-bg);
+    color: var(--zen-fg);
     display: flex;
     flex-direction: column;
     align-items: center;
-    min-height: 100vh;
-    gap: 16px;
-    padding: 16px ${horizontalContentPadding}px;
+    justify-content: center;
+    padding: 32px ${horizontalContentPadding}px;
+  }
+
+  .focus-stack {
+    width: 100%;
+    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
 
     > * {
       transition:
@@ -147,21 +63,77 @@ export const style = scoped.css`
 
       .search-box-expanded & {
         opacity: 0;
-        transform: scale(0.9);
+        transform: translateY(-4px);
         visibility: hidden;
       }
     }
   }
 
-  .topsites-container {
-    padding: 16px 0;
-    align-self: stretch;
-    display: flex;
-    gap: 16px;
+  .settings {
+    --leo-icon-size: 16px;
+
+    position: fixed;
+    z-index: 3;
+    inset-block-start: 16px;
+    inset-inline-end: 16px;
+
+    padding: 7px;
+    border-radius: 3px;
+    border: 1px solid transparent;
+    color: var(--zen-muted);
+    transition: color 120ms, border-color 120ms, background 120ms;
+
+    &:hover {
+      color: var(--zen-fg);
+      border-color: var(--zen-hairline);
+      background: var(--zen-surface);
+      cursor: pointer;
+    }
+  }
+
+  .clock {
+    padding: 4px 8px;
+    font-family: ui-monospace, 'JetBrains Mono', 'Fira Code', monospace;
+    font-variant-numeric: tabular-nums;
+    color: var(--zen-fg);
+    opacity: 0.94;
+
+    .clock-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .clock-date {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--zen-muted);
+    }
+
+    .clock-time {
+      font-size: 56px;
+      font-weight: 400;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .day-period {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--zen-muted);
+    }
   }
 
   .searchbox-container {
-    align-self: stretch;
+    width: 100%;
 
     .search-box-expanded & {
       opacity: 1;
@@ -170,105 +142,44 @@ export const style = scoped.css`
     }
   }
 
-  .spacer {
-    flex: 1 1 auto;
-    align-self: stretch;
-
+  .shortcut-bar {
     display: flex;
-    align-items: stretch;
+    flex-wrap: wrap;
     justify-content: center;
+    gap: 14px;
+    color: var(--zen-muted);
+    font-family: ui-monospace, 'JetBrains Mono', 'Fira Code', monospace;
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
 
-    @container (width > ${narrowBreakpoint}) {
-      min-height: ${200 - captionMinHeight}px;
+  .shortcut-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    kbd {
+      padding: 2px 5px;
+      border-radius: 2px;
+      border: 1px solid var(--zen-hairline);
+      background: var(--zen-surface);
+      color: var(--zen-fg);
+      font-family: inherit;
+      font-size: 10px;
+      line-height: 1.2;
     }
   }
 
-  .caption-container {
-    @container (width > ${narrowBreakpoint}) {
-      position: absolute;
-      position-anchor: --ntp-widget-container;
-      inset-block-end: anchor(end);
-      inset-inline-end: anchor(start);
-      inset-inline-start: 0;
-      margin-inline-start: 16px;
-      margin-inline-end: 16px;
-
-      min-width: fit-content;
-      min-height: ${captionMinHeight}px;
-
-      position-try-fallbacks: --try-captions-above;
-    }
-  }
-
-  @position-try --try-captions-above {
-    inset-block-end: anchor(start);
-    inset-inline-start: anchor(start);
-    inset-inline-end: unset;
-    margin-block-end: var(--caption-margin-block-end, 16px);
-    margin-inline-start: 0;
-    margin-inline-end: 0;
-  }
-
-  .caption-container:has(.new-tab-takeover-disclosure) {
-    --caption-margin-block-end: 12px;
+  .topsites-container {
+    width: 100%;
+    padding-top: 12px;
+    border-top: 1px solid var(--zen-hairline);
     display: flex;
-    flex-direction: column;
-    justify-content: end;
-  }
-
-  .caption-container:has(.centered-ntt-cta-button) {
-    position: static;
-  }
-
-  .sponsored-background-safe-area {
-    @container (width > ${narrowBreakpoint}) {
-      margin-block-end: ${captionMinHeight}px;
-    }
-  }
-
-  .widget-container {
-    --widget-height: 128px;
-    --widget-min-width: 380px;
-    --widget-max-width: 512px;
-    --widget-gap: 16px;
-
-    anchor-name: --ntp-widget-container;
-
-    flex: 0 0 auto;
-    min-height: var(--widget-height);
-
-    display: grid;
-    grid-auto-columns: minmax(var(--widget-min-width), var(--widget-max-width));
-    grid-auto-rows: minmax(var(--widget-height), auto);
-    grid-auto-flow: column;
     justify-content: center;
-    align-items: stretch;
-    gap: var(--widget-gap);
 
     &:empty {
-      min-height: 0;
+      display: none;
     }
-
-    @container (width <= ${narrowBreakpoint}) {
-      grid-auto-flow: row;
-    }
-
-    @container (width > ${narrowBreakpoint}) {
-      &:has(> :nth-child(2)) {
-        justify-content: space-between;
-        align-self: stretch;
-      }
-
-      &:has(> :nth-child(3)) {
-        justify-content: center;
-        align-self: center;
-      }
-    }
-  }
-
-  .news-container {
-    position: relative;
-    z-index: 1;
   }
 `
 
