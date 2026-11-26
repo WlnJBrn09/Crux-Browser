@@ -312,6 +312,10 @@ if (is_win) {
   }
 }
 
+group("crux") {
+  deps = [ ":brave" ]
+}
+
 group("brave") {
   deps = [ "build/$target_os:brave" ]
   if (!is_android && !is_ios) {

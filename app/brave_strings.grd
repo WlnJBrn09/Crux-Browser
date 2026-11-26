@@ -284,39 +284,39 @@ If you update this file, be sure also to update google_chrome_strings.grd. -->
       -->
       <if expr="_is_chrome_for_testing_branded">
         <then>
-          <message name="IDS_PRODUCT_NAME" desc="The Brave for Testing application name" translateable="false">
-            Brave for Testing
+          <message name="IDS_PRODUCT_NAME" desc="The Crux for Testing application name" translateable="false">
+            Crux for Testing
           </message>
-          <message name="IDS_SHORT_PRODUCT_NAME" desc="The Brave for Testing application short name." translateable="false">
-            Brave for Testing
+          <message name="IDS_SHORT_PRODUCT_NAME" desc="The Crux for Testing application short name." translateable="false">
+            Crux for Testing
           </message>
         </then>
         <else>
-          <message name="IDS_PRODUCT_NAME" desc="The Brave application name" translateable="false">
-            Brave
+          <message name="IDS_PRODUCT_NAME" desc="The Crux application name" translateable="false">
+            Crux
           </message>
-          <message name="IDS_SHORT_PRODUCT_NAME" desc="The Brave application short name." translateable="false">
-            Brave
+          <message name="IDS_SHORT_PRODUCT_NAME" desc="The Crux application short name." translateable="false">
+            Crux
           </message>
         </else>
       </if>
-      <message name="IDS_APP_MENU_YOUR_CHROME_HEADER" desc="Header title for the Your Brave section in the main App Menu">
-        Your Brave
+      <message name="IDS_APP_MENU_YOUR_CHROME_HEADER" desc="Header title for the Your Crux section in the main App Menu">
+        Your Crux
       </message>
       <if expr="is_win">
-        <message name="IDS_SXS_SHORTCUT_NAME">Brave Nightly</message>
-        <message name="IDS_SHORTCUT_NAME_BETA">Brave Beta</message>
-        <message name="IDS_SHORTCUT_NAME_DEV">Brave Dev</message>
+        <message name="IDS_SXS_SHORTCUT_NAME">Crux Nightly</message>
+        <message name="IDS_SHORTCUT_NAME_BETA">Crux Beta</message>
+        <message name="IDS_SHORTCUT_NAME_DEV">Crux Dev</message>
         <message name="IDS_PRODUCT_DESCRIPTION" desc="Browser description">
-          Brave is a web browser that runs webpages and applications with lightning speed. It's fast, stable, and easy to use. Browse the web more safely with malware and phishing protection built into Brave.
+          Crux is a fast, keyboard-first, debloated web browser focused on speed, privacy, and distraction-free browsing.
         </message>
-        <message name="IDS_WELCOME_TO_CHROME" desc="Welcoming text announced via screen readers the first time Brave is launched at the conclusion of installation.">
-          Welcome to Brave; new browser window opened
+        <message name="IDS_WELCOME_TO_CHROME" desc="Welcoming text announced via screen readers the first time Crux is launched at the conclusion of installation.">
+          Welcome to Crux; new browser window opened
         </message>
       </if>
       <if expr="is_macosx or is_linux">
         <message name="IDS_FIRST_RUN_DIALOG_WINDOW_TITLE" desc="Window title of First Run dialog on Mac and Linux, displayed in title bar">
-          Welcome to Brave
+          Welcome to Crux
         </message>
       </if>
       <if expr="is_linux">
@@ -327,10 +327,10 @@ If you update this file, be sure also to update google_chrome_strings.grd. -->
           Cancel
         </message>
         <message name="IDS_TERMS_DIALOG_TITLE" desc="Window title for the Terms of Service dialog">
-          Brave Additional Terms of Service
+          Crux Additional Terms of Service
         </message>
         <message name="IDS_TERMS_DIALOG_ACCESSIBILITY_LABEL" desc="Accessibility label for the Terms of Service in the dialog. The actual terms text is just a placeholder for branded builds.">
-          Brave Additional Terms of Service
+          Crux Additional Terms of Service
         </message>
       </if>
       <if expr="is_chromeos">

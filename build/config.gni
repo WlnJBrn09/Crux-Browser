@@ -19,7 +19,7 @@ declare_args() {
   sparkle_eddsa_private_key = ""
   sparkle_eddsa_public_key = ""
 
-  brave_product_name = "brave"
+  brave_product_name = "crux"
   brave_exe = ""
   target_android_output_format = ""
   brave_android_keystore_path = "."
@@ -75,8 +75,8 @@ if (is_brave_origin_branded) {
   brave_linux_package_name = "brave-origin"
 } else {
   _product_brand = "Browser"
-  brave_dist_name = "brave"
-  brave_linux_package_name = "brave-browser"
+  brave_dist_name = "crux"
+  brave_linux_package_name = "crux-browser"
 }
 
 if (is_win) {

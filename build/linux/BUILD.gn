@@ -9,9 +9,27 @@ assert(is_linux)
 
 group("brave") {
   public_deps = [
+    ":copy_crux_exe",
+    ":copy_crux_sandbox",
     ":copy_exe",
     ":copy_sandbox",
   ]
+}
+
+copy("copy_crux_exe") {
+  sources = [ "$root_out_dir/chrome" ]
+
+  outputs = [ "$root_out_dir/crux" ]
+
+  deps = [ "//chrome:chrome_initial" ]
+}
+
+copy("copy_crux_sandbox") {
+  sources = [ "$root_out_dir/chrome_sandbox" ]
+
+  outputs = [ "$root_out_dir/crux_sandbox" ]
+
+  deps = [ "//sandbox/linux:chrome_sandbox" ]
 }
 
 copy("copy_exe") {

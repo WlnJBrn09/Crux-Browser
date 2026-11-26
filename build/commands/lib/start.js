@@ -126,7 +126,10 @@ const start = (
 
   let outputPath = options.output_path
   if (!outputPath) {
-    outputPath = path.join(config.outputDir, 'brave')
+    const cruxPath = path.join(config.outputDir, 'crux')
+    outputPath = fs.existsSync(cruxPath)
+      ? cruxPath
+      : path.join(config.outputDir, 'brave')
     if (process.platform === 'win32') {
       outputPath = outputPath + '.exe'
     } else if (process.platform === 'darwin') {
