@@ -18,9 +18,9 @@ WEB_DISCOVERY_DIR = os.path.join(SOURCE_ROOT, 'vendor', 'web-discovery-project')
 def main():
     args = parse_args()
 
-    pnpm = shutil.which('pnpm')
+    pnpm = shutil.which('pnpm') or shutil.which('npm')
     if not pnpm:
-        raise RuntimeError('Unable to find pnpm in PATH')
+        raise RuntimeError('Unable to find pnpm or npm in PATH')
 
     with scoped_cwd(WEB_DISCOVERY_DIR):
         if args.verbose:

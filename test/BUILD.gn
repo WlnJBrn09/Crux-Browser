@@ -123,6 +123,8 @@ test("brave_unit_tests") {
 
   sources = [
     "//brave/base/trace_event/brave_process_memory_dump_unittest.cc",
+    "//brave/test/crux_browser_defaults_unittest.cc",
+    "//brave/test/crux_defaults_unittest.cc",
     "//brave/browser/brave_content_browser_client_unittest.cc",
     "//brave/browser/browsing_data/brave_browsing_data_remover_delegate_unittest.cc",
     "//brave/browser/profiles/profile_util_unittest.cc",
@@ -2026,3 +2028,40 @@ if (is_android) {
     }
   }
 }  # if (is_android) {
+
+if (!is_android && !is_ios) {
+  test("crux_defaults_unittests") {
+    testonly = true
+
+    configs += [ "//skia:skia_config" ]
+
+    sources = [ "crux_defaults_unittest.cc" ]
+
+    deps = [
+      "//base",
+      "//base/test:run_all_unittests",
+      "//base/test:test_support",
+      "//brave/browser/brave_stats:buildflags",
+      "//brave/browser/themes",
+      "//brave/components/ai_chat/core/common/buildflags",
+      "//brave/components/brave_ads/buildflags",
+      "//brave/components/brave_education:buildflags",
+      "//brave/components/brave_news/common/buildflags",
+      "//brave/components/brave_rewards/core/buildflags",
+      "//brave/components/brave_talk/buildflags",
+      "//brave/components/brave_vpn/common/buildflags",
+      "//brave/components/brave_wallet/common/buildflags",
+      "//brave/components/constants",
+      "//brave/components/ipfs/buildflags",
+      "//brave/components/local_ai/buildflags",
+      "//brave/components/ntp_background_images/common",
+      "//brave/components/skus/common",
+      "//brave/components/tor/buildflags",
+      "//brave/components/web_discovery/buildflags",
+      "//components/bookmarks/common",
+      "//components/pref_registry",
+      "//components/prefs:test_support",
+      "//testing/gtest",
+    ]
+  }
+}

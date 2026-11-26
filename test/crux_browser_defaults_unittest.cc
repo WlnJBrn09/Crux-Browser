@@ -1,0 +1,58 @@
+/* Copyright (c) 2026 The Crux Browser Authors. All rights reserved.
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this file,
+ * You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+#include "base/feature_list.h"
+#include "brave/browser/ui/tabs/brave_tab_prefs.h"
+#include "brave/components/ntp_background_images/browser/features.h"
+#include "brave/components/p3a/p3a_service.h"
+#include "brave/components/p3a/pref_names.h"
+#include "components/bookmarks/browser/bookmark_utils.h"
+#include "components/bookmarks/common/bookmark_bar_visibility_state.h"
+#include "components/bookmarks/common/bookmark_pref_names.h"
+#include "components/prefs/testing_pref_service.h"
+#include "components/sync_preferences/testing_pref_service_syncable.h"
+#include "testing/gtest/include/gtest/gtest.h"
+
+namespace {
+
+TEST(CruxBrowserDefaultsTest, NtpTakeoverWallpaperFeatureDisabled) {
+  EXPECT_FALSE(base::FeatureList::IsEnabled(
+      ntp_background_images::features::kBraveNTPNewTabTakeoverWallpaper));
+}
+
+TEST(CruxBrowserDefaultsTest, BookmarkBarAlwaysHiddenByDefault) {
+  sync_preferences::TestingPrefServiceSyncable prefs;
+  bookmarks::RegisterProfilePrefs(prefs.registry());
+
+  EXPECT_EQ(
+      prefs.GetInteger(bookmarks::prefs::kBookmarkBarVisibilityState),
+      static_cast<int>(bookmarks::BookmarkBarVisibilityState::kAlwaysHide));
+}
+
+TEST(CruxBrowserDefaultsTest, TelemetryP3ADisabledByDefault) {
+  TestingPrefServiceSimple local_state;
+  p3a::P3AService::RegisterPrefs(local_state.registry(), /*first_run=*/false);
+
+  EXPECT_FALSE(local_state.GetBoolean(p3a::kP3AEnabled));
+  EXPECT_TRUE(local_state.GetBoolean(p3a::kP3ANoticeAcknowledged));
+}
+
+TEST(CruxBrowserDefaultsTest, ZenTabPrefsDefaults) {
+  TestingPrefServiceSimple prefs;
+  brave_tabs::RegisterBraveProfilePrefs(prefs.registry());
+
+  EXPECT_EQ(prefs.GetInteger(brave_tabs::kCruxTabMode),
+            static_cast<int>(brave_tabs::CruxTabMode::kCruxVertical));
+  EXPECT_EQ(prefs.GetInteger(brave_tabs::kTabHoverMode),
+            brave_tabs::TabHoverMode::TOOLTIP);
+  EXPECT_TRUE(prefs.GetBoolean(brave_tabs::kVerticalTabsEnabled));
+  EXPECT_TRUE(prefs.GetBoolean(brave_tabs::kVerticalTabsCollapsed));
+  EXPECT_FALSE(prefs.GetBoolean(brave_tabs::kVerticalTabsShowTitleOnWindow));
+  EXPECT_EQ(prefs.GetInteger(brave_tabs::kVerticalTabsExpandedWidth), 200);
+  EXPECT_TRUE(prefs.GetBoolean(brave_tabs::kSharedPinnedTab));
+  EXPECT_FALSE(prefs.GetBoolean(brave_tabs::kCompactHorizontalTabs));
+}
+
+}  // namespace
