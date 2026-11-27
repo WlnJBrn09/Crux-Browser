@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -16,7 +16,7 @@ namespace brave_vpn::v2 {
 
 class ShutdownHandlers;
 
-// The AgentApp class encapsulates the main application logic for the Brave VPN
+// The AgentApp class encapsulates the main application logic for the Crux VPN
 // agent process. It owns the main thread's task executor and run loop, and
 // funnels external termination requests (POSIX signals, Windows console control
 // events, and eventually Mojo Shutdown()/disconnect) into a single graceful

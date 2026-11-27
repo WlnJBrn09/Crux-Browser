@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -80,7 +80,7 @@ BraveRendererUpdater::BraveRendererUpdater(
       brave_wallet::kDefaultCardanoWallet,
       base::BindRepeating(&BraveRendererUpdater::UpdateAllRenderers,
                           base::Unretained(this)));
-  // The wallet can be disabled at runtime by policy (e.g. via Brave Origin).
+  // The wallet can be disabled at runtime by policy (e.g. via Crux Origin).
   // When that happens the renderers must stop installing the provider objects
   // so they don't request interface binders the browser no longer registers.
   pref_change_registrar_.Add(
@@ -215,7 +215,7 @@ void BraveRendererUpdater::UpdateRenderer(
 
   // Recompute whether the wallet is allowed for this context on every update.
   // This can change at runtime (e.g. when the BraveWalletDisabled policy is
-  // toggled via Brave Origin) and the renderers must be told to stop installing
+  // toggled via Crux Origin) and the renderers must be told to stop installing
   // the provider objects. Otherwise a renderer keeps a stale `true` value,
   // installs `window.ethereum`/`window.solana`/`window.cardano`, and the
   // browser kills the renderer with a "No binder found" bad message because the

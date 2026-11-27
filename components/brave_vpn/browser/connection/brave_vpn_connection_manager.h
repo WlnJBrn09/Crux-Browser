@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -159,7 +159,7 @@ class BraveVPNConnectionManager {
   bool install_in_progress_ = false;
 
   // Used for tracking if the VPN dependencies have been installed.
-  // If the user has Brave VPN purchased and loaded with this profile
+  // If the user has Crux VPN purchased and loaded with this profile
   // AND they did a system level install, we should call
   // install_system_service_callback_ once per browser open.
   base::OneShotEvent system_service_installed_event_;

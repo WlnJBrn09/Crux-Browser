@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -29,7 +29,7 @@ inline constexpr base::TimeDelta kPollRetryDelay = base::Milliseconds(25);
 namespace web {
 
 // A facade built without a host serves the main frame, which is what
-// upstream assumes when only one WebUI exists per WebState. Brave's
+// upstream assumes when only one WebUI exists per WebState. Crux's
 // per-host WebUIs each name the frame they belong to.
 bool MojoFacade::ServesFrame(WebFrame* frame) const {
   if (served_host_.empty()) {

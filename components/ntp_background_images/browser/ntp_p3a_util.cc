@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -20,7 +20,7 @@ void RecordSponsoredImagesEnabledP3A(const PrefService* const prefs) {
   const bool is_sponsored_image_enabled =
       prefs->GetBoolean(prefs::kNewTabPageShowBackgroundImage) &&
       prefs->GetBoolean(brave_ads::prefs::kSponsoredEnabled);
-  UMA_HISTOGRAM_BOOLEAN("Brave.NTP.SponsoredMediaType",
+  UMA_HISTOGRAM_BOOLEAN("Crux.NTP.SponsoredMediaType",
                         is_sponsored_image_enabled);
 }
 

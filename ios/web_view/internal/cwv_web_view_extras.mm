@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -122,7 +122,7 @@ const CWVUserAgentType CWVUserAgentTypeDesktop =
 - (void)updateScripts {
   // This runs `UpdateScripts` on the configuration provider which we will need
   // to call in-place of `-[WKUserContentController removeAllUserScripts]` until
-  // all Brave JavaScript features are ported over to actual Chromium
+  // all Crux JavaScript features are ported over to actual Chromium
   // JavascriptFeature types and added to BraveWebClient
   web::WKWebViewConfigurationProvider& config_provider =
       web::WKWebViewConfigurationProvider::FromBrowserState(

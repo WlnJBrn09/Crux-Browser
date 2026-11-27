@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -66,7 +66,7 @@ inline constexpr char kBrowserVersionNumber[] =
 inline constexpr char kShouldShowOnboardingNotification[] =
     "brave.brave_ads.should_show_my_first_ad_notification";
 
-// Brave stats prefs.
+// Crux stats prefs.
 inline constexpr char kEnabledForLastProfile[] =
     "brave.brave_ads.enabled_last_profile";
 inline constexpr char kEverEnabledForAnyProfile[] =
@@ -79,7 +79,7 @@ inline constexpr char kObliviousHttpKeyConfigExpiresAt[] =
     "brave.brave_ads.ohttp.key_config.expires_at";
 
 // We don't prefix `brave.brave_ads` to this pref path because we don't want
-// them cleared if the user clears ads data or resets Brave Rewards.
+// them cleared if the user clears ads data or resets Crux Rewards.
 inline constexpr char kShouldShowSearchResultAdClickedInfoBar[] =
     "brave.search.search_result_ad.should_show_clicked_infobar";
 

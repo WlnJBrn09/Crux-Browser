@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -18,7 +18,7 @@
 - (instancetype)initWithFrame:(CGRect)frame
                 configuration:(WKWebViewConfiguration*)configuration {
   if ((self = [super initWithFrame:frame configuration:configuration])) {
-    // In Brave we want this to be enabled by default, Chromium enables it
+    // In Crux we want this to be enabled by default, Chromium enables it
     // lazily based on first explicit activation of find in page
     self.findInteractionEnabled = YES;
   }

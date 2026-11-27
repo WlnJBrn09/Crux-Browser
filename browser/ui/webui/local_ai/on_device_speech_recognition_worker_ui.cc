@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -82,7 +82,7 @@ UntrustedOnDeviceSpeechRecognitionWorkerUI::
   // speech_worker.ts, accepting solely our own same-origin worker glue). This
   // line only narrows the broad policy allowlist SetupWebUIDataSource sets down
   // to what this page uses; the `default` policy name it relies on is appended
-  // automatically by Brave's chromium_src override of WebUIDataSourceImpl.
+  // automatically by Crux's chromium_src override of WebUIDataSourceImpl.
   source->OverrideContentSecurityPolicy(
       network::mojom::CSPDirectiveName::TrustedTypes, "trusted-types;");
 }

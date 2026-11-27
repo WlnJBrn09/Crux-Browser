@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -24,10 +24,10 @@ struct StoredCredential;
 class PasswordStoreInterface;
 }  // namespace password_manager
 
-// Reads encrypted credentials from a source Brave profile's `Login Data`
+// Reads encrypted credentials from a source Crux profile's `Login Data`
 // SQLite database and writes them to the destination profile's password
 // store. The destination's OSCryptAsync instance is used to decrypt the
-// source's data, which works for Brave-to-Brave imports on macOS and Linux
+// source's data, which works for Crux-to-Crux imports on macOS and Linux
 // because both installations share the same OS keychain entry. This is not
 // supported on Windows, where each installation stores its own randomly
 // generated key (DPAPI-encrypted) in its own Local State, so the destination
@@ -60,7 +60,7 @@ class BravePasswordImporter {
   BravePasswordImporter(const BravePasswordImporter&) = delete;
   BravePasswordImporter& operator=(const BravePasswordImporter&) = delete;
 
-  // `source_path` is the source Brave profile directory (containing the
+  // `source_path` is the source Crux profile directory (containing the
   // `Login Data` file). `destination_profile` receives the imported
   // credentials.
   void StartImport(const base::FilePath& source_path,

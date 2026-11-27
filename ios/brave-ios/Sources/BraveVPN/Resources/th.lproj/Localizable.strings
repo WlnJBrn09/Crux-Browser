@@ -7,25 +7,25 @@
 /* Title on top the list of available servers */
 "vpn.availableServerTitle" = "เซิร์ฟเวอร์ที่ใช้งานได้";
 
-/* Button text to buy Brave VPN */
+/* Button text to buy Crux VPN */
 "vpn.buyButton" = "ซื้อ";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxDevicesProtect" = "คุ้มครองอุปกรณ์ถึง 5 เครื่องเพียงสมัครสมาชิกแค่ 1 ครั้ง";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxGeoLocation" = "เลือกตำแหน่งที่ตั้งตามภูมิภาค/ประเทศของคุณ";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
-"vpn.checkboxNoIPLog" = "Brave จะไม่บันทึกกิจกรรมของคุณ";
+/* Text for a checkbox to present the user benefits for using Crux VPN */
+"vpn.checkboxNoIPLog" = "Crux จะไม่บันทึกกิจกรรมของคุณ";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxProtectYourDevices" = "คุ้มครองทุกแอป & และทุกอุปกรณ์ของคุณ";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSaferWifi" = "ปลอดภัยกว่าสำหรับทั้ง Wi-Fi ในบ้านหรือสาธารณะ";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSpeedFast" = "ความเร็วสูงสุดถึง 100 Mbps";
 
 /* Text indicating how many cities is used for that country used as Ex: '1 City' */
@@ -41,7 +41,7 @@
 "vpn.contactFormAppVersion" = "เวอร์ชันแอป";
 
 /* Text to tell user to not modify support info below email's body. */
-"vpn.contactFormDoNotEditText" = "Brave จะไม่ติดตามคุณหรือรู้ว่าคุณใช้งานแอปของเราอย่างไร ดังนั้นเราจึงไม่ทราบว่าคุณตั้งค่า VPN อย่างไร โปรดแบ่งปันข้อมูลเกี่ยวกับปัญหาที่คุณพบ และเราจะพยายามแก้ไขปัญหาโดยเร็วที่สุด";
+"vpn.contactFormDoNotEditText" = "Crux จะไม่ติดตามคุณหรือรู้ว่าคุณใช้งานแอปของเราอย่างไร ดังนั้นเราจึงไม่ทราบว่าคุณตั้งค่า VPN อย่างไร โปรดแบ่งปันข้อมูลเกี่ยวกับปัญหาที่คุณพบ และเราจะพยายามแก้ไขปัญหาโดยเร็วที่สุด";
 
 /* Button name to send contact form. */
 "vpn.contactFormEmailNotConfiguredBody" = "ไม่สามารถส่งอีเมลได้ โปรดตรวจสอบการตั้งค่าอีเมลของคุณ";
@@ -98,9 +98,9 @@
 "vpn.contactFormTimezone" = "เขตเวลาของ iOS";
 
 /* Title for contact form email. */
-"vpn.contactFormTitle" = "ปัญหา Brave VPN";
+"vpn.contactFormTitle" = "ปัญหา Crux VPN";
 
-/* Button text to enable Brave VPN */
+/* Button text to enable Crux VPN */
 "vpn.enableButton" = "เปิดการใช้งาน";
 
 /* Used in context: All plans include a 'free 7-day trial'! */
@@ -116,13 +116,13 @@
 "vpn.iapDisclaimer" = "การสมัครสมาชิกทั้งหมดจะได้รับการต่ออายุโดยอัตโนมัติ แต่สามารถยกเลิกก่อนต่ออายุ";
 
 /* Text explaining how the VPN works. */
-"vpn.installProfileBody" = "โปรไฟล์นี้ช่วยให้ VPN เชื่อมต่อและรักษาความปลอดภัยการรับส่งข้อมูลบนอุปกรณ์ของคุณโดยอัตโนมัติตลอดเวลา การเชื่อมต่อ VPN นี้จะถูกเข้ารหัสและกำหนดเส้นทางผ่านไฟร์วอลล์อัจฉริยะของ Brave เพื่อบล็อกการเชื่อมต่อที่อาจก่อให้เกิดอันตรายและบุกรุกได้";
+"vpn.installProfileBody" = "โปรไฟล์นี้ช่วยให้ VPN เชื่อมต่อและรักษาความปลอดภัยการรับส่งข้อมูลบนอุปกรณ์ของคุณโดยอัตโนมัติตลอดเวลา การเชื่อมต่อ VPN นี้จะถูกเข้ารหัสและกำหนดเส้นทางผ่านไฟร์วอลล์อัจฉริยะของ Crux เพื่อบล็อกการเชื่อมต่อที่อาจก่อให้เกิดอันตรายและบุกรุกได้";
 
 /* Text for 'install vpn profile' button */
 "vpn.installProfileButtonText" = "ติดตั้งโปรไฟล์ VPN";
 
 /* No comment provided by engineer. */
-"vpn.installProfileTitle" = "Brave จะติดตั้งโปรไฟล์ VPN ในตอนนี้";
+"vpn.installProfileTitle" = "Crux จะติดตั้งโปรไฟล์ VPN ในตอนนี้";
 
 /* Popup that shows after user installs the vpn for the first time. */
 "vpn.installSuccessPopup" = "เปิดใช้งาน VPN แล้วตอนนี้";
@@ -130,7 +130,7 @@
 /* Title for screen to install the VPN. */
 "vpn.installTitle" = "ติดตั้ง VPN";
 
-/* Button text to try free Brave VPN */
+/* Button text to try free Crux VPN */
 "vpn.learnMore" = "เริ่มต้นทดลองใช้งานฟรี 7 วัน";
 
 /* Used in context: 'Monthly subscription, (it) renews monthly' */
@@ -145,8 +145,8 @@
 /* Text indicating how many server is used for that region used as Ex: '2 Servers' */
 "vpn.multipleServerCountTitle" = "%ld เซิร์ฟเวอร์";
 
-/* The text that briefly explains how Brave VPN subscription is going to be charged and managed. */
-"vpn.paywallDisclaimer" = "ค่าสมัครสมาชิกจะถูกเรียกเก็บผ่านทางบัญชีของ Apple หากมีส่วนที่ไม่ได้ใช้งานในช่วงทดลองใช้ฟรี ส่วนนี้จะถูกริบคืนเมื่อคุณซื้อการสมัครสมาชิก\n\nการสมัครของคุณจะต่ออายุโดยอัตโนมัติเว้นแต่จะว่าถูกยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดระยะเวลาใช้งานในปัจจุบัน\n\nคุณสามารถจัดการการสมัครสมาชิกของคุณได้ในการตั้งค่า\n\nการใช้งาน Brave นั้นแสดงว่าคุณได้ยอมรับข้อกำหนดการใช้งานและนโยบายความเป็นส่วนตัวแล้ว";
+/* The text that briefly explains how Crux VPN subscription is going to be charged and managed. */
+"vpn.paywallDisclaimer" = "ค่าสมัครสมาชิกจะถูกเรียกเก็บผ่านทางบัญชีของ Apple หากมีส่วนที่ไม่ได้ใช้งานในช่วงทดลองใช้ฟรี ส่วนนี้จะถูกริบคืนเมื่อคุณซื้อการสมัครสมาชิก\n\nการสมัครของคุณจะต่ออายุโดยอัตโนมัติเว้นแต่จะว่าถูกยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดระยะเวลาใช้งานในปัจจุบัน\n\nคุณสามารถจัดการการสมัครสมาชิกของคุณได้ในการตั้งค่า\n\nการใช้งาน Crux นั้นแสดงว่าคุณได้ยอมรับข้อกำหนดการใช้งานและนโยบายความเป็นส่วนตัวแล้ว";
 
 /* The text which will be used to indicate period of payments like 10 / month */
 "vpn.paywallMonthlyPriceDividend" = "เดือน";
@@ -236,10 +236,10 @@
 "vpn.settingsFAQ" = "การสนับสนุนเกี่ยวกับ VPN";
 
 /* Button to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceipt" = "ลิงก์การซื้อกับบัญชี Brave ของคุณ";
+"vpn.settingsLinkReceipt" = "ลิงก์การซื้อกับบัญชี Crux ของคุณ";
 
 /* Footer text to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceiptFooter" = "ลิงก์การซื้อใน App Store กับบัญชี Brave เพื่อใช้ Brave VPN บนอุปกรณ์อื่นๆ";
+"vpn.settingsLinkReceiptFooter" = "ลิงก์การซื้อใน App Store กับบัญชี Crux เพื่อใช้ Crux VPN บนอุปกรณ์อื่นๆ";
 
 /* Button to manage your VPN subscription */
 "vpn.settingsManageSubscription" = "จัดการการสมัครสมาชิก";
@@ -290,10 +290,10 @@
 "vpn.vpnActionUpdatePaymentMethodSettingsText" = "อัปเดตวิธีการชำระเงิน";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationBody" = "แม้จะทำงานอยู่เบื้องหลัง Brave จะยังคงปกป้องคุณต่อไป";
+"vpn.vpnBackgroundNotificationBody" = "แม้จะทำงานอยู่เบื้องหลัง Crux จะยังคงปกป้องคุณต่อไป";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationTitle" = "Brave VPN เปิดอยู่";
+"vpn.vpnBackgroundNotificationTitle" = "Crux VPN เปิดอยู่";
 
 /* Text for description of list item which chooses the optimal server for the country region */
 "vpn.vpnCityRegionOptimalDescription" = "ใช้เซิร์ฟเวอร์ที่ดีที่สุด";
@@ -308,7 +308,7 @@
 "vpn.vpnConfigGenericErrorTitle" = "ข้อผิดพลาด";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
-"vpn.vpnConfigPermissionDeniedErrorBody" = "Brave VPN จำเป็นต้องติดตั้งโปรไฟล์ VPN บนอุปกรณ์ของคุณจึงจะทำงานได้ ";
+"vpn.vpnConfigPermissionDeniedErrorBody" = "Crux VPN จำเป็นต้องติดตั้งโปรไฟล์ VPN บนอุปกรณ์ของคุณจึงจะทำงานได้ ";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
 "vpn.vpnConfigPermissionDeniedErrorTitle" = "ปฏิเสธการอนุญาต";
@@ -323,7 +323,7 @@
 "vpn.vpnErrorPurchaseFailedTitle" = "ข้อผิดพลาด";
 
 /* Disclaimer for user purchasing the VPN plan. */
-"vpn.vpnIAPBoilerPlate" = "ค่าสมัครสมาชิกจะถูกเรียกเก็บผ่านทางบัญชีของ iTunes\nหากมีส่วนที่ไม่ได้ใช้งานในช่วงทดลองใช้ฟรี ส่วนนี้จะถูกริบคืนเมื่อคุณซื้อการสมัครสมาชิก\n\nการสมัครของคุณจะต่ออายุโดยอัตโนมัติเว้นแต่จะว่าถูกยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดระยะเวลาใช้งานในปัจจุบัน\n\nคุณสามารถจัดการการสมัครสมาชิกของคุณได้ในการตั้งค่า\n\nการใช้งาน Brave นั้นแสดงว่าคุณได้ยอมรับข้อกำหนดการใช้งานและนโยบายความเป็นส่วนตัวแล้ว";
+"vpn.vpnIAPBoilerPlate" = "ค่าสมัครสมาชิกจะถูกเรียกเก็บผ่านทางบัญชีของ iTunes\nหากมีส่วนที่ไม่ได้ใช้งานในช่วงทดลองใช้ฟรี ส่วนนี้จะถูกริบคืนเมื่อคุณซื้อการสมัครสมาชิก\n\nการสมัครของคุณจะต่ออายุโดยอัตโนมัติเว้นแต่จะว่าถูกยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดระยะเวลาใช้งานในปัจจุบัน\n\nคุณสามารถจัดการการสมัครสมาชิกของคุณได้ในการตั้งค่า\n\nการใช้งาน Crux นั้นแสดงว่าคุณได้ยอมรับข้อกำหนดการใช้งานและนโยบายความเป็นส่วนตัวแล้ว";
 
 /* The title shown on the menu when the VPN connection is disconnected */
 "vpn.vpnOffMenuButtonTitle" = "ปิด VPN";
@@ -338,7 +338,7 @@
 "vpn.vpnRegionChangedTitle" = "เปลี่ยนภูมิภาค VPN แล้ว";
 
 /* Message for alert to reset vpn configuration */
-"vpn.vpnResetAlertBody" = "การดำเนินการนี้จะรีเซ็ตการกำหนดค่า Brave VPN ของคุณและแก้ไขข้อผิดพลาดต่างๆ กระบวนการนี้อาจใช้เวลาสักครู่";
+"vpn.vpnResetAlertBody" = "การดำเนินการนี้จะรีเซ็ตการกำหนดค่า Crux VPN ของคุณและแก้ไขข้อผิดพลาดต่างๆ กระบวนการนี้อาจใช้เวลาสักครู่";
 
 /* Title for alert to reset vpn configuration */
 "vpn.vpnResetAlertTitle" = "รีเซ็ตการกำหนดค่า";

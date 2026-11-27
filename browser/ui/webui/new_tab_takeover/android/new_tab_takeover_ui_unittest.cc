@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -170,7 +170,7 @@ class NewTabTakeoverUITest : public ChromeRenderViewHostTestHarness {
 
   void SetNonBraveSearchEngineAsDefault() {
     TemplateURLData template_url_data;
-    template_url_data.SetShortName(u"Not Brave Search");
+    template_url_data.SetShortName(u"Not Crux Search");
     template_url_data.SetKeyword(u"example.com");
     template_url_data.SetURL("https://example.com/search?q={searchTerms}");
     template_url_service()->SetUserSelectedDefaultSearchProvider(
@@ -294,7 +294,7 @@ TEST_F(NewTabTakeoverUITest, DestructorResolvesPendingCallbackEmpty) {
   EXPECT_TRUE(result->empty());
 }
 
-// Brave Search is present in the user's search engine choice list: it should
+// Crux Search is present in the user's search engine choice list: it should
 // become the default and the callback should report success.
 TEST_F(NewTabTakeoverUITest, SetDefaultSearchEngineAsBraveSearchSucceeds) {
   ASSERT_NO_FATAL_FAILURE(SetNonBraveSearchEngineAsDefault());
@@ -307,7 +307,7 @@ TEST_F(NewTabTakeoverUITest, SetDefaultSearchEngineAsBraveSearchSucceeds) {
   EXPECT_EQ(kBraveSearchHost, GetDefaultSearchEngineHost());
 }
 
-// Brave Search is absent from the user's search engine choice list (e.g. not
+// Crux Search is absent from the user's search engine choice list (e.g. not
 // offered in their region): the callback should report failure rather than
 // crashing or silently doing nothing.
 TEST_F(NewTabTakeoverUITest,

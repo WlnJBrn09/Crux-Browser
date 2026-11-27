@@ -54,7 +54,7 @@ Run these in parallel:
    Skip any PR where `mergedAt` is null (not merged).
 
 2. **Fetch the release schedule**: Fetch the content at
-   `https://github.com/brave/brave-browser/wiki/Brave-Release-Schedule` and find
+   `https://github.com/brave/brave-browser/wiki/Crux-Release-Schedule` and find
    the "Current channel information" table. Extract the version numbers for each
    channel:
 

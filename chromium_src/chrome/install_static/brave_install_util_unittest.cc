@@ -1,4 +1,4 @@
-/* Copyright (c) 2018 The Brave Authors. All rights reserved.
+/* Copyright (c) 2018 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -296,14 +296,14 @@ class InstallStaticUtilTest
 #if defined(OFFICIAL_BUILD)
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
     static constexpr wchar_t kPolicyKey[] =
-        L"Software\\Policies\\BraveSoftware\\Brave-Origin";
+        L"Software\\Policies\\CruxBrowser\\Crux-Origin";
 #else
     static constexpr wchar_t kPolicyKey[] =
-        L"Software\\Policies\\BraveSoftware\\Brave-Browser";
+        L"Software\\Policies\\CruxBrowser\\Crux-Browser";
 #endif
 #else
     static constexpr wchar_t kPolicyKey[] =
-        L"Software\\Policies\\BraveSoftware\\Brave-Browser-Development";
+        L"Software\\Policies\\CruxBrowser\\Crux-Browser-Development";
 #endif
 
     ASSERT_EQ(ERROR_SUCCESS,
@@ -319,7 +319,7 @@ class InstallStaticUtilTest
 
     std::wstring result(L"Software\\");
 #if defined(OFFICIAL_BUILD)
-      result.append(L"BraveSoftware\\Update\\ClientState");
+      result.append(L"CruxBrowser\\Update\\ClientState");
       if (medium)
         result.append(L"Medium");
       result.push_back(L'\\');
@@ -342,29 +342,29 @@ TEST_P(InstallStaticUtilTest, GetChromeInstallSubDirectory) {
 #if defined(OFFICIAL_BUILD)
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
   // The directory strings for the brand's install modes; parallel to
-  // kInstallModes. Brave Origin uses "Brave-Origin" as the product path name
-  // instead of "Brave-Browser" to allow side-by-side installation.
+  // kInstallModes. Crux Origin uses "Crux-Origin" as the product path name
+  // instead of "Crux-Browser" to allow side-by-side installation.
   static constexpr const wchar_t* kInstallDirs[] = {
-      L"BraveSoftware\\Brave-Origin",
-      L"BraveSoftware\\Brave-Origin-Beta",
-      L"BraveSoftware\\Brave-Origin-Dev",
-      L"BraveSoftware\\Brave-Origin-Nightly",
+      L"CruxBrowser\\Crux-Origin",
+      L"CruxBrowser\\Crux-Origin-Beta",
+      L"CruxBrowser\\Crux-Origin-Dev",
+      L"CruxBrowser\\Crux-Origin-Nightly",
   };
 #else
   // The directory strings for the brand's install modes; parallel to
   // kInstallModes.
   static constexpr const wchar_t* kInstallDirs[] = {
-      L"BraveSoftware\\Brave-Browser",
-      L"BraveSoftware\\Brave-Browser-Beta",
-      L"BraveSoftware\\Brave-Browser-Dev",
-      L"BraveSoftware\\Brave-Browser-Nightly",
+      L"CruxBrowser\\Crux-Browser",
+      L"CruxBrowser\\Crux-Browser-Beta",
+      L"CruxBrowser\\Crux-Browser-Dev",
+      L"CruxBrowser\\Crux-Browser-Nightly",
   };
 #endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
 #else
   // The directory strings for the brand's install modes; parallel to
   // kInstallModes.
   static constexpr const wchar_t* kInstallDirs[] = {
-      L"BraveSoftware\\Brave-Browser-Development",
+      L"CruxBrowser\\Crux-Browser-Development",
   };
 #endif
   static_assert(std::size(kInstallDirs) == NUM_INSTALL_MODES,
@@ -377,28 +377,28 @@ TEST_P(InstallStaticUtilTest, GetRegistryPath) {
 #if defined(OFFICIAL_BUILD)
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
   // The registry path strings for the brand's install modes; parallel to
-  // kInstallModes. Brave Origin uses "Brave-Origin" as the product path name.
+  // kInstallModes. Crux Origin uses "Crux-Origin" as the product path name.
   static constexpr const wchar_t* kRegistryPaths[] = {
-      L"Software\\BraveSoftware\\Brave-Origin",
-      L"Software\\BraveSoftware\\Brave-Origin-Beta",
-      L"Software\\BraveSoftware\\Brave-Origin-Dev",
-      L"Software\\BraveSoftware\\Brave-Origin-Nightly",
+      L"Software\\CruxBrowser\\Crux-Origin",
+      L"Software\\CruxBrowser\\Crux-Origin-Beta",
+      L"Software\\CruxBrowser\\Crux-Origin-Dev",
+      L"Software\\CruxBrowser\\Crux-Origin-Nightly",
   };
 #else
   // The registry path strings for the brand's install modes; parallel to
   // kInstallModes.
   static constexpr const wchar_t* kRegistryPaths[] = {
-      L"Software\\BraveSoftware\\Brave-Browser",
-      L"Software\\BraveSoftware\\Brave-Browser-Beta",
-      L"Software\\BraveSoftware\\Brave-Browser-Dev",
-      L"Software\\BraveSoftware\\Brave-Browser-Nightly",
+      L"Software\\CruxBrowser\\Crux-Browser",
+      L"Software\\CruxBrowser\\Crux-Browser-Beta",
+      L"Software\\CruxBrowser\\Crux-Browser-Dev",
+      L"Software\\CruxBrowser\\Crux-Browser-Nightly",
   };
 #endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
 #else
   // The registry path strings for the brand's install modes; parallel to
   // kInstallModes.
   static constexpr const wchar_t* kRegistryPaths[] = {
-      L"Software\\BraveSoftware\\Brave-Browser-Development",
+      L"Software\\CruxBrowser\\Crux-Browser-Development",
   };
 #endif
   static_assert(std::size(kRegistryPaths) == NUM_INSTALL_MODES,
@@ -411,30 +411,30 @@ TEST_P(InstallStaticUtilTest, GetUninstallRegistryPath) {
 #if defined(OFFICIAL_BUILD)
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
   // The uninstall registry path strings for the brand's install modes; parallel
-  // to kInstallModes. Brave Origin uses "Brave-Origin" as the product path
+  // to kInstallModes. Crux Origin uses "Crux-Origin" as the product path
   // name.
   static constexpr const wchar_t* kUninstallRegistryPaths[] = {
       L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\"  // (cont'd)
-      L"BraveSoftware Brave-Origin",
+      L"CruxBrowser Crux-Origin",
       L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\"  // (cont'd)
-      L"BraveSoftware Brave-Origin-Beta",
+      L"CruxBrowser Crux-Origin-Beta",
       L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\"  // (cont'd)
-      L"BraveSoftware Brave-Origin-Dev",
+      L"CruxBrowser Crux-Origin-Dev",
       L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\"  // (cont'd)
-      L"BraveSoftware Brave-Origin-Nightly",
+      L"CruxBrowser Crux-Origin-Nightly",
   };
 #else
   // The uninstall registry path strings for the brand's install modes; parallel
   // to kInstallModes.
   static constexpr const wchar_t* kUninstallRegistryPaths[] = {
       L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\"  // (cont'd)
-      L"BraveSoftware Brave-Browser",
+      L"CruxBrowser Crux-Browser",
       L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\"  // (cont'd)
-      L"BraveSoftware Brave-Browser-Beta",
+      L"CruxBrowser Crux-Browser-Beta",
       L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\"  // (cont'd)
-      L"BraveSoftware Brave-Browser-Dev",
+      L"CruxBrowser Crux-Browser-Dev",
       L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\"  // (cont'd)
-      L"BraveSoftware Brave-Browser-Nightly",
+      L"CruxBrowser Crux-Browser-Nightly",
   };
 #endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
 #else
@@ -442,7 +442,7 @@ TEST_P(InstallStaticUtilTest, GetUninstallRegistryPath) {
   // kInstallModes.
   static constexpr const wchar_t* kUninstallRegistryPaths[] = {
       L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\"  // (cont'd)
-      L"BraveSoftware Brave-Browser-Development",
+      L"CruxBrowser Crux-Browser-Development",
   };
 #endif
   static_assert(std::size(kUninstallRegistryPaths) == NUM_INSTALL_MODES,
@@ -457,18 +457,18 @@ TEST_P(InstallStaticUtilTest, GetAppGuid) {
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
   // The app guids for the brand's install modes; parallel to kInstallModes.
   static constexpr const wchar_t* kAppGuids[] = {
-      L"{F1EF32DE-F987-4289-81D2-6C4780027F9B}",  // Brave-Origin.
-      L"{56DA94FD-D872-416B-BFC4-1D7011DA7473}",  // Brave-Origin-Beta.
-      L"{716D6A4A-D071-47A8-AC64-DBDE3EE3797B}",  // Brave-Origin-Dev.
-      L"{50474E96-9CD2-4BC8-B0A7-0D4B6EF2E709}",  // Brave-Origin-Nightly.
+      L"{F1EF32DE-F987-4289-81D2-6C4780027F9B}",  // Crux-Origin.
+      L"{56DA94FD-D872-416B-BFC4-1D7011DA7473}",  // Crux-Origin-Beta.
+      L"{716D6A4A-D071-47A8-AC64-DBDE3EE3797B}",  // Crux-Origin-Dev.
+      L"{50474E96-9CD2-4BC8-B0A7-0D4B6EF2E709}",  // Crux-Origin-Nightly.
   };
 #else
   // The app guids for the brand's install modes; parallel to kInstallModes.
   static constexpr const wchar_t* kAppGuids[] = {
-      L"{AFE6A462-C574-4B8A-AF43-4CC60DF4563B}",  // Brave-Browser.
-      L"{103BD053-949B-43A8-9120-2E424887DE11}",  // Brave-Browser-Beta.
-      L"{CB2150F2-595F-4633-891A-E39720CE0531}",  // Brave-Browser-Dev.
-      L"{C6CB981E-DB30-4876-8639-109F8933582C}",  // Brave-Browser-Nightly.
+      L"{AFE6A462-C574-4B8A-AF43-4CC60DF4563B}",  // Crux-Browser.
+      L"{103BD053-949B-43A8-9120-2E424887DE11}",  // Crux-Browser-Beta.
+      L"{CB2150F2-595F-4633-891A-E39720CE0531}",  // Crux-Browser-Dev.
+      L"{C6CB981E-DB30-4876-8639-109F8933582C}",  // Crux-Browser-Nightly.
   };
 #endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
   static_assert(std::size(kAppGuids) == NUM_INSTALL_MODES,
@@ -487,21 +487,21 @@ TEST_P(InstallStaticUtilTest, GetBaseAppId) {
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
   // The base app ids for the brand's install modes; parallel to kInstallModes.
   static constexpr const wchar_t* kBaseAppIds[] = {
-      L"BraveOrigin",
-      L"BraveOriginBeta",
-      L"BraveOriginDev",
-      L"BraveOriginNightly",
+      L"CruxOrigin",
+      L"CruxOriginBeta",
+      L"CruxOriginDev",
+      L"CruxOriginNightly",
   };
 #else
   // The base app ids for the brand's install modes; parallel to kInstallModes.
   static constexpr const wchar_t* kBaseAppIds[] = {
-      L"Brave", L"BraveBeta", L"BraveDev", L"BraveNightly",
+      L"Crux", L"CruxBeta", L"CruxDev", L"CruxNightly",
   };
 #endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
 #else
   // The base app ids for the brand's install modes; parallel to kInstallModes.
   static constexpr const wchar_t* kBaseAppIds[] = {
-      L"BraveDevelopment",
+      L"CruxDevelopment",
   };
 #endif
   static_assert(std::size(kBaseAppIds) == NUM_INSTALL_MODES,
@@ -519,28 +519,28 @@ TEST_P(InstallStaticUtilTest, GetToastActivatorClsid) {
       {0x8a7b6c5d,
        0x4e3f,
        0x2a1b,
-       {0x9c, 0x8d, 0x7e, 0x6f, 0x5a, 0x4b, 0x3c, 0x2d}},  // Brave-Origin.
+       {0x9c, 0x8d, 0x7e, 0x6f, 0x5a, 0x4b, 0x3c, 0x2d}},  // Crux-Origin.
       {0x3c4d5e6f,
        0x7a8b,
        0x9c0d,
-       {0x1e, 0x2f, 0x3a, 0x4b, 0x5c, 0x6d, 0x7e, 0x8f}},  // Brave-Origin-Beta.
+       {0x1e, 0x2f, 0x3a, 0x4b, 0x5c, 0x6d, 0x7e, 0x8f}},  // Crux-Origin-Beta.
       {0x6f7a8b9c,
        0x0d1e,
        0x2f3a,
-       {0x4b, 0x5c, 0x6d, 0x7e, 0x8f, 0x9a, 0x0b, 0x1c}},  // Brave-Origin-Dev.
+       {0x4b, 0x5c, 0x6d, 0x7e, 0x8f, 0x9a, 0x0b, 0x1c}},  // Crux-Origin-Dev.
       {0x9c0d1e2f,
        0x3a4b,
        0x5c6d,
        {0x7e, 0x8f, 0x9a, 0x0b, 0x1c, 0x2d, 0x3e,
-        0x4f}},  // Brave-Origin-Nightly.
+        0x4f}},  // Crux-Origin-Nightly.
   };
 
   // The string representation of the CLSIDs above.
   static constexpr const wchar_t* kToastActivatorClsidsString[] = {
-      L"{8A7B6C5D-4E3F-2A1B-9C8D-7E6F5A4B3C2D}",  // Brave-Origin.
-      L"{3C4D5E6F-7A8B-9C0D-1E2F-3A4B5C6D7E8F}",  // Brave-Origin-Beta.
-      L"{6F7A8B9C-0D1E-2F3A-4B5C-6D7E8F9A0B1C}",  // Brave-Origin-Dev.
-      L"{9C0D1E2F-3A4B-5C6D-7E8F-9A0B1C2D3E4F}",  // Brave-Origin-Nightly.
+      L"{8A7B6C5D-4E3F-2A1B-9C8D-7E6F5A4B3C2D}",  // Crux-Origin.
+      L"{3C4D5E6F-7A8B-9C0D-1E2F-3A4B5C6D7E8F}",  // Crux-Origin-Beta.
+      L"{6F7A8B9C-0D1E-2F3A-4B5C-6D7E8F9A0B1C}",  // Crux-Origin-Dev.
+      L"{9C0D1E2F-3A4B-5C6D-7E8F-9A0B1C2D3E4F}",  // Crux-Origin-Nightly.
   };
 #else
   // The toast activator CLSIDs for the brand's install modes; parallel to
@@ -550,30 +550,30 @@ TEST_P(InstallStaticUtilTest, GetToastActivatorClsid) {
         0x2807,
         0x44c0,
         { 0x97, 0xd2, 0x6d, 0xa0, 0xdb, 0x62, 0x3d,
-          0xb4 } },  // Brave-Browser.
+          0xb4 } },  // Crux-Browser.
       { 0x9560028d,
         0xcca,
         0x49f0,
         { 0x8d, 0x47, 0xef, 0x22, 0xbb, 0xc4, 0xb,
-          0xa7 } },  // Brave-Browser-Beta.
+          0xa7 } },  // Crux-Browser-Beta.
       { 0x20b22981,
         0xf63a,
         0x47a6,
         { 0xa5, 0x47, 0x69, 0x1c, 0xc9, 0x4c, 0xae,
-          0xe0 } },  // Brave-Browser-Dev.
+          0xe0 } },  // Crux-Browser-Dev.
       { 0xf2edbc59,
         0x7217,
         0x4da5,
         { 0xa2, 0x59, 0x3, 0x2, 0xda, 0x6a, 0x0,
-          0xe1 } },  // Brave-Browser-Nightly.
+          0xe1 } },  // Crux-Browser-Nightly.
   };
 
   // The string representation of the CLSIDs above.
   static constexpr const wchar_t* kToastActivatorClsidsString[] = {
-      L"{06C9646D-2807-44C0-97D2-6DA0DB623DB4}",  // Brave-Browser.
-      L"{9560028D-0CCA-49F0-8D47-EF22BBC40BA7}",  // Brave-Browser-Beta.
-      L"{20B22981-F63A-47A6-A547-691CC94CAEE0}",  // Brave-Browser-Dev.
-      L"{F2EDBC59-7217-4DA5-A259-0302DA6A00E1}",  // Brave-Browser-Nightly.
+      L"{06C9646D-2807-44C0-97D2-6DA0DB623DB4}",  // Crux-Browser.
+      L"{9560028D-0CCA-49F0-8D47-EF22BBC40BA7}",  // Crux-Browser-Beta.
+      L"{20B22981-F63A-47A6-A547-691CC94CAEE0}",  // Crux-Browser-Dev.
+      L"{F2EDBC59-7217-4DA5-A259-0302DA6A00E1}",  // Crux-Browser-Nightly.
   };
 #endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
 #else
@@ -584,12 +584,12 @@ TEST_P(InstallStaticUtilTest, GetToastActivatorClsid) {
         0xba35,
         0x4c06,
         { 0x96, 0xe8, 0x6f, 0x30, 0xf1, 0x8c, 0xa5,
-          0x5c } },  // Brave-Browser-Development.
+          0x5c } },  // Crux-Browser-Development.
   };
 
   // The string representation of the CLSIDs above.
   static constexpr const wchar_t* kToastActivatorClsidsString[] = {
-      L"{EB41C6E8-BA35-4C06-96E8-6F30F18CA55C}"  // Brave-Browser-Development.
+      L"{EB41C6E8-BA35-4C06-96E8-6F30F18CA55C}"  // Crux-Browser-Development.
   };
 #endif
   static_assert(std::size(kToastActivatorClsids) == NUM_INSTALL_MODES,
@@ -675,10 +675,10 @@ TEST_P(InstallStaticUtilTest, GetChromeChannel) {
 #if defined(OFFICIAL_BUILD)
   // Parallel to kInstallModes.
   static constexpr version_info::Channel kChannels[] = {
-      version_info::Channel::STABLE,  // Brave-Browser.
-      version_info::Channel::BETA,    // Brave-Browser-Beta.
-      version_info::Channel::DEV,     // Brave-Browser-Dev.
-      version_info::Channel::CANARY,  // Brave-Browser-Nightly.
+      version_info::Channel::STABLE,  // Crux-Browser.
+      version_info::Channel::BETA,    // Crux-Browser-Beta.
+      version_info::Channel::DEV,     // Crux-Browser-Dev.
+      version_info::Channel::CANARY,  // Crux-Browser-Nightly.
   };
 #else
   // Parallel to kInstallModes.

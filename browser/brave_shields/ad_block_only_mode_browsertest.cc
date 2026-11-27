@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -78,7 +78,7 @@ class AdblockOnlyModeBrowserTestBase : public PlatformBrowserTest {
     SetCookieControlType(host_content_settings_map(), profile_prefs(),
                          ControlType::BLOCK_THIRD_PARTY, GURL(), nullptr);
 
-    // Enable Brave Fingerprinting protection.
+    // Enable Crux Fingerprinting protection.
     SetFingerprintingControlType(host_content_settings_map(),
                                  ControlType::DEFAULT, GURL());
 
@@ -113,7 +113,7 @@ class AdblockOnlyModeBrowserTestBase : public PlatformBrowserTest {
                                    cookie_settings().get(), GURL()),
               ControlType::BLOCK_THIRD_PARTY);
 
-    // Verify that Brave Fingerprinting protection is enabled.
+    // Verify that Crux Fingerprinting protection is enabled.
     EXPECT_EQ(GetFingerprintingControlType(host_content_settings_map(), GURL()),
               ControlType::DEFAULT);
 
@@ -172,7 +172,7 @@ class AdblockOnlyModeBrowserTestBase : public PlatformBrowserTest {
                                    cookie_settings().get(), GURL()),
               ControlType::ALLOW);
 
-    // Verify that Brave Fingerprinting protection is disabled.
+    // Verify that Crux Fingerprinting protection is disabled.
     EXPECT_EQ(GetFingerprintingControlType(host_content_settings_map(), GURL()),
               ControlType::ALLOW);
 

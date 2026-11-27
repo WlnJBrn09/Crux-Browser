@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -16,7 +16,7 @@ namespace brave_origin {
 // Base key for all profile-scoped BraveOrigin policy preferences in local state
 inline constexpr char kBraveOriginPolicies[] = "brave.brave_origin.policies";
 
-// Whether the user has validated their Brave Origin purchase at startup.
+// Whether the user has validated their Crux Origin purchase at startup.
 // Stored in local state so the startup dialog doesn't re-show every launch.
 inline constexpr char kOriginPurchaseValidated[] =
     "brave.origin.purchase_validated";

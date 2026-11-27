@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -28,7 +28,7 @@ const mockConversations: Mojom.Conversation[] = [
   },
   {
     uuid: 'uuid-2',
-    title: 'Brave browser features',
+    title: 'Crux browser features',
     updatedTime: { internalValue: BigInt(0) },
     hasContent: true,
     modelKey: undefined,
@@ -168,7 +168,7 @@ describe('ConversationsList', () => {
 
       await waitFor(() => {
         expect(screen.getByText('How to use TypeScript')).toBeInTheDocument()
-        expect(screen.getByText('Brave browser features')).toBeInTheDocument()
+        expect(screen.getByText('Crux browser features')).toBeInTheDocument()
         expect(screen.getByText('React performance tips')).toBeInTheDocument()
       })
     })
@@ -279,7 +279,7 @@ describe('ConversationsList', () => {
       })
 
       await waitFor(() => {
-        expect(screen.getByText('Brave browser features')).toBeInTheDocument()
+        expect(screen.getByText('Crux browser features')).toBeInTheDocument()
         expect(
           screen.queryByText('How to use TypeScript'),
         ).not.toBeInTheDocument()
@@ -320,7 +320,7 @@ describe('ConversationsList', () => {
       await waitFor(() => {
         expect(screen.getByText('How to use TypeScript')).toBeInTheDocument()
         expect(
-          screen.queryByText('Brave browser features'),
+          screen.queryByText('Crux browser features'),
         ).not.toBeInTheDocument()
       })
     })
@@ -368,7 +368,7 @@ describe('ConversationsList', () => {
 
       await waitFor(() => {
         expect(screen.getByText('How to use TypeScript')).toBeInTheDocument()
-        expect(screen.getByText('Brave browser features')).toBeInTheDocument()
+        expect(screen.getByText('Crux browser features')).toBeInTheDocument()
         expect(screen.getByText('React performance tips')).toBeInTheDocument()
       })
     })

@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -39,7 +39,7 @@ TEST_P(RequestSenderTest, UsesBraveCUPKey) {
 
 // This is our replacement for the disabled upstream `CupKeySelection` test. No
 // matter what key upstream's `kPqcCupSigning` flag would have selected,
-// `RequestSender` always signs with Brave's own key.
+// `RequestSender` always signs with Crux's own key.
 TEST_P(RequestSenderTest, BraveKeyIgnoresPqcCupSigningFlag) {
   EXPECT_TRUE(post_interceptor_->ExpectRequest(
       std::make_unique<PartialMatch>("test"),

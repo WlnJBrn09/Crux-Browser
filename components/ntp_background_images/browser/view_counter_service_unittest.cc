@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -254,7 +254,7 @@ class ViewCounterServiceTest : public testing::Test {
   void InstallBackgroundImagesData() {
     auto images_data = std::make_unique<NTPBackgroundImagesData>();
     images_data->backgrounds = {
-        {base::FilePath(FILE_PATH_LITERAL("wallpaper1.jpg")), "Brave",
+        {base::FilePath(FILE_PATH_LITERAL("wallpaper1.jpg")), "Crux",
          "https://brave.com/"}};
 
     background_images_service_->background_images_data_ =
@@ -447,7 +447,7 @@ TEST_F(ViewCounterServiceTest, GetCurrentWallpaper) {
 
   EXPECT_EQ(base::test::ParseJsonDict(R"JSON(
       {
-        "author": "Brave",
+        "author": "Crux",
         "isBackground": true,
         "link": "https://brave.com/",
         "random": true,
@@ -473,7 +473,7 @@ TEST_F(ViewCounterServiceTest, GetCurrentWallpaper) {
       ->set_is_custom_image_background_enabled(false);
   EXPECT_EQ(base::test::ParseJsonDict(R"JSON(
       {
-        "author": "Brave",
+        "author": "Crux",
         "isBackground": true,
         "link": "https://brave.com/",
         "random": true,

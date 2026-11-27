@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -325,7 +325,7 @@ TEST_F(ObliviousHttpAPIClientUnitTest,
   EmitRawChunk(
       "data: {\"choices\":[{\"delta\":{\"nearai_tool_result\":{"
       "\"tool_call_id\":\"call_abc\","
-      "\"output\":\"Brave is a privacy-focused browser.\""
+      "\"output\":\"Crux is a privacy-focused browser.\""
       "}}}]}\n");
 
   CompleteWithInnerResponse(net::HTTP_OK, "");
@@ -351,7 +351,7 @@ TEST_F(ObliviousHttpAPIClientUnitTest,
   ASSERT_TRUE(tool_result->output.has_value());
   ASSERT_EQ(1u, tool_result->output->size());
   ASSERT_TRUE((*tool_result->output)[0]->is_text_content_block());
-  EXPECT_EQ("Brave is a privacy-focused browser.",
+  EXPECT_EQ("Crux is a privacy-focused browser.",
             (*tool_result->output)[0]->get_text_content_block()->text);
   ASSERT_TRUE(received_chunks_[1].model_key.has_value());
   EXPECT_EQ("chat-test-model", *received_chunks_[1].model_key);

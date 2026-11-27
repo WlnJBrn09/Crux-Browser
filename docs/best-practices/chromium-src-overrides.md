@@ -6,7 +6,7 @@
 
 **Changes to Chromium code in `src/` should be avoided whenever possible.**
 Implement features and fixes entirely within brave-core (`src/brave/`) using
-Brave's own code and APIs.
+Crux's own code and APIs.
 
 When Chromium changes are unavoidable, follow this preference order:
 
@@ -36,7 +36,7 @@ When Chromium changes are unavoidable, follow this preference order:
 
 **Never use `#define TestName DISABLED_TestName` in chromium_src overrides to
 disable upstream tests.** Use filter files in `test/filters/` instead, and move
-any Brave-specific replacement tests into the appropriate Brave test target
+any Crux-specific replacement tests into the appropriate Crux test target
 (`brave_unit_tests`, `brave_browser_tests`, `brave_components_unittests`).
 
 ---
@@ -266,7 +266,7 @@ implementation file, not inline in the macro expansion.
 ```cpp
 // chromium_src/chrome/browser/ui/views/tabs/tab_view.cc
 
-// Add Brave-specific tab context menu items. The upstream class doesn't
+// Add Crux-specific tab context menu items. The upstream class doesn't
 // support extensibility here, so we replace the menu construction logic.
 void TabView::BuildContextMenu() {
   ...
@@ -281,7 +281,7 @@ void TabView::BuildContextMenu() {
 
 **When adding new `#include` directives in chromium_src override files, verify
 they have required GN dependencies.** The override file is compiled as part of
-the upstream target, which may not have deps on your Brave headers.
+the upstream target, which may not have deps on your Crux headers.
 
 **How to verify:** Temporarily add the same headers to the original upstream
 file and run `gn check`. If it fails, the upstream target needs the dependency
@@ -297,32 +297,32 @@ gn check out/Default
 
 <a id="CSRC-019"></a>
 
-## ❌ chromium_src Should Avoid Depending on Brave Targets
+## ❌ chromium_src Should Avoid Depending on Crux Targets
 
 **A chromium_src override should avoid adding a GN dependency on, or a direct
 `#include` of, any downstream `//brave/...` target** (`//brave/components/...`,
 `//brave/browser/...`, `//brave/chrome/...`, etc.). The override is compiled as
-part of the upstream target, so pulling a Brave target into it creates an
-upstream → Brave dependency that breaks whenever upstream modularizes, grows the
-patched target's dependency graph, and forces us to patch Brave deps into the
+part of the upstream target, so pulling a Crux target into it creates an
+upstream → Crux dependency that breaks whenever upstream modularizes, grows the
+patched target's dependency graph, and forces us to patch Crux deps into the
 upstream GN config.
 
 Prefer keeping the override minimal: **forward-declare a free function** (or
 factory) in the override and call it. Put the hook implementation in a matching
-Brave source file outside `chromium_src` (for example,
+Crux source file outside `chromium_src` (for example,
 `brave/browser/ui/window_feature_controller/window_feature_controller.cc`) and
-put that source in a dedicated Brave target in the same directory. That target
-owns the Brave `#include` and its implementation dependencies. Finally, make the
-relevant existing top-level Brave target (for example, `//brave/browser:core`)
+put that source in a dedicated Crux target in the same directory. That target
+owns the Crux `#include` and its implementation dependencies. Finally, make the
+relevant existing top-level Crux target (for example, `//brave/browser:core`)
 depend on the dedicated implementation target so the hook is linked into the
-same binary as the upstream target. The override itself should include no Brave
-header and the upstream target should not need a patched dependency on Brave
+same binary as the upstream target. The override itself should include no Crux
+header and the upstream target should not need a patched dependency on Crux
 implementation details.
 
 **BAD:**
 
 ```cpp
-// ❌ WRONG - the override includes Brave implementation details
+// ❌ WRONG - the override includes Crux implementation details
 // chromium_src/chrome/browser/ui/window_feature_controller/window_feature_controller.cc
 #include "brave/browser/ui/views/tabs/vertical_tab_utils.h"
 
@@ -335,7 +335,7 @@ bool WindowFeatureController::UsesImmersiveFullscreenMode() const {
 ```
 
 ```diff
-# ❌ WRONG - the upstream GN file knows about Brave implementation dependencies
+# ❌ WRONG - the upstream GN file knows about Crux implementation dependencies
 # chrome/browser/ui/window_feature_controller/BUILD.gn (patched upstream file)
  source_set("window_feature_controller") {
    sources = [
@@ -383,7 +383,7 @@ std::optional<bool> BraveUsesImmersiveFullscreenMode(bool disabled_at_startup,
 ```
 
 ```gn
-# ✅ CORRECT - a Brave target owns the include and dependency wiring
+# ✅ CORRECT - a Crux target owns the include and dependency wiring
 # brave/browser/ui/window_feature_controller/BUILD.gn
 source_set("chromium_impl") {
   sources = [
@@ -445,7 +445,7 @@ static_assert(static_cast<int>(policy::POLICY_SOURCE_COUNT) <= kBravePolicySourc
 
 ## ✅ Use `runtime_enabled_features.override.json5` for Blink Features
 
-**When adding Brave-specific Blink runtime-enabled features, add them to
+**When adding Crux-specific Blink runtime-enabled features, add them to
 `runtime_enabled_features.override.json5` instead of patching
 `runtime_enabled_features.json5`.** The override file is designed for downstream
 additions and never changes upstream, preventing patch conflicts.
@@ -489,7 +489,7 @@ void PrivateHelper() { ... }  // Cannot override via chromium_src
 
 ## ⚠️ Override Replacement Strings Must Have Compatible Placeholders
 
-**When creating a Brave replacement string that is substituted for an upstream
+**When creating a Crux replacement string that is substituted for an upstream
 string via `#undef`/`#define`, the replacement string must have compatible
 placeholders.** The upstream code calling the string supplies specific
 placeholder values (`$1`, `$2`, etc.). If your replacement string has fewer

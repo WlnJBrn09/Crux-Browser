@@ -1,4 +1,4 @@
-/*  Copyright (c) 2020 The Brave Authors. All rights reserved.
+/*  Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -634,7 +634,7 @@ TEST_F(BravePrefProviderTest, TestShieldsSettingsMigrationFromResourceIDs) {
                                           expected_last_modified,
                                           expected_example_com_settings_value);
 
-  // Disable Brave Shields for www.brave.com.
+  // Disable Crux Shields for www.brave.com.
   base::DictValue* brave_settings =
       plugins.value()->EnsureDict("www.brave.com,*");
 
@@ -696,7 +696,7 @@ TEST_F(BravePrefProviderTest, TestShieldsSettingsMigrationFromUnknownSettings) {
                                               kUserProfilePluginsPath);
 
   // Seed both global and per-site shield settings preferences using unsupported
-  // names, so that we can test that Brave doesn't crash while attempting the
+  // names, so that we can test that Crux doesn't crash while attempting the
   // migration and simply ignore those unsupported names instead.
   //
   // For a list of supported names, see |kBraveContentSettingstypes| inside the

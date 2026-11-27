@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -33,7 +33,7 @@ class BraveBrowsingDataRemoverDelegate
   BraveBrowsingDataRemoverDelegate operator=(
       const BraveBrowsingDataRemoverDelegate&) = delete;
 
-  // Factories of the Brave services the delegate clears data in. The upstream
+  // Factories of the Crux services the delegate clears data in. The upstream
   // factory declares a dependency on each, so none is destroyed before a
   // removal still running at profile teardown.
   static std::vector<KeyedServiceBaseFactory*> GetServiceFactoryDependencies();

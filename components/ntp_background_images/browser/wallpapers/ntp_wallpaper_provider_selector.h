@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -16,7 +16,7 @@ class NTPSolidColorWallpaperProvider;
 class NTPUseYourOwnWallpaperProvider;
 class NTPWallpaperProvider;
 
-// Use your own, Gradients, Solid colors, and Brave backgrounds are mutually
+// Use your own, Gradients, Solid colors, and Crux backgrounds are mutually
 // exclusive choices the user configures, so only one is ever active. This
 // selects which one that is, so callers do not each need to check all four
 // themselves.
@@ -34,7 +34,7 @@ class NTPWallpaperProviderSelector {
 
   ~NTPWallpaperProviderSelector();
 
-  // Brave backgrounds is the fallback and is always eligible, so this always
+  // Crux backgrounds is the fallback and is always eligible, so this always
   // returns a provider, never nothing.
   NTPWallpaperProvider& GetWallpaperProvider() const;
 

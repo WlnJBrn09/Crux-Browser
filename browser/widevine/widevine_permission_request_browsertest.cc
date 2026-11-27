@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -421,7 +421,7 @@ IN_PROC_BROWSER_TEST_F(ScriptTriggerWidevinePermissionRequestBrowserTest,
 
   // `encrypted-media` has a default allowlist of `self`, so without the
   // `allow` grant requestMediaKeySystemAccess() throws a SecurityError before
-  // Brave is ever notified. The attribute is set before the frame is inserted
+  // Crux is ever notified. The attribute is set before the frame is inserted
   // because the container policy is computed when the frame navigates.
   const GURL subframe_url = https_server_.GetURL("b.com", "/simple.html");
   const std::string add_subframe_js = R"(
@@ -442,7 +442,7 @@ IN_PROC_BROWSER_TEST_F(ScriptTriggerWidevinePermissionRequestBrowserTest,
             subframe->GetLastCommittedOrigin().GetURL());
 
   // Whether the promise resolves depends on whether a CDM is available, which
-  // varies by platform and build config. Brave is notified synchronously inside
+  // varies by platform and build config. Crux is notified synchronously inside
   // requestMediaKeySystemAccess() either way, so swallow the rejection rather
   // than asserting on it. A synchronous throw still fails the test, which is
   // what should happen if the permissions policy grant above stops working.

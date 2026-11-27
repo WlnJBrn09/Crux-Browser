@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,9 +15,9 @@ class WebUI;
 
 namespace brave_account {
 
-// Opens the Brave Account dialog on behalf of the rows in brave://settings.
+// Opens the Crux Account dialog on behalf of the rows in brave://settings.
 // The rows and the flows live in different WebUIs here, so the dialog is opened
-// over the settings page rather than by the Brave Account WebUI itself.
+// over the settings page rather than by the Crux Account WebUI itself.
 class BraveAccountDialogOpener : public mojom::DialogOpener {
  public:
   explicit BraveAccountDialogOpener(content::WebUI& web_ui);

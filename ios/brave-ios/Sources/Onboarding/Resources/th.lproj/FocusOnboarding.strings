@@ -1,16 +1,16 @@
-/* The subtitle of the screen that explains how to add Brave to the iOS dock */
-"focusOnboarding.addToDockScreenDescription" = "แตะค้างที่ไอคอน Brave จากนั้นลากไปที่ Dock ของคุณเพื่อการเข้าถึงที่รวดเร็ว";
+/* The subtitle of the screen that explains how to add Crux to the iOS dock */
+"focusOnboarding.addToDockScreenDescription" = "แตะค้างที่ไอคอน Crux จากนั้นลากไปที่ Dock ของคุณเพื่อการเข้าถึงที่รวดเร็ว";
 
-/* The title of the screen that explains how to add Brave to the iOS dock */
-"focusOnboarding.addToDockScreenTitle" = "เพิ่ม Brave ไปยัง Dock ของคุณ";
+/* The title of the screen that explains how to add Crux to the iOS dock */
+"focusOnboarding.addToDockScreenTitle" = "เพิ่ม Crux ไปยัง Dock ของคุณ";
 
 /* The title of the button that changes the screen to next */
 "focusOnboarding.continueButtonTitle" = "ดำเนินการต่อ";
 
-/* The subtitle of the screen that requests user to set Brave as default */
-"focusOnboarding.defaultBrowserScreenDescription" = "ตั้ง Brave เป็นเบราว์เซอร์เริ่มต้นของคุณวันนี้";
+/* The subtitle of the screen that requests user to set Crux as default */
+"focusOnboarding.defaultBrowserScreenDescription" = "ตั้ง Crux เป็นเบราว์เซอร์เริ่มต้นของคุณวันนี้";
 
-/* The title of the screen that requests user to set Brave as default */
+/* The title of the screen that requests user to set Crux as default */
 "focusOnboarding.defaultBrowserScreenTitle" = "บล็อกโฆษณาทุกครั้งที่คุณเยี่ยมชมเว็บไซต์";
 
 /* The title of the button that dismisses the add-to-dock explainer opened from Settings */
@@ -29,10 +29,10 @@
 "focusOnboarding.p3aScreenDescription" = "บอกให้เราทราบทีว่าฟีเจอร์ใดที่คุณชื่นชอบที่สุด";
 
 /* The title of the screen which asks user to enable privacy preserving analytics. */
-"focusOnboarding.p3aScreenTitle" = "ปรับปรุง Brave ให้ดีขึ้น";
+"focusOnboarding.p3aScreenTitle" = "ปรับปรุง Crux ให้ดีขึ้น";
 
 /* The description shown below the toggle for enabling privacy preserving analytics. */
-"focusOnboarding.p3aToggleDescription" = "แชร์ข้อมูลเชิงลึกของผลิตภัณฑ์แบบส่วนตัวและไม่ระบุชื่อโดยสมบูรณ์ ซึ่งมีข้อมูลเกี่ยวกับคุณสมบัติที่ผู้ใช้ Brave ใช้";
+"focusOnboarding.p3aToggleDescription" = "แชร์ข้อมูลเชิงลึกของผลิตภัณฑ์แบบส่วนตัวและไม่ระบุชื่อโดยสมบูรณ์ ซึ่งมีข้อมูลเกี่ยวกับคุณสมบัติที่ผู้ใช้ Crux ใช้";
 
 /* The title of the toggle that allows the user to enable/disable the privacy preserving analytics. */
 "focusOnboarding.p3aToggleTitle" = "ข้อมูลเชิงลึกของผลิตภัณฑ์แบบส่วนตัว";

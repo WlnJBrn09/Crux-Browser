@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Brave Authors. All rights reserved.
+// Copyright (c) 2021 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -32,7 +32,7 @@ inline constexpr char kShouldShowToolbarButton[] =
 inline constexpr char kBraveNewsOpenArticlesInNewTab[] =
     "brave.news.open-articles-in-new-tab";
 
-// Used to enable/disable Brave News via a policy.
+// Used to enable/disable Crux News via a policy.
 inline constexpr char kBraveNewsDisabledByPolicy[] =
     "brave.news.disabled_by_policy";
 

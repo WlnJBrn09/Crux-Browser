@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -18,7 +18,7 @@ namespace brave_vpn {
 namespace {
 // Registry path to Wireguard vpn service storage.
 constexpr wchar_t kBraveVpnWireguardServiceRegistryStoragePath[] =
-    L"Software\\BraveSoftware\\Vpn\\";
+    L"Software\\CruxBrowser\\Vpn\\";
 constexpr wchar_t kBraveWireguardConfigKeyName[] = L"ConfigPath";
 constexpr wchar_t kBraveWireguardEnableTrayIconKeyName[] = L"EnableTrayIcon";
 constexpr wchar_t kBraveWireguardActiveKeyName[] = L"WireGuardActive";
@@ -49,7 +49,7 @@ std::wstring GetBraveVpnWireguardServiceRegistryStoragePath() {
 }
 
 // Returns last used config path.
-// We keep config file between launches to be able to reuse it outside of Brave.
+// We keep config file between launches to be able to reuse it outside of Crux.
 std::optional<base::FilePath> GetLastUsedConfigPath() {
   auto storage = GetStorageKey(HKEY_LOCAL_MACHINE, KEY_QUERY_VALUE);
   if (!storage.has_value()) {

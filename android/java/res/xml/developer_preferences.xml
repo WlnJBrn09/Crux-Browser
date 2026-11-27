@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Copyright (c) 2020 The Brave Authors. All rights reserved.
+<!-- Copyright (c) 2020 The Crux Authors. All rights reserved.
      This Source Code Form is subject to the terms of the Mozilla Public
      License, v. 2.0. If a copy of the MPL was not distributed with this file,
      You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -17,7 +17,7 @@
         android:layout_height="wrap_content"
         android:enabled="false"
         android:key="beta_stable_hint"
-        android:title="Hint: You can also enable Developer options on Beta/Stable channels by tapping the Brave version in &quot;Settings > About Brave&quot; multiple times."
+        android:title="Hint: You can also enable Developer options on Beta/Stable channels by tapping the Crux version in &quot;Settings > About Crux&quot; multiple times."
         app:allowDividerAbove="false"
         app:allowDividerBelow="false" />
     <Preference

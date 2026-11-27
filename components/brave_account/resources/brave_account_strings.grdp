@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <grit-part>
-  <message name="IDS_BRAVE_ACCOUNT_TITLE" desc="Title for the Brave Account page/section" formatter_data="webui=BraveAccount,BraveAccountSettings android_java">
-    Brave Account
+  <message name="IDS_BRAVE_ACCOUNT_TITLE" desc="Title for the Crux Account page/section" formatter_data="webui=BraveAccount,BraveAccountSettings android_java">
+    Crux Account
   </message>
-  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_ROW_TITLE" desc="Label for the settings row that opens the Brave Account page" formatter_data="android_java">
+  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_ROW_TITLE" desc="Label for the settings row that opens the Crux Account page" formatter_data="android_java">
     Account
   </message>
-  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_LOGGED_OUT_ROW_TITLE" desc="Title inviting users to sign in or create a Brave Account, shown in the Get started settings page" formatter_data="webui=BraveAccountSettings">
-    Log in or create a Brave account
+  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_LOGGED_OUT_ROW_TITLE" desc="Title inviting users to sign in or create a Crux Account, shown in the Get started settings page" formatter_data="webui=BraveAccountSettings">
+    Log in or create a Crux account
   </message>
-  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_GET_STARTED_BUTTON_LABEL" desc="Label for the button that opens the Brave Account dialog when clicked" formatter_data="webui=BraveAccountSettings">
+  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_GET_STARTED_BUTTON_LABEL" desc="Label for the button that opens the Crux Account dialog when clicked" formatter_data="webui=BraveAccountSettings">
     Get Started
   </message>
   <message name="IDS_SETTINGS_BRAVE_ACCOUNT_VERIFICATION_ROW_TITLE" desc="Title shown when user has registered but is awaiting email verification" formatter_data="webui=BraveAccountSettings">
@@ -60,26 +60,26 @@
   <message name="IDS_SETTINGS_BRAVE_ACCOUNT_LOG_OUT_BUTTON_LABEL" desc="Label for the button that signs the user out of their account when clicked" formatter_data="webui=BraveAccountSettings">
     Log out
   </message>
-  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_ACTION_REQUIRED_LABEL" desc="Description shown in the Brave Account row while an account action is waiting on the user, such as verifying their email address or setting a new password" formatter_data="webui=BraveAccountSettings">
+  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_ACTION_REQUIRED_LABEL" desc="Description shown in the Crux Account row while an account action is waiting on the user, such as verifying their email address or setting a new password" formatter_data="webui=BraveAccountSettings">
     Action required
   </message>
   <if expr="is_android or is_ios">
-    <message name="IDS_SETTINGS_BRAVE_ACCOUNT_ACCOUNT_DETAILS_TITLE" desc="Title of the section showing the details of the logged-in Brave Account" formatter_data="webui=BraveAccountSettings">
+    <message name="IDS_SETTINGS_BRAVE_ACCOUNT_ACCOUNT_DETAILS_TITLE" desc="Title of the section showing the details of the logged-in Crux Account" formatter_data="webui=BraveAccountSettings">
       Account details
     </message>
-    <message name="IDS_SETTINGS_BRAVE_ACCOUNT_ACCOUNT_DETAILS_DESCRIPTION" desc="Description of the section showing the details of the logged-in Brave Account" formatter_data="webui=BraveAccountSettings">
-      Personal information about your Brave account.
+    <message name="IDS_SETTINGS_BRAVE_ACCOUNT_ACCOUNT_DETAILS_DESCRIPTION" desc="Description of the section showing the details of the logged-in Crux Account" formatter_data="webui=BraveAccountSettings">
+      Personal information about your Crux account.
     </message>
   </if>
   <if expr="not is_android and not is_ios">
-    <message name="IDS_SETTINGS_BRAVE_ACCOUNT_GET_STARTED_SECTION_TITLE" desc="Title of the brave://settings Get started section that holds the Brave Account row" formatter_data="webui=BraveAccountSettings">
+    <message name="IDS_SETTINGS_BRAVE_ACCOUNT_GET_STARTED_SECTION_TITLE" desc="Title of the brave://settings Get started section that holds the Crux Account row" formatter_data="webui=BraveAccountSettings">
       Get started - Account
     </message>
   </if>
-  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_EMAIL_ADDRESS_LABEL" desc="Label for the row showing the email address of the logged-in Brave Account" formatter_data="webui=BraveAccountSettings">
+  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_EMAIL_ADDRESS_LABEL" desc="Label for the row showing the email address of the logged-in Crux Account" formatter_data="webui=BraveAccountSettings">
     Email address
   </message>
-  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_PASSWORD_LABEL" desc="Label for the row that lets the user change the password of the logged-in Brave Account" formatter_data="webui=BraveAccountSettings">
+  <message name="IDS_SETTINGS_BRAVE_ACCOUNT_PASSWORD_LABEL" desc="Label for the row that lets the user change the password of the logged-in Crux Account" formatter_data="webui=BraveAccountSettings">
     Password
   </message>
   <message name="IDS_SETTINGS_BRAVE_ACCOUNT_CHANGE_BUTTON_LABEL" desc="Label for the button on the password row that starts the password change process when clicked" formatter_data="webui=BraveAccountSettings">
@@ -87,22 +87,22 @@
   </message>
 
   <!-- 'Entry' dialog: -->
-  <message name="IDS_BRAVE_ACCOUNT_ENTRY_DIALOG_TITLE" desc="Title for the dialog where the user can choose to create a Brave Account, or sign in" formatter_data="webui=BraveAccount">
-    Get started with your Brave account
+  <message name="IDS_BRAVE_ACCOUNT_ENTRY_DIALOG_TITLE" desc="Title for the dialog where the user can choose to create a Crux Account, or sign in" formatter_data="webui=BraveAccount">
+    Get started with your Crux account
   </message>
   <message name="IDS_BRAVE_ACCOUNT_ENTRY_DIALOG_CREATE_BRAVE_ACCOUNT_BUTTON_LABEL" desc="Label for the button that takes the user to the 'Create' dialog" formatter_data="webui=BraveAccount">
-    Create a Brave account
+    Create a Crux account
   </message>
   <message name="IDS_BRAVE_ACCOUNT_ALREADY_HAVE_ACCOUNT_SIGN_IN_BUTTON_LABEL" desc="Label for the button that takes the user to the 'Sign In' dialog" formatter_data="webui=BraveAccount">
     Already have an account? Log in
   </message>
 
   <!-- 'Credentials' dialog: -->
-  <message name="IDS_BRAVE_ACCOUNT_CREATE_DIALOG_TITLE" desc="Title for the dialog where the user can create their Brave Account" formatter_data="webui=BraveAccount">
+  <message name="IDS_BRAVE_ACCOUNT_CREATE_DIALOG_TITLE" desc="Title for the dialog where the user can create their Crux Account" formatter_data="webui=BraveAccount">
     Create your account
   </message>
-  <message name="IDS_BRAVE_ACCOUNT_EMAIL_INPUT_ERROR_MESSAGE" desc="Error message for when the user tries to use a @bravealias.com email address when creating their Brave Account" formatter_data="webui=BraveAccount">
-    You can't use @bravealias.com addresses for creating Brave accounts. Please try again with a different domain.
+  <message name="IDS_BRAVE_ACCOUNT_EMAIL_INPUT_ERROR_MESSAGE" desc="Error message for when the user tries to use a @bravealias.com email address when creating their Crux Account" formatter_data="webui=BraveAccount">
+    You can't use @bravealias.com addresses for creating Crux accounts. Please try again with a different domain.
   </message>
   <message name="IDS_BRAVE_ACCOUNT_CREATE_PASSWORD_INPUT_LABEL" desc="Label for the 'Create a password' input field" formatter_data="webui=BraveAccount">
     Create a password
@@ -151,7 +151,7 @@
   </message>
 
   <!-- 'Sign In' dialog: -->
-  <message name="IDS_BRAVE_ACCOUNT_SIGN_IN_DIALOG_TITLE" desc="Title for the dialog where the user can sign in to their Brave Account" formatter_data="webui=BraveAccount">
+  <message name="IDS_BRAVE_ACCOUNT_SIGN_IN_DIALOG_TITLE" desc="Title for the dialog where the user can sign in to their Crux Account" formatter_data="webui=BraveAccount">
     Log in to your account
   </message>
   <message name="IDS_BRAVE_ACCOUNT_PASSWORD_INPUT_LABEL" desc="Label for the 'Password' input field" formatter_data="webui=BraveAccount">
@@ -165,11 +165,11 @@
   </message>
 
   <!-- 'Forgot Password' dialog: -->
-  <message name="IDS_BRAVE_ACCOUNT_FORGOT_PASSWORD_DIALOG_TITLE" desc="Title for the dialog where the user can reset their Brave Account password" formatter_data="webui=BraveAccount">
+  <message name="IDS_BRAVE_ACCOUNT_FORGOT_PASSWORD_DIALOG_TITLE" desc="Title for the dialog where the user can reset their Crux Account password" formatter_data="webui=BraveAccount">
     Forgot your password?
   </message>
-  <message name="IDS_BRAVE_ACCOUNT_FORGOT_PASSWORD_DIALOG_DESCRIPTION" desc="Description for the dialog where the user can reset their Brave Account password" formatter_data="webui=BraveAccount">
-    Confirm your Brave account email and you'll then receive a code to reset your password. The code will only be valid for 15 minutes.
+  <message name="IDS_BRAVE_ACCOUNT_FORGOT_PASSWORD_DIALOG_DESCRIPTION" desc="Description for the dialog where the user can reset their Crux Account password" formatter_data="webui=BraveAccount">
+    Confirm your Crux account email and you'll then receive a code to reset your password. The code will only be valid for 15 minutes.
   </message>
   <message name="IDS_BRAVE_ACCOUNT_RESET_PASSWORD_BUTTON_LABEL" desc="Label for the button that submits the 'Forgot Password' dialog" formatter_data="webui=BraveAccount">
     Reset your password
@@ -193,11 +193,11 @@
   </message>
 
   <!-- 'Account deletion' dialog: -->
-  <message name="IDS_BRAVE_ACCOUNT_DELETION_DIALOG_TITLE" desc="Title for the dialog where the user can delete their Brave Account" formatter_data="webui=BraveAccount">
-    Delete your Brave account?
+  <message name="IDS_BRAVE_ACCOUNT_DELETION_DIALOG_TITLE" desc="Title for the dialog where the user can delete their Crux Account" formatter_data="webui=BraveAccount">
+    Delete your Crux account?
   </message>
-  <message name="IDS_BRAVE_ACCOUNT_DELETION_DIALOG_DESCRIPTION" desc="Description for the Brave Account deletion dialog, explaining that deleting the account also deletes its email aliases, may cost access to services the user signed up for with an alias, and cannot be undone" formatter_data="webui=BraveAccount">
-    Deleting a Brave account will also delete its email aliases. You may lose access to online services where you used an alias to sign up. This action cannot be undone.
+  <message name="IDS_BRAVE_ACCOUNT_DELETION_DIALOG_DESCRIPTION" desc="Description for the Crux Account deletion dialog, explaining that deleting the account also deletes its email aliases, may cost access to services the user signed up for with an alias, and cannot be undone" formatter_data="webui=BraveAccount">
+    Deleting a Crux account will also delete its email aliases. You may lose access to online services where you used an alias to sign up. This action cannot be undone.
   </message>
   <message name="IDS_BRAVE_ACCOUNT_DELETION_CONFIRMATION_KEYWORD" desc="Word the user must type to confirm account deletion" formatter_data="webui=BraveAccount">
     DELETE
@@ -206,7 +206,7 @@
     Type <ph name="KEYWORD">$1<ex>DELETE</ex></ph> to enable account deletion
   </message>
   <message name="IDS_BRAVE_ACCOUNT_DELETE_ACCOUNT_BUTTON_LABEL" desc="Label for the button that initiates account deletion" formatter_data="webui=BraveAccount">
-    Delete Brave account
+    Delete Crux account
   </message>
   <message name="IDS_BRAVE_ACCOUNT_CANCEL_BUTTON_LABEL" desc="Label for the button that cancels an action and closes the dialog" formatter_data="webui=BraveAccount">
     Cancel
@@ -261,16 +261,16 @@
 
   <!-- Common: -->
   <if expr="not is_android and not is_ios">
-    <message name="IDS_BRAVE_ACCOUNT_DESCRIPTION" desc="Description explaining the benefits of having a Brave Account" formatter_data="webui=BraveAccount">
-      A Brave account lets you create and manage your email aliases.
+    <message name="IDS_BRAVE_ACCOUNT_DESCRIPTION" desc="Description explaining the benefits of having a Crux Account" formatter_data="webui=BraveAccount">
+      A Crux account lets you create and manage your email aliases.
     </message>
-    <message name="IDS_SETTINGS_BRAVE_ACCOUNT_LOGGED_OUT_ROW_DESCRIPTION" desc="Description explaining the benefits of having a Brave Account, shown in the Get started settings page. Ends with a link to a support article." formatter_data="webui=BraveAccountSettings">
-      A Brave account lets you create and manage your email aliases. <ph name="BEGIN_LINK">&lt;a&gt;</ph>Learn more<ph name="END_LINK">&lt;/a&gt;</ph>
+    <message name="IDS_SETTINGS_BRAVE_ACCOUNT_LOGGED_OUT_ROW_DESCRIPTION" desc="Description explaining the benefits of having a Crux Account, shown in the Get started settings page. Ends with a link to a support article." formatter_data="webui=BraveAccountSettings">
+      A Crux account lets you create and manage your email aliases. <ph name="BEGIN_LINK">&lt;a&gt;</ph>Learn more<ph name="END_LINK">&lt;/a&gt;</ph>
     </message>
   </if>
   <if expr="is_android or is_ios">
-    <message name="IDS_BRAVE_ACCOUNT_DESCRIPTION" desc="Description explaining the benefits of having a Brave Account" formatter_data="webui=BraveAccount,BraveAccountSettings">
-      A Brave account will allow you to easily access Brave services.
+    <message name="IDS_BRAVE_ACCOUNT_DESCRIPTION" desc="Description explaining the benefits of having a Crux Account" formatter_data="webui=BraveAccount,BraveAccountSettings">
+      A Crux account will allow you to easily access Crux services.
     </message>
   </if>
   <message name="IDS_BRAVE_ACCOUNT_BACK_BUTTON_LABEL" desc="Label for the back button" formatter_data="webui=BraveAccount">

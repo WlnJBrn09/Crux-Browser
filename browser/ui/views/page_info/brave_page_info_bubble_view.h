@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,7 +15,7 @@
 
 class BraveShieldsPageInfoView;
 
-// Brave-customized version of Chromium's page info bubble, which displays
+// Crux-customized version of Chromium's page info bubble, which displays
 // shields, permission, and security information for the current site.
 class BravePageInfoBubbleView
     : public PageInfoBubbleView,
@@ -64,7 +64,7 @@ class BravePageInfoBubbleView
   // Performs view initialization.
   void InitializeView();
 
-  // Applies Brave-specific customizations to the Chromium page info views.
+  // Applies Crux-specific customizations to the Chromium page info views.
   void CustomizeChromiumViews();
 
   // Sets the currently active tab.

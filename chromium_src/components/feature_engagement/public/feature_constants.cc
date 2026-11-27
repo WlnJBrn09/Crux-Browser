@@ -1,9 +1,9 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-// This override allows Brave to define its own IPH features.
+// This override allows Crux to define its own IPH features.
 
 #include <components/feature_engagement/public/feature_constants.cc>
 

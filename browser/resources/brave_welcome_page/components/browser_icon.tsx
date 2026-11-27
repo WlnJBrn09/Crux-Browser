@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -22,7 +22,7 @@ export function BrowserIcon(props: Props) {
       return <Icon name='chromecanary-color' />
     case 'Google Chrome Dev':
       return <Icon name='chromedev-color' />
-    case 'Brave':
+    case 'Crux':
       return <Icon name='social-brave-release-favicon-fullheight-color' />
     case 'Mozilla Firefox':
       return <Icon name='firefox-color' />

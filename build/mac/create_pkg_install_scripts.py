@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# Copyright (c) 2026 The Crux Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -29,13 +29,13 @@ def main():
         + '/'
         + args.framework_dir_in_app_dir,
         '@SHEBANG_GUARD@': '',
-        'GoogleUpdater': 'BraveUpdater',
+        'GoogleUpdater': 'CruxUpdater',
         'KSProductID': 'CFBundleIdentifier',
         'KSVersion': 'CFBundleShortVersionString',
         '/Library/Google/GoogleSoftwareUpdate/GoogleSoftwareUpdate.bundle/'
-        'Contents/MacOS/ksadmin': '/Library/Application Support/BraveSoftware'
-        '/BraveUpdater/Current/BraveUpdater.app/'
-        'Contents/Helpers/BraveSoftwareUpdate.bundle/'
+        'Contents/MacOS/ksadmin': '/Library/Application Support/CruxBrowser'
+        '/CruxUpdater/Current/CruxUpdater.app/'
+        'Contents/Helpers/CruxBrowserUpdate.bundle/'
         'Contents/Helpers/ksadmin',
     }
     for key, value in replacements.items():

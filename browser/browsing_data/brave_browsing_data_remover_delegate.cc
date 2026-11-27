@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -202,7 +202,7 @@ void BraveBrowsingDataRemoverDelegate::RemoveEmbedderData(
 
   if (remove_mask & chrome_browsing_data_remover::DATA_TYPE_HISTORY) {
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    // Brave News feed cache
+    // Crux News feed cache
     if (auto* brave_news_controller =
             brave_news::BraveNewsControllerFactory::GetForBrowserContext(
                 profile_)) {
@@ -252,7 +252,7 @@ void BraveBrowsingDataRemoverDelegate::RemoveEmbedderData(
   if ((remove_mask & chrome_browsing_data_remover::DATA_TYPE_HISTORY)) {
     if (serp_metrics::SerpMetricsService* serp_metrics_service =
             serp_metrics::SerpMetricsServiceFactory::GetFor(profile_)) {
-      // Clear SERP metrics because it indicates the user visited Brave,
+      // Clear SERP metrics because it indicates the user visited Crux,
       // Google, or another search engine, even though it contains no queries
       // or URLs.
       if (serp_metrics::SerpMetrics* serp_metrics =

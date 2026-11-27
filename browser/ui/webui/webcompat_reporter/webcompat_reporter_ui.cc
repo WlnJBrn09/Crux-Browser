@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -64,7 +64,7 @@ namespace webcompat_reporter {
 
 namespace {
 
-constexpr char kUISourceHistogramName[] = "Brave.Webcompat.UISource";
+constexpr char kUISourceHistogramName[] = "Crux.Webcompat.UISource";
 constexpr int kMaxScreenshotPixelCount = 1280 * 720;
 constexpr char kGetViewPortSizeParamName[] = "height";
 constexpr char kOnViewPortSizeChangedEventName[] = "onViewPortSizeChanged";

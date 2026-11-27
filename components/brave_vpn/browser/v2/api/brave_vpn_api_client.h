@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -25,8 +25,8 @@ class SharedURLLoaderFactory;
 
 namespace brave_vpn::v2 {
 
-// BraveVpnApiClient issues typed requests to Brave VPN's backend endpoints
-// via Brave Endpoint Client.
+// BraveVpnApiClient issues typed requests to Crux VPN's backend endpoints
+// via Crux Endpoint Client.
 // Callbacks return typed results (base::expected<...>) rather than a raw JSON
 // string paired with a success bool, so callers can distinguish transport/HTTP
 // failures from a structured server-reported error without re-parsing anything

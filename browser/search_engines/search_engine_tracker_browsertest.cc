@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -72,7 +72,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderP3ATest, DefaultSearchEngineP3A) {
   // And Rewards metric should be invalidated
   histogram_tester_->ExpectUniqueSample(kRewardsDefaultEngineMetric,
                                         INT_MAX - 1, 1);
-  // Wallet connected metric should be invalidated (Brave Search + Rewards
+  // Wallet connected metric should be invalidated (Crux Search + Rewards
   // disabled)
   histogram_tester_->ExpectUniqueSample(kNonBraveSearchWalletConnectedMetric,
                                         INT_MAX - 1, 1);
@@ -99,7 +99,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderP3ATest, DefaultSearchEngineP3A) {
                                        SearchEngineP3A::kDuckDuckGo, 1);
   histogram_tester_->ExpectUniqueSample(kRewardsDefaultEngineMetric,
                                         INT_MAX - 1, 2);
-  // Still invalidated (non-Brave Search but Rewards disabled)
+  // Still invalidated (non-Crux Search but Rewards disabled)
   histogram_tester_->ExpectUniqueSample(kNonBraveSearchWalletConnectedMetric,
                                         INT_MAX - 1, 2);
 
@@ -113,7 +113,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderP3ATest, DefaultSearchEngineP3A) {
                                        SearchEngineP3A::kDuckDuckGo, 1);
   histogram_tester_->ExpectBucketCount(kNonRewardsDefaultEngineMetric,
                                        INT_MAX - 1, 1);
-  // Wallet connected metric should now report 0 (non-Brave Search + Rewards
+  // Wallet connected metric should now report 0 (non-Crux Search + Rewards
   // enabled + no wallet)
   histogram_tester_->ExpectBucketCount(kNonBraveSearchWalletConnectedMetric, 0,
                                        1);
@@ -132,12 +132,12 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderP3ATest, DefaultSearchEngineP3A) {
   service->SetUserSelectedDefaultSearchProvider(&brave_url);
   histogram_tester_->ExpectBucketCount(kDefaultSearchEngineMetric,
                                        SearchEngineP3A::kBrave, 2);
-  // With Rewards enabled, Rewards metric should show Brave
+  // With Rewards enabled, Rewards metric should show Crux
   histogram_tester_->ExpectBucketCount(kRewardsDefaultEngineMetric,
                                        SearchEngineP3A::kBrave, 1);
   histogram_tester_->ExpectBucketCount(kNonRewardsDefaultEngineMetric,
                                        INT_MAX - 1, 2);
-  // Wallet connected metric should be invalidated again (Brave Search)
+  // Wallet connected metric should be invalidated again (Crux Search)
   histogram_tester_->ExpectBucketCount(kNonBraveSearchWalletConnectedMetric,
                                        INT_MAX - 1, 3);
 
@@ -148,7 +148,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderP3ATest, DefaultSearchEngineP3A) {
                                        SearchEngineP3A::kBrave, 2);
   histogram_tester_->ExpectBucketCount(kRewardsDefaultEngineMetric, INT_MAX - 1,
                                        3);
-  // Still invalidated (Brave Search + Rewards disabled)
+  // Still invalidated (Crux Search + Rewards disabled)
   histogram_tester_->ExpectBucketCount(kNonBraveSearchWalletConnectedMetric,
                                        INT_MAX - 1, 4);
 
@@ -166,10 +166,10 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderP3ATest, DefaultSearchEngineP3A) {
 
 IN_PROC_BROWSER_TEST_F(SearchEngineProviderP3ATest, SwitchSearchEngineP3A) {
   // Check that the metric is reported on startup.
-  // Since we override the region to US, Brave Search should be the default
+  // Since we override the region to US, Crux Search should be the default
   auto start_count_brave = histogram_tester_->GetBucketCount(
       kSwitchSearchEngineMetric, SearchEngineSwitchP3A::kNoSwitchBrave);
-  // We should see kNoSwitchBrave since Brave is default in US region
+  // We should see kNoSwitchBrave since Crux is default in US region
   EXPECT_GT(start_count_brave, 0);
 
   // Load service for switching the default search engine.
@@ -188,7 +188,7 @@ IN_PROC_BROWSER_TEST_F(SearchEngineProviderP3ATest, SwitchSearchEngineP3A) {
   TemplateURL ddg_url(*ddg_data);
 
   service->SetUserSelectedDefaultSearchProvider(&ddg_url);
-  // This assumes Brave Search is the default!
+  // This assumes Crux Search is the default!
   histogram_tester_->ExpectBucketCount(kSwitchSearchEngineMetric,
                                        SearchEngineSwitchP3A::kBraveToDDG, 1);
 

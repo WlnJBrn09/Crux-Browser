@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -31,7 +31,7 @@
 //     "balance": "12.35",
 //     "currency": "BAT",
 //     "id": "3ed3b2c4-a715-4c01-b302-fa2681a971ea",
-//     "label": "Twitter - User - Brave Rewards",
+//     "label": "Twitter - User - Crux Rewards",
 //     "lastTransactionAt": "2020-03-31T19:27:57.552Z",
 //     "settings": {
 //       "position": 7,

@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -24,7 +24,7 @@ bool PinBraveAction(side_panel::customize_chrome::mojom::ActionId action_id,
                     bool pin) {
   if (const auto* brave_action =
           base::FindPtrOrNull(customize_chrome::kBraveActions, action_id)) {
-    // Brave specific actions are handled here.
+    // Crux specific actions are handled here.
     auto* pref = prefs->FindPreference(brave_action->pref_name);
     CHECK(pref);
     bool is_default_value_is_pinned = false;
@@ -35,10 +35,10 @@ bool PinBraveAction(side_panel::customize_chrome::mojom::ActionId action_id,
     }
 
     // In order to make it easy to detect if user has set a customized value for
-    // Brave specific actions, we clear the pref when user want the state back
+    // Crux specific actions, we clear the pref when user want the state back
     // to default, instead of setting the pref with the same value as the
     // default value. This will help IsBraveActionCustomized() to detect if user
-    // has set a customized value for Brave specific actions.
+    // has set a customized value for Crux specific actions.
     if (is_default_value_is_pinned) {
       if (pin) {
         prefs->ClearPref(brave_action->pref_name);

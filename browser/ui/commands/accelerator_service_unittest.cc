@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Brave Authors. All rights reserved.
+// Copyright (c) 2023 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -488,7 +488,7 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   commands::AcceleratorService service(profile().GetPrefs(), MakeDefaults());
 
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-  // Test Brave News
+  // Test Crux News
   EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_BRAVE_NEWS));
   profile().GetPrefs()->SetBoolean(
       brave_news::prefs::kBraveNewsDisabledByPolicy, true);
@@ -499,7 +499,7 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
 #endif  // BUILDFLAG(ENABLE_BRAVE_NEWS)
 
 #if BUILDFLAG(ENABLE_BRAVE_TALK)
-  // Test Brave Talk
+  // Test Crux Talk
   EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_TALK));
   profile().GetPrefs()->SetBoolean(brave_talk::prefs::kDisabledByPolicy, true);
   EXPECT_TRUE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_TALK));
@@ -507,7 +507,7 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_TALK));
 #endif
 
-  // Test Brave VPN (multiple commands)
+  // Test Crux VPN (multiple commands)
   const std::vector<int> vpn_commands = {IDC_SHOW_BRAVE_VPN_PANEL,
                                          IDC_TOGGLE_BRAVE_VPN_TOOLBAR_BUTTON,
                                          IDC_TOGGLE_BRAVE_VPN_TRAY_ICON,
@@ -533,7 +533,7 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   }
 #endif
 
-  // Test Brave Wallet (multiple commands)
+  // Test Crux Wallet (multiple commands)
 #if BUILDFLAG(ENABLE_BRAVE_WALLET)
   const std::vector<int> wallet_commands = {IDC_SHOW_BRAVE_WALLET,
                                             IDC_SHOW_BRAVE_WALLET_PANEL,
@@ -550,7 +550,7 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
                                    false);
 #endif
 
-  // Test Brave Rewards
+  // Test Crux Rewards
 #if BUILDFLAG(ENABLE_BRAVE_REWARDS)
   EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_SHOW_BRAVE_REWARDS));
   profile().GetPrefs()->SetBoolean(brave_rewards::prefs::kDisabledByPolicy,
@@ -625,7 +625,7 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
 #endif
 
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-  // Test Brave News configure command (gated on the disabled-by-policy pref).
+  // Test Crux News configure command (gated on the disabled-by-policy pref).
   EXPECT_FALSE(service.IsCommandDisabledByPolicy(IDC_CONFIGURE_BRAVE_NEWS));
   profile().GetPrefs()->SetBoolean(
       brave_news::prefs::kBraveNewsDisabledByPolicy, true);
@@ -633,8 +633,8 @@ TEST_F(AcceleratorServiceUnitTest, PolicyFiltering) {
   profile().GetPrefs()->SetBoolean(
       brave_news::prefs::kBraveNewsDisabledByPolicy, false);
 
-  // The Brave News side panel command is only available once the user has
-  // opted into Brave News.
+  // The Crux News side panel command is only available once the user has
+  // opted into Crux News.
   EXPECT_TRUE(
       service.IsCommandDisabledByPolicy(IDC_TOGGLE_BRAVE_NEWS_SIDE_PANEL));
   profile().GetPrefs()->SetBoolean(brave_news::prefs::kNewTabPageShowToday,

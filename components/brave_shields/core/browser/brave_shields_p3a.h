@@ -1,4 +1,4 @@
-// Copyright (c) 2019 The Brave Authors. All rights reserved.
+// Copyright (c) 2019 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -34,27 +34,27 @@ inline constexpr char kFPAllowCountPrefName[] =
     "brave_shields.p3a_fp_allow_domain_count";
 
 inline constexpr char kAdsSettingHistogramName[] =
-    "Brave.Shields.AdBlockSetting";
+    "Crux.Shields.AdBlockSetting";
 inline constexpr char kFingerprintSettingHistogramName[] =
-    "Brave.Shields.FingerprintBlockSetting";
-inline constexpr char kUsageStatusHistogramName[] = "Brave.Shields.UsageStatus";
+    "Crux.Shields.FingerprintBlockSetting";
+inline constexpr char kUsageStatusHistogramName[] = "Crux.Shields.UsageStatus";
 inline constexpr char kDomainAdsSettingsAboveHistogramName[] =
-    "Brave.Shields.DomainAdsSettingsAboveGlobal";
+    "Crux.Shields.DomainAdsSettingsAboveGlobal";
 inline constexpr char kDomainAdsSettingsBelowHistogramName[] =
-    "Brave.Shields.DomainAdsSettingsBelowGlobal";
+    "Crux.Shields.DomainAdsSettingsBelowGlobal";
 inline constexpr char kDomainFPSettingsAboveHistogramName[] =
-    "Brave.Shields.DomainFingerprintSettingsAboveGlobal";
+    "Crux.Shields.DomainFingerprintSettingsAboveGlobal";
 inline constexpr char kDomainFPSettingsBelowHistogramName[] =
-    "Brave.Shields.DomainFingerprintSettingsBelowGlobal";
+    "Crux.Shields.DomainFingerprintSettingsBelowGlobal";
 inline constexpr char kForgetFirstPartyHistogramName[] =
-    "Brave.Shields.ForgetFirstParty";
+    "Crux.Shields.ForgetFirstParty";
 inline constexpr char kUpgradeHTTPSGlobalHistogramName[] =
-    "Brave.Shields.UpgradeHTTPSGlobal";
+    "Crux.Shields.UpgradeHTTPSGlobal";
 inline constexpr char kUpgradeHTTPSPerSiteHistogramName[] =
-    "Brave.Shields.UpgradeHTTPSPerSite.2";
+    "Crux.Shields.UpgradeHTTPSPerSite.2";
 inline constexpr char kAutoShredSettingsHistogramName[] =
-    "Brave.Shields.AutoShredSettings";
-inline constexpr char kManualShredHistogramName[] = "Brave.Shields.ManualShred";
+    "Crux.Shields.AutoShredSettings";
+inline constexpr char kManualShredHistogramName[] = "Crux.Shields.ManualShred";
 
 inline constexpr char kManualShredTriggeredPrefName[] =
     "brave_shields.p3a_manual_shred_triggered";
@@ -76,10 +76,10 @@ enum ShieldsIconUsage {
 void MaybeRecordShieldsUsageP3A(ShieldsIconUsage usage,
                                 PrefService* local_state);
 
-// Records to global ads setting histogram: Brave.Shields.AdBlockSetting
+// Records to global ads setting histogram: Crux.Shields.AdBlockSetting
 void RecordShieldsAdsSetting(ControlType setting);
 
-// Records to global FP setting histogram: Brave.Shields.FingerprintBlockSetting
+// Records to global FP setting histogram: Crux.Shields.FingerprintBlockSetting
 void RecordShieldsFingerprintSetting(ControlType setting);
 
 // To be called when the global setting changes.

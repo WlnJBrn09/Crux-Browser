@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -132,7 +132,7 @@ export default function App(props: React.PropsWithChildren) {
         allowedToBeDefaultMatch: match.allowedToBeDefaultMatch
       })))
     } catch (error) {
-      console.error('Failed to query Brave Search autocomplete:', error);
+      console.error('Failed to query Crux Search autocomplete:', error);
     }
   }, [newTabTakeover])
 
@@ -143,10 +143,10 @@ export default function App(props: React.PropsWithChildren) {
     try {
       const { success } = await newTabTakeover.setDefaultSearchEngineAsBraveSearch();
       if (!success) {
-        console.error('Failed to set Brave Search as the default search engine');
+        console.error('Failed to set Crux Search as the default search engine');
       }
     } catch (error) {
-      console.error('Failed to set Brave Search as the default search engine:', error);
+      console.error('Failed to set Crux Search as the default search engine:', error);
     }
   }, [newTabTakeover])
 

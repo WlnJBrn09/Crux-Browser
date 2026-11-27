@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -68,7 +68,7 @@ TEST_F(NTPBackgroundImagesSourceTest, BackgroundImagesTest) {
           {
             "name": "background-2.jpg",
             "source": "brave-bg-2.webp",
-            "author": "Brave software",
+            "author": "Crux software",
             "link": "https://www.brave.com/",
             "originalUrl": "Contributor sent the hi-res version",
             "license": "used with permission"
@@ -76,7 +76,7 @@ TEST_F(NTPBackgroundImagesSourceTest, BackgroundImagesTest) {
           {
             "name": "background-3.jpg",
             "source": "brave-bg-3.webp",
-            "author": "Brave software",
+            "author": "Crux software",
             "link": "https://www.brave.com/",
             "originalUrl": "Contributor sent the hi-res version",
             "license": "used with permission"
@@ -84,7 +84,7 @@ TEST_F(NTPBackgroundImagesSourceTest, BackgroundImagesTest) {
           {
             "name": "background-4.jpg",
             "source": "brave-bg-4.webp",
-            "author": "Brave software",
+            "author": "Crux software",
             "link": "https://www.brave.com/",
             "originalUrl": "Contributor sent the hi-res version",
             "license": "used with permission"

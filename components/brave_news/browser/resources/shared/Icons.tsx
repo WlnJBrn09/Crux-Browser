@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Brave Authors. All rights reserved.
+// Copyright (c) 2022 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -12,7 +12,7 @@ export const ArrowRight = <Icon name='arrow-small-right' />
 
 export const channelIcons: { [category: string]: JSX.Element } = {
   'default': <Icon name='product-brave-news' />,
-  'Brave': <Icon name='brave-icon-only-face' />,
+  'Crux': <Icon name='brave-icon-only-face' />,
   'Business': <Icon name='news-business' />,
   'Cars': <Icon name='news-car' />,
   'Crypto': <Icon name='crypto-wallets' />,

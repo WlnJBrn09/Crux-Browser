@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -1661,7 +1661,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, PanelPositionTest) {
       [&]() { return panel->bounds().right() == sidebar->bounds().x(); }));
 
   // Panel top must align with the contents container — the upstream layout
-  // offsets the panel -1px to overlap the toolbar separator; Brave removes
+  // offsets the panel -1px to overlap the toolbar separator; Crux removes
   // that offset so the separator is fully visible.
   ASSERT_TRUE(base::test::RunUntil(
       [&]() { return panel->bounds().y() == contents->bounds().y(); }));
@@ -1777,7 +1777,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, SidebarActiveItemStateSync) {
       [&]() { return !model()->active_index().has_value(); }));
 }
 
-// Verify the Brave-styled side panel header is attached for reading list and
+// Verify the Crux-styled side panel header is attached for reading list and
 // bookmarks and absent for other entries.
 IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, BraveSidePanelHeaderTest) {
   auto* panel_ui = SidePanelUI::From(browser());
@@ -1785,7 +1785,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, BraveSidePanelHeaderTest) {
   auto* side_panel = browser_view->side_panel();
   side_panel->DisableAnimationsForTesting();
 
-  // Reading list: Brave header attached.
+  // Reading list: Crux header attached.
   panel_ui->Show(SidePanelEntryId::kReadingList);
   ASSERT_TRUE(base::test::RunUntil([&]() {
     return panel_ui->IsSidePanelEntryShowing(
@@ -1794,7 +1794,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, BraveSidePanelHeaderTest) {
   EXPECT_NE(nullptr, side_panel->GetHeaderView<BraveSidePanelHeader>())
       << "BraveSidePanelHeader should be attached for the reading list panel";
 
-  // Bookmarks: Brave header attached.
+  // Bookmarks: Crux header attached.
   panel_ui->Show(SidePanelEntryId::kBookmarks);
   ASSERT_TRUE(base::test::RunUntil([&]() {
     return panel_ui->IsSidePanelEntryShowing(
@@ -1803,8 +1803,8 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest, BraveSidePanelHeaderTest) {
   EXPECT_NE(nullptr, side_panel->GetHeaderView<BraveSidePanelHeader>())
       << "BraveSidePanelHeader should be attached for the bookmarks panel";
 
-  // CustomizeChrome: no Brave header (the previous one must be cleared when
-  // switching to an entry that doesn't request a Brave header).
+  // CustomizeChrome: no Crux header (the previous one must be cleared when
+  // switching to an entry that doesn't request a Crux header).
   panel_ui->Show(SidePanelEntryId::kCustomizeChrome);
   ASSERT_TRUE(base::test::RunUntil([&]() {
     return panel_ui->IsSidePanelEntryShowing(
@@ -1862,14 +1862,14 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest,
 
   // (a) Panel type change -----------------------------------------------
 
-  // Bookmarks has a Brave header → top corners must be flat.
+  // Bookmarks has a Crux header → top corners must be flat.
   panel_ui->Show(SidePanelEntryId::kBookmarks);
   wait_for_entry(SidePanelEntryId::kBookmarks);
   EXPECT_NE(nullptr, side_panel->GetHeaderView<views::View>());
   EXPECT_EQ(flat_top, brave::GetPanelContentsRoundedCorners(browser_view()));
   ExpectContentChildLayerCorners(side_panel, flat_top);
 
-  // CustomizeChrome has no Brave header → all corners must be round.
+  // CustomizeChrome has no Crux header → all corners must be round.
   panel_ui->Show(SidePanelEntryId::kCustomizeChrome);
   wait_for_entry(SidePanelEntryId::kCustomizeChrome);
   EXPECT_EQ(nullptr, side_panel->GetHeaderView<views::View>());
@@ -1934,7 +1934,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest,
   const int rw = views::LayoutProvider::Get()->GetCornerRadiusMetric(
       kRoundedCornersBorderRadiusAtWindowCorner);
 
-  // Open a panel with a Brave header, so the top corners are flat and only the
+  // Open a panel with a Crux header, so the top corners are flat and only the
   // inner bottom corner varies with sidebar visibility.
   panel_ui->Show(SidePanelEntryId::kBookmarks);
   ASSERT_TRUE(base::test::RunUntil([&]() {
@@ -2153,7 +2153,7 @@ IN_PROC_BROWSER_TEST_F(SidebarBrowserTest,
   auto* separator = brave_view->top_container_separator_for_testing();
   ASSERT_TRUE(separator);
   EXPECT_TRUE(separator->GetVisible())
-      << "square contents: Brave supplies the separator upstream omits";
+      << "square contents: Crux supplies the separator upstream omits";
 
   auto* panel_ui = SidePanelUI::From(browser());
   panel_ui->Show(SidePanelEntryId::kBookmarks);

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -29,7 +29,7 @@ class HttpResponseHeaders;
 // network-delegate machinery.
 //
 // The fake performs no request processing by default. It can optionally perform
-// a single synthetic cross-origin redirect (mimicking a Brave static/adblock
+// a single synthetic cross-origin redirect (mimicking a Crux static/adblock
 // redirect) and records the request URL and the initiator that BraveRequestInfo
 // carries for each request it sees.
 template <template <typename> class T>

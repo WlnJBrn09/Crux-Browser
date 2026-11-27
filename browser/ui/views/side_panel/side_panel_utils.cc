@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -50,7 +50,7 @@ gfx::RoundedCornersF GetPanelContentsRoundedCorners(
   gfx::RoundedCornersF rounded_corners(
       layout_provider->GetCornerRadiusMetric(kRoundedCornersBorderRadius));
 
-  // When a Brave header is attached it paints the rounded top, so flatten the
+  // When a Crux header is attached it paints the rounded top, so flatten the
   // content's top corners to avoid double-rounding.
   if (has_header && flatten_top_for_header) {
     rounded_corners.set_upper_left(0);

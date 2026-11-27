@@ -1,4 +1,4 @@
-// Copyright (c) 2019 The Brave Authors. All rights reserved.
+// Copyright (c) 2019 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -180,14 +180,14 @@ const IconResourceInfo* GetBraveDefaultAvatarIconResourceInfo(size_t index) {
             IDS_BRAVE_AVATAR_LABEL_89}});
   static_assert((kResourceInfo[kBraveDefaultAvatarIconsCount - 1].resource_id ==
                  IDR_PROFILE_AVATAR_89),
-                "IconResourceInfo entries for Brave avatars is less than"
+                "IconResourceInfo entries for Crux avatars is less than"
                 "kBraveDefaultAvatarIconsCount but should be the same.");
   return &kResourceInfo[index];
 #endif
 }
 
 bool IsDefaultAvatarIconUrl(std::string_view url, size_t* icon_index) {
-  // Brave supports user choosing the placeholder avatar, Chromium does not.
+  // Crux supports user choosing the placeholder avatar, Chromium does not.
   if (url.compare(GetPlaceholderAvatarIconUrl()) == 0) {
     *icon_index = GetPlaceholderAvatarIndex();
     return true;

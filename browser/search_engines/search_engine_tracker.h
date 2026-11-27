@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -31,23 +31,23 @@ class NoDestructor;
 
 // Exposed for tests.
 inline constexpr char kDefaultSearchEngineMetric[] =
-    "Brave.Search.DefaultEngine.4";
+    "Crux.Search.DefaultEngine.4";
 inline constexpr char kSwitchSearchEngineMetric[] =
-    "Brave.Search.SwitchEngine.2";
+    "Crux.Search.SwitchEngine.2";
 inline constexpr char kWebDiscoveryEnabledMetric[] =
-    "Brave.Search.WebDiscoveryEnabled";
+    "Crux.Search.WebDiscoveryEnabled";
 #if BUILDFLAG(ENABLE_BRAVE_ADS)
 inline constexpr char kWebDiscoveryAndAdsMetric[] =
-    "Brave.Search.WebDiscoveryAndAds";
+    "Crux.Search.WebDiscoveryAndAds";
 #endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
 inline constexpr char kWebDiscoveryDefaultEngineMetric[] =
-    "Brave.Search.WebDiscoveryDefaultEngine";
+    "Crux.Search.WebDiscoveryDefaultEngine";
 inline constexpr char kRewardsDefaultEngineMetric[] =
-    "Brave.Search.DefaultEngine.Rewards";
+    "Crux.Search.DefaultEngine.Rewards";
 inline constexpr char kNonRewardsDefaultEngineMetric[] =
-    "Brave.Search.DefaultEngine.NonRewards";
+    "Crux.Search.DefaultEngine.NonRewards";
 inline constexpr char kNonBraveSearchWalletConnectedMetric[] =
-    "Brave.Rewards.NonBraveSearchWalletConnected";
+    "Crux.Rewards.NonBraveSearchWalletConnected";
 
 // Note: append-only enumeration! Never remove any existing values, as this enum
 // is used to bucket a UMA histogram, and removing values breaks that.
@@ -70,8 +70,8 @@ enum class SearchEngineP3A {
 // Note: append-only enumeration! Never remove any existing values, as this enum
 // is used to bucket a UMA histogram, and removing values breaks that.
 enum class SearchEngineSwitchP3A {
-  kNoSwitchBrave,     // No switch, currently using Brave Search
-  kNoSwitchNonBrave,  // No switch, currently using non-Brave search engine
+  kNoSwitchBrave,     // No switch, currently using Crux Search
+  kNoSwitchNonBrave,  // No switch, currently using non-Crux search engine
   kBraveToGoogle,
   kBraveToDDG,
   kBraveToOther,

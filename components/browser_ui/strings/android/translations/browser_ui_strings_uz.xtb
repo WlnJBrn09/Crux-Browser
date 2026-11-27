@@ -7,7 +7,7 @@
 <translation id="1046742265332833834">Koʻk rangli mavzu</translation>
 <translation id="1070329623210597193">Bu sayt ochishi yoki tahrirlashi mumkin fayllar</translation>
 <translation id="1074758928858737435">Saytlarning kompyuter versiyasini ochishga ruxsat soʻrash mumkin</translation>
-<translation id="1760197532822135980">Boshqa ilovalarda Brave takliflarini chiqarish</translation>
+<translation id="1760197532822135980">Boshqa ilovalarda Crux takliflarini chiqarish</translation>
 <translation id="1109482864356262001">Harakat va yorugʻlik sensoridan foydalanadigan funksiyalar ishlamaydi</translation>
 <translation id="6670155282615872564">Bravedan maksimal foydalanish uchun quyidagi tavsiya etilgan amallarni bajaring</translation>
 <translation id="113098737392899175">Klaviatura ulanganda sahifalarni matn kursori bilan kezing</translation>
@@ -18,13 +18,13 @@
 <translation id="1192844206376121885">Bunda <ph name="ORIGIN"/> saytidan saqlangan barcha maʼlumotlar va cookie fayllar oʻchirib tashlanadi.</translation>
 <translation id="1199963004393929848">Yashil rangli mavzu</translation>
 <translation id="1201402288615127009">Keyingisi</translation>
-<translation id="3251315496493761426">Brave maslahatlari</translation>
+<translation id="3251315496493761426">Crux maslahatlari</translation>
 <translation id="1242008676835033345"><ph name="WEBSITE_URL"/> saytiga joylangan</translation>
 <translation id="1263609676484797429">“Ilovalar  &gt; Birlamchi ilovalar” bandini tanlang</translation>
 <translation id="1264694639515903274">Endi bosh sahifani oʻzingizga moslay olasiz</translation>
 <translation id="1272079795634619415">To‘xtatish</translation>
 <translation id="1275718070701477396">Tanlandi</translation>
-<translation id="8010562420973777575">Trafikni tejash maqsadida sahifadagi rasmlar Brave tomonidan takomillashtirildi.</translation>
+<translation id="8010562420973777575">Trafikni tejash maqsadida sahifadagi rasmlar Crux tomonidan takomillashtirildi.</translation>
 <translation id="129382876167171263">Saytlardan saqlangan fayllar shu yerda chiqadi</translation>
 <translation id="131112695174432497">Reklamani moslashtirishga aloqador axborot oʻchirildi</translation>
 <translation id="1317194122196776028">Bu saytni olib tashlash</translation>
@@ -39,7 +39,7 @@
 <translation id="1409338233051621926">Ilovalar &gt; Birlamchi ilovalar ustiga bosing</translation>
 <translation id="1414315029670184034">Saytlarga kameradan foydalanishni taqiqlash</translation>
 <translation id="1415402041810619267">URL manzil qisqartirildi</translation>
-<translation id="1741136041592162279">Qurilmadagi ilovalar roʻyxati va qidiruv natijalarida oxirgi varaqlar chiqishi uchun Brave ularni qurilmaga ulashishiga ruxsat bering. Buni Brave sozlamalarida faolsizlantirish mumkin.</translation>
+<translation id="1741136041592162279">Qurilmadagi ilovalar roʻyxati va qidiruv natijalarida oxirgi varaqlar chiqishi uchun Crux ularni qurilmaga ulashishiga ruxsat bering. Buni Crux sozlamalarida faolsizlantirish mumkin.</translation>
 <translation id="1420688843103859429">Sensorli panelda ikki barmoq bilan surish orqali orqaga va oldinga qayting</translation>
 <translation id="1442081309487427303">Oʻqish rejimi havolalarini yoqish</translation>
 <translation id="1448064542941920355">Kichiklashtirish</translation>
@@ -54,7 +54,7 @@
 <translation id="1538031354170655462">Saytlar odatda givohnomani skanerlash yoki kontaktsiz toʻlov kabi atrofdagi teglar yoki qurilmalar bilan ishlashda yaqindagi simsiz aloqadan (NFC) foydalanadi</translation>
 <translation id="1547123415014299762">Tashqi cookie fayllariga ruxsat berilgan</translation>
 <translation id="1565353932454306569"><ph name="ORIGIN"/> – Butun ekran rejimidan chiqish uchun ekranning chap yoki oʻng chekkasini torting.</translation>
-<translation id="3665719978526894928">Brave V8 tizimidagi saytlar ishlashini tezlatish, Brave brauzerining hujumlardan himoyasini esa biroz pasaytirish</translation>
+<translation id="3665719978526894928">Crux V8 tizimidagi saytlar ishlashini tezlatish, Crux brauzerining hujumlardan himoyasini esa biroz pasaytirish</translation>
 <translation id="1593426485665524382">Yangi amallar ekranning yuqoriroq qismida joylashgan</translation>
 <translation id="1594521731409209842">Surat oʻlchamini oʻzgartirish uchun ekranni chimding</translation>
 <translation id="1599268789440304082">Sozlash ekrani ochildi</translation>
@@ -81,7 +81,7 @@
 <translation id="1781533683087883868">Oʻqish rejimi havolalarini faolsizlantirish</translation>
 <translation id="1785415724048343560">Nuqsonlarsiz ishlashi uchun tavsiya etiladi</translation>
 <translation id="1796588414813960292">Ovozdan foydalanadigan funksiyalar ishlamaydi</translation>
-<translation id="6704867734300244173">Yoqilsa, Brave tezroq ishlaydi va JavaScript ishlatadigan funksiyalar bexato ishlaydi. Yoqilmasa, unumdorlik pasayadi, ammo V8 hujumlarga yaxshiroq qarshilik qiladi.</translation>
+<translation id="6704867734300244173">Yoqilsa, Crux tezroq ishlaydi va JavaScript ishlatadigan funksiyalar bexato ishlaydi. Yoqilmasa, unumdorlik pasayadi, ammo V8 hujumlarga yaxshiroq qarshilik qiladi.</translation>
 <translation id="1818308510395330587"><ph name="APP_NAME"/> AR ishlatishi uchun <ph name="BEGIN_LINK"/>Android sozlamalari<ph name="END_LINK"/> orqali kamerani yoqing.</translation>
 <translation id="1822318649925991542">Brauzerdan moslangan tarzda foydalanish uchun joylashuvni almashtiring</translation>
 <translation id="1848033246551405023">Shrift: Sans Serif</translation>
@@ -139,7 +139,7 @@
 <translation id="2347601491101454548">Yorliqlarim quyi ekrani yarim hajmda ochildi</translation>
 <translation id="2359808026110333948">Davom etish</translation>
 <translation id="2364212713469273030"><ph name="ORIGIN"/> – Butun ekrandan chiqish uchun tepadan pastga tortib, ekran chetini chapga yoki oʻngga suring.</translation>
-<translation id="904887679952026733">Brave tungi mavzudan foydalansa, saytlarga ham u tatbiq etiladi</translation>
+<translation id="904887679952026733">Crux tungi mavzudan foydalansa, saytlarga ham u tatbiq etiladi</translation>
 <translation id="2390272837142897736">Kattalashtirish</translation>
 <translation id="2397689164757137845">Ruxsat berildi • Aniq</translation>
 <translation id="2402980924095424747"><ph name="MEGABYTES"/> MB</translation>
@@ -151,7 +151,7 @@
 <translation id="2433507940547922241">Tashqi ko‘rinish</translation>
 <translation id="2434158240863470628">Yuklab olindi: <ph name="SEPARATOR"/> <ph name="BYTES_DOWNLOADED"/></translation>
 <translation id="2442870161001914531">Har doim kompyuter versiyasi ochilsin</translation>
-<translation id="1736696984974511795">Endi Brave qurilmangizga oxirgi varaqlarni ulashadi. Ular qurilmadagi ilovalar roʻyxati va qidiruv natijalarida chiqadi. Buni istalgan vaqt Brave sozlamalarida faolsizlantirishingiz mumkin.</translation>
+<translation id="1736696984974511795">Endi Crux qurilmangizga oxirgi varaqlarni ulashadi. Ular qurilmadagi ilovalar roʻyxati va qidiruv natijalarida chiqadi. Buni istalgan vaqt Crux sozlamalarida faolsizlantirishingiz mumkin.</translation>
 <translation id="245322989586167203">Saytlar odatda tarmoqni sozlash va axborot uzatish maqsadida seriyali portlarga ulanadi</translation>
 <translation id="2469312991797799607"><ph name="ORIGIN"/> sayti va unga aloqador saytlar tomonidan saqlangan barcha maʼlumotlar va cookie fayllari oʻchirib tashlanadi.</translation>
 <translation id="2482878487686419369">Bildirishnomalar</translation>
@@ -162,7 +162,7 @@
 <translation id="2536779053640817375">Shu safar ruxsat berildi • Aniq</translation>
 <translation id="2544997614631598250">Mavzu rangi: tungi</translation>
 <translation id="2546283357679194313">Cookie fayllari va sayt ma’lumotlari</translation>
-<translation id="3127075554145176599">Onlayn tahdidlardan himoyalanish uchun Brave kuchli xavfsizlik tizimidan foydalaning</translation>
+<translation id="3127075554145176599">Onlayn tahdidlardan himoyalanish uchun Crux kuchli xavfsizlik tizimidan foydalaning</translation>
 <translation id="2570922361219980984">Bu qurilmada joylashuv xizmati yoqilmagan, uni <ph name="BEGIN_LINK"/>Android sozlamalari<ph name="END_LINK"/> orqali yoqing.</translation>
 <translation id="2586657967955657006">Klipbord</translation>
 <translation id="2588271083332682494">Varaqlar guruhlari yordamida tartibga soling</translation>
@@ -187,13 +187,13 @@
 <translation id="2795716239552913152">Saytlar odatda mahalliy yangiliklar yoki atrofdagi doʻkonlar kabi tegishli funksiya yoki axborotlar uchun joylashuvingizdan foydalanadi</translation>
 <translation id="2800760947029405028">Rasm yuklash</translation>
 <translation id="2802908157808345702">Saytlarga qalqib chiquvchi oynalar ochish yoki tashrifni yoʻnaltirish taqiqlansin</translation>
-<translation id="5801312978029568377">Brave endi oxirgi varaqlarni qurilmadagi ilovalar roʻyxati va qidiruv natijalarida chiqaradi. Buni istalgan vaqt Brave sozlamalarida faolsizlantirishingiz mumkin.</translation>
+<translation id="5801312978029568377">Crux endi oxirgi varaqlarni qurilmadagi ilovalar roʻyxati va qidiruv natijalarida chiqaradi. Buni istalgan vaqt Crux sozlamalarida faolsizlantirishingiz mumkin.</translation>
 <translation id="2822354292072154809"><ph name="CHOSEN_OBJECT_NAME"/> uchun barcha sayt ruxsatnomalari ilk holatga qaytarilsinmi?</translation>
 <translation id="7298052657381934345">Endi qurilmangizda Bravedan unumli foydalanasiz.</translation>
 <translation id="2850913818900871965">Mobil versiyani ochish</translation>
 <translation id="2870560284913253234">Sayt</translation>
 <translation id="2874939134665556319">Avvalgi musiqa</translation>
-<translation id="258271431472168668">Brave (birlamchi)</translation>
+<translation id="258271431472168668">Crux (birlamchi)</translation>
 <translation id="2891975107962658722">Sayt maʼlumotlarni qurilmangizga saqlashini taqiqlash</translation>
 <translation id="2903493209154104877">Manzillar</translation>
 <translation id="2903764741244499151">Saytlar tasvir ustida tasvir rejimiga avtomatik kirishi mumkin. Bu boshqa vazifalar uchun ekranni boʻshatib, videoni tomosha qilishni davom ettirish imkonini beradi.</translation>
@@ -267,7 +267,7 @@
 <translation id="3678318839615834650">Yangi varaq sahifasi bildirgilari quyi ekrani toʻliq hajmda ochildi</translation>
 <translation id="3697164069658504920">Yoqilsa, saytlar USB qurilmalardan foydalanishni soʻrashi mumkin. Oʻchirilsa, bunday qurilmalardan foydalana olmaydi.</translation>
 <translation id="3703430731944883733">Tasmani boshqarish</translation>
-<translation id="2697264242676904869">Siz ochadigan sayt Brave orqali real foydalanuvchi ekaningizni tasdiqlovchi axborotni saqlashi mumkin.</translation>
+<translation id="2697264242676904869">Siz ochadigan sayt Crux orqali real foydalanuvchi ekaningizni tasdiqlovchi axborotni saqlashi mumkin.</translation>
 <translation id="3708684582558000260">Yopilgan saytlarga maʼlumotlarni oxirigacha yuborish yoki qabul qilishni taqiqlash</translation>
 <translation id="3709818294139939629">Saytning faylga ruxsati yopildi</translation>
 <translation id="3721953990244350188">Yopish va keyingi mavjud amalni koʻrsatish</translation>
@@ -283,7 +283,7 @@
 <translation id="3823453485268218808">Shrift: Mono</translation>
 <translation id="3826050100957962900">Tashqi xizmatga kirish</translation>
 <translation id="3835233591525155343">Qurilmadan foydalanish</translation>
-<translation id="1799795508209440035">Brave cookie fayllarni bugundan yana bloklaydi</translation>
+<translation id="1799795508209440035">Crux cookie fayllarni bugundan yana bloklaydi</translation>
 <translation id="385051799172605136">Orqaga</translation>
 <translation id="3859306556332390985">Oldinga surish</translation>
 <translation id="9046306654872718870">Bosh sahifa uchun maxsus ranglar va rasmlarni tanlab, Braveni oʻzingizga moslang</translation>
@@ -308,7 +308,7 @@
 <translation id="4046123991198612571">Keyingi musiqa</translation>
 <translation id="4077310749977440510">Saytlar odatda nusxalanayotgan matn formatini saqlab qolish uchun klipbord axborotini oʻqiydi</translation>
 <translation id="4082080074595021446">Android qurilmalarida RAM xotirasi yetarli emasligi uchun taqiqlangan muayyan saytlardan tashqari.</translation>
-<translation id="6601032802262472844">Ayrim Brave sozlamalari oʻzgartirildi</translation>
+<translation id="6601032802262472844">Ayrim Crux sozlamalari oʻzgartirildi</translation>
 <translation id="4149890623864272035">Qurilmadagi cookie fayllar kabi maʼlumotlarni oʻchirilib, bu saytning ruxsatlari asliga qaytarilsinmi?</translation>
 <translation id="4149994727733219643">Veb sahifalarni ko‘rish uchun oddiy rejim</translation>
 <translation id="4151930093518524179">Asosiy masshtab</translation>
@@ -330,18 +330,18 @@
 <translation id="42981349822642051">Kengaytirish</translation>
 <translation id="4310738531374808763">Bosh sahifani moslang</translation>
 <translation id="4336219115486912529">{COUNT,plural, =1{Muddati ertaga tugaydi}other{# kundan keyin muddati tugaydi}}</translation>
-<translation id="7012676469589811613">Maxsus mavzusini tanlash orqali Brave'ni oʻzingizga moslang</translation>
+<translation id="7012676469589811613">Maxsus mavzusini tanlash orqali Crux'ni oʻzingizga moslang</translation>
 <translation id="4338831206024587507">Barcha saytlar <ph name="DOMAIN"/> ostida</translation>
 <translation id="4340799661701629185">Saytlarga bildirishnoma yuborishni taqiqlash</translation>
 <translation id="4341577178275615435">Faol kursor rejimini yoqish yoki oʻchirish uchun F7 tugmasidan foydalaning</translation>
 <translation id="4402755511846832236">Bu qurilmadan foydalanish axborotlarini saytlar bilishini taqiqlash</translation>
-<translation id="8382883799082236806">Brave ranglar quyi ekrani yarim hajmda ochildi</translation>
+<translation id="8382883799082236806">Crux ranglar quyi ekrani yarim hajmda ochildi</translation>
 <translation id="4412992751769744546">Tashqi saytlarga cookie fayllarni saqlashga ruxsat berish</translation>
 <translation id="4425416282877905577">Shrift: Serif</translation>
 <translation id="443121186588148776">Ketma-ket port</translation>
 <translation id="4434045419905280838">Qalquvchi oyna va yo‘naltirishlar</translation>
 <translation id="443552056913301231">Bunda qurilmadagi cookie fayllar kabi barcha maʼlumotlar oʻchib ketadi va <ph name="ORIGIN"/> saytining barcha ruxsatlari tiklanadi</translation>
-<translation id="43076815069546662">Brave ranglar quyi ekrani toʻliq hajmda ochildi</translation>
+<translation id="43076815069546662">Crux ranglar quyi ekrani toʻliq hajmda ochildi</translation>
 <translation id="4468959413250150279">Muayyan saytdagi ovozni o‘chirish.</translation>
 <translation id="4475912480633855319">{COOKIES,plural, =1{# ta cookie}other{# ta cookie}}</translation>
 <translation id="4478158430052450698">Foydalanuvchilarga turli saytlar masshtabini oʻzgartirishni osonlashtirish</translation>
@@ -362,7 +362,7 @@
 <translation id="4652266463001779298">Ruxsat berilmagan</translation>
 <translation id="4663373278480897665">Kameradan foydalanish mumkin</translation>
 <translation id="4670064810192446073">Virtual reallik</translation>
-<translation id="5652778654712411580">Brauzer ilovasi ustiga bosib, Brave bandini tanlang</translation>
+<translation id="5652778654712411580">Brauzer ilovasi ustiga bosib, Crux bandini tanlang</translation>
 <translation id="4676059169848868271"><ph name="APP_NAME"/> ilovasi qoʻllar holatini kuzatishi uchun <ph name="BEGIN_LINK"/>tizim sozlamalari<ph name="END_LINK"/> orqali bu parametrni yoqing.</translation>
 <translation id="4688045258817337666">Kartalarni boshqarish</translation>
 <translation id="4722332387043141878">Saytlar odatda virtual reallik yoki qadam sanash kabi funksiyalar uchun qurilmadagi harakat va yorugʻlik sensorlaridan foydalanadi</translation>
@@ -383,7 +383,7 @@
 <translation id="4945443401464700059"><ph name="SITE"/> shaxsiy maʼlumotlaringizdan foydalanishi bloklangan</translation>
 <translation id="4953688446973710931">Yoqilsa, saytlar avtomat tarzda bir nechta fayl yuklab olish uchun ruxsat soʻrashi mumkin Oʻchirilsa, yuklay olmaydi.</translation>
 <translation id="4972737347717125191">Saytlar virtual reallik qurilmalari va axborotlardan foydalanishga ruxsat soʻray oladi</translation>
-<translation id="1275242979020712923">Brave ranglar quyi ekrani</translation>
+<translation id="1275242979020712923">Crux ranglar quyi ekrani</translation>
 <translation id="497421865427891073">Oldinga</translation>
 <translation id="4976702386844183910">Oxirgi tashrif: <ph name="DATE"/></translation>
 <translation id="4978178243417029856">Discover tasmasi haqida batafsil</translation>
@@ -399,7 +399,7 @@
 <translation id="509133520954049755">Kompyuter versiyasi</translation>
 <translation id="5091663350197390230">Yoqilsa, saytlar JavaScript ishlatishi mumkin. Oʻchirilsa, foydalana olmaydi.</translation>
 <translation id="5099358668261120049">Bunda <ph name="ORIGIN"/> saytidan saqlangan barcha maʼlumotlar va cookie fayllar yoki Bosh ekrandagi ilovalar oʻchirib tashlanadi.</translation>
-<translation id="7143053178237996319">Brave brauzerini har doim xabarlar, hujjatlar va boshqa ilovalardagi havolalar ustiga bosib ishga tushirishingiz mumkin</translation>
+<translation id="7143053178237996319">Crux brauzerini har doim xabarlar, hujjatlar va boshqa ilovalardagi havolalar ustiga bosib ishga tushirishingiz mumkin</translation>
 <translation id="512938610812707830">Yangi varaq sahifasi koʻrinishining mavzular toʻplami pastki oynasi toʻliq balandlikda ochildi</translation>
 <translation id="5137460097045297858">Discover tasmasi quyi ekrani yarim hajmda ochildi</translation>
 <translation id="5139253256813381453">{PRICE_DROP_COUNT,plural, =1{Ochiq varaqlarda narx tushishi}other{Ochiq varaqlarda narx tushishi}}</translation>
@@ -431,7 +431,7 @@
 <translation id="5515432237048785579">Tasmani varaqlash quyi ekrani toʻliq hajmda ochildi</translation>
 <translation id="5516455585884385570">Bildirishnoma sozlamalarini ochish</translation>
 <translation id="5527111080432883924">Saytlarga klipborddagi matn va rasmlarni ko‘rishga ruxsat berishdan oldin so‘ralsin (tavsiya etiladi)</translation>
-<translation id="674221630984410403">Brave V8 tizimidagi saytlar ishlashini sekinlatish, Brave brauzerining hujumlardan himoyasini esa oshirish</translation>
+<translation id="674221630984410403">Crux V8 tizimidagi saytlar ishlashini sekinlatish, Crux brauzerining hujumlardan himoyasini esa oshirish</translation>
 <translation id="5556459405103347317">Qayta yuklash</translation>
 <translation id="5591840828808741583"><ph name="SITE_NAME"/> bloklandi</translation>
 <translation id="5617702678271228680">Yangi varaq sahifasi bildirgilari quyi ekrani</translation>
@@ -441,7 +441,7 @@
 <translation id="5668404140385795438">Saytlarda masshtab taqiqlarini chetlab matn hajmini o‘zgartirish</translation>
 <translation id="5668843533782548925">Saytlar sekinroq ochiladi, ammo himoyasi balandroq</translation>
 <translation id="5677928146339483299">Bloklangan</translation>
-<translation id="98560749650104566">Brave endi boshqa ilovalarda ochilgan veb-sahifalar tarixi kabi brauzer maʼlumotlaringiz asosida takliflar chiqarishi mumkin. Bu maʼlumotlar qurilmangizda xavfsiz qayta ishlanadi. Buni istalganda Brave sozlamalarida faolsizlantirish mumkin.</translation>
+<translation id="98560749650104566">Crux endi boshqa ilovalarda ochilgan veb-sahifalar tarixi kabi brauzer maʼlumotlaringiz asosida takliflar chiqarishi mumkin. Bu maʼlumotlar qurilmangizda xavfsiz qayta ishlanadi. Buni istalganda Crux sozlamalarida faolsizlantirish mumkin.</translation>
 <translation id="5689516760719285838">Joylashuv</translation>
 <translation id="5690795753582697420">Kamera Android sozlamalarida yoqilmagan</translation>
 <translation id="5700761515355162635">Tashqi cookie fayllarga ruxsat berilgan</translation>
@@ -487,7 +487,7 @@
 <translation id="6012967556075291653">Mahkamlangan buryuq</translation>
 <translation id="6013003831291591200">Vazifa bajarildi</translation>
 <translation id="6015775454662021376">Bu saytning qurilmangizni boshqarish ruxsatlarini boshqaring</translation>
-<translation id="296137235951584143">Shaxsiy Brave brauzeringiz</translation>
+<translation id="296137235951584143">Shaxsiy Crux brauzeringiz</translation>
 <translation id="6040143037577758943">Yopish</translation>
 <translation id="6042308850641462728">Yana</translation>
 <translation id="6064125863973209585">Yuklab olinganlar</translation>
@@ -495,19 +495,19 @@
 <translation id="6085954183010297841">Fayllarni tahrirlash ruxsati oʻchirilsinmi? <ph name="FILE"/></translation>
 <translation id="6104860901391833523">Yoniq boʻlsa, saytlar tasvir ustida tasvir rejimiga avtomatik kirishi mumkin. Yoqilmasa, saytlar tasvir ustida tasvir rejimiga avtomatik kirolmaydi</translation>
 <translation id="6120483543004435978">Yoqilsa, saytlar qachon qurilmadan faol foydalanishingizni soʻrashi mumkin. Oʻchirilsa, saytlar bu maʼlumotlarni bila olmaydi.</translation>
-<translation id="5773142757282836623">Boshqa ilovalarda Brave takliflarini berkitish</translation>
+<translation id="5773142757282836623">Boshqa ilovalarda Crux takliflarini berkitish</translation>
 <translation id="615886654739818377">Saytlarga barcha displeylardagi oynalarni boshqarish ruxsati berilmasin</translation>
 <translation id="6165508094623778733">Batafsil</translation>
 <translation id="6171020522141473435">Yoqilsa, saytlar Bluetooth qurilmalardan foydalanishni soʻrashi mumkin. Oʻchirilsa, bunday qurilmalardan foydalana olmaydi.</translation>
 <translation id="6177128806592000436">Bu sayt bilan o‘rnatilgan aloqa himoyalanmagan.</translation>
 <translation id="6181444274883918285">Istisno sayt qo‘shish</translation>
-<translation id="7938602278189860250">{DAYS,plural, =1{Brave cookie fayllarni ertadan yana bloklaydi}other{Cookie fayllar yana bloklanishiga # kun qoldi}}</translation>
+<translation id="7938602278189860250">{DAYS,plural, =1{Crux cookie fayllarni ertadan yana bloklaydi}other{Cookie fayllar yana bloklanishiga # kun qoldi}}</translation>
 <translation id="6196640612572343990">Tashqi cookie-fayllarni bloklash.</translation>
 <translation id="6207207788774442484">Maʼlumotlarni oʻchirish va ruxsatlarni tiklash</translation>
 <translation id="6211409961905616543">Saytlar harakat va yorug‘lik sensorlaridan foydalanishi mumkin</translation>
 <translation id="6218508144653756827">Pushti-qizil mavzu</translation>
 <translation id="6231752747840485235"><ph name="APP_NAME"/> oʻchirib tashlansinmi?</translation>
-<translation id="4789073065838177382">“Brauzer ilovasi &gt; Brave” bandini tanlang</translation>
+<translation id="4789073065838177382">“Brauzer ilovasi &gt; Crux” bandini tanlang</translation>
 <translation id="6260830281887654268">Yangi varaq sahifasi qiyofasi mavzu termalari quyi ekrani yarim hajmda ochildi</translation>
 <translation id="6262279340360821358">Bloklandi: <ph name="PERMISSION_1"/> va <ph name="PERMISSION_2"/></translation>
 <translation id="6270391203985052864">Saytlar bildirishnoma chiqarishga ruxsat soʻray oladi</translation>
@@ -555,7 +555,7 @@
 <translation id="6787751205395685251"><ph name="SITE_NAME"/> uchun parametr tanlang</translation>
 <translation id="6790428901817661496">Ijro etish</translation>
 <translation id="6818926723028410516">Fayllarni tanlang</translation>
-<translation id="7912249371524580097">Brave birlamchi boʻlsin</translation>
+<translation id="7912249371524580097">Crux birlamchi boʻlsin</translation>
 <translation id="6840760312327750441">Varaqlarni guruhlash uchun: bitta varaqni bosib ushlang, keyin uni boshqa varaqning ustiga tortib tashlang.</translation>
 <translation id="6842868554183332230">Chat ilovalarida onlayn ekaningizni aniqlash uchun saytlarga qurilmalardan foydalanish axboroti kerak.</translation>
 <translation id="6864395892908308021">Bu qurilma NFC teglarni oʻqiy olmaydi</translation>
@@ -599,7 +599,7 @@
 <translation id="728412880473384942">Saytlar tezroq ochiladi, ammo himoyasi kamroq</translation>
 <translation id="5843014938239239453"><ph name="BEGIN_LINK1"/>Android sozlamalari<ph name="END_LINK1"/> orqali boshqarish
 
-Kuchaytirilgan himoya boshqaruvida quyidagi Brave sozlamalari mavjud:</translation>
+Kuchaytirilgan himoya boshqaruvida quyidagi Crux sozlamalari mavjud:</translation>
 <translation id="7366415735885268578">Sayt qo‘shish</translation>
 <translation id="7368695150573390554">Barcha oflayn maʼlumotlar oʻchib ketadi</translation>
 <translation id="7369678931043226462">Yangi varaq sahifasini moslash quyi ekrani yarim hajmda ochildi</translation>
@@ -612,7 +612,7 @@ Kuchaytirilgan himoya boshqaruvida quyidagi Brave sozlamalari mavjud:</translati
 <translation id="7423098979219808738">Avval so‘ralsin</translation>
 <translation id="7423538860840206698">Klipborddan o‘qish taqiqlangan</translation>
 <translation id="7425915948813553151">Saytlar uchun tungi mavzu</translation>
-<translation id="2044383478723007273">Brave ranglari</translation>
+<translation id="2044383478723007273">Crux ranglari</translation>
 <translation id="746412105358554870">JavaScript optimizatsiyasi va xavfsizlik</translation>
 <translation id="7478658909253570368">Saytlarga seriyali portlarga ulanishni taqiqlash</translation>
 <translation id="7488573225650545859">Ilovalar roʻyxatida varaqlarni ochish panelini berkitish</translation>
@@ -634,7 +634,7 @@ Kuchaytirilgan himoya boshqaruvida quyidagi Brave sozlamalari mavjud:</translati
 <translation id="7658239707568436148">Bekor qilish</translation>
 <translation id="7667547420449112975">Oz mamlakati sehrgari</translation>
 <translation id="7681597159868843240">Saytlar odatda virtual reallik yoki qadam sanash kabi funksiyalar uchun qurilmadagi harakat sensorlaridan foydalanadi</translation>
-<translation id="5455732060086060613">Brave maslahatlari bildirgisini berkitish</translation>
+<translation id="5455732060086060613">Crux maslahatlari bildirgisini berkitish</translation>
 <translation id="7719367874908701697">Sahifa masshtabi</translation>
 <translation id="775043444390799886">Ruxsatni bekor qilish</translation>
 <translation id="7758789811447313947">Binafsharang mavzu</translation>
@@ -666,7 +666,7 @@ Kuchaytirilgan himoya boshqaruvida quyidagi Brave sozlamalari mavjud:</translati
 <translation id="8068648041423924542">Sertifikatni tanlab bo‘lmadi.</translation>
 <translation id="8077120325605624147">Siz ochgan har qanday sayt istalgan reklamani koʻrsatishi mumkin</translation>
 <translation id="80798452873915119">Saytlar barcha displeylaringizda oynalarni boshqarishni soʻrashi mumkin</translation>
-<translation id="6405300764336705484"><ph name="DOMAIN_NAME"/> sayti kontenti, Brave tomonidan taqdim etildi.</translation>
+<translation id="6405300764336705484"><ph name="DOMAIN_NAME"/> sayti kontenti, Crux tomonidan taqdim etildi.</translation>
 <translation id="8088603949666785339"><ph name="BANNER_TITLE"/>: boshqa amallar</translation>
 <translation id="8112925981674547014">Ilovalar roʻyxatida varaqlarni ochish</translation>
 <translation id="8116925261070264013">Ovozsiz</translation>
@@ -716,7 +716,7 @@ Kuchaytirilgan himoya boshqaruvida quyidagi Brave sozlamalari mavjud:</translati
 <translation id="8525306231823319788">To‘liq ekran rejimi</translation>
 <translation id="854876774113449365">Siz kirgan saytlar boshqa saytlardagi kontentni, masalan, rasmlar, reklamalar va matnlarni joylashtirishi mumkin. Mazkur boshqa saytlar saytni kezishda saqlangan shaxsiy maʼlumotlaringizdan foydalanishga ruxsat soʻraydi <ph name="BEGIN_LINK"/>Joylashtirilgan kontent haqida batafsil<ph name="END_LINK"/></translation>
 <translation id="8549127125482561383">Soʻrovlarni chiqarish tartibi</translation>
-<translation id="4273503381657013953">Siz endi Brave brauzerini har doim internetni kezish vaqtida yoki xabarlar, hujjatlar va boshqa ilovalardagi havolalar ustiga bosib ishga tushirishingiz mumkin.</translation>
+<translation id="4273503381657013953">Siz endi Crux brauzerini har doim internetni kezish vaqtida yoki xabarlar, hujjatlar va boshqa ilovalardagi havolalar ustiga bosib ishga tushirishingiz mumkin.</translation>
 <translation id="857943718398505171">Ruxsat berilgan (tavsiya etiladi)</translation>
 <translation id="8593422116412089302">Yoqilsa, saytlar siz haqingizda saqlagan maʼlumotlardan foydalanishni soʻrashi mumkin. Oʻchirilsa, bunday ruxsatlar taqiqlanadi.</translation>
 <translation id="8609465669617005112">Tepaga o‘tish</translation>
@@ -769,7 +769,7 @@ Kuchaytirilgan himoya boshqaruvida quyidagi Brave sozlamalari mavjud:</translati
 <translation id="913657688200966289"><ph name="BEGIN_LINK"/>Android sozlamalari<ph name="END_LINK"/> orqali <ph name="APP_NAME"/> uchun ruxsatnomalarni yoqing.</translation>
 <translation id="9138037198177304356">Bildirishnomalarga kirishga ruxsat berilgan</translation>
 <translation id="9138217887606523162">Joriy zum: <ph name="ZOOM_LEVEL"/> %%</translation>
-<translation id="7359422048569205930">Brave oxirgi varaqlarni qurilmadagi ilovalar roʻyxati va qidiruv natijalarida chiqarishiga ruxsat bering. Buni istalgan vaqt Brave sozlamalarida faolsizlantirishingiz mumkin.</translation>
+<translation id="7359422048569205930">Crux oxirgi varaqlarni qurilmadagi ilovalar roʻyxati va qidiruv natijalarida chiqarishiga ruxsat bering. Buni istalgan vaqt Crux sozlamalarida faolsizlantirishingiz mumkin.</translation>
 <translation id="9162462602695099906">Bu sahifa xavfli</translation>
 <translation id="9172068157980844189">Bukmarklar panelini Sozlamalar &gt; Qiyofa sahifasidan yoqish mumkin</translation>
 <translation id="9182556968660520230">Saytlarga himoyalangan kontentni ijro qilishni taqiqlash</translation>

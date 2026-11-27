@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -16,13 +16,13 @@ class PrefService;
 namespace playlist {
 
 inline constexpr char kLastUsageTimeHistogramName[] =
-    "Brave.Playlist.LastUsageTime";
+    "Crux.Playlist.LastUsageTime";
 inline constexpr char kFirstTimeOffsetHistogramName[] =
-    "Brave.Playlist.FirstTimeOffset";
+    "Crux.Playlist.FirstTimeOffset";
 inline constexpr char kUsageDaysInWeekHistogramName[] =
-    "Brave.Playlist.UsageDaysInWeek";
+    "Crux.Playlist.UsageDaysInWeek";
 inline constexpr char kNewUserReturningHistogramName[] =
-    "Brave.Playlist.NewUserReturning";
+    "Crux.Playlist.NewUserReturning";
 
 // Manages P3A metrics for playlist
 class PlaylistP3A {

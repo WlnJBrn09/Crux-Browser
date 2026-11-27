@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -45,7 +45,7 @@ void ContentBrowserClient::CreateWebSocketWithFrameId(
     int /*process_id*/,
     const url::Origin& /*initiator_origin*/) {
   // The frameless SharedWorker/ServiceWorker context (crbug.com/40195467) is
-  // only consumed by the Brave override; the default path ignores it and
+  // only consumed by the Crux override; the default path ignores it and
   // forwards to the regular CreateWebSocket.
   CreateWebSocket(frame, std::move(factory), url, site_for_cookies, user_agent,
                   std::move(handshake_client), std::move(options));

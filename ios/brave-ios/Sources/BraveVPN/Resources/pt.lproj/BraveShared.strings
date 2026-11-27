@@ -5,19 +5,19 @@
 "vpn.autoRenewActionButtonTitle" = "Ativar a renovação automática";
 
 /* Pop up title for renewing VPN subscription with discount */
-"vpn.autoRenewDiscountPopOverTitle" = "Renove automaticamente a sua assinatura da Brave VPN agora e receba um desconto de 20% durante 3 meses!";
+"vpn.autoRenewDiscountPopOverTitle" = "Renove automaticamente a sua assinatura da Crux VPN agora e receba um desconto de 20% durante 3 meses!";
 
 /* Pop up title for renewing VPN subscription with month free */
-"vpn.autoRenewFreeMonthPopOverTitle" = "Renove automaticamente a sua assinatura da Brave VPN agora e receba 1 mês grátis!";
+"vpn.autoRenewFreeMonthPopOverTitle" = "Renove automaticamente a sua assinatura da Crux VPN agora e receba 1 mês grátis!";
 
 /* Pop up description for VPN subscription is about expire */
-"vpn.autoRenewSoonExpirePopOverDescription" = "O que significa que irá perder as proteções adicionais da Brave para todas as aplicações no seu telefone.";
+"vpn.autoRenewSoonExpirePopOverDescription" = "O que significa que irá perder as proteções adicionais da Crux para todas as aplicações no seu telefone.";
 
 /* Pop up title for VPN subscription is about expire */
-"vpn.autoRenewSoonExpireTitle" = "Oh não! A sua assinatura da Brave VPN está prestes a expirar.";
+"vpn.autoRenewSoonExpireTitle" = "Oh não! A sua assinatura da Crux VPN está prestes a expirar.";
 
 /* Title for screen to buy the VPN. */
-"vpn.buyVPNTitle" = "VPN Brave";
+"vpn.buyVPNTitle" = "VPN Crux";
 
 /* Message for an alert when the VPN can't get prices from the App Store */
 "vpn.errorCantGetPricesBody" = "Não foi possível se conectar à App Store. Tente novamente em alguns minutos.";
@@ -25,43 +25,43 @@
 /* Title for an alert when the VPN can't get prices from the App Store */
 "vpn.errorCantGetPricesTitle" = "Erro relacionado à App Store";
 
-/* Information shown to users for using Brave VPN */
+/* Information shown to users for using Crux VPN */
 "vpn.infoCheckAudition" = "Auditado independentemente";
 
-/* Information shown to users for using Brave VPN */
+/* Information shown to users for using Crux VPN */
 "vpn.infoCheckConnectionSpeed" = "Ligações supersónicas";
 
-/* Information shown to users for using Brave VPN */
+/* Information shown to users for using Crux VPN */
 "vpn.infoCheckLimitDevice" = "Proteja até 10 dispositivos com um plano";
 
-/* Information Text shown to users for using Brave VPN */
+/* Information Text shown to users for using Crux VPN */
 "vpn.infoCheckLocation" = "Oculte o seu IP e altere a sua localização";
 
-/* Information shown to users for using Brave VPN */
+/* Information shown to users for using Crux VPN */
 "vpn.infoCheckNoLogs" = "Política sem registos";
 
-/* Information text shown to users for using Brave VPN */
+/* Information text shown to users for using Crux VPN */
 "vpn.infoCheckPrivacy" = "Mais privacidade e segurança online";
 
-/* Information Text shown to users for using Brave VPN */
+/* Information Text shown to users for using Crux VPN */
 "vpn.infoCheckServers" = "Centenas de servidores em todo o mundo";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckboxBlockAds" = "Bloqueia conexões de rede indesejadas";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckboxBlockAdsAlternate" = "Bloquear anúncios e rastreadores de atividade em todas as apps ";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckboxFast" = "É compatível com velocidades de até 100 Mbps";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckboxFastAlternate" = "Rápido e ilimitado até 100 Mbps";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckmark247Support" = "Suporte 24 horas por dia, 7 dias por semana";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckmarkSecureConnections" = "Protege todas as conexões";
 
 /* It is used in context: 'Powered by BRAND_NAME' */
@@ -74,7 +74,7 @@
 "vpn.regionPickerAutomaticModeCellText" = "Automático";
 
 /* Alert description to show when the VPN session has expired */
-"vpn.sessionExpiredDescription" = "Inicie sessão na sua conta Brave para atualizar a sessão da VPN.";
+"vpn.sessionExpiredDescription" = "Inicie sessão na sua conta Crux para atualizar a sessão da VPN.";
 
 /* Dismiss button to close the alert showing that the vpn session has expired */
 "vpn.sessionExpiredDismissButton" = "Ignorar";
@@ -98,22 +98,22 @@
 "vpn.subscribeVPNActionButtonTitle" = "Subscrever agora";
 
 /* Pop up description the subscription for VPN can be used for all platforms */
-"vpn.subscribeVPNAllDevicesPopOverDescription" = "Correto. A sua assinatura Brave VPN pode agora ser utilizada num máximo de 5 dispositivos. Pode subscrevê-la no iOS e utilizá-la gratuitamente em dispositivos Mac, Windows e Android.";
+"vpn.subscribeVPNAllDevicesPopOverDescription" = "Correto. A sua assinatura Crux VPN pode agora ser utilizada num máximo de 5 dispositivos. Pode subscrevê-la no iOS e utilizá-la gratuitamente em dispositivos Mac, Windows e Android.";
 
 /* Pop up title the subscription for VPN can be used for all platforms */
-"vpn.subscribeVPNAllDevicesPopOverTitle" = "Agora pode utilizar a Brave VPN em todos os seus dispositivos pelo mesmo preço!";
+"vpn.subscribeVPNAllDevicesPopOverTitle" = "Agora pode utilizar a Crux VPN em todos os seus dispositivos pelo mesmo preço!";
 
 /* Pop up title for subscribing VPN with discount */
-"vpn.subscribeVPNDiscountPopOverTitle" = "Experimente novamente a Brave VPN e receba um desconto de 20% durante 3 meses!";
+"vpn.subscribeVPNDiscountPopOverTitle" = "Experimente novamente a Crux VPN e receba um desconto de 20% durante 3 meses!";
 
 /* Pop up sub description the subscription for VPN can be used for all platforms */
-"vpn.subscribeVPNPopOverSubDescription" = "Pronto para proteger todas as aplicações do seu telefone? Volte a usar a Brave VPN e receba um desconto de 20% nos próximos 3 meses.";
+"vpn.subscribeVPNPopOverSubDescription" = "Pronto para proteger todas as aplicações do seu telefone? Volte a usar a Crux VPN e receba um desconto de 20% nos próximos 3 meses.";
 
-/* Pop up description for subscribing VPN explaning VPN protects user outside the Brave */
-"vpn.subscribeVPNProtectionPopOverDescription" = "A Brave VPN sempre bloqueou os rastreadores em todas as aplicações, mesmo fora do navegador Brave. Agora pode ver quem o tentou rastrear, com o Centro de privacidade Brave.";
+/* Pop up description for subscribing VPN explaning VPN protects user outside the Crux */
+"vpn.subscribeVPNProtectionPopOverDescription" = "A Crux VPN sempre bloqueou os rastreadores em todas as aplicações, mesmo fora do navegador Crux. Agora pode ver quem o tentou rastrear, com o Centro de privacidade Crux.";
 
-/* Pop up title for subscribing VPN explaning VPN protects user outside the Brave */
-"vpn.subscribeVPNProtectionPopOverTitle" = "Sabia que a Brave VPN o protege fora do navegador Brave?";
+/* Pop up title for subscribing VPN explaning VPN protects user outside the Crux */
+"vpn.subscribeVPNProtectionPopOverTitle" = "Sabia que a Crux VPN o protege fora do navegador Crux?";
 
 /* Cell title indicates update payment method */
 "vpn.updateActionCellTitle" = "Atualizar";
@@ -122,13 +122,13 @@
 "vpn.updateBillingExpiredPopOverDescription" = "Não se preocupe, manteremos a VPN ativa durante alguns dias enquanto atualiza as suas informações de pagamento.";
 
 /* Pop up title for billing issue for subcription VPN already expired */
-"vpn.updateBillingExpiredPopOverTitle" = "Atualize as suas informações de pagamento e mantenha-se protegido com a Brave VPN.";
+"vpn.updateBillingExpiredPopOverTitle" = "Atualize as suas informações de pagamento e mantenha-se protegido com a Crux VPN.";
 
 /* Pop up description for billing issue of subcription VPN about to expire */
 "vpn.updateBillingSoonExpirePopOverDescription" = "Quer continuar a proteger todas as aplicações do seu telefone? Basta atualizar os seus detalhes de pagamento.";
 
 /* Pop up title for billing issue for subcription VPN about to expire */
-"vpn.updateBillingSoonExpirePopOverTitle" = "Existe um problema de faturação com a sua conta, o que significa que a sua assinatura da Brave VPN está prestes a expirar.";
+"vpn.updateBillingSoonExpirePopOverTitle" = "Existe um problema de faturação com a sua conta, o que significa que a sua assinatura da Crux VPN está prestes a expirar.";
 
 /* Action button title that updates method payment */
 "vpn.updatePaymentActionButtonTitle" = "Atualizar pagamento";

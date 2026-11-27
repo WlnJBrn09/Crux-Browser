@@ -1,10 +1,10 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
-// Error and flow-result handling shared by every Brave Account WebUI:
-// brave://account and the Brave Account rows in brave://settings. The strings
+// Error and flow-result handling shared by every Crux Account WebUI:
+// brave://account and the Crux Account rows in brave://settings. The strings
 // resolved here all live in the `BraveAccountShared` group, which both WebUIs
 // register (see brave_account_ui_base.h and
 // brave_settings_localized_strings_provider.cc).

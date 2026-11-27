@@ -283,10 +283,30 @@ class DebloatDefaultsTest(unittest.TestCase):
             brave_strings,
             r'IDS_PRODUCT_NAME"[^>]*>\s*Crux\s*</message>',
         )
+        # Product copy must not still say Brave (path= attrs / IDS_ names may).
+        self.assertNotRegex(
+            re.sub(r'path="[^"]+"', "", brave_strings),
+            r"\bBrave\b",
+        )
+        components_strings = _read("components/components_brave_strings.grd")
+        self.assertNotRegex(
+            re.sub(r'path="[^"]+"', "", components_strings),
+            r"\bBrave\b",
+        )
         config_gni = _read("build/config.gni")
         self.assertIn('brave_product_name = "crux"', config_gni)
         self.assertIn('brave_linux_package_name = "crux-browser"', config_gni)
+        self.assertIn("CruxBrowser/Crux-", config_gni)
+        self.assertIn("crux_installer.exe", config_gni)
         self.assertIn('group("crux")', _read("BUILD.gn"))
+        self.assertNotRegex(config_gni, r"\bBraveSoftware\b|\bBraveBrowserSetup\b")
+        linux_info = _read(
+            "chromium_src/chrome/installer/linux/common/brave-browser/"
+            "chromium-browser.info"
+        )
+        self.assertIn('PACKAGE="crux-browser"', linux_info)
+        self.assertIn("PROGNAME=crux", linux_info)
+        self.assertIn('MENUNAME="Crux Web Browser"', linux_info)
 
         # Version consistency between package.json, chrome/VERSION, and version.gni
         chrome_version = (SRC_ROOT / "chrome/VERSION").read_text(encoding="utf-8")

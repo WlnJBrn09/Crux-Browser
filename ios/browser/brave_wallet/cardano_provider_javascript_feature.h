@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -27,9 +27,9 @@ class ProfileIOS;
 namespace brave_wallet {
 
 // A JavaScriptFeature that injects the `window.cardano.brave` CIP-30 provider
-// into web pages so they can communicate with Brave Wallet. The provider is
-// only installed when Brave Wallet is allowed for the profile, Cardano dApp
-// support is enabled, Brave is set as the default Cardano wallet, and the user
+// into web pages so they can communicate with Crux Wallet. The provider is
+// only installed when Crux Wallet is allowed for the profile, Cardano dApp
+// support is enabled, Crux is set as the default Cardano wallet, and the user
 // has created a wallet.
 class CardanoProviderJavaScriptFeature : public web::JavaScriptFeature,
                                          public base::SupportsUserData::Data {

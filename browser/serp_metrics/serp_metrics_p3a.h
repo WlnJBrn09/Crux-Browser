@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -27,10 +27,10 @@ class P3AService;
 namespace serp_metrics {
 
 // Histogram names for the daily/express P3A SERP metrics.
-inline constexpr char kBraveSerpHistogramName[] = "Brave.Search.SERPBrave";
-inline constexpr char kGoogleSerpHistogramName[] = "Brave.Search.SERPGoogle";
-inline constexpr char kOtherSerpHistogramName[] = "Brave.Search.SERPOther";
-inline constexpr char kStaleSerpHistogramName[] = "Brave.Search.SERPStale";
+inline constexpr char kBraveSerpHistogramName[] = "Crux.Search.SERPBrave";
+inline constexpr char kGoogleSerpHistogramName[] = "Crux.Search.SERPGoogle";
+inline constexpr char kOtherSerpHistogramName[] = "Crux.Search.SERPOther";
+inline constexpr char kStaleSerpHistogramName[] = "Crux.Search.SERPStale";
 
 // Duplicates the SERP metrics reported in the usage ping, via P3A.
 class SerpMetricsP3A {

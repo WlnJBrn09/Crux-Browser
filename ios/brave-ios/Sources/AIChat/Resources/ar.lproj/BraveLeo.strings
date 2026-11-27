@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leo هو مساعد ذكي يعمل بالذكاء الاصطناعي، ومُدمج مباشرةً في المتصفح.";
 
-/* The subtitle for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "اربط مشترياتك من آب ستور بحساب Brave الخاص بك لاستخدام Leo على الأجهزة الأخرى.";
+/* The subtitle for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "اربط مشترياتك من آب ستور بحساب Crux الخاص بك لاستخدام Leo على الأجهزة الأخرى.";
 
-/* The title for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "ربط عملية الشراء بحسابك على Brave";
+/* The title for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "ربط عملية الشراء بحسابك على Crux";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "تمكين اختصار لتشغيل Leo من شريط محركات البحث السريع.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "لم تقم بتوصيل النموذج بعد";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "قم بتوصيل LLM المستضاف ذاتياً أو من طرف ثالث إلى Leo واستخدمه داخل المتصفح. استخدم أي إطار عمل متوافق مع بروتوكول OpenAI Chat مثل Ollama. [تعرف على المزيد](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
+"aichat.byomSectionHeaderDescription" = "قم بتوصيل LLM المستضاف ذاتياً أو من طرف ثالث إلى Leo واستخدمه داخل المتصفح. استخدم أي إطار عمل متوافق مع بروتوكول OpenAI Chat مثل Ollama. [تعرف على المزيد](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "أحضر النموذج الخاص بك";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "التسمية";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "يبدو أن العنوان الذي أدخلته من شبكة خاصة—مثل جهاز التوجيه الخاص بك أو خادم محلي. يحظر Brave هذه تلقائيًا لحمايتك، لكن يمكنك تفعيلها إذا كنت متأكدًا من أنها آمنة.\n\nللمتابعة، قم بزيارة brave://flags/، وابحث عن \"brave-ai-chat-allow-private-ips،\" وفعّل الميزة. بعد التفعيل، يمكنك استخدام عناوين الشبكة الخاصة في إعدادات Leo.";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "يبدو أن العنوان الذي أدخلته من شبكة خاصة—مثل جهاز التوجيه الخاص بك أو خادم محلي. يحظر Crux هذه تلقائيًا لحمايتك، لكن يمكنك تفعيلها إذا كنت متأكدًا من أنها آمنة.\n\nللمتابعة، قم بزيارة brave://flags/، وابحث عن \"brave-ai-chat-allow-private-ips،\" وفعّل الميزة. بعد التفعيل، يمكنك استخدام عناوين الشبكة الخاصة في إعدادات Leo.";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "اسم النموذج كما يجب أن يظهر في الطلب المُقدم إلى إطار عمل العرض، على سبيل المثال phi-3 (لاحظ أنه إذا لم يتطابق هذا الاسم تمامًا مع ما يتوقعه إطار عمل العرض، فلن يعمل الدمج).";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "حفظ";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "عنوان URL حيث يستمع إطار عمل العرض الخاص بك للطلبات. إذا لم تكن متأكدًا، فتحقق من وثائق إطار عمل العرض. على سبيل المثال بالنسبة لـ Ollama، يكون هذا دائمًا `http://localhost:11434/v1/chat/completions`. لا يقوم Brave بتوكيل هذه الطلبات، يرجى قراءة شروط الخصوصية لمزود الخدمة المختار.";
+"aichat.customModelFormServerEndpointFieldFooter" = "عنوان URL حيث يستمع إطار عمل العرض الخاص بك للطلبات. إذا لم تكن متأكدًا، فتحقق من وثائق إطار عمل العرض. على سبيل المثال بالنسبة لـ Ollama، يكون هذا دائمًا `http://localhost:11434/v1/chat/completions`. لا يقوم Crux بتوكيل هذه الطلبات، يرجى قراءة شروط الخصوصية لمزود الخدمة المختار.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "نقطة نهاية الخادم";

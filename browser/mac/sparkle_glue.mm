@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -474,12 +474,12 @@ SparkleGlue* __strong g_shared_sparkle_glue = nil;
         command->GetSwitchValueASCII(switches::kUpdateFeedURL));
   }
 
-  return [NSString stringWithFormat:@"https://updates.bravesoftware.com/"
+  return [NSString stringWithFormat:@"https://updates.crux.browser/"
                                     @"sparkle/%@/%s/appcast.xml",
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
-                                    @"Brave-Origin",
+                                    @"Crux-Origin",
 #else
-                                    @"Brave-Browser",
+                                    @"Crux-Browser",
 #endif
                                     GetUpdateChannel().c_str()];
 }

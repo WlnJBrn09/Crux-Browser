@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -44,24 +44,24 @@ struct CaptchaProviderMetricDetails;
 
 // Keep the histogram name consistent with metric_names.h
 inline constexpr char kCaptchaTotalCountHistogramName[] =
-    "Brave.CaptchaCount.Total";
+    "Crux.CaptchaCount.Total";
 inline constexpr char kCaptchaTotalCountUserActivatedHistogramName[] =
-    "Brave.CaptchaCount.Total.UserActivated";
+    "Crux.CaptchaCount.Total.UserActivated";
 
 inline constexpr char kCaptchaGoogleCountHistogramName[] =
-    "Brave.CaptchaCount.Google";
+    "Crux.CaptchaCount.Google";
 inline constexpr char kCaptchaGoogleCountUserActivatedHistogramName[] =
-    "Brave.CaptchaCount.Google.UserActivated";
+    "Crux.CaptchaCount.Google.UserActivated";
 
 inline constexpr char kCaptchaCloudflareCountHistogramName[] =
-    "Brave.CaptchaCount.Cloudflare";
+    "Crux.CaptchaCount.Cloudflare";
 inline constexpr char kCaptchaCloudflareCountUserActivatedHistogramName[] =
-    "Brave.CaptchaCount.Cloudflare.UserActivated";
+    "Crux.CaptchaCount.Cloudflare.UserActivated";
 
 inline constexpr char kCaptchaHCaptchaCountHistogramName[] =
-    "Brave.CaptchaCount.hCaptcha";
+    "Crux.CaptchaCount.hCaptcha";
 inline constexpr char kCaptchaHCaptchaCountUserActivatedHistogramName[] =
-    "Brave.CaptchaCount.hCaptcha.UserActivated";
+    "Crux.CaptchaCount.hCaptcha.UserActivated";
 
 // Keep this attibute name consistent with metric_names.h
 inline constexpr char kCaptchaCustomAttributeBotName[] = "likely_bot";

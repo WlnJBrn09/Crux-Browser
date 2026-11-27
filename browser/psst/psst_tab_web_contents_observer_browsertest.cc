@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -113,7 +113,7 @@ constexpr char kPsstJson[] = R"([
 
 constexpr char kPsstCrxManifest[] = R"(
 {
-  "description": "Brave Privacy Settings Selection for
+  "description": "Crux Privacy Settings Selection for
   Sites Tool (PSSST) Files",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAphUFFHyK+qUOXSw3OJXRQwKs
   79bt7zqnmkeFp/szXmmhj6/i4fmNiXVaxFuVOryM9OiaVxBIGHjN1BWYCQdylgbmgVTqLWpJAy/A
@@ -122,7 +122,7 @@ constexpr char kPsstCrxManifest[] = R"(
   8hzSE5x4HTW5fy3TIRvmDi/7HmW+evvuMIPl1gtVe4HKOZ7G8UaznjXBfspszHU1fqTiZWeCPb53
   uemo1a+rdnSHXwIDAQAB",
   "manifest_version": 2,
-  "name": "Brave Privacy Settings Selection for Sites Tool (PSSST) Files",
+  "name": "Crux Privacy Settings Selection for Sites Tool (PSSST) Files",
   "version": "1.0.0"
 })";
 

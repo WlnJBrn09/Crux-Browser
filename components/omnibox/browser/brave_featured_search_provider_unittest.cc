@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -99,7 +99,7 @@ TEST_F(BraveFeaturedSearchProviderTest, BraveStarterPacks) {
       // Typing '@' should give all the starter pack suggestions.
       {u"@", {kAskBraveSearchUrl, kBookmarksUrl, kHistoryUrl, kTabsUrl}},
 
-      // Typing a portion of "@ask" should give the Ask Brave Search suggestion.
+      // Typing a portion of "@ask" should give the Ask Crux Search suggestion.
       {std::u16string(kAskBraveSearchKeyword, 0, 2), {kAskBraveSearchUrl}},
       {kAskBraveSearchKeyword, {kAskBraveSearchUrl}},
   };

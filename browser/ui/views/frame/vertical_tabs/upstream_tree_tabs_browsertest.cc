@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -247,7 +247,7 @@ class UpstreamTreeTabsBrowserTest : public InProcessBrowserTest {
 
 IN_PROC_BROWSER_TEST_F(UpstreamTreeTabsBrowserTest,
                        TreeIsBuiltWithUpstreamVerticalTabs) {
-  // Brave's own vertical tabs are off. Upstream's vertical tabs alone should
+  // Crux's own vertical tabs are off. Upstream's vertical tabs alone should
   // build the tree.
   EXPECT_FALSE(browser()->GetProfile()->GetPrefs()->GetBoolean(
       brave_tabs::kVerticalTabsEnabled));
@@ -260,7 +260,7 @@ IN_PROC_BROWSER_TEST_F(UpstreamTreeTabsBrowserTest,
                                                   true);
   EXPECT_TRUE(model().tree_model());
 
-  // Toggling Brave's vertical tabs pref while upstream's is on keeps the tree.
+  // Toggling Crux's vertical tabs pref while upstream's is on keeps the tree.
   browser()->GetProfile()->GetPrefs()->SetBoolean(
       brave_tabs::kVerticalTabsEnabled, true);
   EXPECT_TRUE(model().tree_model());

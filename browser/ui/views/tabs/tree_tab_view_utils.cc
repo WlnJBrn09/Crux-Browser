@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -34,7 +34,7 @@ namespace tree_tab_view_utils {
 
 namespace {
 
-// Same as the indentation of Brave's own vertical tab strip.
+// Same as the indentation of Crux's own vertical tab strip.
 constexpr int kOffsetPerLevel = 20;
 
 void AppendUnwrappedChildren(

@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -128,14 +128,14 @@ void MigrateObsoleteBraveProfilePrefsBeforeChromium(
 #if !BUILDFLAG(USE_GCM_FROM_PLATFORM)
   // Added 02/2020.
   // Must run before Chromium's migration: it moves a Chromium pref into a
-  // Brave one.
+  // Crux one.
   gcm::MigrateGCMPrefs(profile_prefs);
 #endif
 
 #if !BUILDFLAG(IS_ANDROID)
   // Added 06/2025.
   // Must run before Chromium's migration: it moves a Chromium pref into a
-  // Brave one.
+  // Crux one.
   brave_welcome_page::prefs::MigratePrefs(profile_prefs);
 #endif  // !BUILDFLAG(IS_ANDROID)
 }

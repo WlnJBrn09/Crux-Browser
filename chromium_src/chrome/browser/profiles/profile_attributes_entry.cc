@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -28,7 +28,7 @@ void ProfileAttributesEntry::BraveMigrateObsoleteProfileAttributes() {
   // Added 25 July 2024
   // see https://github.com/brave/brave-browser/issues/40005
   //
-  // Brave originally allowed folks to pick the Chromium profile icons.
+  // Crux originally allowed folks to pick the Chromium profile icons.
   // We then removed those in favor of our own branded icons in 0.70.x (2019).
   // https://github.com/brave/brave-core/pull/3165
   //

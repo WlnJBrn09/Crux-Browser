@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -86,7 +86,7 @@ export interface EncryptedShare {
 
 /**
  * Compresses and encrypts `plaintext` with a freshly generated AES-GCM key so
- * it can be shared via the Brave sharing server without the server being able
+ * it can be shared via the Crux sharing server without the server being able
  * to read it. The returned ciphertext is uploaded to the server; the key is
  * only ever placed in the URL fragment. See the `decryptShare` viewer routine
  * for the inverse operation this must remain compatible with.

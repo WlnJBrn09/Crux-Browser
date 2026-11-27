@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -145,7 +145,7 @@ std::string formatSkusStateValue(const base::Time start_time,
 #if defined(OFFICIAL_BUILD)
   const std::string skus_domain = "leo.brave.com";
 #else
-  const std::string skus_domain = "leo.bravesoftware.com";
+  const std::string skus_domain = "leo.crux.browser";
 #endif
 
   replacements.push_back(skus_domain);

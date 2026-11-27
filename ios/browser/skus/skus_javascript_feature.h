@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -26,7 +26,7 @@ class ProfileIOS;
 namespace skus {
 
 // A JavaScriptFeature that exposes a `window.chrome.braveSkus` API to the
-// Brave accounts website (account.brave.com and its staging / dev
+// Crux accounts website (account.brave.com and its staging / dev
 // counterparts) so the SKUs SDK on the page can ask the browser to refresh
 // orders, fetch credentials, and prepare them for presentation. Calls are
 // forwarded over mojo to a profile-scoped SkusService.

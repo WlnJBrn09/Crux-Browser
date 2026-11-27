@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -18,7 +18,7 @@ namespace customize_chrome {
 
 struct BraveAction;
 
-// Append Brave-specific categories to the list of categories.
+// Append Crux-specific categories to the list of categories.
 //  * We have our own "Address bar" category that contains actions like
 //    `kShowReward`.
 std::vector<side_panel::customize_chrome::mojom::CategoryPtr>
@@ -31,7 +31,7 @@ std::vector<side_panel::customize_chrome::mojom::ActionPtr>
 FilterUnsupportedChromiumActions(
     std::vector<side_panel::customize_chrome::mojom::ActionPtr> actions);
 
-// Applies Brave-specific modifications to the list of actions.
+// Applies Crux-specific modifications to the list of actions.
 // 1. Moves existing Chromium actions to the desired positions.
 //   e.g. Tab search action is moved to 'Navigation' category after 'New
 //        Incognito Window'.
@@ -39,7 +39,7 @@ FilterUnsupportedChromiumActions(
 //   e.g. 'New Incognito Window' action icon is updated to use the
 //        `kLeoProductPrivateWindowIcon`. This icon is different from what
 //        we use for App menu.
-// 3. Adds Brave-specific actions.
+// 3. Adds Crux-specific actions.
 //   e.g. In 'Navigation' category:
 //        `kShowAddBookmarkButton`, `kShowVerticalTabToggleButtonAction`,
 //        `kShowSidePanel`, `kShowWallet`, `kShowAIChat`, `kShowVPN`,
@@ -50,7 +50,7 @@ ApplyBraveSpecificModifications(
     content::WebContents* web_contents,
     std::vector<side_panel::customize_chrome::mojom::ActionPtr> actions);
 
-// Returns a list of Brave-specific actions that could be added to the toolbar.
+// Returns a list of Crux-specific actions that could be added to the toolbar.
 // Use to check if the prefs are touched by user customization or reset them to
 // default.
 std::vector<BraveAction> ListBraveSpecificActions(

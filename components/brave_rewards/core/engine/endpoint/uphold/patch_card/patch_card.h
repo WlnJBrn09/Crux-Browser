@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,7 +15,7 @@
 //
 // Request body:
 // {
-//   "label": "Brave Browser",
+//   "label": "Crux Browser",
 //   "settings": {
 //     "position": -1,
 //     "starred": true
@@ -38,7 +38,7 @@
 //   "balance": "0.00",
 //   "currency": "BAT",
 //   "id": "bd91a720-f3f9-42f8-b2f5-19548004f6a7",
-//   "label": "Brave Browser",
+//   "label": "Crux Browser",
 //   "lastTransactionAt": null,
 //   "settings": {
 //     "position": 8,

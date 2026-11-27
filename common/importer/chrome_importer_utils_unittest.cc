@@ -1,4 +1,4 @@
-// Copyright (c) 2020 The Brave Authors. All rights reserved.
+// Copyright (c) 2020 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -193,7 +193,7 @@ TEST_F(BraveChromeImporterUtilsTest, BraveImporterCanImportAllDataTypes) {
   EXPECT_TRUE(services_supported & user_data_importer::FAVORITES);
   EXPECT_TRUE(services_supported & user_data_importer::HISTORY);
 #if BUILDFLAG(IS_WIN)
-  // Password import from Brave is not offered on Windows (per-install keys).
+  // Password import from Crux is not offered on Windows (per-install keys).
   EXPECT_FALSE(services_supported & user_data_importer::PASSWORDS);
 #else
   EXPECT_TRUE(services_supported & user_data_importer::PASSWORDS);
@@ -206,7 +206,7 @@ TEST(BraveImporterUserDataFolderTest, GetBraveUserDataFolderIsNotEmpty) {
   // folder doesn't exist on disk yet.
   base::FilePath brave_path = GetBraveUserDataFolder();
   EXPECT_FALSE(brave_path.empty());
-  // The path should contain a Brave-specific directory name.
+  // The path should contain a Crux-specific directory name.
   EXPECT_NE(brave_path.MaybeAsASCII().find("Brave"), std::string::npos);
 }
 

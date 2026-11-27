@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -34,16 +34,16 @@ const wchar_t kChromeUpgradeCode[] = L"{F1EF32DE-F987-4289-81D2-6C4780027F9B}";
 const wchar_t kChromeUpgradeCode[] = L"{AFE6A462-C574-4B8A-AF43-4CC60DF4563B}";
 #endif
 
-// Updater constants are shared between Brave Browser and Brave Origin since
+// Updater constants are shared between Crux Browser and Crux Origin since
 // they use the same updater infrastructure.
 const wchar_t kGoogleUpdateUpgradeCode[] =
     L"{B131C935-9BE6-41DA-9599-1F776BEB8019}";
-const wchar_t kGoogleUpdateSetupExe[] = L"BraveUpdateSetup.exe";
-const wchar_t kRegPathClients[] = L"Software\\BraveSoftware\\Update\\Clients";
+const wchar_t kGoogleUpdateSetupExe[] = L"CruxUpdateSetup.exe";
+const wchar_t kRegPathClients[] = L"Software\\CruxBrowser\\Update\\Clients";
 const wchar_t kRegPathClientState[] =
-    L"Software\\BraveSoftware\\Update\\ClientState";
+    L"Software\\CruxBrowser\\Update\\ClientState";
 const wchar_t kRegPathClientStateMedium[] =
-    L"Software\\BraveSoftware\\Update\\ClientStateMedium";
-const wchar_t kRegPathGoogleUpdate[] = L"Software\\BraveSoftware\\Update";
+    L"Software\\CruxBrowser\\Update\\ClientStateMedium";
+const wchar_t kRegPathGoogleUpdate[] = L"Software\\CruxBrowser\\Update";
 
 }  // namespace google_update

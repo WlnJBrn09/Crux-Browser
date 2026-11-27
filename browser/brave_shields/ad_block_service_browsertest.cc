@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -192,7 +192,7 @@ void AdBlockServiceTest::PreRunTestOnMainThread() {
   })) << "Timeout waiting for initial engine creation";
 
   histogram_tester_.ExpectTotalCount(
-      "Brave.Adblock.MakeEngineWithRules.Default", 1);
+      "Crux.Adblock.MakeEngineWithRules.Default", 1);
   InstallDefaultAdBlockComponent();
   // The histogram is recorded on the ad-block background thread before the
   // OnEngineLoaded reply is posted back to the UI thread.  Although the
@@ -206,7 +206,7 @@ void AdBlockServiceTest::PreRunTestOnMainThread() {
   // this poll would never complete.
   ASSERT_TRUE(base::test::RunUntil([&]() {
     auto samples = histogram_tester_.GetHistogramSamplesSinceCreation(
-        "Brave.Adblock.MakeEngineWithRules.Default");
+        "Crux.Adblock.MakeEngineWithRules.Default");
     return samples && samples->TotalCount() >= 2;
   })) << "Timeout waiting for second MakeEngineWithRules histogram sample";
   EXPECT_EQ(profile()->GetPrefs()->GetUint64(kAdsBlocked), 0ULL);
@@ -397,8 +397,8 @@ void AdBlockServiceTest::InstallDefaultAdBlockComponent() {
       base::Base64Decode(kDefaultAdBlockComponentTest64PublicKey);
   CHECK(decoded_public_key);
   auto catalog_entry = brave_shields::FilterListCatalogEntry(
-      "default", "", "Brave Ad Block Updater", {}, "",
-      "Default lists for Brave Browser", true, true, true, 0, {},
+      "default", "", "Crux Ad Block Updater", {}, "",
+      "Default lists for Crux Browser", true, true, true, 0, {},
       crypto::SHA256Hash(*decoded_public_key));
 
   InstallComponent(catalog_entry);
@@ -453,7 +453,7 @@ IN_PROC_BROWSER_TEST_F(AdBlockServiceTest, AdsGetBlockedByDefaultBlocker) {
   EXPECT_EQ(profile()->GetPrefs()->GetUint64(kAdsBlocked), 1ULL);
 }
 
-// Under content's `kSubresourceLoaderProxyTaskQueue`, Brave's proxy handles a
+// Under content's `kSubresourceLoaderProxyTaskQueue`, Crux's proxy handles a
 // main frame's subresource requests on a high-priority queue, which a
 // committing document's factory only starts once its navigation finishes.
 class AdBlockServiceSubresourceTaskQueueTest : public AdBlockServiceTest {
@@ -588,9 +588,9 @@ IN_PROC_BROWSER_TEST_F(AdBlockServiceTest, DefaultStartupWithCookieList) {
   // The empty ruleset building until the components are loaded.
   // TODO(matuchin): remove that excessive work.
   histogram_tester_.ExpectTotalCount(
-      "Brave.Adblock.MakeEngineWithRules.Default", 2);
+      "Crux.Adblock.MakeEngineWithRules.Default", 2);
   histogram_tester_.ExpectTotalCount(
-      "Brave.Adblock.MakeEngineWithRules.Additional", 1);
+      "Crux.Adblock.MakeEngineWithRules.Additional", 1);
 
   // Loads the default list first, then the additional cookie list.
   InstallRegionalAdBlockComponent(brave_shields::kCookieListUuid, true);
@@ -598,9 +598,9 @@ IN_PROC_BROWSER_TEST_F(AdBlockServiceTest, DefaultStartupWithCookieList) {
   // Only one new rebuild is expected. Loading the extra list must not
   // trigger another rebuilding of the default engine and vice versa.
   histogram_tester_.ExpectTotalCount(
-      "Brave.Adblock.MakeEngineWithRules.Default", 2);
+      "Crux.Adblock.MakeEngineWithRules.Default", 2);
   histogram_tester_.ExpectTotalCount(
-      "Brave.Adblock.MakeEngineWithRules.Additional", 2);
+      "Crux.Adblock.MakeEngineWithRules.Additional", 2);
 }
 
 // Load a page with an ad image, and make sure it is blocked by a filter from a

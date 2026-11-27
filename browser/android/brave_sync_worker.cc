@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -115,7 +115,7 @@ void BraveSyncWorker::RequestSync(JNIEnv* env) {
 
   // Upstream shows the notification when passphrase is required but not set,
   // see SyncErrorNotifier.computeGoalNotificationState .
-  // Brave always set the passphrase eventually, so we don't need this
+  // Crux always set the passphrase eventually, so we don't need this
   // notification. The same for scanning QR code and using the codewords.
   service->GetUserSettings()
       ->MarkPassphrasePromptMutedForCurrentProductVersion();

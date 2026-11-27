@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -172,7 +172,7 @@ IN_PROC_BROWSER_TEST_F(BraveAppMenuModelBrowserTest, CommandsExecutionTest) {
 }
 
 // Test brave menu order test.
-// Brave menu is inserted based on corresponding commands enable status.
+// Crux menu is inserted based on corresponding commands enable status.
 // So, this doesn't test for each profiles(normal, private, tor and guest).
 // Instead, BraveBrowserCommandControllerTest will do that.
 IN_PROC_BROWSER_TEST_F(BraveAppMenuModelBrowserTest, MenuOrderTest) {
@@ -467,7 +467,7 @@ IN_PROC_BROWSER_TEST_F(BraveAppMenuModelBrowserTest, MenuItemsHaveIcons) {
 }
 
 // Upstream adds a Chrome Enterprise release notes link for managed browsers on
-// Linux; Brave removes it.
+// Linux; Crux removes it.
 IN_PROC_BROWSER_TEST_F(BraveAppMenuModelBrowserTest,
                        NoEnterpriseReleaseNotesWhenManaged) {
   policy::ScopedManagementServiceOverrideForTesting profile_management(

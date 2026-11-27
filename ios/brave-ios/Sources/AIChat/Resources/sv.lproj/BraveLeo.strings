@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leo är en AI-driven smart assistent som är inbyggd direkt i webbläsaren";
 
-/* The subtitle for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Länka ditt App Store-köp till ditt Brave-konto för att använda Leo på andra enheter.";
+/* The subtitle for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Länka ditt App Store-köp till ditt Crux-konto för att använda Leo på andra enheter.";
 
-/* The title for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "Länka köp till ditt Brave-konto";
+/* The title for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "Länka köp till ditt Crux-konto";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "Aktiverar en genväg för att starta Leo från fältet för snabbsökningsmotorer.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "Du har inte anslutit någon modell ännu";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "Anslut din självhostad eller tredjepartshostad LLM till Leo och använd dem i webbläsaren. Använd ramverk som är kompatibelt med OpenAI Chat Protocol, såsom Ollama. [Läs mer](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
+"aichat.byomSectionHeaderDescription" = "Anslut din självhostad eller tredjepartshostad LLM till Leo och använd dem i webbläsaren. Använd ramverk som är kompatibelt med OpenAI Chat Protocol, såsom Ollama. [Läs mer](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "Ta med din egen modell";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "Etikett";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "Adressen du angav verkar vara från ett privat nätverk—som din router eller en lokal server. Brave blockerar dessa automatiskt för att skydda dig, men du kan aktivera dem om du är säker på att den är säker.\n\nOm du vill fortsätta, besök brave://flags/, sök efter \"brave-ai-chat-allow-private-ips\" och aktivera funktionen. När den är aktiverad kan du använda privata nätverksadresser i Leos inställningar.";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "Adressen du angav verkar vara från ett privat nätverk—som din router eller en lokal server. Crux blockerar dessa automatiskt för att skydda dig, men du kan aktivera dem om du är säker på att den är säker.\n\nOm du vill fortsätta, besök brave://flags/, sök efter \"brave-ai-chat-allow-private-ips\" och aktivera funktionen. När den är aktiverad kan du använda privata nätverksadresser i Leos inställningar.";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "Namnet på modellen så som det ska visas i begäran till serverramverket, t.ex. phi-3 (observera att om detta namn inte matchar exakt vad som förväntas av serverramverket kommer integrationen inte att fungera).";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "Spara";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "Webbadressen där ditt serverramverk lyssnar efter förfrågningar. Om du är osäker kan du kontrollera dokumentationen för serverramverket. För Ollama är det alltid `http://localhost:11434/v1/chat/completions`. Brave proxar inte dessa förfrågningar, läs sekretesspolicyn för den valda leverantören.";
+"aichat.customModelFormServerEndpointFieldFooter" = "Webbadressen där ditt serverramverk lyssnar efter förfrågningar. Om du är osäker kan du kontrollera dokumentationen för serverramverket. För Ollama är det alltid `http://localhost:11434/v1/chat/completions`. Crux proxar inte dessa förfrågningar, läs sekretesspolicyn för den valda leverantören.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "Serverslutpunkt";

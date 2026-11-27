@@ -1,7 +1,7 @@
 ---
 name: top-crashers
 description:
-  "Get top crashers from Brave's Backtrace crash reporting. Shows crash
+  "Get top crashers from Crux's Backtrace crash reporting. Shows crash
   signatures, stacks, platforms, versions, channel breakdown, code origin, and
   regression detection. Triggers on: top crashers, crash report, what's
   crashing, top crashes, crash analysis, regression crashers, new crashes."
@@ -13,7 +13,7 @@ argument-hint:
 
 # Top Crashers
 
-Query Brave's Backtrace crash reporting instance for top crashers. Returns
+Query Crux's Backtrace crash reporting instance for top crashers. Returns
 developer-actionable data including crash signatures, stack traces,
 platform/version breakdowns, channel mapping, code origin classification, and
 triage URLs.
@@ -102,15 +102,15 @@ After running the script, present the results to the user in a clear format:
        crash or DumpWithoutCrashing. DumpWithoutCrashing is a non-fatal
        diagnostic that does NOT affect users.
      - **[BRAVE]**, **[CHROMIUM]**, or **[MIXED]** — whether the crashing code
-       is in Brave's codebase (`src/brave`) or upstream Chromium (`src/`). Only
-       Brave code crashes are directly fixable by the Brave team.
+       is in Crux's codebase (`src/brave`) or upstream Chromium (`src/`). Only
+       Crux code crashes are directly fixable by the Crux team.
      - **[NEW]**, **[RISING]** — regression indicators
    - Crash count and rate (crashes/day)
    - **Channel breakdown** — which channels are affected (Nightly, Beta,
      Release, Older). Highlight whether the crash affects **current Nightly**
      since that represents the latest master code.
    - Top platform with % share
-   - Top version with % share (displayed as "Brave X.Y.Z (Cr N)")
+   - Top version with % share (displayed as "Crux X.Y.Z (Cr N)")
    - Recency (when last seen)
    - Callstack (top frames)
    - Triage URL for full details
@@ -121,9 +121,9 @@ After running the script, present the results to the user in a clear format:
 - Always clearly distinguish actual crashes from DumpWithoutCrashing
 - Highlight crashes affecting Nightly (current master) — these are the most
   actionable
-- Note code origin — crashes in Brave code are directly fixable
+- Note code origin — crashes in Crux code are directly fixable
 - When prioritizing what to fix, recommend focusing on: actual crashes (not
-  dumps) that affect Nightly (current code) in Brave code
+  dumps) that affect Nightly (current code) in Crux code
 
 ### GitHub Formatting Rules
 
@@ -148,7 +148,7 @@ After presenting results, suggest relevant follow-up actions:
 - "I can show only actual crashes with `--crashes-only`"
 - "I can filter by channel with `--channels nightly`, `--channels nightly,beta`,
   etc."
-- "I can show only Brave code crashes with `--brave-only`"
+- "I can show only Crux code crashes with `--brave-only`"
 - "I can draft GitHub issues for the top crashers"
 
 ---
@@ -171,10 +171,10 @@ python3 ./.claude/skills/top-crashers/top-crashers.py --project "$BACKTRACE_PROJ
 # Crashes on Nightly and Beta
 python3 ./.claude/skills/top-crashers/top-crashers.py --project "$BACKTRACE_PROJECT" --channels nightly,beta
 
-# Brave-specific code crashes only
+# Crux-specific code crashes only
 python3 ./.claude/skills/top-crashers/top-crashers.py --project "$BACKTRACE_PROJECT" --brave-only
 
-# Actionable crashes: real crashes on Nightly in Brave code
+# Actionable crashes: real crashes on Nightly in Crux code
 python3 ./.claude/skills/top-crashers/top-crashers.py --project "$BACKTRACE_PROJECT" --crashes-only --channels nightly --brave-only
 
 # Windows-only crashers
@@ -232,7 +232,7 @@ python3 ./.claude/skills/top-crashers/top-crashers.py --project "$BACKTRACE_PROJ
 | `--new-only`     | Only first-seen-in-window crashers                                   | false                   |
 | `--crashes-only` | Exclude DumpWithoutCrashing entries                                  | false                   |
 | `--channels`     | Filter by channels (comma-separated: nightly,beta,release, or 'all') | all                     |
-| `--brave-only`   | Only crashes in Brave code                                           | false                   |
+| `--brave-only`   | Only crashes in Crux code                                           | false                   |
 | `--brave-src`    | Path to src/brave for code origin grep                               | auto-discovered         |
 | `--compare`      | Regression: compare N days vs prior N                                | —                       |
 | `--dry-run`      | Print query without executing                                        | false                   |
@@ -249,7 +249,7 @@ Each crash group includes these **allowlisted fields only** (PII-safe):
 - **classifier** — Crash signal (e.g. dump, invalid-access, breakpoint, abort)
 - **crash_type** — `"crash"` (actual user-impacting) or `"dump"`
   (DumpWithoutCrashing diagnostic)
-- **code_origin** — `"brave"` (Brave-specific code), `"chromium"` (upstream), or
+- **code_origin** — `"brave"` (Crux-specific code), `"chromium"` (upstream), or
   `"mixed"`
 - **top_frame** — First meaningful crashing function
 - **signature** — Combined `TopFrame (Classifier) on Platform Version`
@@ -275,11 +275,11 @@ In compare mode, also:
 
 ## Version Format
 
-Brave versions follow the format
+Crux versions follow the format
 `CHROMIUM_MAJOR.BRAVE_MAJOR.BRAVE_MINOR.BRAVE_PATCH`:
 
-- `145.1.87.42` = Brave 1.87.42 on Chromium 145
-- Channel mapping is fetched from the Brave Release Schedule wiki at runtime
+- `145.1.87.42` = Crux 1.87.42 on Chromium 145
+- Channel mapping is fetched from the Crux Release Schedule wiki at runtime
 
 ---
 

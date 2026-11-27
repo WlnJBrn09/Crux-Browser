@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -25,13 +25,13 @@ class SharedURLLoaderFactory;
 class SimpleURLLoader;
 }  // namespace network
 
-// Brave versions of SanitizedImageSource available via
+// Crux versions of SanitizedImageSource available via
 // chrome://brave-image/?url=<image_url>&target_size=<width>x<height>
 // `target_size` is optional. If provided, the image will be downscaled using
 // the same logic as for CSS "object-fit: cover". The aspect ratio is preserved,
 // the resulted size is the smallest possible that fits the target size.
 // The key differences are:
-// * supporting .pad images (for Brave News);
+// * supporting .pad images (for Crux News);
 // * supporting target_size. Resized images take less CPU to encode and
 //   less memory to store;
 // * using different encoding method: PNG FastEncodeBGRASkBitmap.
@@ -40,7 +40,7 @@ class SimpleURLLoader;
 //
 // When `serve_untrusted` is true the source is served from
 // chrome-untrusted://brave-image/ instead of chrome://brave-image/, so it can
-// be loaded from chrome-untrusted:// WebUIs (e.g. the Brave News side panel).
+// be loaded from chrome-untrusted:// WebUIs (e.g. the Crux News side panel).
 class BraveSanitizedImageSource : public content::URLDataSource {
  public:
   BraveSanitizedImageSource(Profile* profile, bool serve_untrusted);

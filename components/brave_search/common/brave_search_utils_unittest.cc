@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -42,11 +42,11 @@ class BraveSearchUtilsUnitTest : public testing::Test {
 
 TEST_F(BraveSearchUtilsUnitTest, IsAllowedHost) {
   EXPECT_TRUE(IsAllowedHost(GURL("https://safesearch.brave.com")));
-  EXPECT_TRUE(IsAllowedHost(GURL("https://safesearch.bravesoftware.com")));
+  EXPECT_TRUE(IsAllowedHost(GURL("https://safesearch.crux.browser")));
   EXPECT_TRUE(IsAllowedHost(GURL("https://search-dev-local.brave.com")));
   EXPECT_TRUE(IsAllowedHost(GURL("https://search.brave.com")));
   EXPECT_TRUE(IsAllowedHost(GURL("https://search.brave.software")));
-  EXPECT_TRUE(IsAllowedHost(GURL("https://search.bravesoftware.com")));
+  EXPECT_TRUE(IsAllowedHost(GURL("https://search.crux.browser")));
 
   // not https
   EXPECT_FALSE(IsAllowedHost(GURL("http://safesearch.brave.com")));

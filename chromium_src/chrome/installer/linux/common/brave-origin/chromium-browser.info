@@ -6,29 +6,29 @@
 # chromium-browser packages for various platforms.
 
 # Base name of the package.
-PACKAGE="brave-origin"
+PACKAGE="crux-origin"
 
 # Filename of the main executable (for generating launcher scripts, etc.)
-PROGNAME=brave
+PROGNAME=crux
 
 # Base directory for package installation.
-INSTALLDIR=/opt/brave.com/brave-origin
+INSTALLDIR=/opt/crux.browser/crux-origin
 
 # Directory for device policy enrollments.
-ENROLLMENTDIR=/etc/brave-origin/policies/enrollment
+ENROLLMENTDIR=/etc/crux-origin/policies/enrollment
 
 # Display string for desktop menu/icon.
-MENUNAME="Brave Origin"
+MENUNAME="Crux Origin"
 
 # Brief package description.
-SHORTDESC="The web browser from Brave"
+SHORTDESC="The web browser from Crux"
 
 # Detailed package description.
-FULLDESC="Enjoy Brave's industry-leading privacy, adblock, and speed (via Brave Shields), but minus the extra features."
+FULLDESC="Enjoy Crux's industry-leading privacy, adblock, and speed (via Crux Shields), but minus the extra features."
 
 # Package maintainer information.
-MAINTNAME="Brave Software"
-MAINTMAIL="support@brave.com"
-PRODUCTURL="https://brave.com/"
+MAINTNAME="Crux Browser Project"
+MAINTMAIL="support@crux.browser"
+PRODUCTURL="https://crux.browser/"
 
-RDN="com.brave.Origin"
+RDN="org.crux.Origin"

@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -8,7 +8,7 @@
 #include "content/public/test/browser_test.h"
 
 // The suites live in chromium_src/chrome/test/data/webui/settings/. They check
-// that Brave's overrides of the Lit settings elements still apply, as they do
+// that Crux's overrides of the Lit settings elements still apply, as they do
 // so silently when upstream changes an element.
 class BraveSettingsOverridesWebUITest : public WebUIMochaBrowserTest {
  protected:

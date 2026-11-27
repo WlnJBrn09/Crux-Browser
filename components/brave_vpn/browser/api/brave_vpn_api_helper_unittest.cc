@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,7 +21,7 @@ using v1::endpoints::kSupportTicketSupportTicketKey;
 
 TEST(BraveVPNAPIHelperTest, TicketInfoTest) {
   base::DictValue ticket_value = GetValueWithTicketInfos(
-      "brave-vpn@brave.com", "It's cool feature", "Love the Brave VPN!",
+      "brave-vpn@brave.com", "It's cool feature", "Love the Crux VPN!",
       "credential", "USA/Boston");
 
   // Check ticket dict has four required fields.
@@ -45,7 +45,7 @@ TEST(BraveVPNAPIHelperTest, TicketInfoTest) {
   EXPECT_TRUE(
       base::Base64Decode(support_ticket_encoded, &support_ticket_decoded));
   const std::string expected_support_ticket =
-      "Love the Brave VPN!\n\nsubscriber-credential: "
+      "Love the Crux VPN!\n\nsubscriber-credential: "
       "credential\npayment-validation-method: brave-premium\ntimezone: "
       "USA/Boston";
   EXPECT_EQ(expected_support_ticket, support_ticket_decoded);

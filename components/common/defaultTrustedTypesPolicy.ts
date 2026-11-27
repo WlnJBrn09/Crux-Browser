@@ -1,10 +1,10 @@
-// Copyright (c) 2020 The Brave Authors. All rights reserved.
+// Copyright (c) 2020 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at https://mozilla.org/MPL/2.0/.
 
 // Most WebUI (perhaps all by the time you're reading this 🎉)
-// enabled trusted types, and Brave's WebUI specifically allows
+// enabled trusted types, and Crux's WebUI specifically allows
 // for a `default` policy so that we can lazy-load
 // JS modules.
 // Import this module on any webui which you wish to call `import()` in.

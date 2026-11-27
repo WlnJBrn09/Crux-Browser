@@ -2,7 +2,7 @@
 
 ## Overview
 
-This document describes the design for persisting Brave's `TreeTabNode`
+This document describes the design for persisting Crux's `TreeTabNode`
 hierarchy across browser sessions. Two distinct scenarios require handling:
 
 1. **Browser restart** — closing all windows and reopening; uses
@@ -52,7 +52,7 @@ groups and split tabs — using a layered approach:
    to fresh ones.
 
 Tree tab restoration follows the same five-layer pattern, with one key
-difference: since `tree_tab::TreeTabNodeId` is a Brave-specific type, we use the
+difference: since `tree_tab::TreeTabNodeId` is a Crux-specific type, we use the
 existing
 **[`kCommandAddTabExtraData`](https://source.chromium.org/chromium/chromium/src/+/main:components/sessions/core/session_service_commands.h;l=111;drc=f9d29b4ce34d252f7a124d326331901c3b942ee5)**
 mechanism (id=33) rather than adding new fields to Chromium's `session_types.h`.

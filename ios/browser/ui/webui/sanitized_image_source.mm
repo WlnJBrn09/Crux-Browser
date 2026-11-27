@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -329,7 +329,7 @@ void SanitizedImageSource::OnImageLoaded(
     std::optional<std::string> body) {
   DCHECK_CALLED_ON_VALID_SEQUENCE(sequence_checker_);
 
-  // Brave:
+  // Crux:
   if (pcdn_domain_.empty()) {
     pcdn_domain_ = brave_domains::GetServicesDomain("pcdn");
   }

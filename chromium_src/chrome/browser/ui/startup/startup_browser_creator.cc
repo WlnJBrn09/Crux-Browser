@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -140,7 +140,7 @@ class StartupDialogDelegate : public BraveOriginStartupView::Delegate {
 
 #if BUILDFLAG(IS_LINUX)
   // Provide the WM_CLASS name/class so the Linux window manager can match this
-  // window to the Brave .desktop file and display the correct taskbar icon
+  // window to the Crux .desktop file and display the correct taskbar icon
   // instead of a generic one.
   std::string GetLinuxWMClassName() override {
     return shell_integration_linux::GetProgramClassName();
@@ -155,7 +155,7 @@ class StartupDialogDelegate : public BraveOriginStartupView::Delegate {
 }  // namespace
 #endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
 
-// For Brave Origin branded builds, intercept Start() to show a purchase
+// For Crux Origin branded builds, intercept Start() to show a purchase
 // validation dialog before any browser window or profile picker opens. Start()
 // is only called externally from chrome_browser_main.cc, so the #define above
 // only renames the definition (not external callers). When the dialog closes
@@ -202,7 +202,7 @@ bool StartupBrowserCreator::Start(const base::CommandLine& cmd_line,
                             last_opened_profiles);
 }
 
-// For Brave Origin branded builds, block second-launch attempts while the
+// For Crux Origin branded builds, block second-launch attempts while the
 // startup dialog is showing. Without this, a second launch goes through
 // ProcessCommandLineAlreadyRunning (not Start), bypassing the dialog guard
 // and opening a browser window directly.

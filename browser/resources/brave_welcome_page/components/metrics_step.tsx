@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -84,7 +84,7 @@ export function MetricsStep(props: StepComponentProps) {
               image={p3aImage}
               title={getString('WELCOME_PAGE_PRODUCT_P3A_TITLE')}
               description={getString('WELCOME_PAGE_PRODUCT_P3A_DESCRIPTION')}
-              learnMoreUrl='https://support.brave.app/hc/en-us/articles/9140465918093-What-is-P3A-in-Brave-'
+              learnMoreUrl='https://support.brave.app/hc/en-us/articles/9140465918093-What-is-P3A-in-Crux-'
               checked={p3aEnabled}
               onChange={setP3AEnabled}
             />

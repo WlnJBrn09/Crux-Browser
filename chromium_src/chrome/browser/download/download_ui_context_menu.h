@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -11,12 +11,12 @@
   RecordCommandsEnabled(__VA_ARGS__) {} \
   void RecordCommandsEnabled_Unused(__VA_ARGS__)
 
-// Add Brave's unittest as friend.
+// Add Crux's unittest as friend.
 #define DetachFromDownloadItem() \
   DetachFromDownloadItem();      \
   friend class DownloadBubbleTest
 
-// Add a decorator around upstream's GetMenuModel to insert Brave-specific
+// Add a decorator around upstream's GetMenuModel to insert Crux-specific
 // commands.
 #define GetMenuModel       \
   GetMenuModel_Chromium(); \

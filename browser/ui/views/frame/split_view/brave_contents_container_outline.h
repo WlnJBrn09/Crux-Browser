@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -10,9 +10,9 @@
 #include "ui/base/metadata/metadata_header_macros.h"
 #include "ui/gfx/geometry/rounded_corners_f.h"
 
-// Draws every outline Brave puts around the contents: the subtle outline
+// Draws every outline Crux puts around the contents: the subtle outline
 // outside of a split, and the active/inactive borders in a split or for the
-// web panel. Brave uses per-corner radii and, unlike upstream, lets the stroke
+// web panel. Crux uses per-corner radii and, unlike upstream, lets the stroke
 // sit inside the reserved inset so the inactive split border can read as 1px
 // while reserving the same 2px as the active one.
 class BraveContentsContainerOutline : public ContentsContainerOutline {
@@ -55,7 +55,7 @@ class BraveContentsContainerOutline : public ContentsContainerOutline {
       const gfx::RoundedCornersF& contents_corner_radii);
 
   // Per-corner version of ContentsContainerOutline::GetPath(), which only
-  // takes a single radius. Brave's contents radii differ per corner (window
+  // takes a single radius. Crux's contents radii differ per corner (window
   // corners vs. corners meeting the split divider or side panel), so we build
   // the path ourselves rather than patching upstream's.
   //

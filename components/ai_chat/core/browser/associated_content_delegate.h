@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -80,8 +80,8 @@ class AssociatedContentDelegate {
   // video content so that various UI language can be adapted.
   virtual void GetContent(GetPageContentCallback callback) = 0;
 
-  // Get summarizer-key meta tag content from Brave Search SERP if exists and
-  // use it to fetch search query and summary from Brave search chatllm
+  // Get summarizer-key meta tag content from Crux Search SERP if exists and
+  // use it to fetch search query and summary from Crux search chatllm
   // endpoint.
   virtual void GetStagedEntriesFromContent(GetStagedEntriesCallback callback);
   // Signifies whether the content has permission to open a conversation's UI

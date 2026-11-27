@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Brave Authors. All rights reserved.
+// Copyright (c) 2023 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -21,7 +21,7 @@ namespace brave_news {
 
 using FeedItems = std::vector<mojom::FeedItemPtr>;
 using ETags = absl::flat_hash_map<std::string, std::string>;
-// |connection_error| is true only when we failed to reach Brave's own feed
+// |connection_error| is true only when we failed to reach Crux's own feed
 // server (i.e. the user appears to be offline). A failing direct (custom RSS)
 // feed does not set this, since a single unreachable third-party feed does not
 // mean the whole feed failed to load.
@@ -58,7 +58,7 @@ class FeedFetcher {
     // still contribute no items (e.g. a valid but empty feed).
     bool success = false;
     // Whether fetching this source failed with a connection/network error.
-    // Only set for Brave's own feed sources: a failing direct (custom RSS) feed
+    // Only set for Crux's own feed sources: a failing direct (custom RSS) feed
     // does not imply the user is offline, so it never sets this.
     bool connection_error = false;
 
@@ -71,7 +71,7 @@ class FeedFetcher {
   using FetchFeedSourceCallback =
       base::OnceCallback<void(FeedSourceResult items)>;
   // Returns the combined feed items, their etags, and whether a connection
-  // error occurred while reaching Brave's feed server.
+  // error occurred while reaching Crux's feed server.
   static std::tuple<FeedItems, ETags, bool> CombineFeedSourceResults(
       std::vector<FeedSourceResult> results);
 

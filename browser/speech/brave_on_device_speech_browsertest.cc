@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -53,7 +53,7 @@
 #endif
 
 // What a page is told by Web Speech's `available()`, `install()` and
-// `start()`, for each quality and with or without Brave's model on disk. Every
+// `start()`, for each quality and with or without Crux's model on disk. Every
 // page is on an origin that has installed nothing.
 
 namespace speech {
@@ -125,7 +125,7 @@ class BraveOnDeviceSpeechBrowserTest : public InProcessBrowserTest {
     on_demand_updater_ =
         std::make_unique<brave_component_updater::MockOnDemandUpdater>();
     // The mock also turns component updates on for the whole browser, so other
-    // Brave components register and ask it for their downloads too.
+    // Crux components register and ask it for their downloads too.
     EXPECT_CALL(
         *on_demand_updater_,
         EnsureInstalled(
@@ -152,7 +152,7 @@ class BraveOnDeviceSpeechBrowserTest : public InProcessBrowserTest {
         .Times(0);
 
     original_client_ = content::SetBrowserClientForTesting(&client_);
-    // Only a recognition run by Brave's engine can read this back.
+    // Only a recognition run by Crux's engine can read this back.
     fake_session_.RespondOnNextAudioChunk(kTranscript);
   }
 
@@ -257,7 +257,7 @@ class BraveOnDeviceSpeechBrowserTest : public InProcessBrowserTest {
   }
 
   // Makes one page's calls in order and checks each answer. A transcript can
-  // only come from Brave's engine, so it also says whether the engine ran.
+  // only come from Crux's engine, so it also says whether the engine ran.
   void ExpectPageIsTold(std::string_view quality,
                         bool process_locally,
                         const Expected& expected) {
@@ -310,7 +310,7 @@ struct ServedCase {
   Expected expected;
 };
 
-// What a fresh origin is told for a quality Brave's model serves, in the order
+// What a fresh origin is told for a quality Crux's model serves, in the order
 // `available()`, `install()`, `available()` again, then `start()`. The first
 // `available()` is downloadable in every row, because upstream masks the
 // answer for an origin that has not installed.
@@ -322,9 +322,9 @@ constexpr ServedCase kServedCases[] = {
      .process_locally = true,
      .expected = {kDownloadable, true, kAvailable, kTranscript}},
     // Upstream masks only what `OnDeviceSpeechRecognitionImpl` answers, which
-    // `start()` without `processLocally` never asks, so it runs on Brave's
+    // `start()` without `processLocally` never asks, so it runs on Crux's
     // engine. Upstream would hand a recognition on a MediaStreamTrack to its
-    // speech recognition service process, and Brave keeps it on the engine
+    // speech recognition service process, and Crux keeps it on the engine
     // instead.
     {.model_on_disk = true,
      .process_locally = false,
@@ -335,7 +335,7 @@ constexpr ServedCase kServedCases[] = {
      .process_locally = true,
      .download = update_client::Error::NONE,
      .expected = {kDownloadable, true, kAvailable, kTranscript}},
-    // The download puts the model on disk, so the recognition runs on Brave's
+    // The download puts the model on disk, so the recognition runs on Crux's
     // engine.
     {.model_on_disk = false,
      .process_locally = false,
@@ -372,7 +372,7 @@ std::string ServedCaseName(
 
 }  // namespace
 
-// Runs every served case for each quality Brave's model serves.
+// Runs every served case for each quality Crux's model serves.
 class BraveOnDeviceSpeechServedBrowserTest
     : public BraveOnDeviceSpeechBrowserTest,
       public testing::WithParamInterface<
@@ -399,7 +399,7 @@ INSTANTIATE_TEST_SUITE_P(All,
                                           testing::ValuesIn(kServedCases)),
                          ServedCaseName);
 
-// Runs once per quality Brave's model serves.
+// Runs once per quality Crux's model serves.
 class BraveOnDeviceSpeechQualityBrowserTest
     : public BraveOnDeviceSpeechBrowserTest,
       public testing::WithParamInterface<std::string_view> {};
@@ -510,7 +510,7 @@ class BraveOnDeviceSpeechConversationBrowserTest
   bool process_locally() const { return std::get<1>(GetParam()); }
 };
 
-// Brave's model does not serve `conversation`, so a page is refused it on
+// Crux's model does not serve `conversation`, so a page is refused it on
 // every entry point.
 IN_PROC_BROWSER_TEST_P(BraveOnDeviceSpeechConversationBrowserTest, Refused) {
   if (model_on_disk()) {
@@ -609,7 +609,7 @@ class BraveOnDeviceSpeechNonRegularProfileBrowserTest
   }
 };
 
-// Brave offers these profiles nothing, even with the model on disk, and its
+// Crux offers these profiles nothing, even with the model on disk, and its
 // engine never runs. With `processLocally` the renderer refuses `start()`,
 // because the page reads unavailable. Without it the browser picks the cloud
 // engine, which fails.
@@ -657,7 +657,7 @@ std::string FeatureOffCaseName(
 }  // namespace
 
 // Runs every quality with and without the model on disk, and with and without
-// `processLocally`, with Brave's feature off.
+// `processLocally`, with Crux's feature off.
 class BraveOnDeviceSpeechFeatureOffBrowserTest
     : public BraveOnDeviceSpeechBrowserTest,
       public testing::WithParamInterface<
@@ -677,7 +677,7 @@ class BraveOnDeviceSpeechFeatureOffBrowserTest
   base::test::ScopedFeatureList feature_off_;
 };
 
-// With the feature off Brave offers nothing, even with the model on disk, and
+// With the feature off Crux offers nothing, even with the model on disk, and
 // its engine never runs.
 IN_PROC_BROWSER_TEST_P(BraveOnDeviceSpeechFeatureOffBrowserTest, Refused) {
   if (model_on_disk()) {

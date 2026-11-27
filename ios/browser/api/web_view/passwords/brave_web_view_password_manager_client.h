@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -10,7 +10,7 @@
 
 // An password manager client for BraveWebView's
 //
-// We create a Brave subclass of the standard WebView pasword manager client
+// We create a Crux subclass of the standard WebView pasword manager client
 // to allow to ensure we implement GetLocalStatePrefs correcty using the main
 // Chrome application context.
 class BraveWebViewPasswordManagerClient

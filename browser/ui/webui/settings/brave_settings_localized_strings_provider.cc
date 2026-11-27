@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -152,7 +152,7 @@ constexpr char16_t kBlockAllCookiesLearnMoreUrl[] =
 #if BUILDFLAG(ENABLE_AI_CHAT)
 constexpr char16_t kLeoCustomModelsLearnMoreURL[] =
     u"https://support.brave.app/hc/en-us/articles/"
-    u"34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo";
+    u"34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo";
 
 constexpr char16_t kTabOrganizationLearnMoreURL[] =
     u"https://support.brave.app/hc/en-us/articles/"

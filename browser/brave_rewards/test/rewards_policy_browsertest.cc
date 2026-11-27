@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -88,7 +88,7 @@ IN_PROC_BROWSER_TEST_P(BraveRewardsPolicyTest, IsBraveRewardsDisabled) {
   }
 }
 
-// Verify that the Rewards service is not created when Brave Rewards are
+// Verify that the Rewards service is not created when Crux Rewards are
 // disabled by policy, and that the Ads service is always created for regular
 // profiles regardless of the Rewards policy.
 IN_PROC_BROWSER_TEST_P(BraveRewardsPolicyTest, GetRewardsAndAdsServices) {
@@ -104,7 +104,7 @@ IN_PROC_BROWSER_TEST_P(BraveRewardsPolicyTest, GetRewardsAndAdsServices) {
 #endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
 }
 
-// Verify that Rewards menu item isn't enabled in the app menu when Brave
+// Verify that Rewards menu item isn't enabled in the app menu when Crux
 // Rewards are disabled by policy.
 IN_PROC_BROWSER_TEST_P(BraveRewardsPolicyTest, AppMenuItemDisabled) {
   auto* command_controller = chrome::BrowserCommandController::From(browser());
@@ -116,7 +116,7 @@ IN_PROC_BROWSER_TEST_P(BraveRewardsPolicyTest, AppMenuItemDisabled) {
 }
 
 // Verify that brave://rewards and brave://rewards-internals pages aren't
-// reachable when Brave Rewards are disabled by policy.
+// reachable when Crux Rewards are disabled by policy.
 IN_PROC_BROWSER_TEST_P(BraveRewardsPolicyTest, RewardsPagesAccess) {
   for (const auto& url :
        {GURL("chrome://rewards"), GURL("chrome://rewards-internals")}) {
@@ -128,7 +128,7 @@ IN_PROC_BROWSER_TEST_P(BraveRewardsPolicyTest, RewardsPagesAccess) {
 }
 
 #if BUILDFLAG(ENABLE_BRAVE_ADS)
-// Verify that brave://ads-internals isn't reachable when Brave Rewards are
+// Verify that brave://ads-internals isn't reachable when Crux Rewards are
 // disabled by policy.
 IN_PROC_BROWSER_TEST_P(BraveRewardsPolicyTest, AdsInternalsPageAccess) {
   auto* rfh =
@@ -138,7 +138,7 @@ IN_PROC_BROWSER_TEST_P(BraveRewardsPolicyTest, AdsInternalsPageAccess) {
 }
 #endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
 
-// Verify that Brave Rewards icon is not shown in the location bar when Brave
+// Verify that Crux Rewards icon is not shown in the location bar when Crux
 // Rewards are disabled by policy.
 IN_PROC_BROWSER_TEST_P(BraveRewardsPolicyTest, RewardsIconIsHidden) {
   const auto* browser_view = BrowserView::GetBrowserViewForBrowser(browser());

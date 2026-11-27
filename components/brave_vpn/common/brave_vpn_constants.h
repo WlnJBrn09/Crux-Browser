@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -13,7 +13,7 @@ namespace brave_vpn {
 
 inline constexpr char kManageUrlProd[] = "https://account.brave.com/account/";
 inline constexpr char kManageUrlStaging[] =
-    "https://account.bravesoftware.com/account/";
+    "https://account.crux.browser/account/";
 inline constexpr char kManageUrlDev[] =
     "https://account.brave.software/account/";
 

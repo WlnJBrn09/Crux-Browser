@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -74,7 +74,7 @@ std::optional<std::string> SanitizeJson(const std::string& json) {
   return converted_json;
 }
 
-// Brave's Meld integration only drives the on-ramp flow.
+// Crux's Meld integration only drives the on-ramp flow.
 constexpr char kCryptoOnrampCategory[] = "CRYPTO_ONRAMP";
 
 GURL MakeNetworkPartnerURL(

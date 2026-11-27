@@ -1,4 +1,4 @@
-/* Copyright (c) 2018 The Brave Authors. All rights reserved.
+/* Copyright (c) 2018 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -10,7 +10,7 @@ namespace google_update {
 
 #if defined(OFFICIAL_BUILD)
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
-// Brave Origin uses separate app GUIDs from Brave Browser to allow
+// Crux Origin uses separate app GUIDs from Crux Browser to allow
 // side-by-side installation and independent update infrastructure.
 const wchar_t kAppGuid[] = L"{F1EF32DE-F987-4289-81D2-6C4780027F9B}";
 const wchar_t kBetaAppGuid[] = L"{56DA94FD-D872-416B-BFC4-1D7011DA7473}";

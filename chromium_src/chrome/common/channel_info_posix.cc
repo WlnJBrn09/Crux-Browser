@@ -1,4 +1,4 @@
-/* Copyright (c) 2018 The Brave Authors. All rights reserved.
+/* Copyright (c) 2018 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -64,24 +64,24 @@ std::string GetDesktopName(base::Environment* env) {
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
   switch (product_channel) {
     case version_info::Channel::DEV:
-      return "brave-origin-dev.desktop";
+      return "crux-origin-dev.desktop";
     case version_info::Channel::BETA:
-      return "brave-origin-beta.desktop";
+      return "crux-origin-beta.desktop";
     case version_info::Channel::CANARY:
-      return "brave-origin-nightly.desktop";
+      return "crux-origin-nightly.desktop";
     default:
-      return "brave-origin.desktop";
+      return "crux-origin.desktop";
   }
 #else   // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
   switch (product_channel) {
     case version_info::Channel::DEV:
-      return "brave-browser-dev.desktop";
+      return "crux-browser-dev.desktop";
     case version_info::Channel::BETA:
-      return "brave-browser-beta.desktop";
+      return "crux-browser-beta.desktop";
     case version_info::Channel::CANARY:
-      return "brave-browser-nightly.desktop";
+      return "crux-browser-nightly.desktop";
     default:
-      return "brave-browser.desktop";
+      return "crux-browser.desktop";
   }
 #endif  // BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
 #else   // defined(OFFICIAL_BUILD)
@@ -92,7 +92,7 @@ std::string GetDesktopName(base::Environment* env) {
       !name.empty()) {
     return name;
   }
-  return "brave-browser.desktop";
+  return "crux-browser.desktop";
 #endif
 }
 #endif  // BUILDFLAG(IS_LINUX)
@@ -102,7 +102,7 @@ version_info::Channel GetChannel() {
 }
 
 bool IsExtendedStableChannel() {
-  // No extended stable channel for Brave.
+  // No extended stable channel for Crux.
   return false;
 }
 

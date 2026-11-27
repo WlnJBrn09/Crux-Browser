@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -89,7 +89,7 @@ void SortDefaultSearchEnginesListInJP(
   std::rotate(defaults.begin(), yahoo_jp, yahoo_jp + 1);
 }
 
-// Builds a Brave-proxied favicon URL (same endpoint Android uses via
+// Builds a Crux-proxied favicon URL (same endpoint Android uses via
 // StaticRedirectHelper) so that the Settings page doesn't fetch icons directly
 // from the search engine's servers.
 GURL GetProxiedFaviconURL(const TemplateURL& template_url) {

@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -24,10 +24,10 @@ namespace brave_wallet {
 // ...etc.
 void ShowPanel(content::WebContents* web_contents);
 
-// Show native Brave Wallet backup UI - Used only by Android.
+// Show native Crux Wallet backup UI - Used only by Android.
 void ShowWalletBackup();
 
-// Show native Brave Wallet unlock screen - Used only by Android.
+// Show native Crux Wallet unlock screen - Used only by Android.
 void UnlockWallet();
 
 // Show account creation page for keyring id

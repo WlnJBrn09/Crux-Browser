@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -134,7 +134,7 @@ IN_PROC_BROWSER_TEST_F(GlobalPrivacyControlBrowserTest, IncludesSecGPCHeader) {
 }
 
 // The Global Privacy Control spec also defines the
-// `navigator.globalPrivacyControl` JS property, which is read-only. In Brave
+// `navigator.globalPrivacyControl` JS property, which is read-only. In Crux
 // it will always return `true`.
 IN_PROC_BROWSER_TEST_F(GlobalPrivacyControlBrowserTest,
                        NavigatorGlobalPrivacyAPI) {
@@ -152,7 +152,7 @@ IN_PROC_BROWSER_TEST_F(GlobalPrivacyControlBrowserTest,
 }
 
 // The Global Privacy Control spec also defines the
-// `navigator.globalPrivacyControl` JS property, which is read-only. In Brave
+// `navigator.globalPrivacyControl` JS property, which is read-only. In Crux
 // it will always return `true`.
 IN_PROC_BROWSER_TEST_F(GlobalPrivacyControlBrowserTest,
                        ServiceWorkerGPCAvailable) {

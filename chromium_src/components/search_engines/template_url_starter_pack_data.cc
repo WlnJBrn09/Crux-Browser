@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -31,7 +31,7 @@ constexpr char kBraveSchema[] = "brave://";
 
 namespace template_url_starter_pack_data {
 
-// Update this whenever a change is made to any Brave-defined starter pack data.
+// Update this whenever a change is made to any Crux-defined starter pack data.
 const int kCurrentBraveDataVersion = 1;
 
 const StarterPackEngine ask_brave_search = {

@@ -5,7 +5,7 @@
 "AccessPhotoDeniedAlertMessage" = "การดำเนินการนี้จะทำให้คุณสามารถบันทึกภาพไปยังคลังภาพของคุณได้";
 
 /* See http://mzl.la/1G7uHo7 */
-"AccessPhotoDeniedAlertTitle" = "Brave ต้องการเข้าถึงรูปภาพของคุณ";
+"AccessPhotoDeniedAlertTitle" = "Crux ต้องการเข้าถึงรูปภาพของคุณ";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "addBookmarkTitle" = "เพิ่มบุ๊กมาร์ก";
@@ -19,7 +19,7 @@
 /* Cell title for add folder action */
 "AddFolderActionCellTitle" = "โฟลเดอร์ใหม่";
 
-/* Settings item that opens instructions for adding Brave to the iOS dock. */
+/* Settings item that opens instructions for adding Crux to the iOS dock. */
 "addToDockSettingsCell" = "เพิ่มไปยัง Dock";
 
 /* Add to favorites share action. */
@@ -28,8 +28,8 @@
 /* Title for the button to add a new website bookmark. */
 "AddToMenuItem" = "เพิ่มบุ๊กมาร์ก";
 
-/* Text for the toggle switch to clear 'Brave Ads' data in settings */
-"ads.braveAdsDataToggleOption" = "ข้อมูล Brave Ads";
+/* Text for the toggle switch to clear 'Crux Ads' data in settings */
+"ads.braveAdsDataToggleOption" = "ข้อมูล Crux Ads";
 
 /* Setting to always request the desktop version of a website. */
 "AlwaysRequestDesktopSite" = "ขอไซต์เดสก์ท็อปเสมอ";
@@ -40,11 +40,11 @@
 /* Setting preference to always show the browser tabs bar. */
 "AlwaysShow" = "เปิด";
 
-/* Title for Ask Brave menu item. Brave is the company name and should not be translated */
-"AskBraveMenuItem" = "ถามถึง Brave";
+/* Title for Ask Crux menu item. Crux is the company name and should not be translated */
+"AskBraveMenuItem" = "ถามถึง Crux";
 
-/* Touch ID or PIN entry prompt subtitle when accessing Brave with the Browser Lock feature enabled */
-"AuthenticationLoginsTouchReason" = "การดำเนินการนี้จะเป็นการตรวจสอบสิทธิ์การเข้าถึง Brave ของคุณ";
+/* Touch ID or PIN entry prompt subtitle when accessing Crux with the Browser Lock feature enabled */
+"AuthenticationLoginsTouchReason" = "การดำเนินการนี้จะเป็นการตรวจสอบสิทธิ์การเข้าถึง Crux ของคุณ";
 
 /* Label for Cancel button */
 "AuthPromptAlertCancelButtonTitle" = "ยกเลิก";
@@ -121,16 +121,16 @@
 /* Settings autofill section title */
 "autofill.settings.title" = "ป้อนอัตโนมัติ";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
+/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
 "backgroundDownloadingSubtitle" = "%@";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
+/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
 "backgroundDownloadingSubtitleWithExpectedSize" = "%1$@ จาก %2$@";
 
-/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %lld is replaced with the number of active downloads */
+/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %lld is replaced with the number of active downloads */
 "backgroundDownloadingTitleMultiDownload" = "กำลังดาวน์โหลด %lld ไฟล์";
 
-/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %@ is replaced with a file name */
+/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %@ is replaced with a file name */
 "backgroundDownloadingTitleSingleDownload" = "กำลังดาวน์โหลด \"%@\"";
 
 /* cookie settings option */
@@ -188,46 +188,46 @@
 "BookmarkUrlPlaceholderText" = "แอดเดรส";
 
 /* Button to show the brave panel */
-"BravePanel" = "Brave Panel";
+"BravePanel" = "Crux Panel";
 
 /* No comment provided by engineer. */
-"BraveRewardsAdNotificationTitle" = "Brave Rewards";
+"BraveRewardsAdNotificationTitle" = "Crux Rewards";
 
 /* No comment provided by engineer. */
 "BraveRewardsOpen" = "เปิด";
 
-/* Brave Rewards title in settings */
+/* Crux Rewards title in settings */
 "BraveRewardsSettingsTitle" = "Rewards";
 
-/* Brave Rewards title */
-"BraveRewardsTitle" = "Brave Rewards";
+/* Crux Rewards title */
+"BraveRewardsTitle" = "Crux Rewards";
 
-/* Brave Search Banner Promotion description content in Search Suggestions */
-"braveSearchPromotion.bannerDescription" = "Brave Search จะไม่ทำการเก็บข้อมูลของคุณ";
+/* Crux Search Banner Promotion description content in Search Suggestions */
+"braveSearchPromotion.bannerDescription" = "Crux Search จะไม่ทำการเก็บข้อมูลของคุณ";
 
-/* Brave Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
+/* Crux Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
 "braveSearchPromotion.bannerMaybeLaterButtonTitle" = "ภายหลัง";
 
-/* Brave Search Banner Promotion title in Search Suggestions */
+/* Crux Search Banner Promotion title in Search Suggestions */
 "braveSearchPromotion.bannerTitle" = "ค้นหาได้อย่างอิสระกับความเป็นส่วนตัวยิ่งขึ้น";
 
-/* Brave Search Banner Promotion title for try button in Search Suggestions */
-"braveSearchPromotion.bannerTryButtonTitle" = "ลอง Brave Search";
+/* Crux Search Banner Promotion title for try button in Search Suggestions */
+"braveSearchPromotion.bannerTryButtonTitle" = "ลอง Crux Search";
 
 /* Button title for Bottom Bar Callout View for action later */
 "braveSearchPromotion.bottomBarCalloutDismissButtonTitle" = "ภายหลัง";
 
-/* Brave Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
+/* Crux Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
 "braveSearchPromotion.braveSearchPromotionBannerDismissButtonTitle" = "ปิด";
 
 /* No comment provided by engineer. */
-"BraveShieldsAndPrivacy" = "Brave Shield & ความเป็นส่วนตัว";
+"BraveShieldsAndPrivacy" = "Crux Shield & ความเป็นส่วนตัว";
 
 /* No comment provided by engineer. */
 "BraveShieldsAndPrivacyTitle" = "Shields & ความเป็นส่วนตัว";
 
 /* The name of the feature */
-"bravetalk.braveTalkTitle" = "Brave Talk";
+"bravetalk.braveTalkTitle" = "Crux Talk";
 
 /* Title for the button that allows you go to the language selection screen, to select a language you want to translate to/from. */
 "BraveTranslate.languageSelectionButtonTitle" = "เลือกภาษา";
@@ -238,14 +238,14 @@
 /* Title for the search field in the navigation bar for the translate language selection page. The user can search for a language to translate to or from. */
 "BraveTranslate.searchInputTitle" = "ค้นหา";
 
-/* This text is for the settings menu for all Brave-Translate options. */
-"BraveTranslate.settingsMenuTitle" = "Brave Translate";
+/* This text is for the settings menu for all Crux-Translate options. */
+"BraveTranslate.settingsMenuTitle" = "Crux Translate";
 
 /* This text is for the translate settings screen. It's the title of the settings menu. */
-"BraveTranslate.settingsScreenTitle" = "Brave Translate";
+"BraveTranslate.settingsScreenTitle" = "Crux Translate";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
-"BraveTranslate.settingsTranslateEnabledOptionDescription" = "เมื่อเปิดใช้งาน Brave Translate จะตรวจจับภาษาปัจจุบันของหน้าเว็บของคุณโดยอัตโนมัติ และแสดงปุ่มแปลในแถบ URL";
+"BraveTranslate.settingsTranslateEnabledOptionDescription" = "เมื่อเปิดใช้งาน Crux Translate จะตรวจจับภาษาปัจจุบันของหน้าเว็บของคุณโดยอัตโนมัติ และแสดงปุ่มแปลในแถบ URL";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
 "BraveTranslate.settingsTranslateEnabledOptionTitle" = "เปิดใช้งานการแปล";
@@ -260,7 +260,7 @@
 "BrowserLock" = "ล็อกเบราว์เซอร์";
 
 /* Description for setting to enable the browser lock privacy feature */
-"BrowserLockDescription" = "ปลดล็อก Brave ด้วย Touch ID, Face ID หรือรหัสผ่านของระบบ";
+"BrowserLockDescription" = "ปลดล็อก Crux ด้วย Touch ID, Face ID หรือรหัสผ่านของระบบ";
 
 /* Settings item for clearing browsing history */
 "BrowsingHistory" = "ประวัติการเรียกดู";
@@ -275,10 +275,10 @@
 "callout.bottomBarCalloutDescription" = "ย้ายแถบแอดเดรส บุ๊กมาร์ก และเครื่องมืออื่นๆ ไปยังด้านล่างสุดของเบราว์เซอร์";
 
 /* Title for Bottom Bar Callout View */
-"callout.bottomBarCalloutTitle" = "ปรับแต่งแถบแท็บของ Brave";
+"callout.bottomBarCalloutTitle" = "ปรับแต่งแถบแท็บของ Crux";
 
 /* Subtitle - Description for Privacy Everywhere Full Screen Callout */
-"callout.privacyEverywhereCalloutDescription" = "ดาวน์โหลดความเป็นส่วนตัวของ Brave บนคอมพิวเตอร์หรือแท็บเล็ตของคุณ แล้วซิงค์บุ๊กมาร์กและส่วนขยายระหว่างอุปกรณ์";
+"callout.privacyEverywhereCalloutDescription" = "ดาวน์โหลดความเป็นส่วนตัวของ Crux บนคอมพิวเตอร์หรือแท็บเล็ตของคุณ แล้วซิงค์บุ๊กมาร์กและส่วนขยายระหว่างอุปกรณ์";
 
 /* Title for button in Default Browser Full Screen Callout */
 "callout.privacyEverywhereCalloutPrimaryButtonTitle" = "ซิงค์เดี๋ยวนี้";
@@ -358,7 +358,7 @@
 /* Title of the section for Department of the Company. Example: Human Resources. */
 "certificateViewer.organizationalUnitTitle" = "หน่วยองค์กร";
 
-/* Title of the section for Name of the Company. Example: Brave Inc. */
+/* Title of the section for Name of the Company. Example: Crux Inc. */
 "certificateViewer.organizationTitle" = "องค์กร";
 
 /* Title indicating 'Parameters' or Input passed to a function/algorithm. */
@@ -523,19 +523,19 @@
 /* A placeholder in the text filed for user to input the custom search engine name. */
 "customSearchEngine.engineTitlePlaceholder" = "ป้อนชื่อเครื่องมือค้นหา";
 
-/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Brave Search, Brave Search is a search engineand on a new seperate line */
+/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Crux Search, Crux Search is a search engineand on a new seperate line */
 "customSearchEngine.insecureSearchTemplateURLErrorDescription" = "เทมเพลตการค้นหาแบบกำหนดเองที่ไม่ปลอดภัยสำหรับ";
 
-/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Brave Search, Brave Search is name of search engine on a new seperate line */
+/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Crux Search, Crux Search is name of search engine on a new seperate line */
 "customSearchEngine.insecureSuggestionTemplateURLErrorDescription" = "เทมเพลตคำแนะนำแบบกำหนดเองที่ไม่ปลอดภัยสำหรับ";
 
 /* Navigation Bar title */
 "customSearchEngine.navigationTitle" = "เพิ่มเครื่องมือค้นหา";
 
-/* Search Template title - for instance it will be used Search Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
+/* Search Template title - for instance it will be used Search Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
 "customSearchEngine.searchTemplateTitle" = "เทมเพลตการค้นหา:";
 
-/* Suggestion Template title - for instance it will be used Suggestion Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
+/* Suggestion Template title - for instance it will be used Suggestion Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
 "customSearchEngine.suggestionTemplateTitle" = "เทมเพลตคำแนะนำ:";
 
 /* The message that asks the user to Add the search provider explaining where the search engine will appear */
@@ -575,25 +575,25 @@
 "defaultBrowserCallout.introOpenSettingsButtonText" = "เปิดการตั้งค่า";
 
 /* Primary text on default browser popup screen */
-"defaultBrowserCallout.introPrimaryText" = "เปิดลิงก์ทั้งหมดด้วย Brave เพื่อปกป้องความเป็นส่วนตัวของคุณ";
+"defaultBrowserCallout.introPrimaryText" = "เปิดลิงก์ทั้งหมดด้วย Crux เพื่อปกป้องความเป็นส่วนตัวของคุณ";
 
 /* Secondary text on default browser popup. */
-"defaultBrowserCallout.introSecondaryText" = "Brave Shields ได้บล็อกเครื่องมือติดตาม & โฆษณา บันทึกข้อมูล และช่วยให้คุณประหยัดเวลาในทุกเว็บไซต์ที่คุณเยี่ยมชม";
+"defaultBrowserCallout.introSecondaryText" = "Crux Shields ได้บล็อกเครื่องมือติดตาม & โฆษณา บันทึกข้อมูล และช่วยให้คุณประหยัดเวลาในทุกเว็บไซต์ที่คุณเยี่ยมชม";
 
 /* Tertiary text on default browser popup screen */
-"defaultBrowserCallout.introTertiaryText" = "เปิดการตั้งค่า แตะที่แอปเบราว์เซอร์เริ่มต้น แล้วเลือก Brave";
+"defaultBrowserCallout.introTertiaryText" = "เปิดการตั้งค่า แตะที่แอปเบราว์เซอร์เริ่มต้น แล้วเลือก Crux";
 
-/* Notification body to promote setting Brave app as default browser */
-"defaultBrowserCallout.notificationBody" = "ตั้ง Brave เป็นเบราว์เซอร์เริ่มต้นของคุณ";
+/* Notification body to promote setting Crux app as default browser */
+"defaultBrowserCallout.notificationBody" = "ตั้ง Crux เป็นเบราว์เซอร์เริ่มต้นของคุณ";
 
-/* Notification title to promote setting Brave app as default browser */
-"defaultBrowserCallout.notificationTitle" = "รับการป้องกันของ Brave ในทุกๆ ลิงก์";
+/* Notification title to promote setting Crux app as default browser */
+"defaultBrowserCallout.notificationTitle" = "รับการป้องกันของ Crux ในทุกๆ ลิงก์";
 
 /* No comment provided by engineer. */
 "defaultBrowserCalloutCloseAccesabilityLabel" = "ปิดคำอธิบายของเบราว์เซอร์เริ่มต้น";
 
-/* Name for default Brave theme. */
-"defaultThemeName" = "ค่าเริ่มต้นของ Brave";
+/* Name for default Crux theme. */
+"defaultThemeName" = "ค่าเริ่มต้นของ Crux";
 
 /* No comment provided by engineer. */
 "Delete" = "ลบ";
@@ -683,7 +683,7 @@
 "EditQuickSearchEnginesAccessibilityTitle" = "แก้ไขเครื่องมือค้นหาด่วน";
 
 /* The message on an alert presented to the user after the app crashes */
-"EnableCrashReporterAlertMessage" = "หากคุณพบปัญหาแอปหยุดทำงานหรือค้าง Brave สามารถส่งรายงานการวินิจฉัยแบบไม่ระบุตัวตนโดยอัตโนมัติเพื่อแก้ไขปัญหา คุณสามารถปิดการทำงานนี้ได้ในการตั้งค่าภายหลังเสมอ";
+"EnableCrashReporterAlertMessage" = "หากคุณพบปัญหาแอปหยุดทำงานหรือค้าง Crux สามารถส่งรายงานการวินิจฉัยแบบไม่ระบุตัวตนโดยอัตโนมัติเพื่อแก้ไขปัญหา คุณสามารถปิดการทำงานนี้ได้ในการตั้งค่าภายหลังเสมอ";
 
 /* The title on an alert presented to the user after the app crashes */
 "EnableCrashReporterAlertTitle" = "เปิดใช้งานรายงานการหยุดทำงานอัตโนมัติ";
@@ -701,7 +701,7 @@
 "EnterFolderName" = "ใส่ชื่อโฟลเดอร์";
 
 /* Additional warning text when clicking the Advanced button on error pages. %@ is a placeholder, do not localize it. Do not localize <br />. */
-"ErrorPagesAdvancedErrorPinningDetails" = "โดยปกติแล้ว %1$@ จะใช้การเข้ารหัสเพื่อปกป้องข้อมูลของคุณ เมื่อ Brave พยายามเชื่อมต่อกับ %2$@ ในครั้งนี้ เว็บไซต์จะส่งข้อมูลประจำตัวที่ผิดปกติและไม่ถูกต้องกลับมา ซึ่งอาจเกิดขึ้นเมื่อผู้โจมตีพยายามแสร้งทำเป็น %3$@ หรือหน้าจอลงชื่อเข้าใช้ Wi-Fi ขัดจังหวะการเชื่อมต่อ ข้อมูลของคุณยังคงปลอดภัยเนื่องจาก Brave หยุดการเชื่อมต่อก่อนที่จะมีการแลกเปลี่ยนข้อมูลใดๆ <br />คุณไม่สามารถเยี่ยมชม %4$@ ได้ในขณะนี้เนื่องจากเว็บไซต์ใช้การปักหมุดใบรับรอง ข้อผิดพลาดและการโจมตีเครือข่ายมักเกิดขึ้นชั่วคราว ดังนั้นหน้าเว็บนี้อาจใช้งานได้ในภายหลัง";
+"ErrorPagesAdvancedErrorPinningDetails" = "โดยปกติแล้ว %1$@ จะใช้การเข้ารหัสเพื่อปกป้องข้อมูลของคุณ เมื่อ Crux พยายามเชื่อมต่อกับ %2$@ ในครั้งนี้ เว็บไซต์จะส่งข้อมูลประจำตัวที่ผิดปกติและไม่ถูกต้องกลับมา ซึ่งอาจเกิดขึ้นเมื่อผู้โจมตีพยายามแสร้งทำเป็น %3$@ หรือหน้าจอลงชื่อเข้าใช้ Wi-Fi ขัดจังหวะการเชื่อมต่อ ข้อมูลของคุณยังคงปลอดภัยเนื่องจาก Crux หยุดการเชื่อมต่อก่อนที่จะมีการแลกเปลี่ยนข้อมูลใดๆ <br />คุณไม่สามารถเยี่ยมชม %4$@ ได้ในขณะนี้เนื่องจากเว็บไซต์ใช้การปักหมุดใบรับรอง ข้อผิดพลาดและการโจมตีเครือข่ายมักเกิดขึ้นชั่วคราว ดังนั้นหน้าเว็บนี้อาจใช้งานได้ในภายหลัง";
 
 /* Additional warning text when clicking the Advanced button on error pages */
 "ErrorPagesAdvancedWarningDetails" = "เซิร์ฟเวอร์นี้ไม่สามารถพิสูจน์ได้ว่าเป็น %@ เนื่องจากระบบปฏิบัติการของอุปกรณ์ของคุณไม่เชื่อถือใบรับรองความปลอดภัย ซึ่งอาจเกิดจากการกำหนดค่าผิดพลาดหรือผู้โจมตีพยายามดักจับการเชื่อมต่อของคุณ";
@@ -757,10 +757,10 @@
 /* Allow link to switch apps? */
 "ExternalAppURLAlertTitle" = "อนุญาตให้ลิงก์สลับแอปหรือไม่";
 
-/* Allow Brave to open the external app URL */
+/* Allow Crux to open the external app URL */
 "ExternalAppURLAllow" = "อนุญาต";
 
-/* Don't allow Brave to open the external app URL */
+/* Don't allow Crux to open the external app URL */
 "ExternalAppURLDontAllow" = "ไม่อนุญาต";
 
 /* Footer text when user selects to save to favorites when editing a bookmark */
@@ -821,10 +821,10 @@
 "HideLinkPreviewsActionTitle" = "ซ่อนการดูตัวอย่างลิงก์";
 
 /* Hides the rewards icon */
-"HideRewardsIcon" = "ซ่อนไอคอน Brave Rewards";
+"HideRewardsIcon" = "ซ่อนไอคอน Crux Rewards";
 
 /* Hide the rewards icon explination. */
-"HideRewardsIconSubtitle" = "ซ่อนไอคอน Brave Rewards เมื่อไม่ได้เปิดใช้งาน Brave Rewards";
+"HideRewardsIconSubtitle" = "ซ่อนไอคอน Crux Rewards เมื่อไม่ได้เปิดใช้งาน Crux Rewards";
 
 /* Title for history menu item */
 "HistortMenuItem" = "ประวัติการเข้าชม";
@@ -886,10 +886,10 @@
 /* No comment provided by engineer. */
 "learnMore" = "ดูข้อมูลเพิ่มเติม";
 
-/* Title for Brave Leo menu item. Brave Leo is the name of a product and should not be translated */
+/* Title for Crux Leo menu item. Crux Leo is the name of a product and should not be translated */
 "LeoMenuItem" = "Leo";
 
-/* Title for Brave Leo voice input menu item. Brave Leo is the name of a product and should not be translated */
+/* Title for Crux Leo voice input menu item. Crux Leo is the name of a product and should not be translated */
 "LeoVoiceInputMenuItem" = "การป้อนข้อมูลข้อความเสียง Leo";
 
 /* The message displayed in alert when a login entry deleted */
@@ -1024,14 +1024,14 @@
 /* Setting title for option to automatically redirect a url to another url */
 "nprRedirectFooter" = "เปลี่ยนเส้นทางลิงก์ NPR ไปยังเวอร์ชันที่เป็นข้อความโดยอัตโนมัติ (ที่ text.npr.org)";
 
-/* Bookmark title for Brave Support */
-"ntp.braveSupportFavoriteTitle" = "การสนับสนุนของ Brave";
+/* Bookmark title for Crux Support */
+"ntp.braveSupportFavoriteTitle" = "การสนับสนุนของ Crux";
 
 /* No comment provided by engineer. */
 "ntp.claimRewards" = "รับโทเค็น";
 
-/* Placeholder example: 'You earned 42 BAT by browsing with Brave.' */
-"ntp.earningsReport" = "คุณได้รับ %@ จากการท่องเว็บด้วย Brave";
+/* Placeholder example: 'You earned 42 BAT by browsing with Crux.' */
+"ntp.earningsReport" = "คุณได้รับ %@ จากการท่องเว็บด้วย Crux";
 
 /* The context is to praise the user that they did a good job, to keep it up. It is used in full sentence like: 'Way to go! You earned 40 BAT last month.' */
 "ntp.goodJob" = "เยี่ยมไปเลย!";
@@ -1040,10 +1040,10 @@
 "ntp.hideSponsoredImages" = "ซ่อนรูปที่ได้รับการสนับสนุน";
 
 /* The text description of image type which is being used NTP. The text inside the square brackets should be translated and is a link */
-"ntp.imageTypeSelectionDescription" = "ภาพสปอนเซอร์คือภาพพื้นหลังที่มีแบรนด์ซึ่งจะแสดงในแท็บใหม่ของเบราว์เซอร์ การเปิดใช้งานภาพสปอนเซอร์เหล่านี้ช่วยสนับสนุนภารกิจของ Brave [เรียนรู้เพิ่มเติม](#learn-more)";
+"ntp.imageTypeSelectionDescription" = "ภาพสปอนเซอร์คือภาพพื้นหลังที่มีแบรนด์ซึ่งจะแสดงในแท็บใหม่ของเบราว์เซอร์ การเปิดใช้งานภาพสปอนเซอร์เหล่านี้ช่วยสนับสนุนภารกิจของ Crux [เรียนรู้เพิ่มเติม](#learn-more)";
 
 /* No comment provided by engineer. */
-"ntp.learnMoreAboutRewards" = "ดูข้อมูลเพิ่มเติมเกี่ยวกับ Brave Rewards";
+"ntp.learnMoreAboutRewards" = "ดูข้อมูลเพิ่มเติมเกี่ยวกับ Crux Rewards";
 
 /* No comment provided by engineer. */
 "ntp.learnMoreAboutSI" = "ดูข้อมูลเพิ่มเติมเกี่ยวกับภาพสปอนเซอร์";
@@ -1094,10 +1094,10 @@
 "OBAdsOptInMessageJapan" = "รับคะแนนและให้รางวัลกับผู้สร้างเนื้อหาที่ยอดเยี่ยมขณะที่คุณท่องเว็บ";
 
 /* Title when opting into brave Ads when region becomes available */
-"OBAdsOptInTitle" = "Brave Ads อยู่นี่แล้ว!";
+"OBAdsOptInTitle" = "Crux Ads อยู่นี่แล้ว!";
 
 /* Title for ads onboarding screen */
-"OBAdsTitle" = "Brave จะแสดงโฆษณาแรกของคุณใน";
+"OBAdsTitle" = "Crux จะแสดงโฆษณาแรกของคุณใน";
 
 /* Title for when the user completes onboarding */
 "OBCompleteTitle" = "ตอนนี้คุณพร้อมที่จะใช้งานต่อแล้ว";
@@ -1117,14 +1117,14 @@
 /* Button to finish onboarding and start using the app. */
 "OBFinishButton" = "เริ่มท่องเว็บ";
 
-/* Button to join Brave Rewards. */
+/* Button to join Crux Rewards. */
 "OBJoinButton" = "เข้าร่วม";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentClipboardPermission" = "อนุญาตให้ Brave ตรวจสอบคลิปบอร์ดของฉันเพื่อหารหัสอ้างอิงที่ตรงกัน";
+"OBPrivacyConsentClipboardPermission" = "อนุญาตให้ Crux ตรวจสอบคลิปบอร์ดของฉันเพื่อหารหัสอ้างอิงที่ตรงกัน";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentDetail" = "คุณอาจดาวน์โหลด Brave เพื่อสนับสนุนผู้แนะนำของคุณ เพื่อเป็นการตรวจจับผู้แนะนำของคุณ Brave จะทำการตรวจสอบคลิปบอร์ดของคุณหนึ่งครั้งเพื่อหารหัสอ้างอิงที่ตรงกัน การตรวจสอบนี้จะจำกัดเฉพาะรหัสเท่านั้น และจะไม่มีการส่งข้อมูลส่วนตัวอื่นๆ หากคุณเลือกไม่รับ ผู้แนะนำของคุณจะไม่ได้รับรางวัลจาก Brave";
+"OBPrivacyConsentDetail" = "คุณอาจดาวน์โหลด Crux เพื่อสนับสนุนผู้แนะนำของคุณ เพื่อเป็นการตรวจจับผู้แนะนำของคุณ Crux จะทำการตรวจสอบคลิปบอร์ดของคุณหนึ่งครั้งเพื่อหารหัสอ้างอิงที่ตรงกัน การตรวจสอบนี้จะจำกัดเฉพาะรหัสเท่านั้น และจะไม่มีการส่งข้อมูลส่วนตัวอื่นๆ หากคุณเลือกไม่รับ ผู้แนะนำของคุณจะไม่ได้รับรางวัลจาก Crux";
 
 /* No comment provided by engineer. */
 "OBPrivacyConsentNoButton" = "ไม่อนุญาตการตรวจสอบครั้งนี้";
@@ -1145,10 +1145,10 @@
 "OBRewardsAgreementDetailsAnd" = "และ";
 
 /* Title for rewards agreement onboarding screen */
-"OBRewardsAgreementTitle" = "Brave Rewards";
+"OBRewardsAgreementTitle" = "Crux Rewards";
 
 /* Detail text for rewards onboarding screen */
-"OBRewardsDetail" = "การเลือกใช้งาน Brave Private Ads ที่จะช่วยสนับสนุนให้ผู้เผยแพร่และผู้สร้างเนื้อหาในการดูโฆษณาทุกตัว";
+"OBRewardsDetail" = "การเลือกใช้งาน Crux Private Ads ที่จะช่วยสนับสนุนให้ผู้เผยแพร่และผู้สร้างเนื้อหาในการดูโฆษณาทุกตัว";
 
 /* Detail text for rewards onboarding screen */
 "OBRewardsDetailInAdRegion" = "รับโทเค็นและให้รางวัลกับผู้สร้างเนื้อหาที่ยอดเยี่ยมขณะที่คุณท่องเว็บ";
@@ -1157,7 +1157,7 @@
 "OBRewardsPrivacyPolicyDetailLink" = "นโยบายสความเป็นส่วนตัว";
 
 /* Title for rewards onboarding screen */
-"OBRewardsTitle" = "Brave Rewards";
+"OBRewardsTitle" = "Crux Rewards";
 
 /* Save button to save current selection */
 "OBSaveButton" = "บันทึก";
@@ -1166,34 +1166,34 @@
 "OBSearchEngineDetail" = "เลือกเครื่องมือค้นหาเริ่มต้นของคุณ";
 
 /* Title for search engine onboarding screen */
-"OBSearchEngineTitle" = "ยินดีต้อนรับสู่ Brave Browser";
+"OBSearchEngineTitle" = "ยินดีต้อนรับสู่ Crux Browser";
 
 /* Detail text for shields onboarding screen */
 "OBShieldsDetail" = "บล็อกตัวติดตามที่บุกรุกความเป็นส่วนตัว เพื่อให้คุณสามารถท่องเว็บได้โดยไม่มีอะไรคอยตาม";
 
 /* Title for shields onboarding screen */
-"OBShieldsTitle" = "Brave Shields";
+"OBShieldsTitle" = "Crux Shields";
 
-/* Button to show the Brave Rewards Ads. */
+/* Button to show the Crux Rewards Ads. */
 "OBShowMeButton" = "แสดงให้ฉันดู";
 
-/* Button to show Brave Rewards. */
+/* Button to show Crux Rewards. */
 "OBTurnOnButton" = "เริ่ม";
 
 /* Button text to let users know they can use the vpn on all their devices */
 "onboarding.linkReceiptButton" = "ลิงก์การสมัครสมาชิก VPN ของคุณ";
 
 /* Popup description to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptDescription" = "การสมัครสมาชิก Brave VPN สามารถปกป้องอุปกรณ์ได้สูงสุด 10 รายการทั้ง Android, iOS และเดสก์ท็อป เพียงลิงก์การสมัครสมาชิก App Store กับบัญชี Brave ของคุณ";
+"onboarding.linkReceiptDescription" = "การสมัครสมาชิก Crux VPN สามารถปกป้องอุปกรณ์ได้สูงสุด 10 รายการทั้ง Android, iOS และเดสก์ท็อป เพียงลิงก์การสมัครสมาชิก App Store กับบัญชี Crux ของคุณ";
 
 /* Popup title to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptTitle" = "ขยายการปกป้อง Brave Firewall + VPN ของคุณ";
+"onboarding.linkReceiptTitle" = "ขยายการปกป้อง Crux Firewall + VPN ของคุณ";
 
 /* Description for the NTP pop-over that describes the tracking information on NTP */
 "onboarding.ntpOnboardingPopOverTrackerDescription" = "เมื่อทำการบล็อกโฆษณา & เครื่องมือติดตามแล้ว เว็บไซต์จะใช้ข้อมูลน้อยลง และโหลดได้รวดเร็วยิ่งขึ้น";
 
 /* Description for the Omnibox (URL Bar) pop-over that describes faster load times. */
-"onboarding.omniboxOnboardingPopOverDescription" = "ดูความแตกต่างที่ Brave มอบให้:\nไม่มีโฆษณา ไม่มีตัวติดตาม โหลดหน้าเร็วกว่า";
+"onboarding.omniboxOnboardingPopOverDescription" = "ดูความแตกต่างที่ Crux มอบให้:\nไม่มีโฆษณา ไม่มีตัวติดตาม โหลดหน้าเร็วกว่า";
 
 /* Title for the Omnibox (URL Bar) pop-over that describes faster load times. */
 "onboarding.omniboxOnboardingPopOverTitle" = "พิมพ์ชื่อเว็บไซต์หรือ URL";
@@ -1210,8 +1210,8 @@
 /* Context menu item for opening all folder bookmarks */
 "OpenAllBookmarks" = "เปิดทั้งหมด (%i)";
 
-/* Button title for opening the Brave Rewards panel to settings */
-"OpenBraveRewardsSettings" = "เปิดการตั้งค่า Brave Rewards";
+/* Button title for opening the Crux Rewards panel to settings */
+"OpenBraveRewardsSettings" = "เปิดการตั้งค่า Crux Rewards";
 
 /* Error description when there is an error while navigating to Files App */
 "OpenDownloadsFolderErrorDescription" = "เกิดข้อผิดพลาดที่ไม่รู้จักขึ้นขณะเปิดโฟลเดอร์ดาวน์โหลดในแอป Files";
@@ -1274,13 +1274,13 @@
 "opentabs.noSyncChainPlaceHolderViewDescription" = "ในการเริ่มต้น ให้ตั้งค่าซิงค์เชนและเปิดใช้ \"เปิดแท็บ\" ในการตั้งค่าการซิงค์";
 
 /* The additional description of the view describing tab syncing should be enabled. */
-"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "จัดการสิ่งที่ Brave ซิงค์ในการตั้งค่า";
+"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "จัดการสิ่งที่ Crux ซิงค์ในการตั้งค่า";
 
 /* The description of the view describing no other sessions are active in sync. */
 "opentabs.noSyncSessionPlaceHolderViewDescription" = "ไม่มีเซสชันที่ใช้งานอยู่ให้แสดงจากอุปกรณ์อื่นๆ ของคุณ";
 
 /* The title of the view showing no synced sessions */
-"opentabs.noSyncSessionPlaceHolderViewTitle" = "พื้นที่นี้แสดงแท็บ Brave ที่เปิดอยู่ในอุปกรณ์อื่นๆ";
+"opentabs.noSyncSessionPlaceHolderViewTitle" = "พื้นที่นี้แสดงแท็บ Crux ที่เปิดอยู่ในอุปกรณ์อื่นๆ";
 
 /* The title for the action to hide open session with all tabs */
 "opentabs.openSessionHideAllActionTitle" = "ซ่อนไปก่อน";
@@ -1351,10 +1351,10 @@
 /* Button title to open a website. */
 "OpenWebsite" = "เปิดเว็บไซต์";
 
-/* Brave News Item Menu title */
+/* Crux News Item Menu title */
 "optionsMenu.braveNewsItemTitle" = "ข่าวสาร";
 
-/* Brave News Item Menu title */
+/* Crux News Item Menu title */
 "optionsMenu.bravePlaylistItemTitle" = "เพลย์ลิสต์";
 
 /* Section name for other privacy settings */
@@ -1366,10 +1366,10 @@
 /* A button to proceed with the rest of the user onboarding after they see the P3A introduction. It means to continue browsing or continue with the rest of the onboarding */
 "p3a.continue" = "ดำเนินการต่อ";
 
-/* A subtitle shown on the setting that toggles analytics on Brave. */
-"p3a.settingSubtitle" = "การตอบกลับแบบส่วนตัวเหล่านี้จะช่วยให้ Brave ประเมินการใช้งานโดยรวมของบางฟีเจอร์และปรับให้เหมาะกับคุณมากยิ่งขึ้น";
+/* A subtitle shown on the setting that toggles analytics on Crux. */
+"p3a.settingSubtitle" = "การตอบกลับแบบส่วนตัวเหล่านี้จะช่วยให้ Crux ประเมินการใช้งานโดยรวมของบางฟีเจอร์และปรับให้เหมาะกับคุณมากยิ่งขึ้น";
 
-/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Brave. */
+/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Crux. */
 "p3a.settingTitle" = "อนุญาตการวิเคราะห์ผลิตภัณฑ์โดยรักษาความเป็นส่วนตัว (P3A)";
 
 /* No comment provided by engineer. */
@@ -1427,7 +1427,7 @@
 "PersistentPrivateBrowsing" = "การท่องเว็บส่วนตัวแบบถาวร";
 
 /* Persistent private browsing alert message to existing users */
-"PersistentPrivateBrowsingAlertMessage" = "อนุญาตให้ Brave กู้คืนแท็บการท่องเว็บส่วนตัว แม้ว่าคุณจะปิด/เปิดแอปอีกครั้ง";
+"PersistentPrivateBrowsingAlertMessage" = "อนุญาตให้ Crux กู้คืนแท็บการท่องเว็บส่วนตัว แม้ว่าคุณจะปิด/เปิดแอปอีกครั้ง";
 
 /* Persistent private browsing alert title to existing users */
 "PersistentPrivateBrowsingAlertTitle" = "กู้คืนแท็บส่วนตัว";
@@ -1442,7 +1442,7 @@
 "playList.addToPlayListAlertDescription" = "คุณต้องการเพิ่มวิดีโอนี้ไปยังเพลย์ลิสต์ของคุณหรือไม่";
 
 /* Alert Title for adding videos to playlist */
-"playList.addToPlayListAlertTitle" = "เพิ่มไปยัง Brave Playlist";
+"playList.addToPlayListAlertTitle" = "เพิ่มไปยัง Crux Playlist";
 
 /* The title of the screen in CarPlay that contains all the audio/playback options */
 "playlist.carplayOptionsScreenTitle" = "ตัวเลือกการเล่น";
@@ -1463,7 +1463,7 @@
 "playlist.carplaySettingsSectionTitle" = "การตั้งค่า";
 
 /* The title of the playlist when in Carplay mode */
-"playlist.carplayTitle" = "Brave Playlist";
+"playlist.carplayTitle" = "Crux Playlist";
 
 /* Title for changing the folder of the current media playlist item */
 "playList.changeFoldersButtonTitle" = "เปลี่ยนเพลย์ลิสต์";
@@ -1478,7 +1478,7 @@
 "playList.loadResourcesErrorAlertDescription" = "มีปัญหาในการโหลดทรัพยากร!";
 
 /* Detail Text when there are no items in the playlist */
-"playList.noItemLabelDetailLabel" = "คุณสามารถเพิ่มรายการลงใน Brave Playlist ของคุณได้ภายในเบราว์เซอร์";
+"playList.noItemLabelDetailLabel" = "คุณสามารถเพิ่มรายการลงใน Crux Playlist ของคุณได้ภายในเบราว์เซอร์";
 
 /* Text when there are no items in the playlist */
 "playList.noItemLabelTitle" = "ไม่มีรายการที่พร้อมใช้งาน";
@@ -1583,7 +1583,7 @@
 "playList.undoRemoveButtonTitle" = "เลิกทำ";
 
 /* Footer for option to disable URL-Bar button */
-"playlist.urlBarButtonOptionFooter" = "เพิ่มปุ่มเพลย์ลิสต์ ข้างแถบแอดเดรสในเบราว์เซอร์ของ Brave ปุ่มนี้ช่วยให้คุณเข้าถึงเพลย์ลิสต์ที่เปิดอยู่ได้อย่างรวดเร็ว หรือเพิ่มหรือลบสื่อ";
+"playlist.urlBarButtonOptionFooter" = "เพิ่มปุ่มเพลย์ลิสต์ ข้างแถบแอดเดรสในเบราว์เซอร์ของ Crux ปุ่มนี้ช่วยให้คุณเข้าถึงเพลย์ลิสต์ที่เปิดอยู่ได้อย่างรวดเร็ว หรือเพิ่มหรือลบสื่อ";
 
 /* Title for option to disable URL-Bar button */
 "playlist.urlBarButtonOptionTitle" = "เปิดใช้งานปุ่มการเข้าถึงด่วน";
@@ -1621,7 +1621,7 @@
 /* Header text, under it we show items blocked by our ad blocker. 'All  time' sentence context is like 'All time items blocked by our ad blocker. */
 "privacyHub.allTimeListsHeader" = "ตั้งแต่ต้น";
 
-/* Title of a section to show total count of trackers blocked by Brave */
+/* Title of a section to show total count of trackers blocked by Crux */
 "privacyHub.allTimeListsTrackersView" = "ตัวติดตามและโฆษณา";
 
 /* Title of a section to show websites containing highest amount of trackers */
@@ -1645,10 +1645,10 @@
 /* Title under which we display a website on which there's the highest number of trackers or ads. */
 "privacyHub.allTimeWebsiteTitle" = "เว็บไซต์";
 
-/* Text for a button to display a list of all alerts caught by the Brave VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
+/* Text for a button to display a list of all alerts caught by the Crux VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
 "privacyHub.allVPNAlertsButtonText" = "การแจ้งเตือนทั้งหมด";
 
-/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Brave Shields', 'Blocked by BraveVPN */
+/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Crux Shields', 'Blocked by BraveVPN */
 "privacyHub.blockedBy" = "ถูกบล็อกโดย";
 
 /* It says that a ad or tracker was blocked. Think of it in context of 'A tracker X was blocked' */
@@ -1672,8 +1672,8 @@
 /* Header text, under it we display blocked items from last week */
 "privacyHub.lastWeekHeader" = "สัปดาห์ที่แล้ว";
 
-/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Brave Shields on 42 sites' */
-"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** ถูกบล็อคโดย Brave Shields บน **%2$lld** เว็บไซต์";
+/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Crux Shields on 42 sites' */
+"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** ถูกบล็อคโดย Crux Shields บน **%2$lld** เว็บไซต์";
 
 /* Title under which we display a tracker which was most frequently detected by our ad blocking mechanism. */
 "privacyHub.mostFrequentTrackerAndAdTitle" = "เครื่องมือติดตาม & โฆษณาที่พบบ่อยที่สุด";
@@ -1691,7 +1691,7 @@
 "privacyHub.notificationCalloutButtonText" = "เปิดการแจ้งเตือน";
 
 /* Message of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
-"privacyHub.notificationMessage" = "สรุปวิธีการที่ Brave ปกป้องคุณทางออนไลน์ในสัปดาห์นี้";
+"privacyHub.notificationMessage" = "สรุปวิธีการที่ Crux ปกป้องคุณทางออนไลน์ในสัปดาห์นี้";
 
 /* Title of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
 "privacyHub.notificationTitle" = "รายงานความเป็นส่วนตัวประจำสัปดาห์";
@@ -1705,7 +1705,7 @@
 /* Text of a disclaimer that explains how the data for generating privacy reprots is stored. */
 "privacyHub.privacyReportsDisclaimer" = "ข้อมูลของฮับความเป็นส่วนตัวจะถูกจัดเก็บไว้ในเครื่องและไม่ถูกส่งไปไหน";
 
-/* Title of main privacy hub screen. This screen shows various stats caught by Brave's ad blockers. */
+/* Title of main privacy hub screen. This screen shows various stats caught by Crux's ad blockers. */
 "privacyHub.privacyReportsTitle" = "ฮับความเป็นส่วนตัว";
 
 /* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which website had the most tracker per visit, example usage: 'example.com had an average of 10 trackers & ads blocked per visit ' */
@@ -1714,22 +1714,22 @@
 /* Title of a website that contained the most trackers per visit. */
 "privacyHub.riskiestWebsiteTitle" = "เว็บไซต์ที่มีเครื่องมือติดตามมากที่สุด";
 
-/* This text explains a setting that lets Brave monitor blocked network requests */
+/* This text explains a setting that lets Crux monitor blocked network requests */
 "privacyHub.settingsEnableShieldsFooter" = "ฮับความเป็นส่วนตัวจะแสดงจำนวนการบล็อกของ Shields การตั้งค่านี้จะไม่ส่งผลต่อตัวนับ Shields บนหน้าแท็บใหม่ ข้อมูลของ Shields จะไม่ถูกนับในหน้าต่างส่วนตัว";
 
-/* Title of a setting that lets Brave monitor blocked network requests */
+/* Title of a setting that lets Crux monitor blocked network requests */
 "privacyHub.settingsEnableShieldsTitle" = "แสดงข้อมูล Shields";
 
-/* This text explains a setting that lets Brave monitor blocked network requests captured by Brave VPN */
+/* This text explains a setting that lets Crux monitor blocked network requests captured by Crux VPN */
 "privacyHub.settingsEnableVPNAlertsFooter" = "การตั้งค่านี้จะใช้ได้เฉพาะกรณีที่คุณซื้อการสมัครสมาชิก VPN เท่านั้น";
 
-/* Title of a setting that lets Brave monitor blocked network requests captured by Brave VPN */
+/* Title of a setting that lets Crux monitor blocked network requests captured by Crux VPN */
 "privacyHub.settingsEnableVPNAlertsTitle" = "แสดงการแจ้งเตือน VPN";
 
 /* This text explains what the button to clear datain the Privacy Hub is for. */
 "privacyHub.settingsSlearDataFooter" = "รีเซ็ตจำนวนของทุกรายการที่ Shields ได้บล็อคเอาไว้";
 
-/* Button that lets user clear all blocked requests and vpn alerts data that Brave captured for them. */
+/* Button that lets user clear all blocked requests and vpn alerts data that Crux captured for them. */
 "privacyHub.settingsSlearDataTitle" = "ล้างข้อมูลของ Shields";
 
 /* This label says shields, as a source of by what a resource was blocked. Think of it in context of 'Blocked by Shields' */
@@ -1757,15 +1757,15 @@
 "privacyHub.vpnAlertRegularTrackerTypeSingular" = "เครื่องมือติดตามและโฆษณา";
 
 /* Section title, this section displays vpn alerts: items which the vpn managed to block on users behalf. */
-"privacyHub.vpnAlertsHeader" = "การแจ้งเตือนของ Brave Firewall + VPN";
+"privacyHub.vpnAlertsHeader" = "การแจ้งเตือนของ Crux Firewall + VPN";
 
-/* This label says about Brave VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
+/* This label says about Crux VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
 "privacyHub.vpnLabel" = "ไฟร์วอลล์ + VPN";
 
 /* It shows a total count of items blocked by our VPN shields */
 "privacyHub.vpvnAlertsTotalCount" = "จำนวนทั้งหมด";
 
-/* Show Brave Browser Privacy Policy page from the Privacy section in the settings. */
+/* Show Crux Browser Privacy Policy page from the Privacy section in the settings. */
 "PrivacyPolicy" = "นโยบายสความเป็นส่วนตัว";
 
 /* Private button title */
@@ -1781,10 +1781,10 @@
 "PrivateBrowsingOnlyWarning" = "โหมดการท่องเว็บส่วนตัวเท่านั้นจะปิดแท็บในขณะนี้ขอวคุณทั้งหมดและนำคุณออกจากระบบจากเว็บไซต์ทั้งหมด";
 
 /* Private tab details */
-"PrivateTabBody" = "แท็บส่วนตัวจะไม่ถูกบันทึกไว้ใน Brave แต่จะไม่ทำให้คุณไม่เปิดเผยตัวตนทางออนไลน์ เว็บไซต์ที่คุณเยี่ยมชมในแท็บส่วนตัวจะไม่ปรากฏในประวัติของคุณ และคุกกี้ของเว็บไซต์เหล่านั้นจะหายไปเสมอเมื่อคุณปิดแท็บเหล่านั้น — จะไม่มีร่องรอยของเว็บไซต์เหล่านั้นเหลืออยู่ใน Brave อย่างไรก็ตาม การดาวน์โหลดจะถูกบันทึกไว้\nผู้ให้บริการโทรศัพท์มือถือของคุณ (หรือเจ้าของเครือข่าย Wi-Fi หรือ VPN ที่คุณเชื่อมต่ออยู่) สามารถดูว่าคุณเยี่ยมชมเว็บไซต์ใด และเว็บไซต์เหล่านั้นจะเรียนรู้ IP แอดเดรสสาธารณะของคุณ แม้แต่ในแท็บส่วนตัว";
+"PrivateTabBody" = "แท็บส่วนตัวจะไม่ถูกบันทึกไว้ใน Crux แต่จะไม่ทำให้คุณไม่เปิดเผยตัวตนทางออนไลน์ เว็บไซต์ที่คุณเยี่ยมชมในแท็บส่วนตัวจะไม่ปรากฏในประวัติของคุณ และคุกกี้ของเว็บไซต์เหล่านั้นจะหายไปเสมอเมื่อคุณปิดแท็บเหล่านั้น — จะไม่มีร่องรอยของเว็บไซต์เหล่านั้นเหลืออยู่ใน Crux อย่างไรก็ตาม การดาวน์โหลดจะถูกบันทึกไว้\nผู้ให้บริการโทรศัพท์มือถือของคุณ (หรือเจ้าของเครือข่าย Wi-Fi หรือ VPN ที่คุณเชื่อมต่ออยู่) สามารถดูว่าคุณเยี่ยมชมเว็บไซต์ใด และเว็บไซต์เหล่านั้นจะเรียนรู้ IP แอดเดรสสาธารณะของคุณ แม้แต่ในแท็บส่วนตัว";
 
 /* Private tab detail text */
-"PrivateTabDetails" = "การใช้แท็บส่วนตัวจะเปลี่ยนแปลงเฉพาะสิ่งที่ Brave ทำบนอุปกรณ์ของคุณเท่านั้น ไม่ได้เปลี่ยนแปลงพฤติกรรมของผู้อื่น\n\nเว็บไซต์จะเรียนรู้ IP แอดเดรสของคุณเสมอเมื่อคุณเยี่ยมชม จากข้อมูลนี้ พวกเขาสามารถเดาได้คร่าวๆ ว่าคุณอยู่ที่ไหน โดยทั่วไปคือเมืองของคุณ บางครั้งการคาดเดาตำแหน่งอาจเจาะจงกว่านั้นมาก เว็บไซต์ยังรู้ทุกอย่างที่คุณแจ้งให้พวกเขาทราบโดยเฉพาะ เช่น เงื่อนไขการค้นหา หากคุณเข้าสู่ระบบเว็บไซต์ใดเว็บไซต์หนึ่ง พวกเขาจะรู้ว่าคุณเป็นเจ้าของบัญชีนั้น คุณจะยังคงออกจากระบบเมื่อปิดแท็บส่วนตัว เนื่องจาก Brave จะทิ้งคุกกี้ที่ทำให้คุณเข้าสู่ระบบต่อไป\nใครก็ตามที่เชื่อมต่อคุณกับอินเทอร์เน็ต (ISP ของคุณ) จะสามารถเห็นกิจกรรมเครือข่ายทั้งหมดของคุณได้ บ่อยครั้งนี่คือผู้ให้บริการมือถือของคุณ หากคุณเชื่อมต่อกับเครือข่าย Wi-Fi นี่คือเจ้าของเครือข่ายนั้น และหากคุณใช้ VPN ก็จะเป็นผู้ที่ดำเนินการ VPN นั้น ISP ของคุณสามารถดูว่าคุณเยี่ยมชมเว็บไซต์ใดบ้างขณะที่คุณเยี่ยมชม หากเว็บไซต์เหล่านั้นใช้ HTTPS พวกเขาจะไม่สามารถเดาได้มากไปกว่าการเดาอย่างมีการศึกษาว่าคุณทำอะไรบนเว็บไซต์เหล่านั้น แต่ถ้าไซต์ใช้เฉพาะ HTTP ผู้ให้บริการอินเทอร์เน็ตของคุณก็จะสามารถดูข้อมูลทั้งหมดได้ ไม่ว่าจะเป็นเงื่อนไขการค้นหา หน้าเว็บที่คุณอ่าน และลิงก์ที่คุณติดตาม\n\nหากนายจ้างเป็นผู้ดูแลอุปกรณ์ของคุณ พวกเขาอาจติดตามสิ่งที่คุณทำกับอุปกรณ์ด้วย การใช้แท็บส่วนตัวอาจไม่ทำให้นายจ้างไม่สามารถทราบได้ว่าคุณเยี่ยมชมไซต์ใดบ้าง บุคคลอื่นที่สามารถเข้าถึงอุปกรณ์ของคุณได้อาจติดตั้งซอฟต์แวร์ที่ตรวจสอบกิจกรรมของคุณ และแท็บส่วนตัวก็ไม่สามารถปกป้องคุณจากสิ่งนี้ได้เช่นกัน";
+"PrivateTabDetails" = "การใช้แท็บส่วนตัวจะเปลี่ยนแปลงเฉพาะสิ่งที่ Crux ทำบนอุปกรณ์ของคุณเท่านั้น ไม่ได้เปลี่ยนแปลงพฤติกรรมของผู้อื่น\n\nเว็บไซต์จะเรียนรู้ IP แอดเดรสของคุณเสมอเมื่อคุณเยี่ยมชม จากข้อมูลนี้ พวกเขาสามารถเดาได้คร่าวๆ ว่าคุณอยู่ที่ไหน โดยทั่วไปคือเมืองของคุณ บางครั้งการคาดเดาตำแหน่งอาจเจาะจงกว่านั้นมาก เว็บไซต์ยังรู้ทุกอย่างที่คุณแจ้งให้พวกเขาทราบโดยเฉพาะ เช่น เงื่อนไขการค้นหา หากคุณเข้าสู่ระบบเว็บไซต์ใดเว็บไซต์หนึ่ง พวกเขาจะรู้ว่าคุณเป็นเจ้าของบัญชีนั้น คุณจะยังคงออกจากระบบเมื่อปิดแท็บส่วนตัว เนื่องจาก Crux จะทิ้งคุกกี้ที่ทำให้คุณเข้าสู่ระบบต่อไป\nใครก็ตามที่เชื่อมต่อคุณกับอินเทอร์เน็ต (ISP ของคุณ) จะสามารถเห็นกิจกรรมเครือข่ายทั้งหมดของคุณได้ บ่อยครั้งนี่คือผู้ให้บริการมือถือของคุณ หากคุณเชื่อมต่อกับเครือข่าย Wi-Fi นี่คือเจ้าของเครือข่ายนั้น และหากคุณใช้ VPN ก็จะเป็นผู้ที่ดำเนินการ VPN นั้น ISP ของคุณสามารถดูว่าคุณเยี่ยมชมเว็บไซต์ใดบ้างขณะที่คุณเยี่ยมชม หากเว็บไซต์เหล่านั้นใช้ HTTPS พวกเขาจะไม่สามารถเดาได้มากไปกว่าการเดาอย่างมีการศึกษาว่าคุณทำอะไรบนเว็บไซต์เหล่านั้น แต่ถ้าไซต์ใช้เฉพาะ HTTP ผู้ให้บริการอินเทอร์เน็ตของคุณก็จะสามารถดูข้อมูลทั้งหมดได้ ไม่ว่าจะเป็นเงื่อนไขการค้นหา หน้าเว็บที่คุณอ่าน และลิงก์ที่คุณติดตาม\n\nหากนายจ้างเป็นผู้ดูแลอุปกรณ์ของคุณ พวกเขาอาจติดตามสิ่งที่คุณทำกับอุปกรณ์ด้วย การใช้แท็บส่วนตัวอาจไม่ทำให้นายจ้างไม่สามารถทราบได้ว่าคุณเยี่ยมชมไซต์ใดบ้าง บุคคลอื่นที่สามารถเข้าถึงอุปกรณ์ของคุณได้อาจติดตั้งซอฟต์แวร์ที่ตรวจสอบกิจกรรมของคุณ และแท็บส่วนตัวก็ไม่สามารถปกป้องคุณจากสิ่งนี้ได้เช่นกัน";
 
 /* Private tab information link */
 "PrivateTabLink" = "เรียนรู้เกี่ยวกับแท็บส่วนตัว";
@@ -1834,8 +1834,8 @@
 /* Accessibility text for an icon button which will translate the current page in QuickView mode. */
 "quickview.translate.accessibility.label" = "เปิดใช้งานการแปล";
 
-/* Open the App Store to rate Brave. */
-"RateBrave" = "ให้คะแนน Brave";
+/* Open the App Store to rate Crux. */
+"RateBrave" = "ให้คะแนน Crux";
 
 /* Accessibility label for button increasing font size in display settings of reader mode */
 "ReaderModeBiggerFontButtonAccessibilityLabel" = "เพิ่มขนาดตัวอักษร";
@@ -1864,13 +1864,13 @@
 /* Accessibility hint for the font type buttons in reader mode display settings */
 "ReaderModeFontTypeButtonAccessibilityHint" = "เปลี่ยนประเภทฟอนต์";
 
-/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Brave reader mode from another app. */
+/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Crux reader mode from another app. */
 "ReaderModeLoadingContentDisplayText" = "กำลังโหลดเนื้อหา...";
 
-/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
+/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
 "ReaderModeLoadOriginalLinkText" = "โหลดหน้าเดิม";
 
-/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
+/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
 "ReaderModePageCantShowDisplayText" = "ไม่สามารถแสดงหน้าในมุมมองผู้อ่านได้";
 
 /* Title of a bar that show up when you enter reader mode. */
@@ -2000,40 +2000,40 @@
 "RestoreTabNegativeButtonTitle" = "ไม่มี";
 
 /* Restore Tabs Prompt Description */
-"RestoreTabOnCrashAlertMessage" = "ขออภัย Brave ขัดข้องหรือไม่สามารถปิดได้อย่างถูกต้อง\nต้องการกู้คืนแท็บของคุณหรือไม่";
+"RestoreTabOnCrashAlertMessage" = "ขออภัย Crux ขัดข้องหรือไม่สามารถปิดได้อย่างถูกต้อง\nต้องการกู้คืนแท็บของคุณหรือไม่";
 
 /* Restore Tabs Prompt Title */
-"RestoreTabOnCrashAlertTitle" = "Brave ปิดตัวลงอย่างไม่คาดคิด";
+"RestoreTabOnCrashAlertTitle" = "Crux ปิดตัวลงอย่างไม่คาดคิด";
 
-/* Displayed when Brave Rewards is disabled */
-"rewards.disabledBody" = "เปิดใช้งานเพื่อช่วยสนับสนุน Brave และชุมชน BAT";
+/* Displayed when Crux Rewards is disabled */
+"rewards.disabledBody" = "เปิดใช้งานเพื่อช่วยสนับสนุน Crux และชุมชน BAT";
 
 /* Displayed in the status container when rewards is disabled */
-"rewards.disabledStatusBody" = "การใช้ Brave Rewards จะช่วยสนับสนุน Brave และชุมชน BAT";
+"rewards.disabledStatusBody" = "การใช้ Crux Rewards จะช่วยสนับสนุน Crux และชุมชน BAT";
 
-/* Displayed when Brave Rewards is enabled */
-"rewards.enabledBody" = "คุณกำลังช่วยสนับสนุน Brave และชุมชน BAT";
+/* Displayed when Crux Rewards is enabled */
+"rewards.enabledBody" = "คุณกำลังช่วยสนับสนุน Crux และชุมชน BAT";
 
 /* Displayed in the status container when rewards is enabled but you're not currently supporting any publishers (0 AC count) */
-"rewards.enabledStatusBody" = "ขอบคุณสำหรับการช่วยสนับสนุน Brave และชุมชน BAT!";
+"rewards.enabledStatusBody" = "ขอบคุณสำหรับการช่วยสนับสนุน Crux และชุมชน BAT!";
 
-/* Message of a confirmation dialog shown before resetting Brave Rewards */
-"rewards.settingsResetConfirmationMessage" = "การรีเซตจะลบโปรไฟล์ Brave Rewards ปัจจุบันของคุณ และ Brave Rewards จะไม่ถูกเปิดใช้งานอีกต่อไป";
+/* Message of a confirmation dialog shown before resetting Crux Rewards */
+"rewards.settingsResetConfirmationMessage" = "การรีเซตจะลบโปรไฟล์ Crux Rewards ปัจจุบันของคุณ และ Crux Rewards จะไม่ถูกเปิดใช้งานอีกต่อไป";
 
-/* Title of a confirmation dialog shown before resetting Brave Rewards */
-"rewards.settingsResetConfirmationTitle" = "รีเซ็ต Brave Rewards";
+/* Title of a confirmation dialog shown before resetting Crux Rewards */
+"rewards.settingsResetConfirmationTitle" = "รีเซ็ต Crux Rewards";
 
-/* Title of a button that resets the user's Brave Rewards profile */
+/* Title of a button that resets the user's Crux Rewards profile */
 "rewards.settingsResetTitle" = "รีเซ็ต";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleMessage" = "ช่วยสนับสนุน Brave และชุมชน BAT โดยเปิดใช้งาน Brave Rewards และดูโฆษณาของ Brave";
+"rewards.settingsToggleMessage" = "ช่วยสนับสนุน Crux และชุมชน BAT โดยเปิดใช้งาน Crux Rewards และดูโฆษณาของ Crux";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleTitle" = "เปิด Brave Rewards";
+"rewards.settingsToggleTitle" = "เปิด Crux Rewards";
 
 /* Displayed under verified publishers */
-"rewards.supportingPublisher" = "ผู้สร้างเนื้อหานี้ได้รับการตรวจสอบจาก Brave Creators แล้ว";
+"rewards.supportingPublisher" = "ผู้สร้างเนื้อหานี้ได้รับการตรวจสอบจาก Crux Creators แล้ว";
 
 /* Displayed next to a number representing the total number of publishers supported */
 "rewards.totalSupportedCount" = "จำนวนผู้สร้างเนื้อหาที่คุณช่วยสนับสนุนในเดือนนี้";
@@ -2060,7 +2060,7 @@
 "RewardsInternalsContributionAmount" = "จำนวนการสนับสนุน";
 
 /* No comment provided by engineer. */
-"RewardsInternalsContributionProcessorBraveTokens" = "โทเค็นของ Brave";
+"RewardsInternalsContributionProcessorBraveTokens" = "โทเค็นของ Crux";
 
 /* No comment provided by engineer. */
 "RewardsInternalsContributionProcessorNone" = "ไม่มี";
@@ -2182,7 +2182,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsShare" = "แบ่งปัน";
 
-/* 'Rewards' as in 'Brave Rewards' */
+/* 'Rewards' as in 'Crux Rewards' */
 "RewardsInternalsShareInternalsTitle" = "แชร์ Rewards ภายใน";
 
 /* No comment provided by engineer. */
@@ -2200,7 +2200,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsSupported" = "ได้รับการสนับสนุน";
 
-/* 'Rewards' as in 'Brave Rewards' */
+/* 'Rewards' as in 'Crux Rewards' */
 "RewardsInternalsTitle" = "Rewards ภายใน";
 
 /* No comment provided by engineer. */
@@ -2321,24 +2321,24 @@
 "searchSuggestionsSubtitle" = "คุณต้องการเปิดใช้งานคำแนะนำการค้นหาหรือไม่";
 
 /* Title of an action that allows user to perform a one-click web search for selected text */
-"SearchWithBrave" = "ค้นหาด้วย Brave";
+"SearchWithBrave" = "ค้นหาด้วย Crux";
 
 /* No comment provided by engineer. */
 "sendButtonTitle" = "ส่ง";
 
 /* Message displayed in the crash dialog above the buttons used to select when sending reports */
-"SendCrashReportAlertMessage" = "ต้องการส่งรายงานการขัดข้องเพื่อให้ Brave สามารถแก้ไขปัญหาได้หรือไม่";
+"SendCrashReportAlertMessage" = "ต้องการส่งรายงานการขัดข้องเพื่อให้ Crux สามารถแก้ไขปัญหาได้หรือไม่";
 
 /* Title for prompt displayed to user after the app crashes */
-"SendCrashReportAlertTitle" = "อุ๊ปส์! Brave เกิดการขัดข้อง";
+"SendCrashReportAlertTitle" = "อุ๊ปส์! Crux เกิดการขัดข้อง";
 
 /* Used as a button label for crash dialog prompt */
 "SendReportButtonTitle" = "ส่งรายงาน";
 
-/* A callout that explains how to set Brave as the default browser. This is a markdown string, the ** is for bold. */
-"setDefaultBrowserCalloutTitle" = "**ตั้งค่า Brave เป็นเบราว์เซอร์เริ่มต้นของคุณ และบล็อกโฆษณาในทุกไซต์ที่คุณเข้าชม** แตะที่นี่เพื่อเปิดการตั้งค่าและตั้งค่า Brave เป็นค่าเริ่มต้น";
+/* A callout that explains how to set Crux as the default browser. This is a markdown string, the ** is for bold. */
+"setDefaultBrowserCalloutTitle" = "**ตั้งค่า Crux เป็นเบราว์เซอร์เริ่มต้นของคุณ และบล็อกโฆษณาในทุกไซต์ที่คุณเข้าชม** แตะที่นี่เพื่อเปิดการตั้งค่าและตั้งค่า Crux เป็นค่าเริ่มต้น";
 
-/* Settings item to set the Brave as a default browser on the iOS device. */
+/* Settings item to set the Crux as a default browser on the iOS device. */
 "setDefaultBrowserSettingsCell" = "ตั้งเป็นเบราว์เซอร์เริ่มต้น";
 
 /* No comment provided by engineer. */
@@ -2360,7 +2360,7 @@
 "settings.autocloseTabsSetting" = "ปิดแท็บ";
 
 /* Description of autoclose tabs feature. */
-"settings.autocloseTabsSettingFooter" = "อนุญาตให้ Brave ปิดแท็บที่ไม่ได้ดูเมื่อเร็วๆ นี้โดยอัตโนมัติ";
+"settings.autocloseTabsSettingFooter" = "อนุญาตให้ Crux ปิดแท็บที่ไม่ได้ดูเมื่อเร็วๆ นี้โดยอัตโนมัติ";
 
 /* Description beside the toggle for blocking YouTube distracting elements */
 "settings.blockYouTubeDistractingElementsDesc" = "บล็อกสิ่งรบกวนบน YouTube";
@@ -2392,8 +2392,8 @@
 /* Setting title for 'Media' sections. Media section offerts various options to manipulate media playback */
 "settings.media.rootSetting" = "สื่อ";
 
-/* A toggle label which lets the user always open YouTube urls in Brave */
-"settings.openYouTubeInBrave" = "เปิดลิงก์ YouTube ใน Brave";
+/* A toggle label which lets the user always open YouTube urls in Crux */
+"settings.openYouTubeInBrave" = "เปิดลิงก์ YouTube ใน Crux";
 
 /* No comment provided by engineer. */
 "settings.privacy.screenTimeSetting" = "เปิดใช้งานเวลาที่ใช้บนหน้าจอ";
@@ -2411,13 +2411,13 @@
 "settings.sendCrashReportsTitle" = "ส่งรายงานข้อขัดข้อง";
 
 /* Description to explain the daily usage ping toggle */
-"settings.sendUsagePingDescription" = "ปิงส่วนตัวนี้จะช่วยให้ Brave ประเมินผู้ใช้ที่ใช้งานอยู่ได้";
+"settings.sendUsagePingDescription" = "ปิงส่วนตัวนี้จะช่วยให้ Crux ประเมินผู้ใช้ที่ใช้งานอยู่ได้";
 
 /* Title to explain the daily usage ping toggle */
-"settings.sendUsagePingTitle" = "ส่งปิงการใช้งานรายวันไปยัง Brave โดยอัตโนมัติ";
+"settings.sendUsagePingTitle" = "ส่งปิงการใช้งานรายวันไปยัง Crux โดยอัตโนมัติ";
 
 /* Markdown formatted description under the settings toggle that enables Sponsored Ads. %@ is replaced by a URL and should not be localized. */
-"settings.sponsoredAdsEnabledDescription" = "ช่วยสนับสนุนภารกิจของ Brave ในการสร้างเว็บที่เป็นอิสระและให้ผู้ใช้มาก่อนด้วยโฆษณาสปอนเซอร์ เราวัดประสิทธิภาพโฆษณาแบบเป็นส่วนตัว โดยไม่ระบุตัวตนของคุณ [เรียนรู้เพิ่มเติม](%@)";
+"settings.sponsoredAdsEnabledDescription" = "ช่วยสนับสนุนภารกิจของ Crux ในการสร้างเว็บที่เป็นอิสระและให้ผู้ใช้มาก่อนด้วยโฆษณาสปอนเซอร์ เราวัดประสิทธิภาพโฆษณาแบบเป็นส่วนตัว โดยไม่ระบุตัวตนของคุณ [เรียนรู้เพิ่มเติม](%@)";
 
 /* Title of the settings toggle that enables Sponsored Ads */
 "settings.sponsoredAdsEnabledTitle" = "เปิดใช้งานโฆษณาสปอนเซอร์";
@@ -2480,7 +2480,7 @@
 "shieldEducation.shareTheNewsTitle" = "แบ่งปันข่าวสาร";
 
 /* Subtitle for Shield Education Tracker Ad Warning */
-"shieldEducation.trackerAdWarningSubTitle" = "Brave Shields ปกป้องความเป็นส่วนตัวของคุณทางออนไลน์";
+"shieldEducation.trackerAdWarningSubTitle" = "Crux Shields ปกป้องความเป็นส่วนตัวของคุณทางออนไลน์";
 
 /* Subtitle for Shield Education Tracker Count Share */
 "shieldEducation.trackerCountShareSubtitle" = "ยินดีด้วย คุณเป็นคนพิเศษเลยทีเดียว";
@@ -2494,8 +2494,8 @@
 /* Title for Shield Education Tracker Video Ad Block */
 "shieldEducation.videoAdBlockTitle" = "โฆษณาถูกบล็อกขณะดูวิดีโอบนเว็บไซต์นี้";
 
-/* Title for the Brave Wallet shortcut. Brave Wallet is the name of a product and should not be translated */
-"shortcut.braveWallet" = "Brave Wallet";
+/* Title for the Crux Wallet shortcut. Crux Wallet is the name of a product and should not be translated */
+"shortcut.braveWallet" = "Crux Wallet";
 
 /* Title for the private tab shortcut. */
 "shortcut.privateTab" = "แท็บส่วนตัว";
@@ -2516,7 +2516,7 @@
 "ShortcutItemTitleQRCode" = "สแกน QR Code";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeBraveNewsDescription" = "เปิด Brave News และดูเรื่องเด่นประจำวันนี้";
+"shortcuts.activityTypeBraveNewsDescription" = "เปิด Crux News และดูเรื่องเด่นประจำวันนี้";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeClearHistoryDescription" = "เปิดเบราว์เซอร์ในแท็บใหม่และลบข้อมูลประวัติการเข้าชมเบราว์เซอร์ส่วนตัวทั้งหมด";
@@ -2525,7 +2525,7 @@
 "shortcuts.activityTypeClearHistorySuggestedPhrase" = "ล่้างประวัติการเข้าชมเบราว์เซอร์";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeClearHistoryTitle" = "ล้างประวัติการเข้าชมเบราว์เซอร์ของ Brave";
+"shortcuts.activityTypeClearHistoryTitle" = "ล้างประวัติการเข้าชมเบราว์เซอร์ของ Crux";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeEnableVPNDescription" = "เปิดเบราว์เซอร์ในแท็บใหม่และเปิดใช้งาน VPN";
@@ -2534,7 +2534,7 @@
 "shortcuts.activityTypeEnableVPNSuggestedPhrase" = "เปิดใช้งาน VPN";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeEnableVPNTitle" = "เปิดเบราว์เซอร์ Brave และเปิดใช้งาน VPN";
+"shortcuts.activityTypeEnableVPNTitle" = "เปิดเบราว์เซอร์ Crux และเปิดใช้งาน VPN";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeNewPrivateTabSuggestedPhrase" = "เปิดแท็บส่วนตัวใหม่";
@@ -2555,13 +2555,13 @@
 "shortcuts.activityTypeOpenBookmarksSuggestedPhrase" = "เปิดบุ๊กมาร์ก";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBookmarksTitle" = "เปิดบุ๊กมาร์กของเบราว์เซอร์ Brave";
+"shortcuts.activityTypeOpenBookmarksTitle" = "เปิดบุ๊กมาร์กของเบราว์เซอร์ Crux";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveNewsTitle" = "เปิด Brave News";
+"shortcuts.activityTypeOpenBraveNewsTitle" = "เปิด Crux News";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "เปิด Brave News";
+"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "เปิด Crux News";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenHistoryListDescription" = "เปิดหน้าจอประวัติการเข้าชมเบราว์เซอร์";
@@ -2570,7 +2570,7 @@
 "shortcuts.activityTypeOpenHistoryListSuggestedPhrase" = "เปิดประวัติการเข้าชมเบราว์เซอร์";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenHistoryListTitle" = "เปิดประวัติการเข้าชมเบราว์เซอร์ Brave";
+"shortcuts.activityTypeOpenHistoryListTitle" = "เปิดประวัติการเข้าชมเบราว์เซอร์ Crux";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenPlaylistDescription" = "เริ่มเล่นวิดีโอของคุณในเพลย์ลิสต์";
@@ -2582,7 +2582,7 @@
 "shortcuts.activityTypeOpenPlaylistTitle" = "เปิดเพลย์ลิสต์";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenSyncedTabsDescription" = "เปิดแท็บของ Brave เปิดในอุปกรณ์อื่น";
+"shortcuts.activityTypeOpenSyncedTabsDescription" = "เปิดแท็บของ Crux เปิดในอุปกรณ์อื่น";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenSyncedTabsSuggestedPhrase" = "เปิดแท็บจากอุปกรณ์อื่น";
@@ -2591,7 +2591,7 @@
 "shortcuts.activityTypeOpenSyncedTabsTitle" = "เปิดแท็บจากอุปกรณ์อื่น";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeTabDescription" = "เริ่มค้นหาเว็บไซต์อย่างปลอดภัยด้วย Brave";
+"shortcuts.activityTypeTabDescription" = "เริ่มค้นหาเว็บไซต์อย่างปลอดภัยด้วย Crux";
 
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenBookmarkSuggestedPhrase" = "เปิดเว็บไซต์ที่บุ๊กมาร์ก";
@@ -2602,8 +2602,8 @@
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenWebsiteSuggestedPhrase" = "เปิดเว็บไซต์";
 
-/* Description for opening Brave Settings for altering Siri shortcut. */
-"shortcuts.shortcutOpenApplicationSettingsDescription" = "ตัวเลือกนี้จะเปิดการตั้งค่า Brave หากต้องการเปลี่ยนตัวเลือก Siri ต่างๆ โปรดเลือกรายการเมนู 'Siri & Search' และปรับแต่งตัวเลือกของคุณ";
+/* Description for opening Crux Settings for altering Siri shortcut. */
+"shortcuts.shortcutOpenApplicationSettingsDescription" = "ตัวเลือกนี้จะเปิดการตั้งค่า Crux หากต้องการเปลี่ยนตัวเลือก Siri ต่างๆ โปรดเลือกรายการเมนู 'Siri & Search' และปรับแต่งตัวเลือกของคุณ";
 
 /* Button title that open application settings */
 "shortcuts.shortcutOpenApplicationSettingsTitle" = "เปิดการตั้งค่า";
@@ -2615,7 +2615,7 @@
 "shortcuts.shortcutSettingsClearBrowserHistoryTitle" = "ล่้างประวัติการเข้าชมเบราว์เซอร์";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsEnableVPNDescription" = "ใช้ทางลัดเพื่อเปิดใช้งาน Brave VPN ผ่านทาง Siri - Voice Assistant";
+"shortcuts.shortcutSettingsEnableVPNDescription" = "ใช้ทางลัดเพื่อเปิดใช้งาน Crux VPN ผ่านทาง Siri - Voice Assistant";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsEnableVPNTitle" = "เปิดใช้งาน VPN";
@@ -2626,11 +2626,11 @@
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenBookmarksTitle" = "เปิดบุ๊กมาร์ก";
 
-/* Description of Open Brave News Siri Shortcut in Settings Screen */
-"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "ใช้ทางลัดเพื่อเปิดแท็บใหม่ & แสดง Brave News Feed ผ่าน Siri - Voice Assistant";
+/* Description of Open Crux News Siri Shortcut in Settings Screen */
+"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "ใช้ทางลัดเพื่อเปิดแท็บใหม่ & แสดง Crux News Feed ผ่าน Siri - Voice Assistant";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "เปิด Brave News";
+"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "เปิด Crux News";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenHistoryListDescription" = "ใช้ทางลัดเพื่อเปิดหน้าจอประวัติการเข้าชมเบราว์เซอร์ผ่าน Siri - Voice Assistant";
@@ -2693,10 +2693,10 @@
 "SiteAndShieldsSettings" = "การตั้งค่าเว็บไซต์และชิลด์";
 
 /* Title used when in warning pop-over when domain specific data save appears */
-"socialSharing.domainSpecificDataSavedTitle" = "ฉันบันทึกข้อมูลด้วยการท่องเว็บด้วย Brave ทุกวัน";
+"socialSharing.domainSpecificDataSavedTitle" = "ฉันบันทึกข้อมูลด้วยการท่องเว็บด้วย Crux ทุกวัน";
 
-/* Text used for social sharing together with Brave Shield values */
-"socialSharing.shareDescriptionTitle" = "ฉันบันทึกข้อมูลด้วยการท่องเว็บด้วย Brave ทุกวัน";
+/* Text used for social sharing together with Crux Shield values */
+"socialSharing.shareDescriptionTitle" = "ฉันบันทึกข้อมูลด้วยการท่องเว็บด้วย Crux ทุกวัน";
 
 /* Open search section of settings */
 "StandardTabSearch" = "แท็บทั่วไป";
@@ -2813,7 +2813,7 @@
 "sync.deleteAccount" = "ลบบัญชีซิงค์";
 
 /* Part 1 Description for Alert used action Delete Sync Account. */
-"sync.deleteAccountAlertDescriptionPart1" = "การลบบัญชีจะลบข้อมูลที่เข้ารหัสของคุณออกจากเซิร์ฟเวอร์ของ Brave และปิดการซิงค์บนอุปกรณ์ที่เชื่อมต่อทั้งหมด";
+"sync.deleteAccountAlertDescriptionPart1" = "การลบบัญชีจะลบข้อมูลที่เข้ารหัสของคุณออกจากเซิร์ฟเวอร์ของ Crux และปิดการซิงค์บนอุปกรณ์ที่เชื่อมต่อทั้งหมด";
 
 /* Part 2 Description for Alert used action Delete Sync Account. */
 "sync.deleteAccountAlertDescriptionPart2" = "แต่จะไม่ลบข้อมูลใดๆ ที่เก็บไว้ในเครื่อง";
@@ -2822,13 +2822,13 @@
 "sync.deleteAccountAlertTitle" = "ลบบัญชีซิงค์";
 
 /* Sync Error Description */
-"sync.deprecatedVersionError" = "ดูเหมือนว่ารหัสนี้ถูกสร้างขึ้นบนอุปกรณ์ที่ใช้เวอร์ชันเก่าของ Brave กรุณาอัปเดต Brave ให้เป็นเวอร์ชันล่าสุดบนอุปกรณ์อื่นของคุณ แล้วสร้างรหัสซิงค์ใหม่";
+"sync.deprecatedVersionError" = "ดูเหมือนว่ารหัสนี้ถูกสร้างขึ้นบนอุปกรณ์ที่ใช้เวอร์ชันเก่าของ Crux กรุณาอัปเดต Crux ให้เป็นเวอร์ชันล่าสุดบนอุปกรณ์อื่นของคุณ แล้วสร้างรหัสซิงค์ใหม่";
 
 /* The message displayed in alert when a there is a problem with fetching devices */
 "sync.deviceFetchErrorAlertDescription" = "มีบางอย่างผิดพลาดระหว่างการดึงอุปกรณ์ในซิงค์เชน";
 
 /* Message for alert when the user has restored their device from a backup */
-"sync.deviceRestoreDetectedMessage" = "เหมือนว่าอุปกรณ์ของคุณถูกกู้คืนจากข้อมูลสำรอง ซึ่งอาจส่งผลต่อการทำงานของ Brave Sync หากต้องการใช้งาน Brave Sync ต่อ คุณควรรีเซ็ตและเข้าร่วมระบบซิงค์ใหม่อีกครั้ง";
+"sync.deviceRestoreDetectedMessage" = "เหมือนว่าอุปกรณ์ของคุณถูกกู้คืนจากข้อมูลสำรอง ซึ่งอาจส่งผลต่อการทำงานของ Crux Sync หากต้องการใช้งาน Crux Sync ต่อ คุณควรรีเซ็ตและเข้าร่วมระบบซิงค์ใหม่อีกครั้ง";
 
 /* Title for alert when the user has restored their device from a backup */
 "sync.deviceRestoreDetectedTitle" = "พบการกู้คืน";
@@ -2918,7 +2918,7 @@
 "sync.removeDeviceDefaultName" = "อุปกรณ์";
 
 /* Message for removing last device from Sync */
-"sync.removeLastDeviceMessage" = "ข้อมูลที่ซิงค์ไว้ในขณะนี้จะถูกเก็บรักษาไว้ แต่ข้อมูลทั้งหมดในแคชซิงค์ของ Brave จะถูกลบ คุณจะต้องเริ่มซิงค์เชนใหม่เพื่อซิงค์ข้อมูลอุปกรณ์อีกครั้ง";
+"sync.removeLastDeviceMessage" = "ข้อมูลที่ซิงค์ไว้ในขณะนี้จะถูกเก็บรักษาไว้ แต่ข้อมูลทั้งหมดในแคชซิงค์ของ Crux จะถูกลบ คุณจะต้องเริ่มซิงค์เชนใหม่เพื่อซิงค์ข้อมูลอุปกรณ์อีกครั้ง";
 
 /* Button name for removing last device from Sync */
 "sync.removeLastDeviceRemoveButtonName" = "ลบซิงค์เชน";
@@ -2987,7 +2987,7 @@
 "sync.toDevice" = "ซิงค์กับอุปกรณ์";
 
 /* Sync to existing device description */
-"sync.toDeviceDescription" = "ใช้อุปกรณ์ที่ซิงค์อยู่เปิดเมนูการตั้งค่า Brave และไปที่การตั้งค่าและการซิงค์ เลือก \"เพิ่มอุปกรณ์\" และสแกนโค้ดที่แสดงขึ้นบนหน้าจอ";
+"sync.toDeviceDescription" = "ใช้อุปกรณ์ที่ซิงค์อยู่เปิดเมนูการตั้งค่า Crux และไปที่การตั้งค่าและการซิงค์ เลือก \"เพิ่มอุปกรณ์\" และสแกนโค้ดที่แสดงขึ้นบนหน้าจอ";
 
 /* Description on popup when setting up a sync group fails */
 "sync.unableCreateGroup" = "ซิงค์อุปกรณ์นี้ไม่ได้";
@@ -3002,7 +3002,7 @@
 "sync.validForTooLongError" = "รหัสนี้ไม่ถูกต้อง กรุณาตรวจสอบให้มั่นใจว่าคุณได้ตั้งค่าเวลาและเขตเวลาบนอุปกรณ์ของคุณถูกต้อง";
 
 /* Sync settings welcome */
-"sync.welcome" = "ขั้นตอนแรก คุณจะต้องทำการติดตั้ง Brave บนอุปกรณ์ทั้งหมดที่คุณต้องการซิงค์ จากนั้นหากต้องการผูกอุปกรณ์ทั้งหมดไว้ด้วยกัน ให้เริ่มทำซิงค์เชนที่คุณต้องการใช้งานขึ้นมาเพื่อเชื่อมโยงอุปกรณ์ทั้งหมดของคุณเข้าด้วยกันอย่างปลอดภัย";
+"sync.welcome" = "ขั้นตอนแรก คุณจะต้องทำการติดตั้ง Crux บนอุปกรณ์ทั้งหมดที่คุณต้องการซิงค์ จากนั้นหากต้องการผูกอุปกรณ์ทั้งหมดไว้ด้วยกัน ให้เริ่มทำซิงค์เชนที่คุณต้องการใช้งานขึ้นมาเพื่อเชื่อมโยงอุปกรณ์ทั้งหมดของคุณเข้าด้วยกันอย่างปลอดภัย";
 
 /* Word count title */
 "sync.wordCount" = "จำนวนคำ: %i";
@@ -3034,11 +3034,11 @@
 /* A bullet point explaining the benefits of private browsing */
 "tabGrid.privateBrowsingInfoBulletOneTitle" = "ไม่ทิ้งร่องรอยไว้บนอุปกรณ์ของคุณ";
 
-/* A bullet point explaining the benefits of Brave VPN */
-"tabGrid.privateBrowsingInfoBulletThreeBody" = "Brave VPN เข้ารหัสและปกป้องทุกสิ่งที่คุณทำออนไลน์ แม้จะอยู่นอกเบราว์เซอร์ Brave ก็ตาม";
+/* A bullet point explaining the benefits of Crux VPN */
+"tabGrid.privateBrowsingInfoBulletThreeBody" = "Crux VPN เข้ารหัสและปกป้องทุกสิ่งที่คุณทำออนไลน์ แม้จะอยู่นอกเบราว์เซอร์ Crux ก็ตาม";
 
-/* A bullet point explaining the benefits of Brave VPN */
-"tabGrid.privateBrowsingInfoBulletThreeTitle" = "Brave VPN";
+/* A bullet point explaining the benefits of Crux VPN */
+"tabGrid.privateBrowsingInfoBulletThreeTitle" = "Crux VPN";
 
 /* A bullet point explaining that your browsing data is still visible to the users ISP, network observers, or your employer */
 "tabGrid.privateBrowsingInfoBulletTwoBody" = "โปรดทราบว่าแม้จะอยู่ในหน้าต่างส่วนตัว กิจกรรมการท่องเว็บของคุณอาจยังมองเห็นได้โดย ISP ผู้สังเกตการณ์เครือข่าย หรือโดยนายจ้างของคุณ (หากคุณใช้เครื่อง/เครือข่ายที่ทำงาน)";
@@ -3110,7 +3110,7 @@
 "tabs.settings.autoOpenKeyboardTitle" = "เปิดคีย์บอร์ดโดยอัตโนมัติ";
 
 /* The description of the toggle for user to turn on open link in quick view mode. */
-"tabs.settings.openLinkInQuickViewModeDescription" = "เปิดลิงก์จาก Ask Brave และ Brave Search ในแท็บแสดงตัวอย่าง";
+"tabs.settings.openLinkInQuickViewModeDescription" = "เปิดลิงก์จาก Ask Crux และ Crux Search ในแท็บแสดงตัวอย่าง";
 
 /* The title of the toggle for user to turn on open link in quick view mode. */
 "tabs.settings.openLinkInQuickViewModeTitle" = "เปิดใช้งานแท็บ Quickview";
@@ -3232,14 +3232,14 @@
 /* No comment provided by engineer. */
 "TermsOfService" = "ข้อตกลงการใช้บริการ";
 
-/* Show Brave Browser TOS page from the Privacy section in the settings. */
+/* Show Crux Browser TOS page from the Privacy section in the settings. */
 "TermsOfUse" = "ข้อตกลงในการใช้งาน";
 
 /* Text for button to share referral's QR code. */
 "themeQRCodeShareButton" = "แชร์...";
 
 /* Title for QR popup encouraging users to share the code with their friends. */
-"themeQRCodeShareTitle" = "แชร์ Brave กับเพื่อนของคุณ!";
+"themeQRCodeShareTitle" = "แชร์ Crux กับเพื่อนของคุณ!";
 
 /* Selection to automatically color/style the user interface. */
 "ThemesAutomaticOption" = "อัตโนมัติ";
@@ -3278,13 +3278,13 @@
 "today.addSourceNoFeedsFoundMessage" = "ขออภัย แอดเดรสของฟีดนั้นไม่มีเนื้อหาใดๆ";
 
 /* The action title displayed in the iOS share menu */
-"today.addSourceShareTitle" = "เพิ่มแหล่งที่มาให้กับ Brave News";
+"today.addSourceShareTitle" = "เพิ่มแหล่งที่มาให้กับ Crux News";
 
 /* A header title shown above a button that will allow the user to fetch RSS feeds for a website they have typed in */
 "today.availableRSSFeedsHeaderTitle" = "ฟีด RSS ที่พร้อมใช้งาน";
 
 /* The name of the feature */
-"today.braveToday" = "ข่าว Brave";
+"today.braveToday" = "ข่าว Crux";
 
 /* The name of the feature in settings */
 "today.braveToday.title" = "ข่าวสาร";
@@ -3307,13 +3307,13 @@
 /* No comment provided by engineer. */
 "today.deals" = "ข้อเสนอ";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
-"today.disabledAlertBody" = "Brave News จะหยุดแสดงเนื้อหาจาก %@";
+/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+"today.disabledAlertBody" = "Crux News จะหยุดแสดงเนื้อหาจาก %@";
 
 /* No comment provided by engineer. */
 "today.disabledAlertTitle" = "ปิดการใช้งานแล้ว";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
 "today.disablePublisherContent" = "ซ่อนเนื้อหาจาก %@";
 
 /* No comment provided by engineer. */
@@ -3322,11 +3322,11 @@
 /* No comment provided by engineer. */
 "today.emptyFeedTitle" = "ไม่มีบทความที่จะแสดง";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
 "today.enablePublisherContent" = "อนุญาตเนื้อหาจาก %@";
 
 /* No comment provided by engineer. */
-"today.errorGeneralBody" = "Brave News กำลังประสบปัญหาบางอย่าง โปรดลองอีกครั้ง";
+"today.errorGeneralBody" = "Crux News กำลังประสบปัญหาบางอย่าง โปรดลองอีกครั้ง";
 
 /* No comment provided by engineer. */
 "today.errorGeneralTitle" = "ขออภัย…";
@@ -3352,20 +3352,20 @@
 /* The header above the list of insecure sources */
 "today.insecureSourcesHeader" = "แหล่งที่มาที่ไม่ปลอดภัย - คุณต้องรับผิดชอบความเสี่ยงจากการเพิ่มเอง";
 
-/* Shown above a button that turns on the "Brave News" product in the app. by sources & feeds they mean websites & blogs. */
-"today.introCardBody" = "ติดตามแหล่งที่มาที่ชอบในฟีดเดี่ยว เพียงแค่เปิดแท็บใน Brave, เลื่อนลง และ… สำเร็จ!\nBrave News รองรับด้วยโฆษณาแบบส่วนตัวและไม่ระบุชื่อแล้ว";
+/* Shown above a button that turns on the "Crux News" product in the app. by sources & feeds they mean websites & blogs. */
+"today.introCardBody" = "ติดตามแหล่งที่มาที่ชอบในฟีดเดี่ยว เพียงแค่เปิดแท็บใน Crux, เลื่อนลง และ… สำเร็จ!\nBrave News รองรับด้วยโฆษณาแบบส่วนตัวและไม่ระบุชื่อแล้ว";
 
-/* Shown above a button that turns on the "Brave News" product in the app. */
-"today.introCardTitle" = "เปิด Brave News และไม่พลาดทุกเรื่องราว";
+/* Shown above a button that turns on the "Crux News" product in the app. */
+"today.introCardTitle" = "เปิด Crux News และไม่พลาดทุกเรื่องราว";
 
 /* No comment provided by engineer. */
-"today.isEnabledToggleLabel" = "แสดง Brave News";
+"today.isEnabledToggleLabel" = "แสดง Crux News";
 
 /* No comment provided by engineer. */
 "today.learnMoreTitle" = "ดูข้อมูลเพิ่มเติมเกี่ยวกับข้อมูลของคุณ";
 
-/* 'Brave Offers' is a product name */
-"today.moreBraveOffers" = "ข้อเสนอของ Brave เพิ่มเติม";
+/* 'Crux Offers' is a product name */
+"today.moreBraveOffers" = "ข้อเสนอของ Crux เพิ่มเติม";
 
 /* No comment provided by engineer. */
 "today.noInternet" = "ไม่มีอินเทอร์เน็ต";
@@ -3389,19 +3389,19 @@
 "today.promoted" = "โปรโมทแล้ว";
 
 /* Title for long press action sheet list which has item for rate / hide */
-"today.rateBraveCardActionSheetTitle" = "ให้คะแนน Brave ใน App Store";
+"today.rateBraveCardActionSheetTitle" = "ให้คะแนน Crux ใน App Store";
 
-/* Title for long press action that will hide Brave Rate Card */
+/* Title for long press action that will hide Crux Rate Card */
 "today.rateBraveCardHideActionTitle" = "ซ่อน";
 
 /* Button title / Title for long press action that will perform an action which open AppStore Rate screen */
-"today.rateBraveCardRateActionTitle" = "ให้คะแนน Brave";
+"today.rateBraveCardRateActionTitle" = "ให้คะแนน Crux";
 
-/* Subtitle shown on the Rate Brave Card */
+/* Subtitle shown on the Rate Crux Card */
 "today.rateBraveCardSubtitle" = "บอกเราว่าคุณคิดยังไง!";
 
-/* Title shown on the Rate Brave Card */
-"today.rateBraveCardTitle" = "คุณชอบ Brave ใช่ไหม";
+/* Title shown on the Rate Crux Card */
+"today.rateBraveCardTitle" = "คุณชอบ Crux ใช่ไหม";
 
 /* No comment provided by engineer. */
 "today.refresh" = "รีเฟรช";
@@ -3428,7 +3428,7 @@
 "today.suggestedTitle" = "ที่แนะนำ";
 
 /* No comment provided by engineer. */
-"today.turnOnBraveToday" = "เปิดข่าว Brave";
+"today.turnOnBraveToday" = "เปิดข่าว Crux";
 
 /* A toggle title shown next to a source or channel that the user can unfollow. When tapped switches to 'Follow' */
 "today.unfollowToggleTitle" = "เลิกติดตาม";
@@ -3478,20 +3478,20 @@
 /* Title for error alert when a VCard contact file cannot be parsed or opened */
 "VCard.unableToOpenContactErrorTitle" = "ไม่สามารถเปิดผู้ติดต่อได้";
 
-/* Version number of Brave shown in settings */
+/* Version number of Crux shown in settings */
 "VersionTemplate" = "เวอร์ชัน %1$@ (%2$@)";
 
 /* Label that says where to view an item. '%@' is a placeholder and will include things like 'Instagram', 'unsplash'. The full label will look like 'View  on Instagram'. */
 "ViewOn" = "ดูบน %@";
 
 /* Explanation for warning alert why the microphone access required. */
-"voice.search.microphone.description.required" = "โปรดอนุญาตให้เข้าถึงไมโครโฟนในการตั้งค่าระบบ iOS เพื่อให้ Brave ใช้การค้นหาด้วยเสียงโดยไม่เปิดเผยตัวตน";
+"voice.search.microphone.description.required" = "โปรดอนุญาตให้เข้าถึงไมโครโฟนในการตั้งค่าระบบ iOS เพื่อให้ Crux ใช้การค้นหาด้วยเสียงโดยไม่เปิดเผยตัวตน";
 
 /* Title for warning alert microphone access is required. */
 "voice.search.microphone.title.required" = "ต้องใช้การเข้าถึงไมโครโฟน";
 
 /* Disclaimer for screen to search using voice. */
-"voice.search.screen.disclaimer" = "Brave จะไม่จัดเก็บหรือแบ่งปันการค้นหาด้วยเสียงของคุณ";
+"voice.search.screen.disclaimer" = "Crux จะไม่จัดเก็บหรือแบ่งปันการค้นหาด้วยเสียงของคุณ";
 
 /* The date your wallet was created */
 "WalletCreationDate" = "วันที่สร้างวอลเล็ท";

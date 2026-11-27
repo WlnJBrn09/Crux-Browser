@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Brave Authors. All rights reserved.
+// Copyright (c) 2022 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -20,9 +20,9 @@
 
 namespace p3a {
 
-constexpr char kTestExpressHistogramName[] = "Brave.Core.UsageDaily";
-constexpr char kTestSlowHistogramName[] = "Brave.Core.UsageMonthly";
-constexpr char kTestTypicalHistogramName[] = "Brave.Core.IsDefault";
+constexpr char kTestExpressHistogramName[] = "Crux.Core.UsageDaily";
+constexpr char kTestSlowHistogramName[] = "Crux.Core.UsageMonthly";
+constexpr char kTestTypicalHistogramName[] = "Crux.Core.IsDefault";
 
 class P3AServiceTest : public testing::Test {
  public:

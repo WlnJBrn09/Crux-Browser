@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -8,7 +8,7 @@
 #include "base/logging.h"
 #include "testing/gtest/include/gtest/gtest.h"
 
-// A workaround for Brave CIs.
+// A workaround for Crux CIs.
 // TestBrowserUi don't want to run when the system is set to use dark theme on
 // Windows. If dark theme is detected Chromium code calls GTEST_SKIP in
 // ShowAndVerifyUi. Our CIs are set up with light theme, but occasionally tests
@@ -26,7 +26,7 @@
 // GTEST_SKIP works.
 #undef GTEST_SKIP
 #define GTEST_SKIP() \
-  LOG(WARNING) << "Brave: forcing test to run. Original Chromium behavior: "
+  LOG(WARNING) << "Crux: forcing test to run. Original Chromium behavior: "
 
 #include <chrome/browser/ui/test/test_browser_ui.cc>
 #undef GTEST_SKIP

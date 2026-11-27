@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -138,7 +138,7 @@ CWV_EXPORT
 @end
 
 /// A CWVWebView with Chrome tab helpers attached and the ability to handle
-/// some Brave specific features
+/// some Crux specific features
 CWV_EXPORT
 @interface BraveWebView : CWVWebView
 
@@ -187,7 +187,7 @@ CWV_EXPORT
 
 CWV_EXPORT
 @interface BraveWebView (BraveAccountWebUI)
-/// The dialog mode the Brave Account WebUI page is served in.
+/// The dialog mode the Crux Account WebUI page is served in.
 /// Set before loading brave://account; read back by the page through
 /// `brave_account::mojom::DialogController::GetDialogMode()`.
 @property(nonatomic) BraveAccountDialogMode braveAccountDialogMode;
@@ -198,7 +198,7 @@ CWV_EXPORT
 
 CWV_EXPORT
 @interface BraveWebView (Wallet)
-/// A bridge for handling Brave Wallet WebUI page actions
+/// A bridge for handling Crux Wallet WebUI page actions
 @property(nonatomic, weak, nullable) id<WalletPageHandlerBridge>
     walletPageHandler;
 /// A bridge for handling wallet provider actions
@@ -253,13 +253,13 @@ CWV_EXPORT
 
 CWV_EXPORT
 @interface BraveWebView (BraveTalk)
-/// A bridge for handling Brave Talk tab features
+/// A bridge for handling Crux Talk tab features
 - (void)setBraveTalkHelper:(id<BraveTalkTabHelperBridge>)braveTalkHelper;
 @end
 
 CWV_EXPORT
 @interface BraveWebView (BraveSearchHelper)
-/// A bridge for handling Brave Search helper script messages
+/// A bridge for handling Crux Search helper script messages
 @property(nonatomic, weak, nullable) id<BraveSearchMakeDefaultTabHelperBridge>
     braveSearchHelper;
 @end

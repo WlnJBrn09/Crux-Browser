@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * you can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -12,7 +12,7 @@
 
 namespace {
 
-// The Brave publisher key that is accepted in addition to upstream's
+// The Crux publisher key that is accepted in addition to upstream's
 // kPublisherKeyHash. This key may be used to verify updates of the browser
 // itself. If you change this constant, then you will likely also need to change
 // the associated file crx-private-key.der, which is not in Git, and crx_pkhash

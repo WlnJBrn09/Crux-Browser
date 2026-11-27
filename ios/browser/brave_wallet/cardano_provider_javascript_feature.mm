@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -274,7 +274,7 @@ CardanoProviderJavaScriptFeature::GetScripts() const {
   if (!IsAllowed(prefs) || !IsCardanoDAppSupportEnabled() ||
       !IsDefaultCardanoWalletBrave(prefs) || !IsWalletCreated(prefs)) {
     // Dont inject the wallet script if wallet is not enabled for this profile,
-    // Cardano dApp support is disabled, Brave is not set as the default Cardano
+    // Cardano dApp support is disabled, Crux is not set as the default Cardano
     // wallet provider, or the user hasn't created a wallet yet.
     return {};
   }

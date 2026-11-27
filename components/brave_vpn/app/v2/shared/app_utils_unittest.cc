@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -30,7 +30,7 @@ TEST(AppUtilsTest, UserDataDirHasCompanyAndProduct) {
     EXPECT_EQ(dir.BaseName().value(), FILE_PATH_LITERAL("app"))
         << "is_privileged_process=" << is_privileged_process;
     EXPECT_EQ(dir.DirName().BaseName().value(),
-              FILE_PATH_LITERAL("BraveSoftware"))
+              FILE_PATH_LITERAL("CruxBrowser"))
         << "is_privileged_process=" << is_privileged_process;
   }
 }
@@ -46,13 +46,13 @@ TEST(AppUtilsTest, PrivilegedDiffersFromUser) {
 // Bundled: walk up to the enclosing ".framework" ancestor.
 TEST(AppUtilsTest, ResolveFrameworkBundledFindsAncestor) {
   const base::FilePath exe_dir(FILE_PATH_LITERAL(
-      "/Apps/Brave.app/Contents/Frameworks/Brave Framework.framework/"
-      "Versions/1/Helpers/Brave VPN Agent.app/Contents/MacOS"));
+      "/Apps/Crux.app/Contents/Frameworks/Crux Framework.framework/"
+      "Versions/1/Helpers/Crux VPN Agent.app/Contents/MacOS"));
 
   EXPECT_EQ(
       ResolveFrameworkPath(exe_dir, /*am_i_bundled=*/true),
       base::FilePath(FILE_PATH_LITERAL(
-          "/Apps/Brave.app/Contents/Frameworks/Brave Framework.framework")));
+          "/Apps/Crux.app/Contents/Frameworks/Crux Framework.framework")));
 }
 
 // Bundled but no ".framework" ancestor: returns empty and (crucially)
@@ -71,7 +71,7 @@ TEST(AppUtilsTest, ResolveFrameworkStandaloneFindsSibling) {
   ASSERT_TRUE(temp.CreateUniqueTempDir());
 
   const base::FilePath framework =
-      temp.GetPath().Append(FILE_PATH_LITERAL("Brave Framework.framework"));
+      temp.GetPath().Append(FILE_PATH_LITERAL("Crux Framework.framework"));
   ASSERT_TRUE(base::CreateDirectory(framework));
   ASSERT_TRUE(base::CreateDirectory(
       temp.GetPath().Append(FILE_PATH_LITERAL("Resources"))));

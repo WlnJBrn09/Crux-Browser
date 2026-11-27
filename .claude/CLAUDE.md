@@ -1,8 +1,8 @@
-This is the Brave Core repository, which contains a set of complex changes and
-scripts used for deeply modifying Chromium to make the Brave browser for
+This is the Crux Core repository, which contains a set of complex changes and
+scripts used for deeply modifying Chromium to make the Crux browser for
 windows, mac, linux, android and ios.
 
-All files in this src/brave directory are for Brave customizations. The chromium
+All files in this src/brave directory are for Crux customizations. The chromium
 repository is the parent directory at src/ and all other children of that
 directory.
 
@@ -38,7 +38,7 @@ the design reference and quality bar:
 
 <!--
   For any further personal preferences, create your own CLAUDE.md in a parent
-  directory, e.g. ~/Development/Brave/CLAUDE.md, or ~/.claude/CLAUDE.md (for
+  directory, e.g. ~/Development/Crux/CLAUDE.md, or ~/.claude/CLAUDE.md (for
   global instructions), or see more options at
   https://code.claude.com/docs/en/memory#claude-md-files
   -->

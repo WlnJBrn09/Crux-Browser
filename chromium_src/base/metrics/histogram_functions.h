@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -6,7 +6,7 @@
 #ifndef BRAVE_CHROMIUM_SRC_BASE_METRICS_HISTOGRAM_FUNCTIONS_H_
 #define BRAVE_CHROMIUM_SRC_BASE_METRICS_HISTOGRAM_FUNCTIONS_H_
 
-// We use negative integers when defining Brave-specific PageActionIconType
+// We use negative integers when defining Crux-specific PageActionIconType
 // values to avoid conflicting with upstream values. However,
 // UmaHistogramEnumeration performs a DCHECK_LE to confirm that all
 // PageActionIconType values are less than T::kMaxValue and it casts the sample

@@ -1,7 +1,7 @@
-/* The title of the screen explaining Brave Shields */
-"AboutBraveShields" = "關於 Brave Shields";
+/* The title of the screen explaining Crux Shields */
+"AboutBraveShields" = "關於 Crux Shields";
 
-/* The body of the screen explaining Brave Shields */
+/* The body of the screen explaining Crux Shields */
 "AboutBraveShieldsBody" = "網站通常會透過 Cookie 和指令碼嘗試識別您和您使用的裝置，藉此掌握您的身分及瞭解您使用網路的情形，進而追蹤您在每個網站上的行為。\n\nBrave 會封鎖這些項目，讓您能在不受追蹤的情況下自在瀏覽。";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "已封鎖\n廣告";
 
-/* A discription of the Brave Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "**Brave 播放器**是您通往無廣告且不中斷影片體驗的鑰匙。";
+/* A discription of the Crux Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "**Crux 播放器**是您通往無廣告且不中斷影片體驗的鑰匙。";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "為我調整防護";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "此網站已開始封鎖部分廣告封鎖程式，表示其網站可能不會正常運作。";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "若要解決此問題，Brave 可為您調整防護設定。調整後，您就能試著改在 Brave 播放器中觀看此內容。";
+"AntiAdBlockWarningDescription2" = "若要解決此問題，Crux 可為您調整防護設定。調整後，您就能試著改在 Crux 播放器中觀看此內容。";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "保留目前設定";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "封鎖 JavaScript (可能會影響網站運作)。";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Brave 播放器";
+"BravePlayer" = "Crux 播放器";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "一律使用 Brave 播放器開啟此網站的影片";
+"BravePlayerAlwaysOpenYouTubeLinks" = "一律使用 Crux 播放器開啟此網站的影片";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "試用看看";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "現在不要";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "Brave 播放器可讓您觀看影片不中斷。";
+"BravePlayerInfoMessage" = "Crux 播放器可讓您觀看影片不中斷。";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "改在 Brave 播放器中觀看";
+"BravePlayerInfoTitle" = "改在 Crux 播放器中觀看";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "進階控制項";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "如果這個網站貌似無法正常運作，請嘗試關閉 Shields";
 
-/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
-"BraveShieldsStatusTitle" = "Brave Shields";
+/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
+"BraveShieldsStatusTitle" = "Crux Shields";
 
-/* Context: The 'Down' in 'Brave Shields Down' */
+/* Context: The 'Down' in 'Crux Shields Down' */
 "BraveShieldsStatusValueDown" = "關閉";
 
-/* Context: The 'Up' in 'Brave Shields Up' */
+/* Context: The 'Up' in 'Crux Shields Up' */
 "BraveShieldsStatusValueUp" = "開啟";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "點兩下即可切換 Brave Shields";
+"BraveShieldsToggleHint" = "點兩下即可切換 Crux Shields";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "內容過濾";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "預設篩選清單";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "因為您要求積極封鎖追蹤器和廣告，Brave 將在首次網路連線之前封此網站。";
+"DomainBlockedPageDescription" = "因為您要求積極封鎖追蹤器和廣告，Crux 將在首次網路連線之前封此網站。";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Brave 已防止下列網站載入：";
+"DomainBlockedPageMessage" = "Crux 已防止下列網站載入：";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "此網站可能會嘗試在其他網站追蹤您";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "選擇一個選項";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "讓 Brave 的開發人員知道此網站無法如預期運作：";
+"ReportBrokenSiteBody1" = "讓 Crux 的開發人員知道此網站無法如預期運作：";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "注意：傳送至 Brave 伺服器的報告會包括網址、Brave 版本號碼、Shields 設定、VPN 狀態和語言設定。";
+"ReportBrokenSiteBody2" = "注意：傳送至 Crux 伺服器的報告會包括網址、Crux 版本號碼、Shields 設定、VPN 狀態和語言設定。";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "提交";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "此網站在盾牌開啟時運作不正常嗎？";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "如果此網站看起來不太正常，請嘗試停用盾牌。這可能會削弱 Brave 的隱私保護。[瞭解詳情](%@)";
+"shields.siteSeemsBroken" = "如果此網站看起來不太正常，請嘗試停用盾牌。這可能會削弱 Crux 的隱私保護。[瞭解詳情](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "來源 URL";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "個追蹤程式、廣告等已封鎖";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Brave Shields 全域預設";
+"ShieldsDefaults" = "Crux Shields 全域預設";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "這些是 Shields 對新網站的預設設定。變更這些設定不會影響現有的個別網站設定。";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "您目前是在沒有 Brave 隱私防護的情況下瀏覽此網站。開啟 Shields 時無法正常瀏覽嗎？";
+"ShieldsDownDisclaimer" = "您目前是在沒有 Crux 隱私防護的情況下瀏覽此網站。開啟 Shields 時無法正常瀏覽嗎？";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "日";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "應用程式關閉";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "當 Brave 應用程式關閉／重新啟動時，瀏覽資料會自動粉碎";
+"ShredOnAppCloseDescription" = "當 Crux 應用程式關閉／重新啟動時，瀏覽資料會自動粉碎";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "網站分頁關閉";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "網站不安全";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "感謝您讓 Brave 的開發人員知悉此網站發生錯誤。我們將盡力予以修正！";
+"SiteReportedBody" = "感謝您讓 Crux 的開發人員知悉此網站發生錯誤。我們將盡力予以修正！";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "謝謝";

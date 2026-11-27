@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -41,7 +41,7 @@ class MenuRunner;
 namespace page_actions {
 
 // Drives the Partitioned Storage page action (container indicator): shows the
-// action with container icon/name when the tab is in a Brave container, hides
+// action with container icon/name when the tab is in a Crux container, hides
 // it otherwise.
 class PartitionedStoragePageActionController {
  public:

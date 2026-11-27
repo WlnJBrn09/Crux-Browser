@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -12,7 +12,7 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-/// A wrapper to obtain a Brave or Chromium keyed service based on the current
+/// A wrapper to obtain a Crux or Chromium keyed service based on the current
 /// browser state.
 ///
 /// Create a subclass of this class for each factory you want to expose to Swift

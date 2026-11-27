@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -27,7 +27,7 @@ using content_settings::mojom::ContentSettingsType;
 using PatternsByWebcompatTypeMap = base::flat_map<ContentSettingsType, std::vector<ContentSettingsPattern>>;
 
 // The WebcompatExceptionsService loads a list of site-specific webcompat
-// exceptions from the Brave Local Data component and provides these exceptions
+// exceptions from the Crux Local Data component and provides these exceptions
 // as needed. GetPatterns can be called by any thread, because
 // HostContentSettingsMap requires it.
 class WebcompatExceptionsService

@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Brave Authors. All rights reserved.
+// Copyright (c) 2022 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -18,10 +18,10 @@ constexpr char kDaysInMonthPrefName[] = "brave.feature_usage.days_in_month";
 constexpr char kDaysInWeekPrefName[] = "brave.feature_usage.days_in_week";
 
 constexpr char kNewUserReturningHistogramName[] =
-    "Brave.Feature.NewUserReturning";
-constexpr char kDaysInMonthHistogramName[] = "Brave.Feature.DaysInMonth";
-constexpr char kDaysInWeekHistogramName[] = "Brave.Feature.DaysInWeek";
-constexpr char kLastUsageTimeHistogramName[] = "Brave.Feature.LastUsageTime";
+    "Crux.Feature.NewUserReturning";
+constexpr char kDaysInMonthHistogramName[] = "Crux.Feature.DaysInMonth";
+constexpr char kDaysInWeekHistogramName[] = "Crux.Feature.DaysInWeek";
+constexpr char kLastUsageTimeHistogramName[] = "Crux.Feature.LastUsageTime";
 
 class FeatureUsageTest : public testing::Test {
  public:

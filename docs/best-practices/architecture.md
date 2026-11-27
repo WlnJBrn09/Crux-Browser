@@ -30,7 +30,7 @@ dependencies. **Code in a lower layer must never depend on a higher layer.**
   — but never on embedder code (`//chrome`, `//android_webview`)
 - Components shared with iOS must either have **zero `//content` dependencies**
   or use a **layered component structure** (`core/` + `content/`)
-- In Brave: `brave/browser/` is the embedder layer, `brave/components/` is the
+- In Crux: `brave/browser/` is the embedder layer, `brave/components/` is the
   components layer. The same downward-only rules apply.
 
 ---
@@ -678,7 +678,7 @@ static void MaybeCreateForWebContents(content::WebContents* web_contents) {
 
 **New keyed service factories on desktop should inherit from
 `ProfileKeyedServiceFactory`** rather than the older
-`BrowserContextKeyedServiceFactory`. See the Brave keyed services documentation.
+`BrowserContextKeyedServiceFactory`. See the Crux keyed services documentation.
 
 ---
 
@@ -1212,9 +1212,9 @@ add it to the legacy `brave_constants.h`. For environment-aware URLs, use
 ```cpp
 // ❌ WRONG - duplicated across components
 // components/brave_rewards/common/constants.h
-inline constexpr char kGate3Url[] = "https://gate3.brave.com";
+inline constexpr char kGate3Url[] = "https://gate3.crux.browser";
 // components/brave_wallet/common/constants.h
-inline constexpr char kGate3Url[] = "https://gate3.brave.com";
+inline constexpr char kGate3Url[] = "https://gate3.crux.browser";
 
 // ✅ CORRECT - shared via brave_domains/urls.h
 GURL GetGate3URL();  // environment-aware, uses GetServicesDomain()
@@ -1922,7 +1922,7 @@ FooFeature(Profile& profile) : profile_(profile) {}
 
 ## ✅ Own Tab-Scoped Features in `BraveTabFeatures`
 
-**A Brave feature scoped to a tab is a plain class held as a `std::unique_ptr`
+**A Crux feature scoped to a tab is a plain class held as a `std::unique_ptr`
 member of `BraveTabFeatures` and created in its `Init()`, not a
 `WebContentsUserData` tab helper attached in `brave::AttachTabHelpers()`.**
 Upstream is moving every desktop tab helper this way

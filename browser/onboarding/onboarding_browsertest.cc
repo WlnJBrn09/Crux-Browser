@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -44,7 +44,7 @@ class OnboardingBrowserTest : public InProcessBrowserTest {
     if (!InProcessBrowserTest::SetUpUserDataDirectory()) {
       return false;
     }
-    // Brave was installed just now, so the highlight may still be shown.
+    // Crux was installed just now, so the highlight may still be shown.
     return base::WriteFile(base::PathService::CheckedGet(chrome::DIR_USER_DATA)
                                .Append(chrome::kFirstRunSentinel),
                            "");

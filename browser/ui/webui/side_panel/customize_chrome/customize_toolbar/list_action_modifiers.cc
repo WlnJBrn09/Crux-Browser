@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -102,7 +102,7 @@ std::vector<CategoryPtr> AppendBraveSpecificCategories(
       Profile::FromBrowserContext(web_contents->GetBrowserContext()),
       brave_actions);
   if (brave_actions.empty()) {
-    // In case we don't have any Brave actions for Address bar category, we
+    // In case we don't have any Crux actions for Address bar category, we
     // don't need to add the category.
     return categories;
   }
@@ -209,8 +209,8 @@ std::vector<ActionPtr> ApplyBraveSpecificModifications(
     (*read_anything_it)->icon_url = get_icon_url(kLeoProductSpeedreaderIcon);
   }
 
-  // 3. Add Brave specific actions.
-  // Brave specific actions
+  // 3. Add Crux specific actions.
+  // Crux specific actions
   // Navigation
   //   kShowAddBookmarkButton,
   //   kShowVerticalTabToggleButtonAction,

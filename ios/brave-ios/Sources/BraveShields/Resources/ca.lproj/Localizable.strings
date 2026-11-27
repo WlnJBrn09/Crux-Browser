@@ -1,7 +1,7 @@
-/* The title of the screen explaining Brave Shields */
-"AboutBraveShields" = "Sobre Escuts de Brave";
+/* The title of the screen explaining Crux Shields */
+"AboutBraveShields" = "Sobre Escuts de Crux";
 
-/* The body of the screen explaining Brave Shields */
+/* The body of the screen explaining Crux Shields */
 "AboutBraveShieldsBody" = "Els llocs sovint inclouen galetes i scripts que intenten identificar-te a tu i al teu dispositiu. Volen esbrinar qui ets i seguir-te al web, fent un rastrejament de què fas a cada lloc.\n\nBrave bloqueja aquestes coses perquè puguis navegar sense ser perseguit.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "Anuncis\nBloquejats";
 
-/* A discription of the Brave Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "**Brave Player** és el teu bitllet per a una experiència de vídeo sense anuncis i sense interrupcions.";
+/* A discription of the Crux Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "**Crux Player** és el teu bitllet per a una experiència de vídeo sense anuncis i sense interrupcions.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "Ajusta els escuts per a mi";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "Aquest lloc ha començat a bloquejar alguns bloquejadors d'anuncis, la qual cosa significa que és possible que el seu lloc no funcioni com s'esperava.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "Per solucionar aquest problema, Brave pot ajustar la configuració dels escuts. Un cop ajustat, pots provar de veure aquest contingut a Brave Player.";
+"AntiAdBlockWarningDescription2" = "Per solucionar aquest problema, Crux pot ajustar la configuració dels escuts. Un cop ajustat, pots provar de veure aquest contingut a Crux Player.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "Manté la configuració actual";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "Bloqueja JavaScript (pot trencar enllaços).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Brave Player";
+"BravePlayer" = "Crux Player";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "Obre sempre els vídeos d'aquest lloc amb Brave Player";
+"BravePlayerAlwaysOpenYouTubeLinks" = "Obre sempre els vídeos d'aquest lloc amb Crux Player";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "Intenta-ho";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "Ara no";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "Brave Player et permet veure vídeos sense interrupcions.";
+"BravePlayerInfoMessage" = "Crux Player et permet veure vídeos sense interrupcions.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "Mira-ho a Brave Player";
+"BravePlayerInfoTitle" = "Mira-ho a Crux Player";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "Controls avançats";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "Si aquest enllaç apareix trencat, prova de desactivar Escuts";
 
-/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
-"BraveShieldsStatusTitle" = "Escuts de Brave";
+/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
+"BraveShieldsStatusTitle" = "Escuts de Crux";
 
-/* Context: The 'Down' in 'Brave Shields Down' */
+/* Context: The 'Down' in 'Crux Shields Down' */
 "BraveShieldsStatusValueDown" = "Avall";
 
-/* Context: The 'Up' in 'Brave Shields Up' */
+/* Context: The 'Up' in 'Crux Shields Up' */
 "BraveShieldsStatusValueUp" = "Amunt";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "Fes doble toc per activar Escuts de Brave";
+"BraveShieldsToggleHint" = "Fes doble toc per activar Escuts de Crux";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "Filtració del contingut";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "Llistes de filtres per defecte";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "Com que has demanat bloquejar agressivament els elements de rastrejament i anuncis, Brave està bloquejant aquest lloc abans de la primera connexió de xarxa.";
+"DomainBlockedPageDescription" = "Com que has demanat bloquejar agressivament els elements de rastrejament i anuncis, Crux està bloquejant aquest lloc abans de la primera connexió de xarxa.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Brave ha impedit que es carregui el lloc següent:";
+"DomainBlockedPageMessage" = "Crux ha impedit que es carregui el lloc següent:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "Aquesta pàgina web et pot intentar rastrejar a altres pàgines";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "Selecciona una opció";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "Fes saber als desenvolupadors de Brave que aquesta web no funciona adequadament:";
+"ReportBrokenSiteBody1" = "Fes saber als desenvolupadors de Crux que aquesta web no funciona adequadament:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "Nota: L'informe enviat als servidors de Brave inclourà l'adreça del lloc, el número de la versió de Brave, la configuració d'Escuts, l'estat de la VPN i la configuració de la llengua.";
+"ReportBrokenSiteBody2" = "Nota: L'informe enviat als servidors de Crux inclourà l'adreça del lloc, el número de la versió de Crux, la configuració d'Escuts, l'estat de la VPN i la configuració de la llengua.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "Envia";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "El lloc no funciona correctament amb Escuts activat?";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "Si aquest lloc sembla avariat, prova de desactivar els Escuts. Això pot reduir les proteccions de privacitat de Brave. [Més informació](%@)";
+"shields.siteSeemsBroken" = "Si aquest lloc sembla avariat, prova de desactivar els Escuts. Això pot reduir les proteccions de privacitat de Crux. [Més informació](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "URL d'origen";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "rastrejadors, anuncis i més bloquejats";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Valors predeterminats globals d'Escuts de Brave";
+"ShieldsDefaults" = "Valors predeterminats globals d'Escuts de Crux";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "Aquestes són les proteccions predeterminades d'Escuts pels nous llocs web. Si les canvies, no afectarà la configuració existent per a cada lloc web.";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "Estàs navegant per aquest lloc sense les proteccions de privacitat de Brave. No funciona correctament amb Escuts?";
+"ShieldsDownDisclaimer" = "Estàs navegant per aquest lloc sense les proteccions de privacitat de Crux. No funciona correctament amb Escuts?";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "d";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "Tancament de l'app";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "Les dades de navegació es trituren automàticament quan es tanca / reinicia l'aplicació Brave";
+"ShredOnAppCloseDescription" = "Les dades de navegació es trituren automàticament quan es tanca / reinicia l'aplicació Crux";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "Pestanyes del lloc tancades";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "El lloc no és segur";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "Gràcies per fer saber als desenvolupadors de Brave que hi ha un problema amb aquest lloc web. Farem tot el que puguem per arreglar-lo!";
+"SiteReportedBody" = "Gràcies per fer saber als desenvolupadors de Crux que hi ha un problema amb aquest lloc web. Farem tot el que puguem per arreglar-lo!";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "Gràcies";

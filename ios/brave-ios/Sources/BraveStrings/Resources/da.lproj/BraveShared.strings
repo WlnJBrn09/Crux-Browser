@@ -5,7 +5,7 @@
 "AccessPhotoDeniedAlertMessage" = "Dette giver dig mulighed for at gemme billedet på din kamerarulle.";
 
 /* See http://mzl.la/1G7uHo7 */
-"AccessPhotoDeniedAlertTitle" = "Brave vil gerne have adgang til dine billeder";
+"AccessPhotoDeniedAlertTitle" = "Crux vil gerne have adgang til dine billeder";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "addBookmarkTitle" = "Tilføj bogmærke";
@@ -19,7 +19,7 @@
 /* Cell title for add folder action */
 "AddFolderActionCellTitle" = "Ny mappe";
 
-/* Settings item that opens instructions for adding Brave to the iOS dock. */
+/* Settings item that opens instructions for adding Crux to the iOS dock. */
 "addToDockSettingsCell" = "Føj til Dock";
 
 /* Add to favorites share action. */
@@ -28,8 +28,8 @@
 /* Title for the button to add a new website bookmark. */
 "AddToMenuItem" = "Tilføj bogmærke";
 
-/* Text for the toggle switch to clear 'Brave Ads' data in settings */
-"ads.braveAdsDataToggleOption" = "Data om Brave Ads";
+/* Text for the toggle switch to clear 'Crux Ads' data in settings */
+"ads.braveAdsDataToggleOption" = "Data om Crux Ads";
 
 /* Setting to always request the desktop version of a website. */
 "AlwaysRequestDesktopSite" = "Anmod altid om skrivebordswebsted";
@@ -40,11 +40,11 @@
 /* Setting preference to always show the browser tabs bar. */
 "AlwaysShow" = "Til";
 
-/* Title for Ask Brave menu item. Brave is the company name and should not be translated */
-"AskBraveMenuItem" = "Spørg Brave";
+/* Title for Ask Crux menu item. Crux is the company name and should not be translated */
+"AskBraveMenuItem" = "Spørg Crux";
 
-/* Touch ID or PIN entry prompt subtitle when accessing Brave with the Browser Lock feature enabled */
-"AuthenticationLoginsTouchReason" = "Dette autentificerer din adgang til Brave";
+/* Touch ID or PIN entry prompt subtitle when accessing Crux with the Browser Lock feature enabled */
+"AuthenticationLoginsTouchReason" = "Dette autentificerer din adgang til Crux";
 
 /* Label for Cancel button */
 "AuthPromptAlertCancelButtonTitle" = "Annuller";
@@ -121,16 +121,16 @@
 /* Settings autofill section title */
 "autofill.settings.title" = "AutoFyld";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
+/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
 "backgroundDownloadingSubtitle" = "%@";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
+/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
 "backgroundDownloadingSubtitleWithExpectedSize" = "%1$@ af %2$@";
 
-/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %lld is replaced with the number of active downloads */
+/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %lld is replaced with the number of active downloads */
 "backgroundDownloadingTitleMultiDownload" = "Downloader %lld filer";
 
-/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %@ is replaced with a file name */
+/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %@ is replaced with a file name */
 "backgroundDownloadingTitleSingleDownload" = "Downloader \"%@\"";
 
 /* cookie settings option */
@@ -188,46 +188,46 @@
 "BookmarkUrlPlaceholderText" = "Adresse";
 
 /* Button to show the brave panel */
-"BravePanel" = "Brave-panel";
+"BravePanel" = "Crux-panel";
 
 /* No comment provided by engineer. */
-"BraveRewardsAdNotificationTitle" = "Brave-belønninger";
+"BraveRewardsAdNotificationTitle" = "Crux-belønninger";
 
 /* No comment provided by engineer. */
 "BraveRewardsOpen" = "Åbn";
 
-/* Brave Rewards title in settings */
+/* Crux Rewards title in settings */
 "BraveRewardsSettingsTitle" = "Rewards";
 
-/* Brave Rewards title */
-"BraveRewardsTitle" = "Brave-belønninger";
+/* Crux Rewards title */
+"BraveRewardsTitle" = "Crux-belønninger";
 
-/* Brave Search Banner Promotion description content in Search Suggestions */
-"braveSearchPromotion.bannerDescription" = "Brave Search laver ikke profiler på dig.";
+/* Crux Search Banner Promotion description content in Search Suggestions */
+"braveSearchPromotion.bannerDescription" = "Crux Search laver ikke profiler på dig.";
 
-/* Brave Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
+/* Crux Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
 "braveSearchPromotion.bannerMaybeLaterButtonTitle" = "Måske senere";
 
-/* Brave Search Banner Promotion title in Search Suggestions */
+/* Crux Search Banner Promotion title in Search Suggestions */
 "braveSearchPromotion.bannerTitle" = "Støt uafhængig søgning med bedre privatliv";
 
-/* Brave Search Banner Promotion title for try button in Search Suggestions */
-"braveSearchPromotion.bannerTryButtonTitle" = "Prøv Brave-søgninger";
+/* Crux Search Banner Promotion title for try button in Search Suggestions */
+"braveSearchPromotion.bannerTryButtonTitle" = "Prøv Crux-søgninger";
 
 /* Button title for Bottom Bar Callout View for action later */
 "braveSearchPromotion.bottomBarCalloutDismissButtonTitle" = "Måske senere";
 
-/* Brave Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
+/* Crux Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
 "braveSearchPromotion.braveSearchPromotionBannerDismissButtonTitle" = "Luk";
 
 /* No comment provided by engineer. */
-"BraveShieldsAndPrivacy" = "Brave Shields og privatliv";
+"BraveShieldsAndPrivacy" = "Crux Shields og privatliv";
 
 /* No comment provided by engineer. */
 "BraveShieldsAndPrivacyTitle" = "Shields og privatliv";
 
 /* The name of the feature */
-"bravetalk.braveTalkTitle" = "Brave Talk";
+"bravetalk.braveTalkTitle" = "Crux Talk";
 
 /* Title for the button that allows you go to the language selection screen, to select a language you want to translate to/from. */
 "BraveTranslate.languageSelectionButtonTitle" = "Vælg sprog";
@@ -238,14 +238,14 @@
 /* Title for the search field in the navigation bar for the translate language selection page. The user can search for a language to translate to or from. */
 "BraveTranslate.searchInputTitle" = "Søg";
 
-/* This text is for the settings menu for all Brave-Translate options. */
-"BraveTranslate.settingsMenuTitle" = "Brave Translate";
+/* This text is for the settings menu for all Crux-Translate options. */
+"BraveTranslate.settingsMenuTitle" = "Crux Translate";
 
 /* This text is for the translate settings screen. It's the title of the settings menu. */
-"BraveTranslate.settingsScreenTitle" = "Brave Translate";
+"BraveTranslate.settingsScreenTitle" = "Crux Translate";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
-"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Når Brave Translate er aktiveret, registrerer den automatisk din sides aktuelle sprog og viser en oversættelsesknap i URL-linjen.";
+"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Når Crux Translate er aktiveret, registrerer den automatisk din sides aktuelle sprog og viser en oversættelsesknap i URL-linjen.";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
 "BraveTranslate.settingsTranslateEnabledOptionTitle" = "Oversættelse er slået til";
@@ -260,7 +260,7 @@
 "BrowserLock" = "Browserlås";
 
 /* Description for setting to enable the browser lock privacy feature */
-"BrowserLockDescription" = "Lås Brave op med Touch ID, Face ID eller systemadgangskode.";
+"BrowserLockDescription" = "Lås Crux op med Touch ID, Face ID eller systemadgangskode.";
 
 /* Settings item for clearing browsing history */
 "BrowsingHistory" = "Browserhistorik";
@@ -275,10 +275,10 @@
 "callout.bottomBarCalloutDescription" = "Flyt adresselinjen, faner, bogmærker og andre værktøjer til bunden af browseren.";
 
 /* Title for Bottom Bar Callout View */
-"callout.bottomBarCalloutTitle" = "Tilpas bjælken Brave-faner";
+"callout.bottomBarCalloutTitle" = "Tilpas bjælken Crux-faner";
 
 /* Subtitle - Description for Privacy Everywhere Full Screen Callout */
-"callout.privacyEverywhereCalloutDescription" = "Få Brave-privatliv på din computer eller tablet, og synkroniser bogmærker og udvidelser mellem enheder.";
+"callout.privacyEverywhereCalloutDescription" = "Få Crux-privatliv på din computer eller tablet, og synkroniser bogmærker og udvidelser mellem enheder.";
 
 /* Title for button in Default Browser Full Screen Callout */
 "callout.privacyEverywhereCalloutPrimaryButtonTitle" = "Synkroniser nu";
@@ -358,7 +358,7 @@
 /* Title of the section for Department of the Company. Example: Human Resources. */
 "certificateViewer.organizationalUnitTitle" = "Organisationsenhed";
 
-/* Title of the section for Name of the Company. Example: Brave Inc. */
+/* Title of the section for Name of the Company. Example: Crux Inc. */
 "certificateViewer.organizationTitle" = "Organisation";
 
 /* Title indicating 'Parameters' or Input passed to a function/algorithm. */
@@ -523,19 +523,19 @@
 /* A placeholder in the text filed for user to input the custom search engine name. */
 "customSearchEngine.engineTitlePlaceholder" = "Indtast søgemaskinens navn";
 
-/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Brave Search, Brave Search is a search engineand on a new seperate line */
+/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Crux Search, Crux Search is a search engineand on a new seperate line */
 "customSearchEngine.insecureSearchTemplateURLErrorDescription" = "Usikker tilpasset søgeskabelon til";
 
-/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Brave Search, Brave Search is name of search engine on a new seperate line */
+/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Crux Search, Crux Search is name of search engine on a new seperate line */
 "customSearchEngine.insecureSuggestionTemplateURLErrorDescription" = "Usikker tilpasset forslagsskabelon til";
 
 /* Navigation Bar title */
 "customSearchEngine.navigationTitle" = "Tilføj søgemaskine";
 
-/* Search Template title - for instance it will be used Search Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
+/* Search Template title - for instance it will be used Search Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
 "customSearchEngine.searchTemplateTitle" = "Søg skabelon:";
 
-/* Suggestion Template title - for instance it will be used Suggestion Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
+/* Suggestion Template title - for instance it will be used Suggestion Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
 "customSearchEngine.suggestionTemplateTitle" = "Forslagsskabelon:";
 
 /* The message that asks the user to Add the search provider explaining where the search engine will appear */
@@ -575,25 +575,25 @@
 "defaultBrowserCallout.introOpenSettingsButtonText" = "Åbn Indstillinger";
 
 /* Primary text on default browser popup screen */
-"defaultBrowserCallout.introPrimaryText" = "Åbn alle links med Brave for at beskytte dine data";
+"defaultBrowserCallout.introPrimaryText" = "Åbn alle links med Crux for at beskytte dine data";
 
 /* Secondary text on default browser popup. */
-"defaultBrowserCallout.introSecondaryText" = "Brave Shields blokerer trackere og annoncer, gemmer data og sparer dig tid på hver eneste hjemmeside, du besøger";
+"defaultBrowserCallout.introSecondaryText" = "Crux Shields blokerer trackere og annoncer, gemmer data og sparer dig tid på hver eneste hjemmeside, du besøger";
 
 /* Tertiary text on default browser popup screen */
-"defaultBrowserCallout.introTertiaryText" = "Åbn Indstillinger, tryk på Standardbrowserapp, og vælg Brave.";
+"defaultBrowserCallout.introTertiaryText" = "Åbn Indstillinger, tryk på Standardbrowserapp, og vælg Crux.";
 
-/* Notification body to promote setting Brave app as default browser */
-"defaultBrowserCallout.notificationBody" = "Angiv Brave som din standardbrowser";
+/* Notification body to promote setting Crux app as default browser */
+"defaultBrowserCallout.notificationBody" = "Angiv Crux som din standardbrowser";
 
-/* Notification title to promote setting Brave app as default browser */
-"defaultBrowserCallout.notificationTitle" = "Få Brave-beskyttelse på alle links";
+/* Notification title to promote setting Crux app as default browser */
+"defaultBrowserCallout.notificationTitle" = "Få Crux-beskyttelse på alle links";
 
 /* No comment provided by engineer. */
 "defaultBrowserCalloutCloseAccesabilityLabel" = "Luk opfordring til standardbrowser";
 
-/* Name for default Brave theme. */
-"defaultThemeName" = "Brave standard";
+/* Name for default Crux theme. */
+"defaultThemeName" = "Crux standard";
 
 /* No comment provided by engineer. */
 "Delete" = "Slet";
@@ -683,7 +683,7 @@
 "EditQuickSearchEnginesAccessibilityTitle" = "Rediger hurtige søgemaskiner";
 
 /* The message on an alert presented to the user after the app crashes */
-"EnableCrashReporterAlertMessage" = "Hvis du oplever et nedbrud eller frys, kan Brave automatisk sende anonyme diagnostiske rapporter for at løse problemet. Du kan altid slå dette fra i Indstillinger senere.";
+"EnableCrashReporterAlertMessage" = "Hvis du oplever et nedbrud eller frys, kan Crux automatisk sende anonyme diagnostiske rapporter for at løse problemet. Du kan altid slå dette fra i Indstillinger senere.";
 
 /* The title on an alert presented to the user after the app crashes */
 "EnableCrashReporterAlertTitle" = "Aktivér automatiske nedbrudsrapporter";
@@ -701,7 +701,7 @@
 "EnterFolderName" = "Indtast mappenavn";
 
 /* Additional warning text when clicking the Advanced button on error pages. %@ is a placeholder, do not localize it. Do not localize <br />. */
-"ErrorPagesAdvancedErrorPinningDetails" = "%1$@ bruger normalt kryptering til at beskytte dine oplysninger. Da Brave forsøgte at oprette forbindelse til %2$@ denne gang, sendte hjemmesiden usædvanlige og forkerte legitimationsoplysninger tilbage. Dette kan ske, når en angriber forsøger at foregive at være %3$@, eller en wi-fi-loginskærm har afbrudt forbindelsen. Dine oplysninger er stadig sikre, fordi Brave stoppede forbindelsen, før nogen data blev udvekslet.<br />Du kan ikke besøge %4$@ lige nu, fordi webstedet bruger certifikatfastgørelse. Netværksfejl og angreb er normalt midlertidige, så denne side vil sandsynligvis fungere senere.";
+"ErrorPagesAdvancedErrorPinningDetails" = "%1$@ bruger normalt kryptering til at beskytte dine oplysninger. Da Crux forsøgte at oprette forbindelse til %2$@ denne gang, sendte hjemmesiden usædvanlige og forkerte legitimationsoplysninger tilbage. Dette kan ske, når en angriber forsøger at foregive at være %3$@, eller en wi-fi-loginskærm har afbrudt forbindelsen. Dine oplysninger er stadig sikre, fordi Crux stoppede forbindelsen, før nogen data blev udvekslet.<br />Du kan ikke besøge %4$@ lige nu, fordi webstedet bruger certifikatfastgørelse. Netværksfejl og angreb er normalt midlertidige, så denne side vil sandsynligvis fungere senere.";
 
 /* Additional warning text when clicking the Advanced button on error pages */
 "ErrorPagesAdvancedWarningDetails" = "Denne server kunne ikke bevise, at den er %@. Din enheds operativsystem har ikke tillid til dens sikkerhedscertifikat.. Dette kan være forårsaget af en fejlkonfiguration eller en hacker, der forsøger at opsnappe din forbindelse.";
@@ -757,10 +757,10 @@
 /* Allow link to switch apps? */
 "ExternalAppURLAlertTitle" = "Tillad, at linket kan skifte apps?";
 
-/* Allow Brave to open the external app URL */
+/* Allow Crux to open the external app URL */
 "ExternalAppURLAllow" = "Tillad";
 
-/* Don't allow Brave to open the external app URL */
+/* Don't allow Crux to open the external app URL */
 "ExternalAppURLDontAllow" = "Tillad ikke";
 
 /* Footer text when user selects to save to favorites when editing a bookmark */
@@ -824,7 +824,7 @@
 "HideRewardsIcon" = "Skjul Braves Belønningsikon";
 
 /* Hide the rewards icon explination. */
-"HideRewardsIconSubtitle" = "Skjuler ikonet Brave Rewards, når Brave Rewards ikke er aktiveret";
+"HideRewardsIconSubtitle" = "Skjuler ikonet Crux Rewards, når Crux Rewards ikke er aktiveret";
 
 /* Title for history menu item */
 "HistortMenuItem" = "Historik";
@@ -886,10 +886,10 @@
 /* No comment provided by engineer. */
 "learnMore" = "Få mere at vide";
 
-/* Title for Brave Leo menu item. Brave Leo is the name of a product and should not be translated */
+/* Title for Crux Leo menu item. Crux Leo is the name of a product and should not be translated */
 "LeoMenuItem" = "Leo";
 
-/* Title for Brave Leo voice input menu item. Brave Leo is the name of a product and should not be translated */
+/* Title for Crux Leo voice input menu item. Crux Leo is the name of a product and should not be translated */
 "LeoVoiceInputMenuItem" = "Leo stemmeinput";
 
 /* The message displayed in alert when a login entry deleted */
@@ -1024,14 +1024,14 @@
 /* Setting title for option to automatically redirect a url to another url */
 "nprRedirectFooter" = "Omdirigerer automatisk NPR-links til deres tekstbaserede version (på text.npr.org).";
 
-/* Bookmark title for Brave Support */
-"ntp.braveSupportFavoriteTitle" = "Brave-support";
+/* Bookmark title for Crux Support */
+"ntp.braveSupportFavoriteTitle" = "Crux-support";
 
 /* No comment provided by engineer. */
 "ntp.claimRewards" = "Få tokens";
 
-/* Placeholder example: 'You earned 42 BAT by browsing with Brave.' */
-"ntp.earningsReport" = "Du tjente %@ ved at browse med Brave.";
+/* Placeholder example: 'You earned 42 BAT by browsing with Crux.' */
+"ntp.earningsReport" = "Du tjente %@ ved at browse med Crux.";
 
 /* The context is to praise the user that they did a good job, to keep it up. It is used in full sentence like: 'Way to go! You earned 40 BAT last month.' */
 "ntp.goodJob" = "Godt gået!";
@@ -1043,7 +1043,7 @@
 "ntp.imageTypeSelectionDescription" = "Sponsorerede billeder er brandede baggrunde, der vises i nyåbnede faner i browseren. Aktivering af disse sponsorerede billeder støtter Braves mission. [Få mere at vide](#learn-more)";
 
 /* No comment provided by engineer. */
-"ntp.learnMoreAboutRewards" = "Lær mere om Brave Rewards";
+"ntp.learnMoreAboutRewards" = "Lær mere om Crux Rewards";
 
 /* No comment provided by engineer. */
 "ntp.learnMoreAboutSI" = "Lær mere om sponsorerede billeder ";
@@ -1094,10 +1094,10 @@
 "OBAdsOptInMessageJapan" = "Optjen point, og beløn skabere for fantastisk indhold, mens du browser.";
 
 /* Title when opting into brave Ads when region becomes available */
-"OBAdsOptInTitle" = "Brave Ads er her!";
+"OBAdsOptInTitle" = "Crux Ads er her!";
 
 /* Title for ads onboarding screen */
-"OBAdsTitle" = "Brave viser din første annonce i";
+"OBAdsTitle" = "Crux viser din første annonce i";
 
 /* Title for when the user completes onboarding */
 "OBCompleteTitle" = "Nu er du klar til at komme i gang.";
@@ -1117,14 +1117,14 @@
 /* Button to finish onboarding and start using the app. */
 "OBFinishButton" = "Begynd at browse";
 
-/* Button to join Brave Rewards. */
+/* Button to join Crux Rewards. */
 "OBJoinButton" = "Tilmeld dig";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentClipboardPermission" = "Tillad Brave at tjekke min udklipsholder for en tilhørende henvisningskode";
+"OBPrivacyConsentClipboardPermission" = "Tillad Crux at tjekke min udklipsholder for en tilhørende henvisningskode";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentDetail" = "Du har muligvis downloadet Brave for at støtte din henviser. For at finde ud af, hvem din henviser er, udfører Brave en engangskontrol af din udklipsholder for at tjekke den tilhørende henvisningskode. Denne kontrol er udelukkende begrænset til koden, og ingen andre personlige data vil blive overført. Hvis du fravælger, vil din henviser ikke modtage belønninger fra Brave.";
+"OBPrivacyConsentDetail" = "Du har muligvis downloadet Crux for at støtte din henviser. For at finde ud af, hvem din henviser er, udfører Crux en engangskontrol af din udklipsholder for at tjekke den tilhørende henvisningskode. Denne kontrol er udelukkende begrænset til koden, og ingen andre personlige data vil blive overført. Hvis du fravælger, vil din henviser ikke modtage belønninger fra Crux.";
 
 /* No comment provided by engineer. */
 "OBPrivacyConsentNoButton" = "Tillad ikke denne kontrol";
@@ -1145,10 +1145,10 @@
 "OBRewardsAgreementDetailsAnd" = "og";
 
 /* Title for rewards agreement onboarding screen */
-"OBRewardsAgreementTitle" = "Brave-belønninger";
+"OBRewardsAgreementTitle" = "Crux-belønninger";
 
 /* Detail text for rewards onboarding screen */
-"OBRewardsDetail" = "Tilvalg af Brave Private Ads understøtter udgivere og indholdsskabere for hver annonce, der vises.";
+"OBRewardsDetail" = "Tilvalg af Crux Private Ads understøtter udgivere og indholdsskabere for hver annonce, der vises.";
 
 /* Detail text for rewards onboarding screen */
 "OBRewardsDetailInAdRegion" = "Optjen tokens, og beløn skabere for fantastisk indhold, mens du browser.";
@@ -1157,7 +1157,7 @@
 "OBRewardsPrivacyPolicyDetailLink" = "Privatlivspolitik";
 
 /* Title for rewards onboarding screen */
-"OBRewardsTitle" = "Brave-belønninger";
+"OBRewardsTitle" = "Crux-belønninger";
 
 /* Save button to save current selection */
 "OBSaveButton" = "Gem";
@@ -1166,34 +1166,34 @@
 "OBSearchEngineDetail" = "Vælg din standardsøgemaskine";
 
 /* Title for search engine onboarding screen */
-"OBSearchEngineTitle" = "Velkommen til Brave Browser";
+"OBSearchEngineTitle" = "Velkommen til Crux Browser";
 
 /* Detail text for shields onboarding screen */
 "OBShieldsDetail" = "Bloker privatlivsinvaderende trackere, så du kan browse uden at blive fulgt rundt på nettet";
 
 /* Title for shields onboarding screen */
-"OBShieldsTitle" = "Brave-Skjolde";
+"OBShieldsTitle" = "Crux-Skjolde";
 
-/* Button to show the Brave Rewards Ads. */
+/* Button to show the Crux Rewards Ads. */
 "OBShowMeButton" = "Vis mig";
 
-/* Button to show Brave Rewards. */
+/* Button to show Crux Rewards. */
 "OBTurnOnButton" = "Start ";
 
 /* Button text to let users know they can use the vpn on all their devices */
 "onboarding.linkReceiptButton" = "Forbind dit VPN-abonnement";
 
 /* Popup description to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptDescription" = "Dit Brave VPN-abonnement kan beskytte op til 10 enheder på tværs af Android, iOS og desktop. Du skal blot linke dit App Store-abonnement til din Brave-konto.";
+"onboarding.linkReceiptDescription" = "Dit Crux VPN-abonnement kan beskytte op til 10 enheder på tværs af Android, iOS og desktop. Du skal blot linke dit App Store-abonnement til din Crux-konto.";
 
 /* Popup title to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptTitle" = "Udvid din Brave Firewall + VPN-beskyttelse";
+"onboarding.linkReceiptTitle" = "Udvid din Crux Firewall + VPN-beskyttelse";
 
 /* Description for the NTP pop-over that describes the tracking information on NTP */
 "onboarding.ntpOnboardingPopOverTrackerDescription" = "Ved at blokere trackere og annoncer bruger hjemmesider mindre data og indlæses meget hurtigere.";
 
 /* Description for the Omnibox (URL Bar) pop-over that describes faster load times. */
-"onboarding.omniboxOnboardingPopOverDescription" = "Se Brave-forskellen:\nIngen annoncer. Ingen trackere. Langt hurtigere sideindlæsning.";
+"onboarding.omniboxOnboardingPopOverDescription" = "Se Crux-forskellen:\nIngen annoncer. Ingen trackere. Langt hurtigere sideindlæsning.";
 
 /* Title for the Omnibox (URL Bar) pop-over that describes faster load times. */
 "onboarding.omniboxOnboardingPopOverTitle" = "Indtast en websides navn eller URL";
@@ -1210,8 +1210,8 @@
 /* Context menu item for opening all folder bookmarks */
 "OpenAllBookmarks" = "Åbn alle (%i)";
 
-/* Button title for opening the Brave Rewards panel to settings */
-"OpenBraveRewardsSettings" = "Åbn Brave Rewards-indstillinger";
+/* Button title for opening the Crux Rewards panel to settings */
+"OpenBraveRewardsSettings" = "Åbn Crux Rewards-indstillinger";
 
 /* Error description when there is an error while navigating to Files App */
 "OpenDownloadsFolderErrorDescription" = "Der opstod en ukendt fejl under åbning af mappen Downloads i appen Filer.";
@@ -1274,13 +1274,13 @@
 "opentabs.noSyncChainPlaceHolderViewDescription" = "For at komme i gang skal du konfigurere en synkroniseringskæde og skifte til »Åbne faner« i Synkroniseringsindstillinger.";
 
 /* The additional description of the view describing tab syncing should be enabled. */
-"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "Administrer, hvad Brave synkroniserer i Indstillinger.";
+"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "Administrer, hvad Crux synkroniserer i Indstillinger.";
 
 /* The description of the view describing no other sessions are active in sync. */
 "opentabs.noSyncSessionPlaceHolderViewDescription" = "Der er ingen aktive sessioner at vise fra dine andre enheder.";
 
 /* The title of the view showing no synced sessions */
-"opentabs.noSyncSessionPlaceHolderViewTitle" = "Denne plads viser Brave-faner åbne på andre enheder";
+"opentabs.noSyncSessionPlaceHolderViewTitle" = "Denne plads viser Crux-faner åbne på andre enheder";
 
 /* The title for the action to hide open session with all tabs */
 "opentabs.openSessionHideAllActionTitle" = "Skjul indtil videre";
@@ -1351,10 +1351,10 @@
 /* Button title to open a website. */
 "OpenWebsite" = "Åbn webstedet";
 
-/* Brave News Item Menu title */
+/* Crux News Item Menu title */
 "optionsMenu.braveNewsItemTitle" = "Nyheder";
 
-/* Brave News Item Menu title */
+/* Crux News Item Menu title */
 "optionsMenu.bravePlaylistItemTitle" = "Spilleliste";
 
 /* Section name for other privacy settings */
@@ -1366,10 +1366,10 @@
 /* A button to proceed with the rest of the user onboarding after they see the P3A introduction. It means to continue browsing or continue with the rest of the onboarding */
 "p3a.continue" = "Fortsæt";
 
-/* A subtitle shown on the setting that toggles analytics on Brave. */
-"p3a.settingSubtitle" = "Disse private svar hjælper kun Brave med at anslå det generelle forbrug af visse funktioner og gøre servicen endnu bedre.";
+/* A subtitle shown on the setting that toggles analytics on Crux. */
+"p3a.settingSubtitle" = "Disse private svar hjælper kun Crux med at anslå det generelle forbrug af visse funktioner og gøre servicen endnu bedre.";
 
-/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Brave. */
+/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Crux. */
 "p3a.settingTitle" = "Tillad anonymitetsbeskyttede produktanalyser (P3A)";
 
 /* No comment provided by engineer. */
@@ -1427,7 +1427,7 @@
 "PersistentPrivateBrowsing" = "Vedvarende privat browsing";
 
 /* Persistent private browsing alert message to existing users */
-"PersistentPrivateBrowsingAlertMessage" = "Tillader Brave at gendanne private browsing-faner, selvom du lukker/genåbner appen";
+"PersistentPrivateBrowsingAlertMessage" = "Tillader Crux at gendanne private browsing-faner, selvom du lukker/genåbner appen";
 
 /* Persistent private browsing alert title to existing users */
 "PersistentPrivateBrowsingAlertTitle" = "Gendan private faner";
@@ -1442,7 +1442,7 @@
 "playList.addToPlayListAlertDescription" = "Vil du føje denne video til din playliste?";
 
 /* Alert Title for adding videos to playlist */
-"playList.addToPlayListAlertTitle" = "Føj til Brave Playlist";
+"playList.addToPlayListAlertTitle" = "Føj til Crux Playlist";
 
 /* The title of the screen in CarPlay that contains all the audio/playback options */
 "playlist.carplayOptionsScreenTitle" = "Afspilningsmuligheder";
@@ -1463,7 +1463,7 @@
 "playlist.carplaySettingsSectionTitle" = "Indstillinger ";
 
 /* The title of the playlist when in Carplay mode */
-"playlist.carplayTitle" = "Brave-spilleliste";
+"playlist.carplayTitle" = "Crux-spilleliste";
 
 /* Title for changing the folder of the current media playlist item */
 "playList.changeFoldersButtonTitle" = "Skift afspilningsliste";
@@ -1478,7 +1478,7 @@
 "playList.loadResourcesErrorAlertDescription" = "Der opstod et problem med at indlæse ressourcen!";
 
 /* Detail Text when there are no items in the playlist */
-"playList.noItemLabelDetailLabel" = "Du kan tilføje elementer til din Brave Playlist i browseren";
+"playList.noItemLabelDetailLabel" = "Du kan tilføje elementer til din Crux Playlist i browseren";
 
 /* Text when there are no items in the playlist */
 "playList.noItemLabelTitle" = "Ingen elementer til rådighed";
@@ -1583,7 +1583,7 @@
 "playList.undoRemoveButtonTitle" = "Fortryd";
 
 /* Footer for option to disable URL-Bar button */
-"playlist.urlBarButtonOptionFooter" = "Tilføjer en afspilningslisteknap ved siden af ​​adresselinjen i Brave-browseren. Denne knap giver dig hurtig adgang til at åbne afspilningslisten eller tilføje eller fjerne medier.";
+"playlist.urlBarButtonOptionFooter" = "Tilføjer en afspilningslisteknap ved siden af ​​adresselinjen i Crux-browseren. Denne knap giver dig hurtig adgang til at åbne afspilningslisten eller tilføje eller fjerne medier.";
 
 /* Title for option to disable URL-Bar button */
 "playlist.urlBarButtonOptionTitle" = "Aktiver hurtig adgang-knap";
@@ -1621,7 +1621,7 @@
 /* Header text, under it we show items blocked by our ad blocker. 'All  time' sentence context is like 'All time items blocked by our ad blocker. */
 "privacyHub.allTimeListsHeader" = "Altid";
 
-/* Title of a section to show total count of trackers blocked by Brave */
+/* Title of a section to show total count of trackers blocked by Crux */
 "privacyHub.allTimeListsTrackersView" = "Trackers & reklamer";
 
 /* Title of a section to show websites containing highest amount of trackers */
@@ -1645,10 +1645,10 @@
 /* Title under which we display a website on which there's the highest number of trackers or ads. */
 "privacyHub.allTimeWebsiteTitle" = "Website";
 
-/* Text for a button to display a list of all alerts caught by the Brave VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
+/* Text for a button to display a list of all alerts caught by the Crux VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
 "privacyHub.allVPNAlertsButtonText" = "Alle alarmer";
 
-/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Brave Shields', 'Blocked by BraveVPN */
+/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Crux Shields', 'Blocked by BraveVPN */
 "privacyHub.blockedBy" = "Blokeret af";
 
 /* It says that a ad or tracker was blocked. Think of it in context of 'A tracker X was blocked' */
@@ -1672,8 +1672,8 @@
 /* Header text, under it we display blocked items from last week */
 "privacyHub.lastWeekHeader" = "Sidste uge";
 
-/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Brave Shields on 42 sites' */
-"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** blev blokeret af Brave Shields på **%2$lld** websteder";
+/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Crux Shields on 42 sites' */
+"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** blev blokeret af Crux Shields på **%2$lld** websteder";
 
 /* Title under which we display a tracker which was most frequently detected by our ad blocking mechanism. */
 "privacyHub.mostFrequentTrackerAndAdTitle" = "Hyppigste tracker og annonce";
@@ -1691,7 +1691,7 @@
 "privacyHub.notificationCalloutButtonText" = "Slå notifikationer fra";
 
 /* Message of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
-"privacyHub.notificationMessage" = "En opsummering af, hvordan Brave beskyttede dig online i denne uge.";
+"privacyHub.notificationMessage" = "En opsummering af, hvordan Crux beskyttede dig online i denne uge.";
 
 /* Title of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
 "privacyHub.notificationTitle" = "Ugentlig privatlivsrapport";
@@ -1705,7 +1705,7 @@
 /* Text of a disclaimer that explains how the data for generating privacy reprots is stored. */
 "privacyHub.privacyReportsDisclaimer" = "Privacy Hub-data gemmes lokalt og sendes aldrig nogen steder.";
 
-/* Title of main privacy hub screen. This screen shows various stats caught by Brave's ad blockers. */
+/* Title of main privacy hub screen. This screen shows various stats caught by Crux's ad blockers. */
 "privacyHub.privacyReportsTitle" = "Privacy Hub";
 
 /* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which website had the most tracker per visit, example usage: 'example.com had an average of 10 trackers & ads blocked per visit ' */
@@ -1714,22 +1714,22 @@
 /* Title of a website that contained the most trackers per visit. */
 "privacyHub.riskiestWebsiteTitle" = "Websted med flest trackere";
 
-/* This text explains a setting that lets Brave monitor blocked network requests */
+/* This text explains a setting that lets Crux monitor blocked network requests */
 "privacyHub.settingsEnableShieldsFooter" = "Privacy Hub viser en optælling af, hvad Shields blokerede. Indstillingen vil ikke påvirke Shields-tælleren på ny fane-siden. Shields-data tælles ikke i private vinduer.";
 
-/* Title of a setting that lets Brave monitor blocked network requests */
+/* Title of a setting that lets Crux monitor blocked network requests */
 "privacyHub.settingsEnableShieldsTitle" = "Vis Shields-data";
 
-/* This text explains a setting that lets Brave monitor blocked network requests captured by Brave VPN */
+/* This text explains a setting that lets Crux monitor blocked network requests captured by Crux VPN */
 "privacyHub.settingsEnableVPNAlertsFooter" = "Indstillingen gælder kun, hvis du har købt et VPN-abonnement.";
 
-/* Title of a setting that lets Brave monitor blocked network requests captured by Brave VPN */
+/* Title of a setting that lets Crux monitor blocked network requests captured by Crux VPN */
 "privacyHub.settingsEnableVPNAlertsTitle" = "Vis VPN-advarsler";
 
 /* This text explains what the button to clear datain the Privacy Hub is for. */
 "privacyHub.settingsSlearDataFooter" = "Nulstiller tællingen for alt, hvad Shields har blokeret.";
 
-/* Button that lets user clear all blocked requests and vpn alerts data that Brave captured for them. */
+/* Button that lets user clear all blocked requests and vpn alerts data that Crux captured for them. */
 "privacyHub.settingsSlearDataTitle" = "Ryd Shields-data";
 
 /* This label says shields, as a source of by what a resource was blocked. Think of it in context of 'Blocked by Shields' */
@@ -1757,15 +1757,15 @@
 "privacyHub.vpnAlertRegularTrackerTypeSingular" = "Tracker eller annonce";
 
 /* Section title, this section displays vpn alerts: items which the vpn managed to block on users behalf. */
-"privacyHub.vpnAlertsHeader" = "Brave Firewall + VPN-advarsler";
+"privacyHub.vpnAlertsHeader" = "Crux Firewall + VPN-advarsler";
 
-/* This label says about Brave VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
+/* This label says about Crux VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
 "privacyHub.vpnLabel" = "Firewall + VPN";
 
 /* It shows a total count of items blocked by our VPN shields */
 "privacyHub.vpvnAlertsTotalCount" = "Samlet antal";
 
-/* Show Brave Browser Privacy Policy page from the Privacy section in the settings. */
+/* Show Crux Browser Privacy Policy page from the Privacy section in the settings. */
 "PrivacyPolicy" = "Privatlivspolitik";
 
 /* Private button title */
@@ -1781,10 +1781,10 @@
 "PrivateBrowsingOnlyWarning" = "Tilstanden Kun privat browsing lukker alle dine nuværende faner og logger dig ud af alle websteder.";
 
 /* Private tab details */
-"PrivateTabBody" = "Private faner gemmes ikke i Brave, men de gør dig ikke anonym online. Sider, du besøger i en privat fane, vises ikke i din historik, og deres cookies forsvinder altid, når du lukker dem - der vil ikke være noget spor af dem tilbage i Brave. Downloads vil dog blive gemt.\nDin mobiloperatør (eller ejeren af det wi-fi-netværk eller den VPN, du er forbundet til) kan se, hvilke sider du besøger, og disse sider vil have adgang til din offentlige IP-adresse, selv i private faner.";
+"PrivateTabBody" = "Private faner gemmes ikke i Crux, men de gør dig ikke anonym online. Sider, du besøger i en privat fane, vises ikke i din historik, og deres cookies forsvinder altid, når du lukker dem - der vil ikke være noget spor af dem tilbage i Crux. Downloads vil dog blive gemt.\nDin mobiloperatør (eller ejeren af det wi-fi-netværk eller den VPN, du er forbundet til) kan se, hvilke sider du besøger, og disse sider vil have adgang til din offentlige IP-adresse, selv i private faner.";
 
 /* Private tab detail text */
-"PrivateTabDetails" = "Brug af Private faner ændrer kun, hvad Brave gør på din enhed. Det ændrer ikke andres adfærd.\n\nWebsteder har altid adgang din IP-adresse, når du besøger dem. Ud fra den kan de ofte gætte, nogenlunde hvor du befinder dig - typisk din by. Nogle gange kan det gæt på din placering være meget mere specifikt. Websteder ved også alt, hvad du specifikt fortæller dem, såsom søgetermer. Hvis du logger ind på et websted, ved de, at du er ejer af den konto. Du vil stadig blive logget ud, når du lukker de private faner, fordi Brave sletter den cookie, som bevarer dig logget ind.\n\nDen, der forbinder dig til internettet (din internetudbyder), kan se al din netværksaktivitet. Ofte er det din mobiloperatør. Hvis du er forbundet til et wi-fi-netværk, er det ejeren af netværket, og hvis du bruger en VPN, er det den, der driver VPN'en. Din internetudbyder kan se, hvilke sider du besøger, når du besøger dem. Hvis disse sider bruger HTTPS, kan de allerhøjest lave et kvalificeret gæt på, hvad du laver på disse websteder. Men hvis en side kun bruger HTTP, kan din internetudbyder se alt: dine søgetermer, hvilke sider du læser, og hvilke links du følger.\n\nHvis en arbejdsgiver administrerer din enhed, kan de muligvis også holde øje med, hvad du gør med den. Brug af private faner vil sandsynligvis ikke forhindre dem i at vide, hvilke sider du har besøgt. En anden person med adgang til din enhed kan også have installeret software, der overvåger din aktivitet, og Private faner vil heller ikke beskytte dig mod dette.";
+"PrivateTabDetails" = "Brug af Private faner ændrer kun, hvad Crux gør på din enhed. Det ændrer ikke andres adfærd.\n\nWebsteder har altid adgang din IP-adresse, når du besøger dem. Ud fra den kan de ofte gætte, nogenlunde hvor du befinder dig - typisk din by. Nogle gange kan det gæt på din placering være meget mere specifikt. Websteder ved også alt, hvad du specifikt fortæller dem, såsom søgetermer. Hvis du logger ind på et websted, ved de, at du er ejer af den konto. Du vil stadig blive logget ud, når du lukker de private faner, fordi Crux sletter den cookie, som bevarer dig logget ind.\n\nDen, der forbinder dig til internettet (din internetudbyder), kan se al din netværksaktivitet. Ofte er det din mobiloperatør. Hvis du er forbundet til et wi-fi-netværk, er det ejeren af netværket, og hvis du bruger en VPN, er det den, der driver VPN'en. Din internetudbyder kan se, hvilke sider du besøger, når du besøger dem. Hvis disse sider bruger HTTPS, kan de allerhøjest lave et kvalificeret gæt på, hvad du laver på disse websteder. Men hvis en side kun bruger HTTP, kan din internetudbyder se alt: dine søgetermer, hvilke sider du læser, og hvilke links du følger.\n\nHvis en arbejdsgiver administrerer din enhed, kan de muligvis også holde øje med, hvad du gør med den. Brug af private faner vil sandsynligvis ikke forhindre dem i at vide, hvilke sider du har besøgt. En anden person med adgang til din enhed kan også have installeret software, der overvåger din aktivitet, og Private faner vil heller ikke beskytte dig mod dette.";
 
 /* Private tab information link */
 "PrivateTabLink" = "Læs mere om Private faner.";
@@ -1834,8 +1834,8 @@
 /* Accessibility text for an icon button which will translate the current page in QuickView mode. */
 "quickview.translate.accessibility.label" = "Aktivér Translate";
 
-/* Open the App Store to rate Brave. */
-"RateBrave" = "Bedøm Brave ";
+/* Open the App Store to rate Crux. */
+"RateBrave" = "Bedøm Crux ";
 
 /* Accessibility label for button increasing font size in display settings of reader mode */
 "ReaderModeBiggerFontButtonAccessibilityLabel" = "Gør teksten større";
@@ -1864,13 +1864,13 @@
 /* Accessibility hint for the font type buttons in reader mode display settings */
 "ReaderModeFontTypeButtonAccessibilityHint" = "Ændrer skrifttype.";
 
-/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Brave reader mode from another app. */
+/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Crux reader mode from another app. */
 "ReaderModeLoadingContentDisplayText" = "Indlæser indhold...";
 
-/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
+/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
 "ReaderModeLoadOriginalLinkText" = "Indlæs original side";
 
-/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
+/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
 "ReaderModePageCantShowDisplayText" = "Siden kunne ikke vises i Læservisning.";
 
 /* Title of a bar that show up when you enter reader mode. */
@@ -2000,40 +2000,40 @@
 "RestoreTabNegativeButtonTitle" = "Nej";
 
 /* Restore Tabs Prompt Description */
-"RestoreTabOnCrashAlertMessage" = "Desværre er Brave gået ned eller har ikke lukket ordentligt.\nVil du gendanne dine faner?";
+"RestoreTabOnCrashAlertMessage" = "Desværre er Crux gået ned eller har ikke lukket ordentligt.\nVil du gendanne dine faner?";
 
 /* Restore Tabs Prompt Title */
-"RestoreTabOnCrashAlertTitle" = "Brave lukkede uventet.";
+"RestoreTabOnCrashAlertTitle" = "Crux lukkede uventet.";
 
-/* Displayed when Brave Rewards is disabled */
-"rewards.disabledBody" = "Aktivér for at hjælpe med at støtte Brave og BAT-fællesskabet.";
+/* Displayed when Crux Rewards is disabled */
+"rewards.disabledBody" = "Aktivér for at hjælpe med at støtte Crux og BAT-fællesskabet.";
 
 /* Displayed in the status container when rewards is disabled */
-"rewards.disabledStatusBody" = "Du hjælper med at understøtte Brave og BAT-fællesskabet, når du bruger Brave Rewards.";
+"rewards.disabledStatusBody" = "Du hjælper med at understøtte Crux og BAT-fællesskabet, når du bruger Crux Rewards.";
 
-/* Displayed when Brave Rewards is enabled */
-"rewards.enabledBody" = "Du hjælper med at støtte Brave og BAT-fællesskabet";
+/* Displayed when Crux Rewards is enabled */
+"rewards.enabledBody" = "Du hjælper med at støtte Crux og BAT-fællesskabet";
 
 /* Displayed in the status container when rewards is enabled but you're not currently supporting any publishers (0 AC count) */
-"rewards.enabledStatusBody" = "Tak, fordi du hjælper med at støtte Brave og BAT-fællesskabet!";
+"rewards.enabledStatusBody" = "Tak, fordi du hjælper med at støtte Crux og BAT-fællesskabet!";
 
-/* Message of a confirmation dialog shown before resetting Brave Rewards */
-"rewards.settingsResetConfirmationMessage" = "Ved at nulstille slettes din nuværende Brave Rewards-profil, og Brave Rewards vil ikke længere være aktiveret.";
+/* Message of a confirmation dialog shown before resetting Crux Rewards */
+"rewards.settingsResetConfirmationMessage" = "Ved at nulstille slettes din nuværende Crux Rewards-profil, og Crux Rewards vil ikke længere være aktiveret.";
 
-/* Title of a confirmation dialog shown before resetting Brave Rewards */
-"rewards.settingsResetConfirmationTitle" = "Nulstil Brave Rewards";
+/* Title of a confirmation dialog shown before resetting Crux Rewards */
+"rewards.settingsResetConfirmationTitle" = "Nulstil Crux Rewards";
 
-/* Title of a button that resets the user's Brave Rewards profile */
+/* Title of a button that resets the user's Crux Rewards profile */
 "rewards.settingsResetTitle" = "Nulstil";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleMessage" = "Støt Brave og BAT-fællesskabet ved at slå Brave Rewards til, så du får vist Brave Ads.";
+"rewards.settingsToggleMessage" = "Støt Crux og BAT-fællesskabet ved at slå Crux Rewards til, så du får vist Crux Ads.";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleTitle" = "Aktiver Brave Rewards";
+"rewards.settingsToggleTitle" = "Aktiver Crux Rewards";
 
 /* Displayed under verified publishers */
-"rewards.supportingPublisher" = "Denne indholdsskaber er verificeret hos Brave Creators";
+"rewards.supportingPublisher" = "Denne indholdsskaber er verificeret hos Crux Creators";
 
 /* Displayed next to a number representing the total number of publishers supported */
 "rewards.totalSupportedCount" = "Antal indholdsskabere, du hjælper med at støtte denne måned.";
@@ -2060,7 +2060,7 @@
 "RewardsInternalsContributionAmount" = "Bidragsmængde";
 
 /* No comment provided by engineer. */
-"RewardsInternalsContributionProcessorBraveTokens" = "Brave-tokens";
+"RewardsInternalsContributionProcessorBraveTokens" = "Crux-tokens";
 
 /* No comment provided by engineer. */
 "RewardsInternalsContributionProcessorNone" = "Ingen";
@@ -2182,7 +2182,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsShare" = "Del";
 
-/* 'Rewards' as in 'Brave Rewards' */
+/* 'Rewards' as in 'Crux Rewards' */
 "RewardsInternalsShareInternalsTitle" = "Del belønninger internt";
 
 /* No comment provided by engineer. */
@@ -2200,7 +2200,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsSupported" = "Understøttet";
 
-/* 'Rewards' as in 'Brave Rewards' */
+/* 'Rewards' as in 'Crux Rewards' */
 "RewardsInternalsTitle" = "Belønninger internt ";
 
 /* No comment provided by engineer. */
@@ -2321,24 +2321,24 @@
 "searchSuggestionsSubtitle" = "Vil du gerne aktivere søgeforslag?";
 
 /* Title of an action that allows user to perform a one-click web search for selected text */
-"SearchWithBrave" = "Søg med Brave";
+"SearchWithBrave" = "Søg med Crux";
 
 /* No comment provided by engineer. */
 "sendButtonTitle" = "Send";
 
 /* Message displayed in the crash dialog above the buttons used to select when sending reports */
-"SendCrashReportAlertMessage" = "Send en nedbrudsrapport, så Brave kan løse problemet?";
+"SendCrashReportAlertMessage" = "Send en nedbrudsrapport, så Crux kan løse problemet?";
 
 /* Title for prompt displayed to user after the app crashes */
-"SendCrashReportAlertTitle" = "Ups! Brave gik ned";
+"SendCrashReportAlertTitle" = "Ups! Crux gik ned";
 
 /* Used as a button label for crash dialog prompt */
 "SendReportButtonTitle" = "Send rapport";
 
-/* A callout that explains how to set Brave as the default browser. This is a markdown string, the ** is for bold. */
-"setDefaultBrowserCalloutTitle" = "**Indstil Brave som din standardbrowser og bloker annoncer på alle sider, du besøger.** Tryk her for at åbne Indstillinger og indstille Brave som standard.";
+/* A callout that explains how to set Crux as the default browser. This is a markdown string, the ** is for bold. */
+"setDefaultBrowserCalloutTitle" = "**Indstil Crux som din standardbrowser og bloker annoncer på alle sider, du besøger.** Tryk her for at åbne Indstillinger og indstille Crux som standard.";
 
-/* Settings item to set the Brave as a default browser on the iOS device. */
+/* Settings item to set the Crux as a default browser on the iOS device. */
 "setDefaultBrowserSettingsCell" = "Indstil som standardbrowser";
 
 /* No comment provided by engineer. */
@@ -2360,7 +2360,7 @@
 "settings.autocloseTabsSetting" = "Luk faner";
 
 /* Description of autoclose tabs feature. */
-"settings.autocloseTabsSettingFooter" = "Tillad, at Brave automatisk lukker faner, der ikke er blevet vist for nylig.";
+"settings.autocloseTabsSettingFooter" = "Tillad, at Crux automatisk lukker faner, der ikke er blevet vist for nylig.";
 
 /* Description beside the toggle for blocking YouTube distracting elements */
 "settings.blockYouTubeDistractingElementsDesc" = "Bloker distraherende elementer på YouTube";
@@ -2392,8 +2392,8 @@
 /* Setting title for 'Media' sections. Media section offerts various options to manipulate media playback */
 "settings.media.rootSetting" = "Medier";
 
-/* A toggle label which lets the user always open YouTube urls in Brave */
-"settings.openYouTubeInBrave" = "Åbn YouTube-links i Brave";
+/* A toggle label which lets the user always open YouTube urls in Crux */
+"settings.openYouTubeInBrave" = "Åbn YouTube-links i Crux";
 
 /* No comment provided by engineer. */
 "settings.privacy.screenTimeSetting" = "Aktiver skærmtid";
@@ -2411,10 +2411,10 @@
 "settings.sendCrashReportsTitle" = "Send nedbrudsrapporter";
 
 /* Description to explain the daily usage ping toggle */
-"settings.sendUsagePingDescription" = "Det private ping giver Brave mulighed for at estimere antallet af aktive brugere.";
+"settings.sendUsagePingDescription" = "Det private ping giver Crux mulighed for at estimere antallet af aktive brugere.";
 
 /* Title to explain the daily usage ping toggle */
-"settings.sendUsagePingTitle" = "Send automatisk daglig ping om brug til Brave";
+"settings.sendUsagePingTitle" = "Send automatisk daglig ping om brug til Crux";
 
 /* Markdown formatted description under the settings toggle that enables Sponsored Ads. %@ is replaced by a URL and should not be localized. */
 "settings.sponsoredAdsEnabledDescription" = "Hjælp med at støtte Braves mission om at bygge et uafhængigt, brugerfokuseret internet med Sponsorerede Ads. Vi måler annonceydelse privat uden at identificere dig. [Læs mere](%@)";
@@ -2480,7 +2480,7 @@
 "shieldEducation.shareTheNewsTitle" = "Del nyheden";
 
 /* Subtitle for Shield Education Tracker Ad Warning */
-"shieldEducation.trackerAdWarningSubTitle" = "Brave Shields har netop beskyttet dit online privatliv.";
+"shieldEducation.trackerAdWarningSubTitle" = "Crux Shields har netop beskyttet dit online privatliv.";
 
 /* Subtitle for Shield Education Tracker Count Share */
 "shieldEducation.trackerCountShareSubtitle" = "Tillykke. Du er ret speciel.";
@@ -2494,8 +2494,8 @@
 /* Title for Shield Education Tracker Video Ad Block */
 "shieldEducation.videoAdBlockTitle" = "Annoncer blokeres, mens du ser videoer på denne hjemmeside.";
 
-/* Title for the Brave Wallet shortcut. Brave Wallet is the name of a product and should not be translated */
-"shortcut.braveWallet" = "Brave-wallet";
+/* Title for the Crux Wallet shortcut. Crux Wallet is the name of a product and should not be translated */
+"shortcut.braveWallet" = "Crux-wallet";
 
 /* Title for the private tab shortcut. */
 "shortcut.privateTab" = "Privat Fane";
@@ -2516,7 +2516,7 @@
 "ShortcutItemTitleQRCode" = "Scan QR-kode";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeBraveNewsDescription" = "Åbn Brave News, og tjek dagens tophistorier";
+"shortcuts.activityTypeBraveNewsDescription" = "Åbn Crux News, og tjek dagens tophistorier";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeClearHistoryDescription" = "Åbn browser i en ny fane, og slet alle private browserhistorikdata";
@@ -2525,7 +2525,7 @@
 "shortcuts.activityTypeClearHistorySuggestedPhrase" = "Ryd browserhistorik";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeClearHistoryTitle" = "Ryd Brave-browserhistorik";
+"shortcuts.activityTypeClearHistoryTitle" = "Ryd Crux-browserhistorik";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeEnableVPNDescription" = "Åbn browser i en ny fane, og aktiver VPN";
@@ -2534,7 +2534,7 @@
 "shortcuts.activityTypeEnableVPNSuggestedPhrase" = "Aktiver VPN";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeEnableVPNTitle" = "Åbn Brave Browser, og aktiver VPN";
+"shortcuts.activityTypeEnableVPNTitle" = "Åbn Crux Browser, og aktiver VPN";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeNewPrivateTabSuggestedPhrase" = "Åbn ny privat fane";
@@ -2555,13 +2555,13 @@
 "shortcuts.activityTypeOpenBookmarksSuggestedPhrase" = "Åbn bogmærker";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBookmarksTitle" = "Åbn Brave-browserens bogmærker";
+"shortcuts.activityTypeOpenBookmarksTitle" = "Åbn Crux-browserens bogmærker";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveNewsTitle" = "Åbn Brave News";
+"shortcuts.activityTypeOpenBraveNewsTitle" = "Åbn Crux News";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "Åbn Brave News";
+"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "Åbn Crux News";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenHistoryListDescription" = "Åbn skærmen Browserhistorik";
@@ -2570,7 +2570,7 @@
 "shortcuts.activityTypeOpenHistoryListSuggestedPhrase" = "Åbn browserhistorik";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenHistoryListTitle" = "Åbn Brave-browserens historik";
+"shortcuts.activityTypeOpenHistoryListTitle" = "Åbn Crux-browserens historik";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenPlaylistDescription" = "Begynd at afspille dine videoer i afspilningslisten";
@@ -2582,7 +2582,7 @@
 "shortcuts.activityTypeOpenPlaylistTitle" = "Åbn spilleliste";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenSyncedTabsDescription" = "Åbn Brave-faner, der er åbne på andre enheder";
+"shortcuts.activityTypeOpenSyncedTabsDescription" = "Åbn Crux-faner, der er åbne på andre enheder";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenSyncedTabsSuggestedPhrase" = "Åbn faner fra andre enheder";
@@ -2591,7 +2591,7 @@
 "shortcuts.activityTypeOpenSyncedTabsTitle" = "Åbn faner fra andre enheder";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeTabDescription" = "Begynd at søge sikkert på nettet med Brave";
+"shortcuts.activityTypeTabDescription" = "Begynd at søge sikkert på nettet med Crux";
 
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenBookmarkSuggestedPhrase" = "Åbn websted fra bogmærke";
@@ -2602,8 +2602,8 @@
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenWebsiteSuggestedPhrase" = "Åbn webstedet";
 
-/* Description for opening Brave Settings for altering Siri shortcut. */
-"shortcuts.shortcutOpenApplicationSettingsDescription" = "Denne mulighed åbner indstillingerne for Brave. For at ændre forskellige Siri-indstillinger skal du vælge menupunktet 'Siri og søgning' og tilpasse dine valg.";
+/* Description for opening Crux Settings for altering Siri shortcut. */
+"shortcuts.shortcutOpenApplicationSettingsDescription" = "Denne mulighed åbner indstillingerne for Crux. For at ændre forskellige Siri-indstillinger skal du vælge menupunktet 'Siri og søgning' og tilpasse dine valg.";
 
 /* Button title that open application settings */
 "shortcuts.shortcutOpenApplicationSettingsTitle" = "Åbn Indstillinger";
@@ -2615,7 +2615,7 @@
 "shortcuts.shortcutSettingsClearBrowserHistoryTitle" = "Ryd browserhistorik";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsEnableVPNDescription" = "Brug genveje til at aktivere Brave-VPN via Siri - Voice Assistant";
+"shortcuts.shortcutSettingsEnableVPNDescription" = "Brug genveje til at aktivere Crux-VPN via Siri - Voice Assistant";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsEnableVPNTitle" = "Aktiver VPN";
@@ -2626,11 +2626,11 @@
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenBookmarksTitle" = "Åbn bogmærker";
 
-/* Description of Open Brave News Siri Shortcut in Settings Screen */
-"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Brug genveje til at åbne en ny fane og vise Brave News Feed via Siri - Voice Assistant";
+/* Description of Open Crux News Siri Shortcut in Settings Screen */
+"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Brug genveje til at åbne en ny fane og vise Crux News Feed via Siri - Voice Assistant";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "Åbn Brave News";
+"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "Åbn Crux News";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenHistoryListDescription" = "Brug genveje til at åbne browserhistorikskærmen via Siri - Voice Assistant";
@@ -2693,10 +2693,10 @@
 "SiteAndShieldsSettings" = "Indstillinger for side og skjold";
 
 /* Title used when in warning pop-over when domain specific data save appears */
-"socialSharing.domainSpecificDataSavedTitle" = "Hver dag sparer jeg data ved at bruge Brave som browser.";
+"socialSharing.domainSpecificDataSavedTitle" = "Hver dag sparer jeg data ved at bruge Crux som browser.";
 
-/* Text used for social sharing together with Brave Shield values */
-"socialSharing.shareDescriptionTitle" = "Hver dag sparer jeg data ved at bruge Brave som browser.";
+/* Text used for social sharing together with Crux Shield values */
+"socialSharing.shareDescriptionTitle" = "Hver dag sparer jeg data ved at bruge Crux som browser.";
 
 /* Open search section of settings */
 "StandardTabSearch" = "Standard fane";
@@ -2813,7 +2813,7 @@
 "sync.deleteAccount" = "Slet synkroniseringskonto";
 
 /* Part 1 Description for Alert used action Delete Sync Account. */
-"sync.deleteAccountAlertDescriptionPart1" = "Hvis du sletter din konto, bliver dine krypterede data fra Brave-servere fjernet, og Sync bliver deaktiveret på alle dine forbundne enheder.";
+"sync.deleteAccountAlertDescriptionPart1" = "Hvis du sletter din konto, bliver dine krypterede data fra Crux-servere fjernet, og Sync bliver deaktiveret på alle dine forbundne enheder.";
 
 /* Part 2 Description for Alert used action Delete Sync Account. */
 "sync.deleteAccountAlertDescriptionPart2" = "Det sletter dog ikke data, der blev gemt lokalt på de enheder.";
@@ -2822,13 +2822,13 @@
 "sync.deleteAccountAlertTitle" = "Slet synkroniseringskonto";
 
 /* Sync Error Description */
-"sync.deprecatedVersionError" = "Denne kode ser ud til at være oprettet på en enhed med en ældre version af Brave. Opdatér til den nyeste version af Brave på din anden enhed, og opret en ny synkroniseringskode.";
+"sync.deprecatedVersionError" = "Denne kode ser ud til at være oprettet på en enhed med en ældre version af Crux. Opdatér til den nyeste version af Crux på din anden enhed, og opret en ny synkroniseringskode.";
 
 /* The message displayed in alert when a there is a problem with fetching devices */
 "sync.deviceFetchErrorAlertDescription" = "Noget gik galt under hentning af enheder i synkroniseringskæde.";
 
 /* Message for alert when the user has restored their device from a backup */
-"sync.deviceRestoreDetectedMessage" = "Det ser ud til, at din enhed er blevet gendannet fra en sikkerhedskopi, hvilket kan påvirke Brave Sync. Hvis du vil fortsætte med at bruge Brave Sync, skal du nulstille og tilslutte dig synkroniseringskæden igen.";
+"sync.deviceRestoreDetectedMessage" = "Det ser ud til, at din enhed er blevet gendannet fra en sikkerhedskopi, hvilket kan påvirke Crux Sync. Hvis du vil fortsætte med at bruge Crux Sync, skal du nulstille og tilslutte dig synkroniseringskæden igen.";
 
 /* Title for alert when the user has restored their device from a backup */
 "sync.deviceRestoreDetectedTitle" = "Gendannelse registreret";
@@ -2987,7 +2987,7 @@
 "sync.toDevice" = "Synkroniser til enhed";
 
 /* Sync to existing device description */
-"sync.toDeviceDescription" = "Brug en eksisterende synkroniseret enhed til at åbne Brave-indstillinger og navigere til Indstillinger -> Synkronisering. Vælg \"Tilføj enhed\", og scan den kode, der vises på skærmen.";
+"sync.toDeviceDescription" = "Brug en eksisterende synkroniseret enhed til at åbne Crux-indstillinger og navigere til Indstillinger -> Synkronisering. Vælg \"Tilføj enhed\", og scan den kode, der vises på skærmen.";
 
 /* Description on popup when setting up a sync group fails */
 "sync.unableCreateGroup" = "Denne enhed kan ikke synkroniseres";
@@ -3002,7 +3002,7 @@
 "sync.validForTooLongError" = "Hoden er ugyldig. Kontrollér at tidspunkt og tidszone er korrekt indstillet på din enhed.";
 
 /* Sync settings welcome */
-"sync.welcome" = "For at begynde skal du have installeret Brave på alle de enheder du planlægger at Synkronisere. For at kæde dem sammen skal du oprette en synkroniseringskæde, som du skal bruge til at forbinde alle dine enheder sikkert. ";
+"sync.welcome" = "For at begynde skal du have installeret Crux på alle de enheder du planlægger at Synkronisere. For at kæde dem sammen skal du oprette en synkroniseringskæde, som du skal bruge til at forbinde alle dine enheder sikkert. ";
 
 /* Word count title */
 "sync.wordCount" = "Ordantal: %i";
@@ -3034,11 +3034,11 @@
 /* A bullet point explaining the benefits of private browsing */
 "tabGrid.privateBrowsingInfoBulletOneTitle" = "Efterlad ingen spor på din enhed";
 
-/* A bullet point explaining the benefits of Brave VPN */
-"tabGrid.privateBrowsingInfoBulletThreeBody" = "Brave VPN krypterer og beskytter alt, hvad du foretager dig online, også uden for Brave-browseren.";
+/* A bullet point explaining the benefits of Crux VPN */
+"tabGrid.privateBrowsingInfoBulletThreeBody" = "Crux VPN krypterer og beskytter alt, hvad du foretager dig online, også uden for Crux-browseren.";
 
-/* A bullet point explaining the benefits of Brave VPN */
-"tabGrid.privateBrowsingInfoBulletThreeTitle" = "Brave VPN";
+/* A bullet point explaining the benefits of Crux VPN */
+"tabGrid.privateBrowsingInfoBulletThreeTitle" = "Crux VPN";
 
 /* A bullet point explaining that your browsing data is still visible to the users ISP, network observers, or your employer */
 "tabGrid.privateBrowsingInfoBulletTwoBody" = "Bemærk, at din browsingaktivitet stadig kan være synlig for din internetudbyder, netværksobservatører eller din arbejdsgiver (hvis du bruger en arbejdsmaskine/et arbejdsnetværk), selv i private vinduer.";
@@ -3110,7 +3110,7 @@
 "tabs.settings.autoOpenKeyboardTitle" = "Åben automatisk tastatur";
 
 /* The description of the toggle for user to turn on open link in quick view mode. */
-"tabs.settings.openLinkInQuickViewModeDescription" = "Åbn links fra Ask Brave og Brave Søgning i forhåndsvisningsfaner";
+"tabs.settings.openLinkInQuickViewModeDescription" = "Åbn links fra Ask Crux og Crux Søgning i forhåndsvisningsfaner";
 
 /* The title of the toggle for user to turn on open link in quick view mode. */
 "tabs.settings.openLinkInQuickViewModeTitle" = "Aktivér Quickview-faner";
@@ -3232,14 +3232,14 @@
 /* No comment provided by engineer. */
 "TermsOfService" = "Servicevilkår";
 
-/* Show Brave Browser TOS page from the Privacy section in the settings. */
+/* Show Crux Browser TOS page from the Privacy section in the settings. */
 "TermsOfUse" = "Brugsbetingelser";
 
 /* Text for button to share referral's QR code. */
 "themeQRCodeShareButton" = "Del...";
 
 /* Title for QR popup encouraging users to share the code with their friends. */
-"themeQRCodeShareTitle" = "Del Brave med dine venner! ";
+"themeQRCodeShareTitle" = "Del Crux med dine venner! ";
 
 /* Selection to automatically color/style the user interface. */
 "ThemesAutomaticOption" = "Automatisk";
@@ -3278,13 +3278,13 @@
 "today.addSourceNoFeedsFoundMessage" = "Beklager, den feedadresse har ikke noget indhold.";
 
 /* The action title displayed in the iOS share menu */
-"today.addSourceShareTitle" = "Tilføj kilde til Brave News";
+"today.addSourceShareTitle" = "Tilføj kilde til Crux News";
 
 /* A header title shown above a button that will allow the user to fetch RSS feeds for a website they have typed in */
 "today.availableRSSFeedsHeaderTitle" = "Tilgængelige RSS-feeds";
 
 /* The name of the feature */
-"today.braveToday" = "Brave News";
+"today.braveToday" = "Crux News";
 
 /* The name of the feature in settings */
 "today.braveToday.title" = "Nyheder";
@@ -3307,13 +3307,13 @@
 /* No comment provided by engineer. */
 "today.deals" = "Tilbud";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
-"today.disabledAlertBody" = "Brave News stopper med at vise indhold fra %@";
+/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+"today.disabledAlertBody" = "Crux News stopper med at vise indhold fra %@";
 
 /* No comment provided by engineer. */
 "today.disabledAlertTitle" = "Deaktiveret";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
 "today.disablePublisherContent" = "Skjul indhold fra %@";
 
 /* No comment provided by engineer. */
@@ -3322,11 +3322,11 @@
 /* No comment provided by engineer. */
 "today.emptyFeedTitle" = "Ingen artikler at vise";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
 "today.enablePublisherContent" = "Tillad indhold fra %@";
 
 /* No comment provided by engineer. */
-"today.errorGeneralBody" = "Brave News oplever nogle problemer. Prøv igen.";
+"today.errorGeneralBody" = "Crux News oplever nogle problemer. Prøv igen.";
 
 /* No comment provided by engineer. */
 "today.errorGeneralTitle" = "Ups ...";
@@ -3352,20 +3352,20 @@
 /* The header above the list of insecure sources */
 "today.insecureSourcesHeader" = "Usikre kilder. Tilføjelse er på eget ansvar";
 
-/* Shown above a button that turns on the "Brave News" product in the app. by sources & feeds they mean websites & blogs. */
-"today.introCardBody" = "Følg dine yndlingskilder i et enkelt feed. Bare åbn en fane i Brave, rul ned, og... sådan!\nBrave News er annonceunderstøttet med private, anonymiserede annoncer.";
+/* Shown above a button that turns on the "Crux News" product in the app. by sources & feeds they mean websites & blogs. */
+"today.introCardBody" = "Følg dine yndlingskilder i et enkelt feed. Bare åbn en fane i Crux, rul ned, og... sådan!\nBrave News er annonceunderstøttet med private, anonymiserede annoncer.";
 
-/* Shown above a button that turns on the "Brave News" product in the app. */
-"today.introCardTitle" = "Aktiver Brave News, og gå aldrig glip af en historie igen";
+/* Shown above a button that turns on the "Crux News" product in the app. */
+"today.introCardTitle" = "Aktiver Crux News, og gå aldrig glip af en historie igen";
 
 /* No comment provided by engineer. */
-"today.isEnabledToggleLabel" = "Vis Brave News";
+"today.isEnabledToggleLabel" = "Vis Crux News";
 
 /* No comment provided by engineer. */
 "today.learnMoreTitle" = "Få mere at vide om dine data";
 
-/* 'Brave Offers' is a product name */
-"today.moreBraveOffers" = "Flere Brave-tilbud";
+/* 'Crux Offers' is a product name */
+"today.moreBraveOffers" = "Flere Crux-tilbud";
 
 /* No comment provided by engineer. */
 "today.noInternet" = "Intet internet";
@@ -3389,19 +3389,19 @@
 "today.promoted" = "Promoveret";
 
 /* Title for long press action sheet list which has item for rate / hide */
-"today.rateBraveCardActionSheetTitle" = "Bedøm Brave i AppStore";
+"today.rateBraveCardActionSheetTitle" = "Bedøm Crux i AppStore";
 
-/* Title for long press action that will hide Brave Rate Card */
+/* Title for long press action that will hide Crux Rate Card */
 "today.rateBraveCardHideActionTitle" = "Skjul";
 
 /* Button title / Title for long press action that will perform an action which open AppStore Rate screen */
-"today.rateBraveCardRateActionTitle" = "Bedøm Brave ";
+"today.rateBraveCardRateActionTitle" = "Bedøm Crux ";
 
-/* Subtitle shown on the Rate Brave Card */
+/* Subtitle shown on the Rate Crux Card */
 "today.rateBraveCardSubtitle" = "Fortæl os, hvad du synes!";
 
-/* Title shown on the Rate Brave Card */
-"today.rateBraveCardTitle" = "Kan du lide Brave?";
+/* Title shown on the Rate Crux Card */
+"today.rateBraveCardTitle" = "Kan du lide Crux?";
 
 /* No comment provided by engineer. */
 "today.refresh" = "Opdater";
@@ -3428,7 +3428,7 @@
 "today.suggestedTitle" = "Foreslået";
 
 /* No comment provided by engineer. */
-"today.turnOnBraveToday" = "Aktivér Brave News";
+"today.turnOnBraveToday" = "Aktivér Crux News";
 
 /* A toggle title shown next to a source or channel that the user can unfollow. When tapped switches to 'Follow' */
 "today.unfollowToggleTitle" = "Hold op med at følge";
@@ -3478,20 +3478,20 @@
 /* Title for error alert when a VCard contact file cannot be parsed or opened */
 "VCard.unableToOpenContactErrorTitle" = "Kan ikke åbne kontakt";
 
-/* Version number of Brave shown in settings */
+/* Version number of Crux shown in settings */
 "VersionTemplate" = "Version %1$@ (%2$@)";
 
 /* Label that says where to view an item. '%@' is a placeholder and will include things like 'Instagram', 'unsplash'. The full label will look like 'View  on Instagram'. */
 "ViewOn" = "Se på %@";
 
 /* Explanation for warning alert why the microphone access required. */
-"voice.search.microphone.description.required" = "Tillad mikrofonadgang i iOS-systemindstillinger for at Brave kan bruge anonym stemmesøgning.";
+"voice.search.microphone.description.required" = "Tillad mikrofonadgang i iOS-systemindstillinger for at Crux kan bruge anonym stemmesøgning.";
 
 /* Title for warning alert microphone access is required. */
 "voice.search.microphone.title.required" = "Mikrofonadgang påkrævet";
 
 /* Disclaimer for screen to search using voice. */
-"voice.search.screen.disclaimer" = "Brave gemmer eller deler ikke dine stemmesøgninger.";
+"voice.search.screen.disclaimer" = "Crux gemmer eller deler ikke dine stemmesøgninger.";
 
 /* The date your wallet was created */
 "WalletCreationDate" = "Oprettelsesdato for wallet";

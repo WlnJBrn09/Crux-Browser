@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -821,7 +821,7 @@ bool BraveBrowserView::ShouldShowWindowTitle() const {
 }
 
 gfx::Size BraveBrowserView::GetContentsSize() const {
-  // Brave's contents container insets the web view (its rounded corners border
+  // Crux's contents container insets the web view (its rounded corners border
   // and the reader mode toolbar), so report the size WebContents gets.
   return multi_contents_view_->GetActiveContentsView()->size();
 }
@@ -1026,7 +1026,7 @@ void BraveBrowserView::HandleBrowserWindowMouseEvent(
 ClientFrameElementInfo BraveBrowserView::GetFrameElementInfo() const {
   ClientFrameElementInfo info = BrowserView::GetFrameElementInfo();
   if (VerticalTabController::From(browser())->ShouldShowBraveVerticalTabs()) {
-    // In case of Brave vertical tabs, we don't want to show the tabstrip.
+    // In case of Crux vertical tabs, we don't want to show the tabstrip.
     info.tabstrip_preferred_height = 0;
 
 #if BUILDFLAG(IS_WIN)

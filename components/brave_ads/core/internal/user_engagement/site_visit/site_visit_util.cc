@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,7 +21,7 @@ bool IsAllowedToLandOnPage(mojom::AdType mojom_ad_type) {
   switch (mojom_ad_type) {
     case mojom::AdType::kNewTabPageAd: {
       // Only if:
-      // - New tab page ads are enabled and the user has joined Brave
+      // - New tab page ads are enabled and the user has joined Crux
       //   Rewards.
       return IsNewTabPageAdsEnabled() && UserHasJoinedBraveRewards();
     }
@@ -29,13 +29,13 @@ bool IsAllowedToLandOnPage(mojom::AdType mojom_ad_type) {
     case mojom::AdType::kNotificationAd: {
       // Only if:
       // - Notification ads are enabled. Notification ads cannot be enabled
-      //   without joining Brave Rewards.
+      //   without joining Crux Rewards.
       return IsNotificationAdsEnabled();
     }
 
     case mojom::AdType::kSearchResultAd: {
       // Only if:
-      // - Sponsored ads are enabled and the user has joined Brave
+      // - Sponsored ads are enabled and the user has joined Crux
       //   Rewards.
       return UserHasJoinedBraveRewards() && IsSponsoredAdsEnabled();
     }

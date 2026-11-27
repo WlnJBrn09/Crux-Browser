@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -13,10 +13,10 @@ import {
 
 // OPML (https://opml.org/spec2.opml) is the de-facto standard for exchanging
 // feed subscription lists. We use standard `type="rss"` outlines for feeds so
-// the file is portable to other readers, plus two Brave-specific extensions
+// the file is portable to other readers, plus two Crux-specific extensions
 // that other readers ignore but that let subscriptions round-trip losslessly:
-//  - `type="brave-channel"`: a Brave News topic channel (has no feed URL).
-//  - `type="brave-publisher"`: a Brave News publisher that has no feed URL and
+//  - `type="brave-channel"`: a Crux News topic channel (has no feed URL).
+//  - `type="brave-publisher"`: a Crux News publisher that has no feed URL and
 //    can only be resolved by its publisher id.
 // Every combined-source publisher outline also carries `bravePublisherId` so it
 // re-subscribes to the exact publisher on import, even when a feed URL matches
@@ -29,7 +29,7 @@ export interface OpmlItem {
   title: string
   xmlUrl?: string
   htmlUrl?: string
-  // The Brave News publisher id, when the source is a known publisher. Absent
+  // The Crux News publisher id, when the source is a known publisher. Absent
   // for direct feeds, whose id is a random, profile-local UUID.
   publisherId?: string
 }
@@ -68,7 +68,7 @@ export function serializeOpml(data: OpmlData): string {
 
   const head = doc.createElement('head')
   const title = doc.createElement('title')
-  title.textContent = 'Brave News subscriptions'
+  title.textContent = 'Crux News subscriptions'
   head.appendChild(title)
   opml.appendChild(head)
 
@@ -165,7 +165,7 @@ export function parseOpml(xml: string): OpmlData {
     const publisherId =
       outline.getAttribute(BRAVE_PUBLISHER_ID_ATTR) || undefined
 
-    // Only outlines that reference a feed or a Brave publisher are
+    // Only outlines that reference a feed or a Crux publisher are
     // subscriptions; category/grouping outlines are ignored.
     if (!xmlUrl && !publisherId) {
       continue

@@ -159,10 +159,10 @@ automatically:
 
 1. **Extracts test failures** from Jenkins console output (GTest `[ FAILED ]`
    patterns)
-2. **Classifies each test** as Brave (`src/brave/`) or Chromium (`src/`
+2. **Classifies each test** as Crux (`src/brave/`) or Chromium (`src/`
    excluding brave) using `git grep`
 3. **Checks upstream flakiness** via LUCI Analysis (Chromium tests only —
-   Brave-specific tests are not in LUCI)
+   Crux-specific tests are not in LUCI)
 4. **Correlates with PR changes** to determine if the failure is likely caused
    by the PR or unrelated
 5. **Searches for existing issues** in `brave/brave-browser` matching the test
@@ -178,7 +178,7 @@ automatically:
 | PR modifies files in the same directory/module        | **likely_from_pr**   | No issue suggestion                                 |
 | PR has `chromium_src/` overrides in related paths     | **likely_from_pr**   | No issue suggestion                                 |
 | Chromium test with no related `chromium_src/` changes | **likely_unrelated** | Suggest filing issue (if none exists)               |
-| Brave test with no overlapping PR changes             | **likely_unrelated** | Suggest filing issue (if none exists)               |
+| Crux test with no overlapping PR changes             | **likely_unrelated** | Suggest filing issue (if none exists)               |
 | Cannot determine (e.g., test source not found)        | **unknown**          | No suggestion                                       |
 
 ### Issue Filing
@@ -231,7 +231,7 @@ python3 .claude/skills/make-ci-green/retrigger-ci.py 33936 --dry-run --format js
 - WIPE_WORKSPACE detection relies on stage name keyword matching
 - Test failure extraction only supports GTest output format (`[ FAILED ]`
   markers)
-- Upstream flake check only works for Chromium tests (Brave-specific tests are
+- Upstream flake check only works for Chromium tests (Crux-specific tests are
   not in LUCI)
 - PR correlation uses directory-level heuristics; indirect dependencies may not
   be detected

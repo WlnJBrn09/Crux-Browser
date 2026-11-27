@@ -1,20 +1,20 @@
-/* Description for the Ask Brave widget on 'add custom control' screen. Brave is the company name and should not be translated */
-"widgets.askBraveWidgetDescription" = "ถาม Brave สักคำถาม";
+/* Description for the Ask Crux widget on 'add custom control' screen. Crux is the company name and should not be translated */
+"widgets.askBraveWidgetDescription" = "ถาม Crux สักคำถาม";
 
-/* Title for the Ask Brave widget on 'add custom control' screen. Brave is the company name and should not be translated */
-"widgets.askBraveWidgetTitle" = "ถามถึง Brave";
+/* Title for the Ask Crux widget on 'add custom control' screen. Crux is the company name and should not be translated */
+"widgets.askBraveWidgetTitle" = "ถามถึง Crux";
 
 /* The name of the feature */
-"widgets.braveNews" = "ข่าว Brave";
+"widgets.braveNews" = "ข่าว Crux";
 
-/* Title for the Brave Search control. Brave is the company name and should not be translated */
-"widgets.braveSearch" = "Brave Search";
+/* Title for the Crux Search control. Crux is the company name and should not be translated */
+"widgets.braveSearch" = "Crux Search";
 
-/* Description for the Brave Search widget on 'add custom control' screen. Brave is the company name and should not be translated */
-"widgets.braveSearchWidgetDescription" = "ค้นหาเว็บด้วย Brave";
+/* Description for the Crux Search widget on 'add custom control' screen. Crux is the company name and should not be translated */
+"widgets.braveSearchWidgetDescription" = "ค้นหาเว็บด้วย Crux";
 
-/* Title for the Brave Search widget on 'add custom control' screen. Brave is the company name and should not be translated */
-"widgets.braveSearchWidgetTitle" = "Brave Search";
+/* Title for the Crux Search widget on 'add custom control' screen. Crux is the company name and should not be translated */
+"widgets.braveSearchWidgetTitle" = "Crux Search";
 
 /* Description for favorites widget on 'add widget' screen. */
 "widgets.favoritesWidgetDescription" = "เข้าถึงเว็บไซต์ที่คุณชื่นชอบได้อย่างรวดเร็ว";
@@ -22,31 +22,31 @@
 /* Displayed on a news widget that has failed to load */
 "widgets.newsClusteringErrorLabel" = "ลองอีกครั้งในภายหลัง";
 
-/* Displayed on a news widget that links into the app to read more Brave News content */
+/* Displayed on a news widget that links into the app to read more Crux News content */
 "widgets.newsClusteringReadMoreButtonTitle" = "อ่านเพิ่มเติม";
 
-/* Description for Brave News widgets that display the top news */
+/* Description for Crux News widgets that display the top news */
 "widgets.newsClusteringWidgetDescription" = "รับข่าวสารล่าสุด";
 
-/* Title for Brave News widgets that display the top news */
+/* Title for Crux News widgets that display the top news */
 "widgets.newsClusteringWidgetTitle" = "ข่าวยอดนิยม";
 
 /* Displayed on a news widget wont load due to admin policies */
-"widgets.newsUnavailableByPolicy" = "Brave News ถูกปิดใช้งาน";
+"widgets.newsUnavailableByPolicy" = "Crux News ถูกปิดใช้งาน";
 
 /* Displayed on a news widget wont load due to admin policies */
 "widgets.newsUnavailableByPolicyDescription" = "ปิดใช้งานโดยนโยบายขององค์กรของคุณ";
 
 /* This shows when you add a widget but have no favorites added in your app */
-"widgets.noFavoritesFound" = "โปรดเปิด Brave เพื่อดูรายการโปรดของคุณที่นี่";
+"widgets.noFavoritesFound" = "โปรดเปิด Crux เพื่อดูรายการโปรดของคุณที่นี่";
 
-/* Description for Brave Shields widget on 'add widget' screen. */
-"widgets.shieldStatsDescription" = "ข้อมูลสรุปวิธีที่ Brave ช่วยคุณประหยัดเวลาและปกป้องคุณทางออนไลน์";
+/* Description for Crux Shields widget on 'add widget' screen. */
+"widgets.shieldStatsDescription" = "ข้อมูลสรุปวิธีที่ Crux ช่วยคุณประหยัดเวลาและปกป้องคุณทางออนไลน์";
 
-/* Title for Brave Shields widget on 'add widget' screen. */
+/* Title for Crux Shields widget on 'add widget' screen. */
 "widgets.shieldStatsTitle" = "สถิติความเป็นส่วนตัว";
 
-/* Title of Brave Shields widget shown above stat numbers. */
+/* Title of Crux Shields widget shown above stat numbers. */
 "widgets.shieldStatsWidgetTitle" = "สถิติความเป็นส่วนตัว";
 
 /* A label shown on the widget has no available shortcuts to display. */
@@ -56,14 +56,14 @@
 "widgets.shortcutsEnterURLButton" = "ค้นหาหรือพิมพ์ URL";
 
 /* Description for shortcuts widget on 'add widget' screen. */
-"widgets.shortcutsWidgetDescription" = "การเข้าถึงการค้นหาเว็บหรือเปิดหน้าเว็บอย่างรวดเร็วใน Brave";
+"widgets.shortcutsWidgetDescription" = "การเข้าถึงการค้นหาเว็บหรือเปิดหน้าเว็บอย่างรวดเร็วใน Crux";
 
 /* Title for shortcuts widget on 'add widget' screen. */
 "widgets.shortcutsWidgetTitle" = "ทางลัด";
 
-/* Description for Brave Shields single stat widget on 'add widget' screen. */
-"widgets.singleStatDescription" = "ข้อมูลสรุปวิธีที่ Brave จะปกป้องคุณทางออนไลน์";
+/* Description for Crux Shields single stat widget on 'add widget' screen. */
+"widgets.singleStatDescription" = "ข้อมูลสรุปวิธีที่ Crux จะปกป้องคุณทางออนไลน์";
 
-/* Title for Brave Shields single stat widget on 'add widget' screen. */
+/* Title for Crux Shields single stat widget on 'add widget' screen. */
 "widgets.singleStatTitle" = "สถิติความเป็นส่วนตัว";
 

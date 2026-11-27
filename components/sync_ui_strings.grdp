@@ -3,7 +3,7 @@
 <grit-part>
   <if expr="not is_android">
     <message name="IDS_SYNC_BASIC_ENCRYPTION_DATA" desc="Text of the radio that when selected enables basic encryption.">
-      Encrypt synced passwords with your Brave sync chain
+      Encrypt synced passwords with your Crux sync chain
     </message>
     <message name="IDS_SYNC_DATATYPE_AUTOFILL" desc="Form Autofill items, one of the data types that we allow syncing.">
       Addresses and More
@@ -49,7 +49,7 @@
     </message>
   </if>
   <!-- TODO(crbug.com/355237153): Make this string more i18n friendly. -->
-    <message name="IDS_BULK_UPLOAD_SUBTITLE" desc="The text appears as a note in a confirmation dialog where the user can choose to save some data to their Brave sync chain. When data is saved to the Brave sync chain, it's backed up safely and is available on any device where they're signed in to Brave. This line give the number of sites associated with the local data and two examples of such sites.">
+    <message name="IDS_BULK_UPLOAD_SUBTITLE" desc="The text appears as a note in a confirmation dialog where the user can choose to save some data to their Crux sync chain. When data is saved to the Crux sync chain, it's backed up safely and is available on any device where they're signed in to Crux. This line give the number of sites associated with the local data and two examples of such sites.">
     {count, plural,
       =1 {{website_1}}
       =2 {{website_1}, {website_2}}
@@ -63,37 +63,37 @@
       other {# bookmarks}
     }
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_COMPUTER_FORMAT" desc="Format for device name when it is a computer, combining manufacturer and 'Computer' (e.g. 'Brave Computer').">
-      <ph name="MANUFACTURER">$1<ex>Brave</ex></ph> Computer
+    <message name="IDS_SYNC_DEVICE_NAME_COMPUTER_FORMAT" desc="Format for device name when it is a computer, combining manufacturer and 'Computer' (e.g. 'Crux Computer').">
+      <ph name="MANUFACTURER">$1<ex>Crux</ex></ph> Computer
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_PHONE_FORMAT" desc="Format for device name when it is a phone, combining manufacturer and 'Phone' (e.g. 'Brave Phone').">
-      <ph name="MANUFACTURER">$1<ex>Brave</ex></ph> Phone
+    <message name="IDS_SYNC_DEVICE_NAME_PHONE_FORMAT" desc="Format for device name when it is a phone, combining manufacturer and 'Phone' (e.g. 'Crux Phone').">
+      <ph name="MANUFACTURER">$1<ex>Crux</ex></ph> Phone
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_TABLET_FORMAT" desc="Format for device name when it is a tablet, combining manufacturer and 'Tablet' (e.g. 'Brave Tablet').">
-      <ph name="MANUFACTURER">$1<ex>Brave</ex></ph> Tablet
+    <message name="IDS_SYNC_DEVICE_NAME_TABLET_FORMAT" desc="Format for device name when it is a tablet, combining manufacturer and 'Tablet' (e.g. 'Crux Tablet').">
+      <ph name="MANUFACTURER">$1<ex>Crux</ex></ph> Tablet
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_DEVICE_FORMAT" desc="Format for device name when it is an unknown device, combining manufacturer and 'Device' (e.g. 'Brave Device').">
-      <ph name="MANUFACTURER">$1<ex>Brave</ex></ph> Device
+    <message name="IDS_SYNC_DEVICE_NAME_DEVICE_FORMAT" desc="Format for device name when it is an unknown device, combining manufacturer and 'Device' (e.g. 'Crux Device').">
+      <ph name="MANUFACTURER">$1<ex>Crux</ex></ph> Device
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_DESKTOP_FORMAT" desc="Format for device name when it is a desktop computer, combining manufacturer and 'Desktop' (e.g. 'Brave Desktop').">
-      <ph name="MANUFACTURER">$1<ex>Brave</ex></ph> Desktop
+    <message name="IDS_SYNC_DEVICE_NAME_DESKTOP_FORMAT" desc="Format for device name when it is a desktop computer, combining manufacturer and 'Desktop' (e.g. 'Crux Desktop').">
+      <ph name="MANUFACTURER">$1<ex>Crux</ex></ph> Desktop
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_LAPTOP_FORMAT" desc="Format for device name when it is a laptop computer, combining manufacturer and 'Laptop' (e.g. 'Brave Laptop').">
-      <ph name="MANUFACTURER">$1<ex>Brave</ex></ph> Laptop
+    <message name="IDS_SYNC_DEVICE_NAME_LAPTOP_FORMAT" desc="Format for device name when it is a laptop computer, combining manufacturer and 'Laptop' (e.g. 'Crux Laptop').">
+      <ph name="MANUFACTURER">$1<ex>Crux</ex></ph> Laptop
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_WITH_DISAMBIGUATION_FORMAT" desc="Format for device name with a disambiguation label (such as channel or client name/profile) in parentheses, combining the device name and the label (e.g. 'Brave Phone (Canary)').">
-      <ph name="DEVICE_NAME">$1<ex>Brave Phone</ex></ph> (<ph name="DISAMBIGUATION_LABEL">$2<ex>Canary</ex></ph>)
+    <message name="IDS_SYNC_DEVICE_NAME_WITH_DISAMBIGUATION_FORMAT" desc="Format for device name with a disambiguation label (such as channel or client name/profile) in parentheses, combining the device name and the label (e.g. 'Crux Phone (Canary)').">
+      <ph name="DEVICE_NAME">$1<ex>Crux Phone</ex></ph> (<ph name="DISAMBIGUATION_LABEL">$2<ex>Canary</ex></ph>)
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_CANARY_CHANNEL" desc="Label for the Canary release channel of Brave, used to disambiguate device names.">
+    <message name="IDS_SYNC_DEVICE_NAME_CANARY_CHANNEL" desc="Label for the Canary release channel of Crux, used to disambiguate device names.">
       Canary
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_DEV_CHANNEL" desc="Label for the Dev release channel of Brave, used to disambiguate device names.">
+    <message name="IDS_SYNC_DEVICE_NAME_DEV_CHANNEL" desc="Label for the Dev release channel of Crux, used to disambiguate device names.">
       Dev
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_BETA_CHANNEL" desc="Label for the Beta release channel of Brave, used to disambiguate device names.">
+    <message name="IDS_SYNC_DEVICE_NAME_BETA_CHANNEL" desc="Label for the Beta release channel of Crux, used to disambiguate device names.">
       Beta
     </message>
-    <message name="IDS_SYNC_DEVICE_NAME_DEVELOPER_BUILD" desc="Label for developer builds of Brave, used to disambiguate device names.">
+    <message name="IDS_SYNC_DEVICE_NAME_DEVELOPER_BUILD" desc="Label for developer builds of Crux, used to disambiguate device names.">
       developer build
     </message>
 </grit-part>

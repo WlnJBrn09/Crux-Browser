@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Brave Authors. All rights reserved.
+// Copyright (c) 2024 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -38,7 +38,7 @@ InitializationPromise::InitializationPromise(size_t max_retries,
 InitializationPromise::~InitializationPromise() = default;
 
 void InitializationPromise::OnceInitialized(base::OnceClosure on_initialized) {
-  // This should only be called when Brave News is enabled.
+  // This should only be called when Crux News is enabled.
   CHECK(pref_manager_->IsEnabled());
 
   if (state_ == State::kInitialized || state_ == State::kFailed) {

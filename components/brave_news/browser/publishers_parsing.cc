@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Brave Authors. All rights reserved.
+// Copyright (c) 2021 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -32,7 +32,7 @@ std::optional<Publishers> ParseCombinedPublisherList(const base::Value& value) {
   for (const base::Value& publisher_value : value.GetList()) {
     auto parsed_publisher = api::feed::Publisher::FromValue(publisher_value);
     if (!parsed_publisher.has_value()) {
-      LOG(ERROR) << "Invalid Brave Publisher data. error="
+      LOG(ERROR) << "Invalid Crux Publisher data. error="
                  << parsed_publisher.error();
       return std::nullopt;
     }
@@ -47,7 +47,7 @@ std::optional<Publishers> ParseCombinedPublisherList(const base::Value& value) {
     }();
 
     if (!site_url.is_valid()) {
-      LOG(ERROR) << "Found invalid site url for Brave News publisher "
+      LOG(ERROR) << "Found invalid site url for Crux News publisher "
                  << entry.publisher_name << "(was " << entry.site_url << ")";
       continue;
     }

@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -20,11 +20,11 @@
 namespace tor {
 
 #if BUILDFLAG(IS_WIN)
-constexpr const char kComponentName[] = "Brave Pluggable Transports (Windows)";
+constexpr const char kComponentName[] = "Crux Pluggable Transports (Windows)";
 #elif BUILDFLAG(IS_MAC)
-constexpr const char kComponentName[] = "Brave Pluggable Transports (Mac)";
+constexpr const char kComponentName[] = "Crux Pluggable Transports (Mac)";
 #elif BUILDFLAG(IS_LINUX)
-constexpr const char kComponentName[] = "Brave Pluggable Transports (Linux)";
+constexpr const char kComponentName[] = "Crux Pluggable Transports (Linux)";
 #endif
 
 constexpr const char kSnowflakeExecutableName[] = "tor-snowflake-brave";

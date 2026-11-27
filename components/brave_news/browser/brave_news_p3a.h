@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Brave Authors. All rights reserved.
+// Copyright (c) 2022 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -21,32 +21,32 @@ enum class ActionType { kCardView, kCardVisit, kSidebarFilterUsage };
 enum class SubscribeType { kChannels, kPublishers };
 
 inline constexpr char kWeeklySessionCountHistogramName[] =
-    "Brave.Today.WeeklySessionCount";
+    "Crux.Today.WeeklySessionCount";
 inline constexpr char kTotalCardViewsHistogramName[] =
-    "Brave.Today.WeeklyTotalCardViews";
+    "Crux.Today.WeeklyTotalCardViews";
 inline constexpr char kDirectFeedsTotalHistogramName[] =
-    "Brave.Today.DirectFeedsTotal.3";
+    "Crux.Today.DirectFeedsTotal.3";
 inline constexpr char kWeeklyAddedDirectFeedsHistogramName[] =
-    "Brave.Today.WeeklyAddedDirectFeedsCount";
+    "Crux.Today.WeeklyAddedDirectFeedsCount";
 inline constexpr char kLastUsageTimeHistogramName[] =
-    "Brave.Today.LastUsageTime";
+    "Crux.Today.LastUsageTime";
 inline constexpr char kNewUserReturningHistogramName[] =
-    "Brave.Today.NewUserReturning";
+    "Crux.Today.NewUserReturning";
 inline constexpr char kTotalCardClicksHistogramName[] =
-    "Brave.Today.WeeklyTotalCardClicks";
+    "Crux.Today.WeeklyTotalCardClicks";
 inline constexpr char kSidebarFilterUsageHistogramName[] =
-    "Brave.Today.SidebarFilterUsages";
+    "Crux.Today.SidebarFilterUsages";
 inline constexpr char kClickCardDepthHistogramName[] =
-    "Brave.Today.ClickCardDepth";
+    "Crux.Today.ClickCardDepth";
 inline constexpr char kChannelCountHistogramName[] =
-    "Brave.Today.ChannelCount.2";
+    "Crux.Today.ChannelCount.2";
 inline constexpr char kPublisherCountHistogramName[] =
-    "Brave.Today.PublisherCount.2";
-inline constexpr char kIsEnabledHistogramName[] = "Brave.Today.IsEnabled";
+    "Crux.Today.PublisherCount.2";
+inline constexpr char kIsEnabledHistogramName[] = "Crux.Today.IsEnabled";
 inline constexpr char kEnabledSettingHistogramName[] =
-    "Brave.Today.EnabledSetting";
-inline constexpr char kUsageMonthlyHistogramName[] = "Brave.Today.UsageMonthly";
-inline constexpr char kUsageDailyHistogramName[] = "Brave.Today.UsageDaily";
+    "Crux.Today.EnabledSetting";
+inline constexpr char kUsageMonthlyHistogramName[] = "Crux.Today.UsageMonthly";
+inline constexpr char kUsageDailyHistogramName[] = "Crux.Today.UsageDaily";
 
 class NewsMetrics : public BraveNewsPrefManager::PrefObserver {
  public:

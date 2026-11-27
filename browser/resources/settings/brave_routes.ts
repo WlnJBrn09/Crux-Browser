@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Brave Authors. All rights reserved.
+// Copyright (c) 2021 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at https://mozilla.org/MPL/2.0/.
@@ -21,7 +21,7 @@ export default function addBraveRoutes(r: Partial<SettingsRoutes>) {
       r.MANAGE_PROFILE = r.GET_STARTED.createChild('/manageProfile')
       r.MANAGE_PROFILE.section = 'getStarted'
     }
-    // We re-section people page into getStarted section (see people_page Brave
+    // We re-section people page into getStarted section (see people_page Crux
     // override), so we need to adjust the route accordingly in order for the
     // direct navigation to brave://settings/importData to work.
     if (!r.IMPORT_DATA) {

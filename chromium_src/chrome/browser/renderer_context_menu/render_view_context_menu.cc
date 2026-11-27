@@ -1,4 +1,4 @@
-/* Copyright (c) 2018 The Brave Authors. All rights reserved.
+/* Copyright (c) 2018 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -710,7 +710,7 @@ float RenderViewContextMenu::GetScaleFactor() {
 void RenderViewContextMenu::AddSpellCheckServiceItem(bool is_checked) {
   // Call our implementation, not the one in the base class.
   // Assumption:
-  // Use of spelling service is disabled in Brave profile preferences.
+  // Use of spelling service is disabled in Crux profile preferences.
   DCHECK(!GetProfile()->GetPrefs()->GetBoolean(
       spellcheck::prefs::kSpellCheckUseSpellingService));
   AddSpellCheckServiceItem(&menu_model_, is_checked);
@@ -719,11 +719,11 @@ void RenderViewContextMenu::AddSpellCheckServiceItem(bool is_checked) {
 // static
 void RenderViewContextMenu::AddSpellCheckServiceItem(ui::SimpleMenuModel* menu,
                                                      bool is_checked) {
-  // Suppress adding "Spellcheck->Ask Brave for suggestions" item.
+  // Suppress adding "Spellcheck->Ask Crux for suggestions" item.
 }
 
 void RenderViewContextMenu::AddAccessibilityLabelsServiceItem(bool is_checked) {
-  // Suppress adding "Get image descriptions from Brave"
+  // Suppress adding "Get image descriptions from Crux"
 }
 
 void RenderViewContextMenu::AppendReadAnythingItem() {

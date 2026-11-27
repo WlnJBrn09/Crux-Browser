@@ -1,7 +1,7 @@
-/* The title of the screen explaining Brave Shields */
-"AboutBraveShields" = "Mengenai Pelindung Brave";
+/* The title of the screen explaining Crux Shields */
+"AboutBraveShields" = "Mengenai Pelindung Crux";
 
-/* The body of the screen explaining Brave Shields */
+/* The body of the screen explaining Crux Shields */
 "AboutBraveShieldsBody" = "Laman sering termasuk kuki dan skrip yang cuba mengenal pasti anda dan peranti anda. Laman ingin mengetahui anda dan mengikuti anda sepanjang web — menjejaki perkara yang anda lakukan pada setiap laman.\n\nBrave menyekat semua hal ini supaya anda boleh melayari laman tanpa diikuti.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "Iklan \nDisekat";
 
-/* A discription of the Brave Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "**Brave Player** ialah tiket anda untuk pengalaman video yang bebas iklan dan tanpa gangguan.";
+/* A discription of the Crux Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "**Crux Player** ialah tiket anda untuk pengalaman video yang bebas iklan dan tanpa gangguan.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "Laraskan Perisai Untuk Saya";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "Laman ini sudah mula menyekat beberapa penyekat iklan, bermakna laman mereka mungkin tidak akan berfungsi seperti yang dijangkakan.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "Untuk menangani isu ini, Brave boleh melaraskan tetapan perisai anda untuk anda. Setelah dilaraskan, anda boleh cuba menonton kandungan ini dalam Pemain Brave.";
+"AntiAdBlockWarningDescription2" = "Untuk menangani isu ini, Crux boleh melaraskan tetapan perisai anda untuk anda. Setelah dilaraskan, anda boleh cuba menonton kandungan ini dalam Pemain Crux.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "Simpan Tetapan Semasa";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "Menyekat JavaScript (mungkin merosakkan tapak).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Pemain Brave";
+"BravePlayer" = "Pemain Crux";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "Sentiasa buka video daripada laman ini dengan Pemain Brave";
+"BravePlayerAlwaysOpenYouTubeLinks" = "Sentiasa buka video daripada laman ini dengan Pemain Crux";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "Cuba";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "Bukan Sekarang";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "Pemain Brave membolehkan anda menonton video tanpa gangguan.";
+"BravePlayerInfoMessage" = "Pemain Crux membolehkan anda menonton video tanpa gangguan.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "Tonton Dalam Pemain Brave";
+"BravePlayerInfoTitle" = "Tonton Dalam Pemain Crux";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "Kawalan Lanjutan";
@@ -107,7 +107,7 @@
 "BraveShieldsBlockedInfoButtonAccessibilityLabel" = "Ketahui lebih lanjut";
 
 /* No comment provided by engineer. */
-"BraveShieldsGlobalChangeButton" = "Tukar Lalai Global Perisai Brave";
+"BraveShieldsGlobalChangeButton" = "Tukar Lalai Global Perisai Crux";
 
 /* No comment provided by engineer. */
 "BraveShieldsGlobalControls" = "Kawalan Global";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "Jika laman ini kelihatan rosak, cubalah Pelindung di bawah";
 
-/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
+/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
 "BraveShieldsStatusTitle" = "Menahan Pelindung";
 
-/* Context: The 'Down' in 'Brave Shields Down' */
+/* Context: The 'Down' in 'Crux Shields Down' */
 "BraveShieldsStatusValueDown" = "Bawah";
 
-/* Context: The 'Up' in 'Brave Shields Up' */
+/* Context: The 'Up' in 'Crux Shields Up' */
 "BraveShieldsStatusValueUp" = "Atas";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "Ketik dua kali untuk togol Brave Shields";
+"BraveShieldsToggleHint" = "Ketik dua kali untuk togol Crux Shields";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "Penapisan Kandungan";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "Senarai Penapis Lalai";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "Disebabkan anda telah membuat permintaan untuk menyekat penjejak dan iklan secara tegas, Brave menyekat laman ini sebelum sambungan rangkaian yang pertama.";
+"DomainBlockedPageDescription" = "Disebabkan anda telah membuat permintaan untuk menyekat penjejak dan iklan secara tegas, Crux menyekat laman ini sebelum sambungan rangkaian yang pertama.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Brave telah menghalang laman web berikut daripada pemuatan:";
+"DomainBlockedPageMessage" = "Crux telah menghalang laman web berikut daripada pemuatan:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "Laman Ini Mungkin Cuba Menjejaki Anda Merentas Laman Lain";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "Buat satu pilihan";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "Beritahu pembangun Brave laman ini tidak berfungsi seperti sepatutnya:";
+"ReportBrokenSiteBody1" = "Beritahu pembangun Crux laman ini tidak berfungsi seperti sepatutnya:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "Perhatian: Laporan yang dihantar kepada pelayan Brave akan menyertakan alamat laman, nombor versi Brave, tetapan Shields, status VPN dan tetapan bahasa.";
+"ReportBrokenSiteBody2" = "Perhatian: Laporan yang dihantar kepada pelayan Crux akan menyertakan alamat laman, nombor versi Crux, tetapan Shields, status VPN dan tetapan bahasa.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "Serah";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "Adakah laman ini tidak berfungsi dengan baik dengan Perisai ke atas?";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "Jika laman ini kelihatan rosak, cuba matikan Perisai. Ini mungkin mengurangkan perlindungan privasi Brave. [Ketahui lebih lanjut](%@)";
+"shields.siteSeemsBroken" = "Jika laman ini kelihatan rosak, cuba matikan Perisai. Ini mungkin mengurangkan perlindungan privasi Crux. [Ketahui lebih lanjut](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "URL Sumber";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "penjejak, iklan dan banyak lagi disekat";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Lalai Global Brave Shields";
+"ShieldsDefaults" = "Lalai Global Crux Shields";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "Ini adalah tetapan Shields lalai untuk tapak baharu. Mengubah ini tidak akan menjejaskan tetapan setiap tapak sedia ada anda.";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "Anda melayari laman web ini tanpa perlindungan privasi Brave. Adakah ia tidak berfungsi dengan betul dengan Pelindung atas?";
+"ShieldsDownDisclaimer" = "Anda melayari laman web ini tanpa perlindungan privasi Crux. Adakah ia tidak berfungsi dengan betul dengan Pelindung atas?";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "h";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "Aplikasi Ditutup";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "Data pelayaran dicincang secara automatik apabila apl Brave ditutup / dimulakan semula";
+"ShredOnAppCloseDescription" = "Data pelayaran dicincang secara automatik apabila apl Crux ditutup / dimulakan semula";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "Tab Laman Ditutup";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "Laman tidak selamat";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "Terima kasih kerana memberitahu pembangun Brave bahawa ada sesuatu yang tidak kena dengan tapak ini. Kami akan melakukan yang terbaik untuk memperbaikinya!";
+"SiteReportedBody" = "Terima kasih kerana memberitahu pembangun Crux bahawa ada sesuatu yang tidak kena dengan tapak ini. Kami akan melakukan yang terbaik untuk memperbaikinya!";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "Terima Kasih";

@@ -11,7 +11,7 @@
 
   <!-- Omnibox popup match descriptions. -->
   <message name="IDS_AUTOCOMPLETE_SEARCH_DESCRIPTION" desc="Description for the default search match.">
-    <ph name="ENGINE">$1<ex>Brave</ex></ph> Search
+    <ph name="ENGINE">$1<ex>Crux</ex></ph> Search
   </message>
   <message name="IDS_OMNIBOX_ILLS_USE_APPROXIMATE_LOCATION" desc="Text shown next to an omnibox suggestions row, which informs the user that clicking the row will send location to search engine. Specifically mentions 'approximate' (as in the opposite of 'precise').">
     Use approximate location
@@ -27,15 +27,15 @@
   </message>
 
   <message name="IDS_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION_LABEL" desc="Label text for the action match that opens lens.">
-    Ask Brave about this page
+    Ask Crux about this page
   </message>
   <message name="IDS_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION_LABEL_ALT" desc="Alternative label text for the action match that opens lens.">
     Ask Google Lens about this page
   </message>
   <message name="IDS_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION_LABEL_ALT2" desc="Second alternative label text for the action match that opens lens.">
-    Ask Brave Search about this page
+    Ask Crux Search about this page
   </message>
-  <message name="IDS_CONTEXTUAL_SEARCH_OPENS_IN_SIDE_PANEL" desc="Secondary text shown next to the 'Ask Brave about this page' omnibox suggestion and contextual suggestions, informing the user that selecting the suggestion opens the results in the browser side panel.">
+  <message name="IDS_CONTEXTUAL_SEARCH_OPENS_IN_SIDE_PANEL" desc="Secondary text shown next to the 'Ask Crux about this page' omnibox suggestion and contextual suggestions, informing the user that selecting the suggestion opens the results in the browser side panel.">
     Opens in side panel
   </message>
   <message name="IDS_OMNIBOX_TOOLBELT_LABEL" desc="The label shown before actions in the omnibox toolbelt.">
@@ -43,19 +43,19 @@
   </message>
 
   <message name="IDS_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION_HINT" desc="The button text contents to suggest an omnibox action that opens lens">
-    Ask Brave about this page
+    Ask Crux about this page
   </message>
   <message name="IDS_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION_SUGGESTION_CONTENTS" desc="The button hover tooltip text to describe omnibox action that opens lens">
-    Ask Brave about this page
+    Ask Crux about this page
   </message>
   <message name="IDS_ACC_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION_SUFFIX" desc="Suffix for spoken suggestion description with omnibox action button, to explain keystroke used to open lens.">
-    <ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT">$1<ex>The Chromium Projects http://www.chromium.org bookmark</ex></ph>, press Enter to ask Brave about this page
+    <ph name="CONTEXTUAL_SEARCH_OPEN_LENS_FOCUSED_FRIENDLY_MATCH_TEXT">$1<ex>The Chromium Projects http://www.chromium.org bookmark</ex></ph>, press Enter to ask Crux about this page
   </message>
   <message name="IDS_ACC_CONTEXTUAL_SEARCH_OPEN_LENS_ACTION" desc="Announcement when lens action button is focused">
-    Ask Brave about this page button, activate to ask Brave about this page
+    Ask Crux about this page button, activate to ask Crux about this page
   </message>
-  <message name="IDS_ACC_CONTEXTUAL_SEARCH_OPENS_IN_SIDE_PANEL_SUFFIX" desc="Suffix for the spoken description of the 'Ask Brave about this page' omnibox suggestion and contextual suggestions, informing the user that selecting the suggestion opens the results in the browser side panel." is_accessibility_with_no_ui="true">
-    <ph name="SUGGESTION_TEXT">$1<ex>Ask Brave about this page</ex></ph>, opens in side panel
+  <message name="IDS_ACC_CONTEXTUAL_SEARCH_OPENS_IN_SIDE_PANEL_SUFFIX" desc="Suffix for the spoken description of the 'Ask Crux about this page' omnibox suggestion and contextual suggestions, informing the user that selecting the suggestion opens the results in the browser side panel." is_accessibility_with_no_ui="true">
+    <ph name="SUGGESTION_TEXT">$1<ex>Ask Crux about this page</ex></ph>, opens in side panel
   </message>
 
   <!-- AI Mode Entrypoint Strings -->
@@ -63,7 +63,7 @@
     AI Mode
   </message>
   <message name="IDS_AI_MODE_ENTRYPOINT_TOOLTIP_1P" desc="Tooltip text shown on hover for the 1P omnibox AI Mode entrypoint.">
-    Ask <ph name="AI_ENGINE_NAME">$1<ex>AI Mode</ex></ph> in <ph name="SEARCH_ENGINE_NAME">$2<ex>Brave</ex></ph> Search
+    Ask <ph name="AI_ENGINE_NAME">$1<ex>AI Mode</ex></ph> in <ph name="SEARCH_ENGINE_NAME">$2<ex>Crux</ex></ph> Search
   </message>
   <message name="IDS_AI_MODE_ENTRYPOINT_TOOLTIP_3P" desc="Tooltip text shown on hover for 3P omnibox AI Mode entrypoints.">
     Ask <ph name="AI_ENGINE_NAME">$1<ex>AI Mode</ex></ph>
@@ -189,7 +189,7 @@
   </if>
   <if expr="is_android">
     <message name="IDS_OMNIBOX_EMPTY_ASK_HINT_SHORT_WITH_DSE_NAME" desc="Alternative text displayed in the omnibox when it is empty, prompting the user to ask. Includes Default Search Engine name." formatter_data="android_java">
-      Ask <ph name="ENGINE_NAME">$1<ex>Brave</ex></ph>
+      Ask <ph name="ENGINE_NAME">$1<ex>Crux</ex></ph>
     </message>
   </if>
   <message name="IDS_OMNIBOX_ADDITIONAL_TEXT_DASH_TEMPLATE" desc="The omnibox text when there is both traditional text (i.e., user text + inline autocompletion) and additional text (i.e. the default suggestion's URL when rich autocompleting a title) to display.">
@@ -215,14 +215,14 @@
   <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_COMMA_SEPARATED_VALUES" desc="Comma-separated values file format name, for use in omnibox content suggestion descriptions.">
     Comma-Separated Values
   </message>
-  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_APPS_SCRIPT" desc="Brave Apps Script product name, for use in omnibox content suggestion descriptions.">
-    Brave Apps Script
+  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_APPS_SCRIPT" desc="Crux Apps Script product name, for use in omnibox content suggestion descriptions.">
+    Crux Apps Script
   </message>
   <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_DOCS" desc="Google Docs product name, for use in omnibox content suggestion descriptions.">
     Google Docs
   </message>
-  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_DRAWINGS" desc="Brave Drawings product name, for use in omnibox content suggestion descriptions.">
-    Brave Drawings
+  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_DRAWINGS" desc="Crux Drawings product name, for use in omnibox content suggestion descriptions.">
+    Crux Drawings
   </message>
   <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_DRIVE" desc="Google Drive product name shown when the file type is unknown, for use in omnibox content suggestion descriptions.">
     Google Drive
@@ -230,23 +230,23 @@
   <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_DRIVE_FOLDER" desc="Google Drive product name shown when the file is a folder, for use in omnibox content suggestion descriptions.">
     Google Drive Folder
   </message>
-  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_FORMS" desc="Brave Forms product name, for use in omnibox content suggestion descriptions.">
-    Brave Forms
+  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_FORMS" desc="Crux Forms product name, for use in omnibox content suggestion descriptions.">
+    Crux Forms
   </message>
-  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_JAMBOARD" desc="Brave Jamboard product name, for use in omnibox content suggestion descriptions.">
-    Brave Jamboard
+  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_JAMBOARD" desc="Crux Jamboard product name, for use in omnibox content suggestion descriptions.">
+    Crux Jamboard
   </message>
   <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_PHOTOS" desc="Google Photos product name, for use in omnibox content suggestion descriptions.">
     Google Photos
   </message>
-  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_SITES" desc="Brave Sites product name, for use in omnibox content suggestion descriptions.">
-    Brave Sites
+  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_SITES" desc="Crux Sites product name, for use in omnibox content suggestion descriptions.">
+    Crux Sites
   </message>
-  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_SHEETS" desc="Brave Sheets product name, for use in omnibox content suggestion descriptions.">
-    Brave Sheets
+  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_SHEETS" desc="Crux Sheets product name, for use in omnibox content suggestion descriptions.">
+    Crux Sheets
   </message>
-  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_SLIDES" desc="Brave Slides product name, for use in omnibox content suggestion descriptions.">
-    Brave Slides
+  <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_GOOGLE_SLIDES" desc="Crux Slides product name, for use in omnibox content suggestion descriptions.">
+    Crux Slides
   </message>
   <message name="IDS_CONTENT_SUGGESTION_DESCRIPTION_IMAGE_JPEG" desc="JPEG image file format name, for use in omnibox content suggestion descriptions.">
     JPEG Image
@@ -340,10 +340,10 @@
 
   <!-- Accessibility templates for Grouped Omnibox Suggestions -->
   <message name="IDS_ACC_OMNIBOX_SUGGESTION_IN_GROUP_WITH_TYPE" desc="Accessibility text for an omnibox suggestion in a specific group. Speaks the suggestion title, suggestion type, its position within the group, and the group's header if exists." formatter_data="android_java">
-    <ph name="SUGGESTION_TITLE">$1<ex>Brave</ex></ph>. <ph name="SUGGESTION_TYPE">$2<ex>Search</ex></ph>. <ph name="MATCH_POSITION">$3<ex>3</ex></ph> of <ph name="NUM_MATCHES_IN_GROUP">$4<ex>5</ex></ph> in the group <ph name="GROUP_HEADER">$5<ex>Trending Searches</ex></ph>.
+    <ph name="SUGGESTION_TITLE">$1<ex>Crux</ex></ph>. <ph name="SUGGESTION_TYPE">$2<ex>Search</ex></ph>. <ph name="MATCH_POSITION">$3<ex>3</ex></ph> of <ph name="NUM_MATCHES_IN_GROUP">$4<ex>5</ex></ph> in the group <ph name="GROUP_HEADER">$5<ex>Trending Searches</ex></ph>.
   </message>
   <message name="IDS_ACC_OMNIBOX_SUGGESTION_IN_GROUP_WITH_TYPE_AND_DESCRIPTION" desc="Accessibility text for an omnibox suggestion in a specific group. Speaks the suggestion title and description, suggestion type, its position within the group, and the group's header if exists." formatter_data="android_java">
-    <ph name="SUGGESTION_TITLE">$1<ex>Brave</ex></ph>, <ph name="SUGGESTION_DESCRIPTION">$2<ex>Search result</ex></ph>. <ph name="SUGGESTION_TYPE">$3<ex>Navigation</ex></ph>. <ph name="MATCH_POSITION">$4<ex>3</ex></ph> of <ph name="NUM_MATCHES_IN_GROUP">$5<ex>5</ex></ph> in the group <ph name="GROUP_HEADER">$6<ex>Trending Searches</ex></ph>.
+    <ph name="SUGGESTION_TITLE">$1<ex>Crux</ex></ph>, <ph name="SUGGESTION_DESCRIPTION">$2<ex>Search result</ex></ph>. <ph name="SUGGESTION_TYPE">$3<ex>Navigation</ex></ph>. <ph name="MATCH_POSITION">$4<ex>3</ex></ph> of <ph name="NUM_MATCHES_IN_GROUP">$5<ex>5</ex></ph> in the group <ph name="GROUP_HEADER">$6<ex>Trending Searches</ex></ph>.
   </message>
 
   <message name="IDS_OMNIBOX_ACTION_CROSS_DEVICE_TAB_HINT" desc="The button text for the Cross-Device Tab omnibox action. Clicking this button takes users to a view of their synced tabs from other devices.">
@@ -367,13 +367,13 @@
     Resume your journey
   </message>
   <message name="IDS_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_SUGGESTION_CONTENTS" desc="The button tooltip for the History Clusters omnibox action. Clicking this button takes users to a view of their browsing history related to the attached suggestion.">
-    Resume your journey to see relevant activity in your Brave history
+    Resume your journey to see relevant activity in your Crux history
   </message>
   <message name="IDS_ACC_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH_SUFFIX" desc="Suffix for spoken suggestion description with action button to explain keystroke used to Search History Clusters.">
-    <ph name="HISTORY_CLUSTERS_SEARCH_FOCUSED_FRIENDLY_MATCH_TEXT">$1<ex>dog food</ex></ph>, press Tab, then Enter to resume your journey and see relevant activity in your Brave history
+    <ph name="HISTORY_CLUSTERS_SEARCH_FOCUSED_FRIENDLY_MATCH_TEXT">$1<ex>dog food</ex></ph>, press Tab, then Enter to resume your journey and see relevant activity in your Crux history
   </message>
   <message name="IDS_ACC_OMNIBOX_ACTION_HISTORY_CLUSTERS_SEARCH" desc="Announcement when the Search History Clusters action button is focused.">
-    Resume your journey button, press Enter to resume your journey and see relevant activity in your Brave history
+    Resume your journey button, press Enter to resume your journey and see relevant activity in your Crux history
   </message>
 
   <!-- Omnibox Actions in Suggest. -->
@@ -558,18 +558,18 @@
   <message name="IDS_ACC_REMOVE_SUGGESTION_BUTTON" desc="Announcement when remove suggestion button is focused.">
     Remove Suggestion button, press Enter to remove this suggestion
   </message>
-  <!-- Accessibility announcements made for the Brave tip IPH suggestions sometimes shown at the bottom of the Omnibox -->
+  <!-- Accessibility announcements made for the Crux tip IPH suggestions sometimes shown at the bottom of the Omnibox -->
   <message name="IDS_ACC_CHROME_TIP" desc="Announcement that is read after the last suggestion when the IPH row is present in the Omnibox.">
-    Role: Brave tip. Accessibility label: <ph name="CHROME_TIP">$1<ex>Type @gemini to Chat with Gemini</ex></ph>
+    Role: Crux tip. Accessibility label: <ph name="CHROME_TIP">$1<ex>Type @gemini to Chat with Gemini</ex></ph>
   </message>
-  <message name="IDS_ACC_DISMISS_CHROME_TIP_SUFFIX" desc="Suffix for Brave Tip IPH rows with a dismiss button to explain keystroke used to dismiss the tip.">
-    <ph name="CHROME_TIP">$1<ex>Type @gemini to Chat with Gemini</ex></ph>, press Tab then Enter to Dismiss Brave Tip.
+  <message name="IDS_ACC_DISMISS_CHROME_TIP_SUFFIX" desc="Suffix for Crux Tip IPH rows with a dismiss button to explain keystroke used to dismiss the tip.">
+    <ph name="CHROME_TIP">$1<ex>Type @gemini to Chat with Gemini</ex></ph>, press Tab then Enter to Dismiss Crux Tip.
   </message>
   <message name="IDS_ACC_DISMISS_CHROME_TIP_FOCUSED_PREFIX" desc="Announcement when dismiss chrome tip button is focused.">
-    Dismiss Brave Tip button, press Enter to dismiss, <ph name="REMOVE_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT">$1<ex>Type @gemini to Chat with Gemini</ex></ph>
+    Dismiss Crux Tip button, press Enter to dismiss, <ph name="REMOVE_BUTTON_FOCUSED_FRIENDLY_MATCH_TEXT">$1<ex>Type @gemini to Chat with Gemini</ex></ph>
   </message>
   <message name="IDS_ACC_DISMISS_CHROME_TIP_BUTTON" desc="Announcement when dismiss chrome tip button is focused.">
-    Dismiss Brave Tip button, press Enter to dismiss
+    Dismiss Crux Tip button, press Enter to dismiss
   </message>
 
   <!-- Site Search/Keyword mode Starter Pack strings. Note: kCurrentDataVersion in template_url_starter_pack_data.cc must also be updated when changing these values. -->
@@ -585,7 +585,7 @@
   <message name="IDS_SEARCH_ENGINES_STARTER_PACK_HISTORY_KEYWORD" desc="The keyword required to trigger history search in keyword mode. This will be prepended with an '@'.">
     History
   </message>
-  <message name="IDS_SEARCH_ENGINES_STARTER_PACK_TABS_NAME" desc="The name of the search engine to search through open Brave Tabs as it appears on chrome://settings/searchEngines.">
+  <message name="IDS_SEARCH_ENGINES_STARTER_PACK_TABS_NAME" desc="The name of the search engine to search through open Crux Tabs as it appears on chrome://settings/searchEngines.">
     Tabs
   </message>
   <message name="IDS_SEARCH_ENGINES_STARTER_PACK_TABS_KEYWORD" desc="The keyword required to trigger tab search in keyword mode. This will be prepended with an '@'.">
@@ -603,10 +603,10 @@
   <message name="IDS_SEARCH_ENGINES_STARTER_PACK_PAGE_KEYWORD" desc="The keyword required to trigger page context search in keyword mode. This will be prepended with an '@'." translateable="false">
     Page
   </message>
-  <message name="IDS_SEARCH_ENGINES_STARTER_PACK_AI_MODE_NAME" desc="The name of the Brave AI Mode search engine as it appears on chrome://settings/searchEngines.">
-    Brave AI Mode
+  <message name="IDS_SEARCH_ENGINES_STARTER_PACK_AI_MODE_NAME" desc="The name of the Crux AI Mode search engine as it appears on chrome://settings/searchEngines.">
+    Crux AI Mode
   </message>
-  <message name="IDS_SEARCH_ENGINES_STARTER_PACK_AI_MODE_KEYWORD" desc="The keyword required to trigger the Brave AI Mode search engine. This will be stripped of whitespace and prepended with an '@'.">
+  <message name="IDS_SEARCH_ENGINES_STARTER_PACK_AI_MODE_KEYWORD" desc="The keyword required to trigger the Crux AI Mode search engine. This will be stripped of whitespace and prepended with an '@'.">
     AI Mode
   </message>
   <message name="IDS_STARTER_PACK_PAGE_KEYWORD_TEXT" desc="The text shown at the front of the Omnibox when a user has selected the starter pack page keyword mode." translateable="false">
@@ -642,8 +642,8 @@
     Type <ph name="SEARCH_AGGREGATOR_KEYWORD">$1<ex>@work</ex></ph> to search or ask <ph name="SEARCH_AGGREGATOR_SHORT_NAME">$2<ex>Work</ex></ph>
   </message>
 
-  <message name="IDS_ACC_OMNIBOX_IPH_LINK_SELECTED" desc="Announcement when an IPH Brave Tip link is selected.">
-    Brave Tip link, press Enter to open <ph name="IPH_LINK_FOCUSED_LINK_TEXT">$1<ex>Learn more</ex></ph>
+  <message name="IDS_ACC_OMNIBOX_IPH_LINK_SELECTED" desc="Announcement when an IPH Crux Tip link is selected.">
+    Crux Tip link, press Enter to open <ph name="IPH_LINK_FOCUSED_LINK_TEXT">$1<ex>Learn more</ex></ph>
   </message>
 
   <message name="IDS_ACC_OMNIBOX_TOOLBELT_NEXT_SUFFIX" desc="Additional text announcement when a match preceding the toolbelt is selected.">

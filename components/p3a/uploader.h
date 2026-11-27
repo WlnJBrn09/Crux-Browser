@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -30,7 +30,7 @@ inline constexpr char kP3ACreativeUploadType[] = "p3a_creative";
 
 struct P3AConfig;
 
-// Handles uploading of JSON and Constellation metrics to Brave servers.
+// Handles uploading of JSON and Constellation metrics to Crux servers.
 // The endpoint used may differ depending on whether the measurement
 // is P3A, NTP-SI P3A as well as whether it is in JSON or Constellation
 // format.

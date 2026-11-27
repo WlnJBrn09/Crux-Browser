@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -10,7 +10,7 @@
 
 namespace passage_embeddings {
 
-// Null implementation for builds without local AI (Android, Brave Origin). The
+// Null implementation for builds without local AI (Android, Crux Origin). The
 // override calls the hook unconditionally, so a definition must always link.
 std::unique_ptr<passage_embeddings::PassageEmbedderExecutor>
 MaybeCreateLitertExecutor(base::File&, int, int, int, int) {

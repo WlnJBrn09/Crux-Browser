@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Copyright (c) 2019 The Brave Authors. All rights reserved.
+<!-- Copyright (c) 2019 The Crux Authors. All rights reserved.
      This Source Code Form is subject to the terms of the Mozilla Public
      License, v. 2.0. If a copy of the MPL was not distributed with this file,
      You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -31,7 +31,7 @@
     <color name="brave_wallet_onboarding_card_view_background">#0D1214</color>
     <color name="brave_wallet_dn_button_color">#C1C4FF</color>
 
-    <!-- Brave wallet 2.0 colors -->
+    <!-- Crux wallet 2.0 colors -->
     <color name="brave_wallet_dn_panel_bg">@color/wallet_bg</color>
 
     <color name="text_on_primary">#251491</color>
@@ -59,7 +59,7 @@
     <color name="ad_free_card_cancel_color">#F0F2FF</color>
     <color name="ad_free_card_bg_color">#1E2029</color>
 
-    <!-- Brave news colors -->
+    <!-- Crux news colors -->
     <color name="card_background">#F23B3E4F</color>
     <color name="card_background_solid">#353535</color>
     <!-- <color name="turn_on_button">#737ADE</color> -->
@@ -126,7 +126,7 @@
 
 
 
-    <!--  Brave Wallet DApp  -->
+    <!--  Crux Wallet DApp  -->
     <color name="brave_wallet_dapp_text_color">@android:color/white</color>
 
     <!-- Quick Action Search and Bookmark Widget -->

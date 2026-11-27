@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -179,7 +179,7 @@ void BraveSyncServiceImpl::Initialize(
   base::AutoReset<bool> is_initializing_resetter(&is_initializing_, true);
   SyncServiceImpl::Initialize(std::move(controllers));
   if (!user_settings_->IsInitialSyncFeatureSetupComplete()) {
-    base::UmaHistogramExactLinear("Brave.Sync.Status.2", 0, 3);
+    base::UmaHistogramExactLinear("Crux.Sync.Status.2", 0, 3);
   }
 }
 
@@ -326,13 +326,13 @@ void BraveSyncServiceImpl::OnBraveSyncPrefsChanged(const std::string& path) {
 
       brave_sync_prefs_.ClearLeaveChainDetails();
     } else {
-      VLOG(1) << "Brave sync seed cleared";
+      VLOG(1) << "Crux sync seed cleared";
       brave_sync_prefs_.AddLeaveChainDetail(__FILE__, __LINE__, __func__);
       GetBraveSyncAuthManager()->ResetKeys();
       // Send updated status here, because OnDeviceInfoChange is not triggered
       // when device leaves the chain by `Leave Sync Chain` button
       // 0 means disabled or 1 device
-      base::UmaHistogramExactLinear("Brave.Sync.Status.2", 0, 3);
+      base::UmaHistogramExactLinear("Crux.Sync.Status.2", 0, 3);
     }
   }
 }

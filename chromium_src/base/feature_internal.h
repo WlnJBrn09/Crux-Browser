@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -48,7 +48,7 @@ constexpr bool IsCompileOverriddenFeature(std::string_view feature_name) {
   BASE_FEATURE(feature, default_state)
 
 // Same as BASE_FEATURE, but marks the feature as having a default state that
-// Brave overrides at compile time. Such features are reported as overridden by
+// Crux overrides at compile time. Such features are reported as overridden by
 // FeatureList::IsFeatureOverridden and FeatureList::GetStateIfOverridden, and
 // must be listed in brave/base/compile_overridden_features.inc.
 // CHROMIUM_SRC_NOLINT

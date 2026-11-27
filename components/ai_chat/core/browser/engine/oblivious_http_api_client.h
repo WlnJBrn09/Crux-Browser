@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -41,7 +41,7 @@ namespace ai_chat {
 // Performs OAI-compatible chat completion requests over OHTTP. Routes the
 // inner HTTP request through the AI Chat OHTTP relay (the AI Chat server),
 // using a cached HPKE key config managed by ObliviousHttpConfigManager. The Leo
-// SKU credential, the Brave services key, and the model name are passed as
+// SKU credential, the Crux services key, and the model name are passed as
 // outer (relay) request headers.
 //
 class ObliviousHttpAPIClient : public OAIAPIClient {

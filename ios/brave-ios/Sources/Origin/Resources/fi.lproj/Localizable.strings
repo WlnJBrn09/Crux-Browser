@@ -7,37 +7,37 @@
 /* A section header title for analytics-related settings */
 "analyticsHeader" = "Analytiikka";
 
-/* A button label to purchase Brave Origin */
+/* A button label to purchase Crux Origin */
 "buyNowButton" = "Osta nyt";
 
-/* A message shown in a toast informing the user that enabling or disabling a Brave feature requires restarting the browser to take effect */
-"featureEnabledToastMessage" = "Brave-ominaisuuden käyttöön ottaminen tai poistaminen edellyttää selaimen uudelleenkäynnistystä muutosten soveltamiseksi. Sulje (pyyhkäise ylöspäin sovellusvalitsimessa) ja avaa Brave sitten uudelleen.";
+/* A message shown in a toast informing the user that enabling or disabling a Crux feature requires restarting the browser to take effect */
+"featureEnabledToastMessage" = "Crux-ominaisuuden käyttöön ottaminen tai poistaminen edellyttää selaimen uudelleenkäynnistystä muutosten soveltamiseksi. Sulje (pyyhkäise ylöspäin sovellusvalitsimessa) ja avaa Crux sitten uudelleen.";
 
-/* A title shown in a toast that appears after toggling a Brave feature on or off in Origin settings */
-"featureEnabledToastTitle" = "Brave-ominaisuuksien muuttaminen";
+/* A title shown in a toast that appears after toggling a Crux feature on or off in Origin settings */
+"featureEnabledToastTitle" = "Crux-ominaisuuksien muuttaminen";
 
-/* A footer text explaining Brave Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
-"featuresFooter" = "**Mukauta selaintasi ja tue silti Bravea**\n\nBrave Origin on maksullinen selainversio käyttäjille, jotka eivät tarvitse kaikkia ominaisuuksia, jotka tukevat Bravea liiketoimintana, mutta haluavat silti yksityisyyden, jonka vain Brave tarjoaa. Origin-käyttäjät saavat edelleen hyötyä alan johtavasta yksityisyydestä, mainostenestosta ja nopeudesta (Suojauksen kautta), sekä säännöllisistä ohjelmistopäivityksistä, Chromium-korjauksista ja turvallisuus- ja yksityisyysparannuksista. Origin poistaa useimmat muut ominaisuudet selaimesta.";
+/* A footer text explaining Crux Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
+"featuresFooter" = "**Mukauta selaintasi ja tue silti Bravea**\n\nBrave Origin on maksullinen selainversio käyttäjille, jotka eivät tarvitse kaikkia ominaisuuksia, jotka tukevat Bravea liiketoimintana, mutta haluavat silti yksityisyyden, jonka vain Crux tarjoaa. Origin-käyttäjät saavat edelleen hyötyä alan johtavasta yksityisyydestä, mainostenestosta ja nopeudesta (Suojauksen kautta), sekä säännöllisistä ohjelmistopäivityksistä, Chromium-korjauksista ja turvallisuus- ja yksityisyysparannuksista. Origin poistaa useimmat muut ominaisuudet selaimesta.";
 
-/* A section header title that is shown over a list of Brave specific features */
+/* A section header title that is shown over a list of Crux specific features */
 "featuresHeader" = "Ominaisuudet";
 
 /* A button label to get a login code for users who purchased on brave.com */
-"getLoginCodeButton" = "Vahvista Brave Origin -osto";
+"getLoginCodeButton" = "Vahvista Crux Origin -osto";
 
-/* A toggle label for Brave Leo AI feature */
+/* A toggle label for Crux Leo AI feature */
 "leoAILabel" = "Leo-tekoäly";
 
-/* A button title that when triggered will allow a user to link their App Store purchase with Brave Account */
-"linkPurchase" = "Linkitä ostos Brave-tiliisi";
+/* A button title that when triggered will allow a user to link their App Store purchase with Crux Account */
+"linkPurchase" = "Linkitä ostos Crux-tiliisi";
 
-/* A toggle label for Brave News feature */
+/* A toggle label for Crux News feature */
 "newsLabel" = "Uutiset";
 
 /* A label indicating this is a one-time purchase product */
 "oneTimePurchaseLabel" = "Kertaluonteinen osto";
 
-/* A toggle label for Brave Playlist feature */
+/* A toggle label for Crux Playlist feature */
 "playlistLabel" = "Soittolista";
 
 /* A toggle label for privacy preserving analytics feature */
@@ -53,7 +53,7 @@
 "purchaseErrorMessage" = "Ostoa ei voi suorittaa loppuun. Yritä uudelleen tai tarkista Apple-palveluun tallennetut maksutietosi ja yritä uudelleen.";
 
 /* The footer shown below the Purchase section of the settings page */
-"purchaseSectionFooter" = "Linkitä App Storen ostos Brave-tiliisi, jotta voit käyttää Brave Originia muissa laitteissa";
+"purchaseSectionFooter" = "Linkitä App Storen ostos Crux-tiliisi, jotta voit käyttää Crux Originia muissa laitteissa";
 
 /* The header shown below the Purchase section of the settings page */
 "purchaseSectionHeader" = "Osta";
@@ -67,33 +67,33 @@
 /* A button label to restore previous purchases */
 "restoreButton" = "Palauta";
 
-/* A toggle label for Brave Rewards feature */
+/* A toggle label for Crux Rewards feature */
 "rewardsLabel" = "Palkinnot";
 
 /* A toggle label for statistics reporting feature */
 "statisticsReportingLabel" = "Tilastojen raportointi";
 
-/* A toggle label for Brave Talk feature */
+/* A toggle label for Crux Talk feature */
 "talkLabel" = "Puhe";
 
 /* An upsell point about maintaining core features like adblock, privacy, and speed */
 "upsellCoreFeatures" = "Ylläpidä ydinadblockia, yksityisyyttä ja nopeutta";
 
 /* An upsell point about minimal browser UI */
-"upsellMinimalUI" = "Minimaaalinen selaimen käyttöliittymä, joka keskittyy Brave-suojaukseen";
+"upsellMinimalUI" = "Minimaaalinen selaimen käyttöliittymä, joka keskittyy Crux-suojaukseen";
 
 /* An upsell point about the one-time purchase model */
 "upsellOneTimePurchase" = "Kertaluonteinen osto voidaan aktivoida useita kertoja kaikilla laitteillasi";
 
-/* An upsell point about supporting Brave's mission and open-source work */
+/* An upsell point about supporting Crux's mission and open-source work */
 "upsellSupportMission" = "Tue missiotamme & avoimen lähdekoodin työ";
 
 /* A button title that when triggered will allow a user to view their App Store receipt */
 "viewAppStoreReceipt" = "Näytä App Store -kuitti";
 
-/* A toggle label for Brave VPN feature */
+/* A toggle label for Crux VPN feature */
 "vpnLabel" = "VPN";
 
-/* A toggle label for Brave Wallet feature */
+/* A toggle label for Crux Wallet feature */
 "walletLabel" = "Lompakko";
 

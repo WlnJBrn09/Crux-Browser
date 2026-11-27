@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -60,8 +60,8 @@ std::optional<size_t> FindLastComponentIndexWithPrefix(
 // Extracts the "company" segment of a "<...>/<company>/<product>" data
 // directory -- i.e. the directory immediately preceding the component that
 // starts with |product_prefix|. For example, given
-// ".../BraveSoftware/Brave-Browser" and the prefix "Brave-Browser", this
-// returns "BraveSoftware". Returns std::nullopt if no matching product
+// ".../CruxBrowser/Crux-Browser" and the prefix "Crux-Browser", this
+// returns "CruxBrowser". Returns std::nullopt if no matching product
 // component exists, or if nothing precedes it.
 std::optional<std::string> GetCompanyName(const base::FilePath& path,
                                           std::string_view product_prefix) {
@@ -88,10 +88,10 @@ TEST(VpnAppsBrandingTest, UnprivilegedDataDirMatchesChromeDataDir) {
   const auto chrome_components = chrome_user_data_dir.GetComponents();
   const auto vpn_components = vpn_unprivileged_data_dir.GetComponents();
 
-  // Locate the product directory in each path: the "Brave-*" directory
+  // Locate the product directory in each path: the "Crux-*" directory
   // for the browser and the "app" directory for the VPN. Everything before it
-  // is the shared "<...>/BraveSoftware" prefix we want to compare.
-  const std::string browser_product_name_prefix = "Brave-";
+  // is the shared "<...>/CruxBrowser" prefix we want to compare.
+  const std::string browser_product_name_prefix = "Crux-";
   const std::optional<size_t> chrome_product_index =
       FindLastComponentIndexWithPrefix(chrome_components,
                                        browser_product_name_prefix);
@@ -123,8 +123,8 @@ TEST(VpnAppsBrandingTest, PrivilegedDataDirHasCorrectCompanyName) {
   ASSERT_FALSE(chrome_user_data_dir.empty());
 
   // Extract the company name from chrome_user_data_dir, e.g. the
-  // "BraveSoftware" part of ".../BraveSoftware/Brave-BrowserBeta".
-  const std::string browser_product_name_prefix = "Brave-";
+  // "CruxBrowser" part of ".../CruxBrowser/Crux-BrowserBeta".
+  const std::string browser_product_name_prefix = "Crux-";
   const std::optional<std::string> chrome_company_name =
       GetCompanyName(chrome_user_data_dir, browser_product_name_prefix);
   ASSERT_TRUE(chrome_company_name.has_value())
@@ -136,7 +136,7 @@ TEST(VpnAppsBrandingTest, PrivilegedDataDirHasCorrectCompanyName) {
   ASSERT_FALSE(vpn_privileged_data_dir.empty());
 
   // Extract the company name from vpn_privileged_data_dir, e.g. the
-  // "BraveSoftware" part of ".../BraveSoftware/app".
+  // "CruxBrowser" part of ".../CruxBrowser/app".
   const std::optional<std::string> vpn_company_name =
       GetCompanyName(vpn_privileged_data_dir, "app");
   ASSERT_TRUE(vpn_company_name.has_value())

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -196,7 +196,7 @@ TEST_F(BraveProxyingURLLoaderFactoryTest,
 TEST_F(BraveProxyingURLLoaderFactoryTest,
        TaintsInitiatorOnCrossOriginBraveRedirect) {
   // When the handler rewrites a request to a cross-origin URL (mimicking a
-  // Brave static/adblock redirect), the outgoing request's initiator must be
+  // Crux static/adblock redirect), the outgoing request's initiator must be
   // tainted to an opaque origin, matching Chromium's WebRequest behavior for
   // step 10 of "4.4. HTTP-redirect fetch"
   // (https://fetch.spec.whatwg.org/#http-redirect-fetch).
@@ -237,7 +237,7 @@ TEST_F(BraveProxyingURLLoaderFactoryTest,
 TEST_F(BraveProxyingURLLoaderFactoryTest,
        PreservesOriginalInitiatorForHandlerAfterBraveRedirect) {
   // Although the outgoing network request's initiator is tainted to an opaque
-  // origin after a cross-origin Brave redirect (as verified by
+  // origin after a cross-origin Crux redirect (as verified by
   // TaintsInitiatorOnCrossOriginBraveRedirect), the BraveRequestInfo handed to
   // the request handler for the redirected request must still carry the real,
   // original initiator so Shields/adblock can attribute the request to the true

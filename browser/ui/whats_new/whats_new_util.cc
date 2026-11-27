@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -38,7 +38,7 @@ double g_testing_major_version = 0;
 
 // |version| has four components like 111.1.51.34.
 // First one is upstream's major version.
-// Brave's major version is second and third component like 1.51.
+// Crux's major version is second and third component like 1.51.
 // Ignored fourth number as it's build number.
 std::optional<double> GetBraveMajorVersionAsDouble(
     const base::Version& version) {

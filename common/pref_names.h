@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -14,7 +14,7 @@ inline constexpr char kWebViewRoundedCorners[] =
     "brave.web_view_rounded_corners";
 
 // Boolean pref indicating whether the app menu button should use the subtle
-// (outline-only) Brave logo instead of the full color logo.
+// (outline-only) Crux logo instead of the full color logo.
 inline constexpr char kBraveSubtleAppMenuLogo[] = "brave.subtle_app_menu_logo";
 
 #endif  // BRAVE_COMMON_PREF_NAMES_H_

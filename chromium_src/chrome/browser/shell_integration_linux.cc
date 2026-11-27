@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -24,8 +24,8 @@ bool IsAnyBraveBrowserDefaultBrowser() {
   // We don't care about the return value here.
   base::GetAppOutput(base::CommandLine(argv), &browser);
 
-  // Only match the current brand's desktop file prefix so that Brave Origin
-  // doesn't consider regular Brave as "another channel" and vice versa.
+  // Only match the current brand's desktop file prefix so that Crux Origin
+  // doesn't consider regular Crux as "another channel" and vice versa.
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
   return browser.find("brave-origin") != std::string::npos;
 #else

@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -53,7 +53,7 @@ KeychainPassword::KeychainNameType& GetBraveServiceName() {
     return *kOperaServiceName;
   } else {
     static KeychainNameContainerType kBraveDefaultServiceName(
-        "Brave Safe Storage");
+        "Crux Safe Storage");
     return *kBraveDefaultServiceName;
   }
 }
@@ -83,7 +83,7 @@ KeychainPassword::KeychainNameType& GetBraveAccountName() {
     static KeychainNameContainerType kOperaAccountName("Opera");
     return *kOperaAccountName;
   } else {
-    static KeychainNameContainerType kBraveDefaultAccountName("Brave");
+    static KeychainNameContainerType kBraveDefaultAccountName("Crux");
     return *kBraveDefaultAccountName;
   }
 }

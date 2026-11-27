@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -173,7 +173,7 @@ TEST_F(BraveSodaInstallerUnitTest, OffersNothingWithLocalAIOff) {
   EXPECT_TRUE(installer_->GetAvailableLanguages().empty());
 }
 
-// Brave ships no SODA library and no language pack, so the paths upstream
+// Crux ships no SODA library and no language pack, so the paths upstream
 // would load them from stay empty.
 TEST_F(BraveSodaInstallerUnitTest, PublishesNoSodaPaths) {
   CreateInstaller();
@@ -212,7 +212,7 @@ TEST_F(BraveSodaInstallerUnitTest, ModelRemovalClearsInstalled) {
   EXPECT_FALSE(installer_->IsSodaInstalled(LanguageCode::kEnUs));
 }
 
-// `InstallLanguage` must not start a registration for a language Brave does
+// `InstallLanguage` must not start a registration for a language Crux does
 // not serve. To see whether it did, the test waits on a request of its own,
 // which joins any registration still pending. That registration ends without
 // a model, so if `InstallLanguage` started it, the installer calls

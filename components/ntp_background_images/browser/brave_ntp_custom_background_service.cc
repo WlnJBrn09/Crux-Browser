@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Brave Authors. All rights reserved.
+// Copyright (c) 2021 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -35,7 +35,7 @@ base::DictValue BraveNTPCustomBackgroundService::GetBackground() const {
   if (delegate_->HasPreferredBraveBackground()) {
     base::DictValue background = delegate_->GetPreferredBraveBackground();
     if (background.empty()) {
-      // Return empty value so that it falls back to random Brave background.
+      // Return empty value so that it falls back to random Crux background.
       return background;
     }
 

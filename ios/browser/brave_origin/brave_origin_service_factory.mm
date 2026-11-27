@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -81,14 +81,14 @@ constexpr auto kBraveOriginBrowserMetadata =
 constexpr auto kBraveOriginProfileMetadata =
     base::MakeFixedFlatMap<std::string_view,
                            BraveOriginServiceFactory::BraveOriginPrefMetadata>({
-        // Brave Rewards preferences
+        // Crux Rewards preferences
         {brave_rewards::prefs::kDisabledByPolicy,
          BraveOriginServiceFactory::BraveOriginPrefMetadata(
              true,
              /*user_settable=*/false)},
 
 #if BUILDFLAG(ENABLE_BRAVE_WALLET)
-        // Brave Wallet preferences
+        // Crux Wallet preferences
         {brave_wallet::kBraveWalletDisabledByPolicy,
          BraveOriginServiceFactory::BraveOriginPrefMetadata(
              true,
@@ -104,7 +104,7 @@ constexpr auto kBraveOriginProfileMetadata =
 #endif
 
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-        // Brave News preferences
+        // Crux News preferences
         {brave_news::prefs::kBraveNewsDisabledByPolicy,
          BraveOriginServiceFactory::BraveOriginPrefMetadata(
              true,
@@ -112,7 +112,7 @@ constexpr auto kBraveOriginProfileMetadata =
 #endif
 
 #if BUILDFLAG(ENABLE_BRAVE_VPN)
-        // Brave VPN preferences
+        // Crux VPN preferences
         {brave_vpn::prefs::kManagedBraveVPNDisabled,
          BraveOriginServiceFactory::BraveOriginPrefMetadata(
              true,
@@ -120,7 +120,7 @@ constexpr auto kBraveOriginProfileMetadata =
 #endif
 
 #if BUILDFLAG(ENABLE_BRAVE_TALK)
-        // Brave Talk preferences
+        // Crux Talk preferences
         {brave_talk::prefs::kDisabledByPolicy,
          BraveOriginServiceFactory::BraveOriginPrefMetadata(
              true,

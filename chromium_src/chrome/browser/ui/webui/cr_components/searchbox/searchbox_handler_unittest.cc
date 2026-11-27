@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -12,7 +12,7 @@ TEST(BraveSearchboxHandlerTest, LeoIconsMapToBraveResources) {
   // `OpenHereAction`'s icon.
   EXPECT_EQ(SearchboxHandler::VectorIconToResourceName(kLeoWindowTabNewIcon),
             "//resources/brave-icons/window-tab-new.svg");
-  // The Ask Brave Search starter pack's icon.
+  // The Ask Crux Search starter pack's icon.
   EXPECT_EQ(
       SearchboxHandler::VectorIconToResourceName(kLeoMessageBubbleAskIcon),
       "//resources/brave-icons/message-bubble-ask.svg");

@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -130,7 +130,7 @@ class BraveOmniboxViewViewsDisabledFeatureTest
 IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsTest, PasteAndSearchTest) {
   auto* brave_omnibox_view =
       static_cast<BraveOmniboxViewViews*>(omnibox_view());
-  SetClipboardText(ui::ClipboardBuffer::kCopyPaste, u"Brave browser");
+  SetClipboardText(ui::ClipboardBuffer::kCopyPaste, u"Crux browser");
   {
     base::test::TestFuture<std::u16string> future;
     brave_omnibox_view->GetClipboardTextForPasteAndSearch(future.GetCallback());
@@ -184,7 +184,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsTest, PasteAndSearchTest) {
   auto* private_brave_omnibox_view = static_cast<BraveOmniboxViewViews*>(
       private_browser_view->toolbar()->location_bar_view()->omnibox_view());
 
-  SetClipboardText(ui::ClipboardBuffer::kCopyPaste, u"Brave browser");
+  SetClipboardText(ui::ClipboardBuffer::kCopyPaste, u"Crux browser");
   {
     base::test::TestFuture<std::u16string> future;
     private_brave_omnibox_view->GetClipboardTextForPasteAndSearch(
@@ -236,7 +236,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsTest, CopyCleanURLToClipboardTest) {
     { "include": [ "*://*/*"], "params": ["utm_content"] }
   ])");
   const std::string test_url(
-      "https://dev-pages.bravesoftware.com/clean-urls/"
+      "https://dev-pages.crux.browser/clean-urls/"
       "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&&;b&"
       "d&utm_content=removethis&e=&f=g&=end");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL(test_url)));
@@ -248,7 +248,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsTest, CopyCleanURLToClipboardTest) {
       clipboard, ui::ClipboardBuffer::kCopyPaste,
       /* data_dst = */ nullptr);
   EXPECT_EQ(text_from_clipboard,
-            "https://dev-pages.bravesoftware.com/clean-urls/"
+            "https://dev-pages.crux.browser/clean-urls/"
             "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&&;b&d&"
             "e=&f=g&=end");
 }
@@ -258,7 +258,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsTest, CleanLinkCommands) {
     { "include": [ "*://*/*"], "params": ["utm_content"] }
   ])");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(
-      browser(), GURL("https://dev-pages.bravesoftware.com/clean-urls/"
+      browser(), GURL("https://dev-pages.crux.browser/clean-urls/"
                       "?brave_testing1=foo&utm_content=removethis")));
 
   browser()->GetTabStripModel()->GetActiveWebContents()->Focus();
@@ -272,7 +272,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsTest, CleanLinkCommands) {
   SetClipboardText(ui::ClipboardBuffer::kCopyPaste, u"");
   brave::CleanAndCopySelectedURL(browser());
   EXPECT_EQ(
-      "https://dev-pages.bravesoftware.com/clean-urls/"
+      "https://dev-pages.crux.browser/clean-urls/"
       "?brave_testing1=foo",
       ui::clipboard_test_util::ReadAsciiText(
           ui::Clipboard::GetForCurrentThread(), ui::ClipboardBuffer::kCopyPaste,
@@ -298,7 +298,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsTest,
   BrowserWindowInterface* private_browser = CreateIncognitoBrowser();
   ASSERT_TRUE(private_browser->GetProfile()->IsOffTheRecord());
   ASSERT_TRUE(ui_test_utils::NavigateToURL(
-      private_browser, GURL("https://dev-pages.bravesoftware.com/clean-urls/"
+      private_browser, GURL("https://dev-pages.crux.browser/clean-urls/"
                             "?brave_testing1=foo&utm_content=removethis")));
 
   auto* private_omnibox_view =
@@ -310,7 +310,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsTest,
   private_omnibox_view->ExecuteCommand(IDC_COPY_CLEAN_LINK, 0);
 
   EXPECT_EQ(
-      "https://dev-pages.bravesoftware.com/clean-urls/?brave_testing1=foo",
+      "https://dev-pages.crux.browser/clean-urls/?brave_testing1=foo",
       ui::clipboard_test_util::ReadAsciiText(
           ui::Clipboard::GetForCurrentThread(), ui::ClipboardBuffer::kCopyPaste,
           /*data_dst=*/nullptr));
@@ -324,7 +324,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsTest, CopyURLToClipboardTest) {
     { "include": [ "*://*/*"], "params": ["utm_content"] }
   ])");
   const std::string test_url(
-      "https://dev-pages.bravesoftware.com/clean-urls/"
+      "https://dev-pages.crux.browser/clean-urls/"
       "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&"
       "d&utm_content=removethis&e=&f=g&=end");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL(test_url)));
@@ -337,7 +337,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsTest, CopyURLToClipboardTest) {
       clipboard, ui::ClipboardBuffer::kCopyPaste,
       /* data_dst = */ nullptr);
   EXPECT_EQ(text_from_clipboard,
-            "https://dev-pages.bravesoftware.com/clean-urls/"
+            "https://dev-pages.crux.browser/clean-urls/"
             "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&d&"
             "utm_content=removethis&e=&f=g&=end");
 }
@@ -348,7 +348,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsEnabledFeatureTest,
     { "include": [ "*://*/*"], "params": ["utm_content"] }
   ])");
   const std::string test_url(
-      "https://dev-pages.bravesoftware.com/clean-urls/"
+      "https://dev-pages.crux.browser/clean-urls/"
       "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&&;b&"
       "d&utm_content=removethis&e=&f=g&=end");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL(test_url)));
@@ -363,7 +363,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsEnabledFeatureTest,
       clipboard, ui::ClipboardBuffer::kCopyPaste,
       /* data_dst = */ nullptr);
   EXPECT_EQ(text_from_clipboard,
-            "https://dev-pages.bravesoftware.com/clean-urls/"
+            "https://dev-pages.crux.browser/clean-urls/"
             "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&&;b&d&"
             "e=&f=g&=end");
 }
@@ -391,7 +391,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsDisabledFeatureTest,
     { "include": [ "*://*/*"], "params": ["utm_content"] }
   ])");
   const std::string test_url(
-      "https://dev-pages.bravesoftware.com/clean-urls/"
+      "https://dev-pages.crux.browser/clean-urls/"
       "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&&;b&"
       "d&utm_content=removethis&e=&f=g&=end");
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL(test_url)));
@@ -406,7 +406,7 @@ IN_PROC_BROWSER_TEST_F(BraveOmniboxViewViewsDisabledFeatureTest,
       clipboard, ui::ClipboardBuffer::kCopyPaste,
       /* data_dst = */ nullptr);
   EXPECT_EQ(text_from_clipboard,
-            "https://dev-pages.bravesoftware.com/clean-urls/"
+            "https://dev-pages.crux.browser/clean-urls/"
             "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&&;b&d&"
             "utm_content=removethis&e=&f=g&=end");
 }

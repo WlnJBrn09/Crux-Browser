@@ -1,4 +1,4 @@
-/* Copyright (c) 2018 The Brave Authors. All rights reserved.
+/* Copyright (c) 2018 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -19,26 +19,26 @@ class BraveMiniInstallerTest: public testing::Test {
 
 TEST_F(BraveMiniInstallerTest, HasNoReferralCode) {
   ReferralCodeString referral_code;
-  EXPECT_FALSE(ParseReferralCode(L"BraveBrowserSetup.exe", &referral_code));
+  EXPECT_FALSE(ParseReferralCode(L"CruxBrowserSetup.exe", &referral_code));
 }
 
 TEST_F(BraveMiniInstallerTest, HasStandardReferralCode) {
   ReferralCodeString referral_code;
-  EXPECT_TRUE(ParseReferralCode(L"BraveBrowserSetup-FOO123.exe",
+  EXPECT_TRUE(ParseReferralCode(L"CruxBrowserSetup-FOO123.exe",
                           &referral_code));
   EXPECT_STREQ(referral_code.get(), L"FOO123");
 }
 
 TEST_F(BraveMiniInstallerTest, HasStandardReferralCodeWithLowercase) {
   ReferralCodeString referral_code;
-  EXPECT_TRUE(ParseReferralCode(L"BraveBrowserSetup-foo123.exe",
+  EXPECT_TRUE(ParseReferralCode(L"CruxBrowserSetup-foo123.exe",
                           &referral_code));
   EXPECT_STREQ(referral_code.get(), L"FOO123");
 }
 
 TEST_F(BraveMiniInstallerTest, HasStandardReferralCodeWithPath) {
   ReferralCodeString referral_code;
-  EXPECT_TRUE(ParseReferralCode(L"c:/foo/bar/BraveBrowserSetup-FOO123.exe",
+  EXPECT_TRUE(ParseReferralCode(L"c:/foo/bar/CruxBrowserSetup-FOO123.exe",
                           &referral_code));
   EXPECT_STREQ(referral_code.get(), L"FOO123");
 }
@@ -46,7 +46,7 @@ TEST_F(BraveMiniInstallerTest, HasStandardReferralCodeWithPath) {
 TEST_F(BraveMiniInstallerTest,
                 HasStandardReferralCodeWithDeduplicatingSuffix) {
   ReferralCodeString referral_code;
-  EXPECT_TRUE(ParseReferralCode(L"c:/foo/bar/BraveBrowserSetup-FOO123 (1).exe",
+  EXPECT_TRUE(ParseReferralCode(L"c:/foo/bar/CruxBrowserSetup-FOO123 (1).exe",
                           &referral_code));
   EXPECT_STREQ(referral_code.get(), L"FOO123");
 }
@@ -54,7 +54,7 @@ TEST_F(BraveMiniInstallerTest,
 TEST_F(BraveMiniInstallerTest,
                 HasStandardReferralCodeWithDeduplicatingSuffixNoSpaces) {
   ReferralCodeString referral_code;
-  EXPECT_TRUE(ParseReferralCode(L"c:/foo/bar/BraveBrowserSetup-FOO123(1).exe",
+  EXPECT_TRUE(ParseReferralCode(L"c:/foo/bar/CruxBrowserSetup-FOO123(1).exe",
                           &referral_code));
   EXPECT_STREQ(referral_code.get(), L"FOO123");
 }
@@ -63,54 +63,54 @@ TEST_F(BraveMiniInstallerTest,
                 HasStandardReferralCodeWithDeduplicatingSuffixExtraSpaces) {
   ReferralCodeString referral_code;
   EXPECT_TRUE(ParseReferralCode(
-                          L"c:/foo/bar/BraveBrowserSetup-FOO123   (1).exe",
+                          L"c:/foo/bar/CruxBrowserSetup-FOO123   (1).exe",
                           &referral_code));
   EXPECT_STREQ(referral_code.get(), L"FOO123");
 }
 
 TEST_F(BraveMiniInstallerTest, HasInvalidStandardReferralCodeReversed) {
   ReferralCodeString referral_code;
-  EXPECT_FALSE(ParseReferralCode(L"BraveBrowserSetup-123FOO.exe",
+  EXPECT_FALSE(ParseReferralCode(L"CruxBrowserSetup-123FOO.exe",
                           &referral_code));
 }
 
 TEST_F(BraveMiniInstallerTest, HasInvalidStandardReferralCodeNoDigits) {
   ReferralCodeString referral_code;
-  EXPECT_FALSE(ParseReferralCode(L"BraveBrowserSetup-FOO.exe", &referral_code));
+  EXPECT_FALSE(ParseReferralCode(L"CruxBrowserSetup-FOO.exe", &referral_code));
 }
 
 TEST_F(BraveMiniInstallerTest, HasInvalidStandardReferralCodeNoLetters) {
   ReferralCodeString referral_code;
-  EXPECT_FALSE(ParseReferralCode(L"BraveBrowserSetup-123.exe", &referral_code));
+  EXPECT_FALSE(ParseReferralCode(L"CruxBrowserSetup-123.exe", &referral_code));
 }
 
 TEST_F(BraveMiniInstallerTest, HasInvalidStandardReferralCodeTooManyDigits) {
   ReferralCodeString referral_code;
-  EXPECT_FALSE(ParseReferralCode(L"BraveBrowserSetup-FOO1234.exe",
+  EXPECT_FALSE(ParseReferralCode(L"CruxBrowserSetup-FOO1234.exe",
                           &referral_code));
 }
 
 TEST_F(BraveMiniInstallerTest, HasInvalidStandardReferralCodeTooFewDigits) {
   ReferralCodeString referral_code;
-  EXPECT_FALSE(ParseReferralCode(L"BraveBrowserSetup-FOO12.exe",
+  EXPECT_FALSE(ParseReferralCode(L"CruxBrowserSetup-FOO12.exe",
                           &referral_code));
 }
 
 TEST_F(BraveMiniInstallerTest, HasInvalidStandardReferralCodeTooManyLetters) {
   ReferralCodeString referral_code;
-  EXPECT_FALSE(ParseReferralCode(L"BraveBrowserSetup-FOOO123.exe",
+  EXPECT_FALSE(ParseReferralCode(L"CruxBrowserSetup-FOOO123.exe",
                           &referral_code));
 }
 
 TEST_F(BraveMiniInstallerTest, HasInvalidStandardReferralCodeTooFewLetters) {
   ReferralCodeString referral_code;
-  EXPECT_FALSE(ParseReferralCode(L"BraveBrowserSetup-FO123.exe",
+  EXPECT_FALSE(ParseReferralCode(L"CruxBrowserSetup-FO123.exe",
                           &referral_code));
 }
 
 TEST_F(BraveMiniInstallerTest, HasExtendedReferralCode) {
   ReferralCodeString referral_code;
-  EXPECT_TRUE(ParseReferralCode(L"BraveBrowserSetup-extended-code.exe",
+  EXPECT_TRUE(ParseReferralCode(L"CruxBrowserSetup-extended-code.exe",
                           &referral_code));
   EXPECT_STREQ(referral_code.get(), L"extended-code");
 }
@@ -119,13 +119,13 @@ TEST_F(BraveMiniInstallerTest,
                 HasInvalidExtendedReferralCodeNonAlphabeticCharacters) {
   ReferralCodeString referral_code;
   EXPECT_FALSE(ParseReferralCode(
-                          L"BraveBrowserSetup-invalid-extended-c0de.exe",
+                          L"CruxBrowserSetup-invalid-extended-c0de.exe",
                           &referral_code));
 }
 
 TEST_F(BraveMiniInstallerTest, HasInvalidExtendedReferralCodeTooFewWords) {
   ReferralCodeString referral_code;
-  EXPECT_FALSE(ParseReferralCode(L"BraveBrowserSetup-invalidextendedcode.exe",
+  EXPECT_FALSE(ParseReferralCode(L"CruxBrowserSetup-invalidextendedcode.exe",
                           &referral_code));
 }
 

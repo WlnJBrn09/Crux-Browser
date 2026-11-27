@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -128,7 +128,7 @@ class BraveNetworkAuditSearchAdTest : public InProcessBrowserTest {
         base::NumberToString(https_server()->host_port_pair().port());
     std::vector<std::string> allowed_prefixes;
 
-    // Brave search
+    // Crux search
     // The test simulation has a pattern https://search.brave.com:<port>
     // port is changed dynamically
     static constexpr char kAllowedBraveSearchTemplate[] =

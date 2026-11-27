@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -47,7 +47,7 @@ BASE_FEATURE(kBraveOverrideDownloadDangerLevel,
 BASE_FEATURE(kBraveDayZeroExperiment,
              base::FEATURE_DISABLED_BY_DEFAULT);
 
-// Allows Brave shields to intercept WebSocket requests coming from
+// Allows Crux shields to intercept WebSocket requests coming from
 // Shared/Service workers.
 BASE_FEATURE(kBraveEnableShieldsForWebSocketsFromWorkers,
              base::FEATURE_ENABLED_BY_DEFAULT);
@@ -80,7 +80,7 @@ BASE_FEATURE(kBraveFreshNtpAfterIdleExperiment,
 // remove their own search engine entries from the search engine settings.
 BASE_FEATURE(kBraveCustomSearchEngines, base::FEATURE_ENABLED_BY_DEFAULT);
 
-// Expose Brave's replacement "Tabs and tab groups" settings screen on Android.
+// Expose Crux's replacement "Tabs and tab groups" settings screen on Android.
 BASE_FEATURE(kBraveAndroidTabGroupsSettings, base::FEATURE_ENABLED_BY_DEFAULT);
 
 // Merge the "Install" and "Create shortcut" app menu options into a single

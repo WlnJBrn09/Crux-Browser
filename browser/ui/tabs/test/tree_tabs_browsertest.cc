@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -3306,7 +3306,7 @@ IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
   ExpectGroupModelTabListCount(group_id, 2u);
 }
 
-// Detach/reinsert a split uses TabStripCollection::InsertTabCollectionAt (Brave
+// Detach/reinsert a split uses TabStripCollection::InsertTabCollectionAt (Crux
 // delegate): unpinned inserts should wrap the split in a tree node.
 IN_PROC_BROWSER_TEST_F(TreeTabsBrowserTest,
                        InsertDetachedSplitTabAt_Unpinned_WrapsSplitInTreeNode) {

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -22,7 +22,7 @@ struct PermissionRequestData;
 
 namespace speech {
 
-// Asks to download Brave's on-device speech recognition model. There is no
+// Asks to download Crux's on-device speech recognition model. There is no
 // content setting to remember the answer in, because the model is shared by
 // every site, so this records it itself:
 //   - Allow sets `kOnDeviceSpeechEnglishModelEnabled`, which is what makes the

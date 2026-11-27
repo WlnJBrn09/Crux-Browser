@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -16,7 +16,7 @@
 
 class TabSearchUI : public TabSearchUI_ChromiumImpl {
  public:
-  // To update WebUIDataSource for TabSearchUI with Brave specific resources.
+  // To update WebUIDataSource for TabSearchUI with Crux specific resources.
   // Also override tab organization enabled boolean value with our own feature
   // flags.
   explicit TabSearchUI(content::WebUI* web_ui);

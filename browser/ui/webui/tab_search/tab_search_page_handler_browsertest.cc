@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -469,7 +469,7 @@ using TabSearchPageHandlerSearchTabsByContentBrowserTest =
 
 IN_PROC_BROWSER_TEST_F(TabSearchPageHandlerSearchTabsByContentBrowserTest,
                        SearchTabsByContent) {
-  // `IsHistoryEmbeddingsEnabledForProfile` also requires the Brave-owned pref.
+  // `IsHistoryEmbeddingsEnabledForProfile` also requires the Crux-owned pref.
   profile1()->GetPrefs()->SetBoolean(
       local_ai::prefs::kBraveHistoryEmbeddingsEnabled, true);
 
@@ -553,7 +553,7 @@ using TabSearchPageHandlerTabPassagesBrowserTest =
 
 IN_PROC_BROWSER_TEST_F(TabSearchPageHandlerTabPassagesBrowserTest,
                        GetSuggestedTopicsSendsPassages) {
-  // `IsHistoryEmbeddingsEnabledForProfile` also requires the Brave-owned pref.
+  // `IsHistoryEmbeddingsEnabledForProfile` also requires the Crux-owned pref.
   profile1()->GetPrefs()->SetBoolean(
       local_ai::prefs::kBraveHistoryEmbeddingsEnabled, true);
   profile1()->GetPrefs()->SetBoolean(

@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Brave Authors. All rights reserved.
+// Copyright (c) 2022 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -44,7 +44,7 @@ const signMessageData: BraveWallet.SignMessageRequest = {
       notBefore: '',
       requestId: '22',
       resources: [mockIPFSPath, mockURLPath],
-      statement: 'I accept the Brave Terms of Service: http://address.com/tos',
+      statement: 'I accept the Crux Terms of Service: http://address.com/tos',
       uri: {
         url: mockOriginInfo.originSpec,
       },

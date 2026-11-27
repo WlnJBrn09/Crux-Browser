@@ -1,7 +1,7 @@
-/* The title of the screen explaining Brave Shields */
-"AboutBraveShields" = "Brave Shieldについて";
+/* The title of the screen explaining Crux Shields */
+"AboutBraveShields" = "Crux Shieldについて";
 
-/* The body of the screen explaining Brave Shields */
+/* The body of the screen explaining Crux Shields */
 "AboutBraveShieldsBody" = "多くのサイトには、お客様とお客様のデバイスを識別するためのクッキーやスクリプトが含まれています。これによってインターネット上のいたる所であなたを特定・追跡し、行動データを収集しようとしています。\n\nBraveはそういったものをブロックするので、あなたが追跡されることなくブラウジングすることが可能になります。";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,7 +19,7 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "ブロック済みの\n広告";
 
-/* A discription of the Brave Player. */
+/* A discription of the Crux Player. */
 "AntiAdBlockWarningBravePlayerDescription" = "**Braveプレーヤー**は、広告なしで途切れることのない動画視聴をお楽しみいただけるツールです。";
 
 /* A button that disables ad-blocking and uses brave player. */
@@ -121,13 +121,13 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "もしサイトに正しく表示されていない場合は、Shieldをオフにしてみてください";
 
-/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
-"BraveShieldsStatusTitle" = "Brave Shields";
+/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
+"BraveShieldsStatusTitle" = "Crux Shields";
 
-/* Context: The 'Down' in 'Brave Shields Down' */
+/* Context: The 'Down' in 'Crux Shields Down' */
 "BraveShieldsStatusValueDown" = "オフ";
 
-/* Context: The 'Up' in 'Brave Shields Up' */
+/* Context: The 'Up' in 'Crux Shields Up' */
 "BraveShieldsStatusValueUp" = "オン";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
@@ -338,7 +338,7 @@
 "shields.trackersAdsAndMoreBlocked" = "トラッカー、広告などがブロックされました";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Brave Shieldsの全体のデフォルト設定";
+"ShieldsDefaults" = "Crux Shieldsの全体のデフォルト設定";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "今後アクセスするサイトに適用されるデフォルトのShield設定です。こちらを変更しても個別サイトの設定には影響しません。";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "アプリの終了時";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "Brave アプリを閉じる／再起動すると、閲覧データが自動的にシュレッダー処理されます";
+"ShredOnAppCloseDescription" = "Crux アプリを閉じる／再起動すると、閲覧データが自動的にシュレッダー処理されます";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "サイトタブの終了時";

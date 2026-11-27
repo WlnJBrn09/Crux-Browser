@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,7 +15,7 @@ namespace content_settings {
 // when new content settings types are added upstream.
 //
 // Do not change the value arbitrarily. This is used to validate we have a gap
-// between Chromium's and Brave's histograms. This value must be less than 1000
+// between Chromium's and Crux's histograms. This value must be less than 1000
 // as upstream performs a sanity check that the total number of buckets isn't
 // unreasonably large.
 inline constexpr int kBraveHistogramValuesStart = 900;
@@ -27,7 +27,7 @@ inline constexpr int GetBraveHistogramValue(int incr) {
 static_assert(static_cast<int>(ContentSettingsType::kMaxValue) <
                   kBraveHistogramValuesStart,
               "There must a gap between the histograms used by Chromium, and "
-              "the ones used by Brave.");
+              "the ones used by Crux.");
 
 }  // namespace content_settings
 

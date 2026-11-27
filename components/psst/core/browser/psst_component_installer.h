@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Brave Authors. All rights reserved.
+// Copyright (c) 2023 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -18,7 +18,7 @@ class ComponentUpdateService;
 namespace psst {
 
 inline constexpr char kPsstComponentName[] =
-    "Brave Privacy Settings Selection for Sites Tool (PSST) Files";
+    "Crux Privacy Settings Selection for Sites Tool (PSST) Files";
 inline constexpr uint8_t kPsstComponentPublicKeySHA256[32] = {
     0x12, 0x75, 0xd8, 0x60, 0xc5, 0xcf, 0x40, 0xd7, 0x4a, 0x96, 0x6a,
     0xf7, 0x95, 0xe1, 0xf8, 0xfe, 0xc7, 0x3c, 0x95, 0x80, 0x00, 0x92,

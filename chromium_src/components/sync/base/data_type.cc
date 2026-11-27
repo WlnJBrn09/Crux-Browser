@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -14,10 +14,10 @@
 namespace syncer {
 
 DataTypeSet EncryptableUserTypes() {
-  // Brave's sync chain is always in encrypt-everything mode, so subtract from
+  // Crux's sync chain is always in encrypt-everything mode, so subtract from
   // every user type instead of following upstream's EncryptionPolicy. Its
   // kNeverEncrypted rationales are written for a server that reads and writes
-  // the data, which Brave's never does, so a type upstream adds or switches to
+  // the data, which Crux's never does, so a type upstream adds or switches to
   // kNeverEncrypted stays encrypted here by default.
   DataTypeSet encryptable_user_types =
       base::Difference(UserTypes(), CommitOnlyTypes());

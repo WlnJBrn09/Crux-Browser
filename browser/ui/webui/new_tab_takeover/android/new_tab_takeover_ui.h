@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -30,9 +30,9 @@ class NTPDynamicNewTabTakeoverAdEventHandler;
 // On desktop, we use a Web UI to display new tab pages. On Android, however,
 // there is no Web UI implementation. Instead, Android overlays a native view
 // over a web contents view. The native view displays the background image,
-// Brave Stats, and Brave News. When the user navigates to a URL, the native
+// Crux Stats, and Crux News. When the user navigates to a URL, the native
 // view is hidden, revealing the web contents view and its HTML content. To
-// display rich media HTML alongside Brave Stats and Brave News, we use a
+// display rich media HTML alongside Crux Stats and Crux News, we use a
 // `ThinWebView` to render the HTML behind these overlays.
 class NewTabTakeoverUI : public ui::MojoWebUIController,
                          public new_tab_takeover::mojom::NewTabTakeover,

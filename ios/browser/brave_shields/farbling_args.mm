@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -26,7 +26,7 @@ constexpr double kMaxUInt64AsDouble = static_cast<double>(UINT64_MAX);
 // The parts that are combined to form a randomly generated fake plugin name.
 // An empty entry represents an omitted part.
 constexpr auto kPluginNameFirstParts = base::MakeFixedFlatSet<std::string_view>(
-    {"Chrome", "Chromium", "Brave", "Web", "Browser", "OpenSource", "Online",
+    {"Chrome", "Chromium", "Crux", "Web", "Browser", "OpenSource", "Online",
      "JavaScript", "WebKit", "Web-Kit", "WK", ""});
 
 constexpr auto kPluginNameSecondParts =
@@ -121,7 +121,7 @@ base::ListValue MakeFakePluginData(FarblingPRNG& prng) {
 
 base::DictValue MakeFarblingArgs(const base::Token& farbling_token) {
   // Seed the generator from the origin's persistent farbling token, matching
-  // how the rest of Brave's farbling code derives its seed.
+  // how the rest of Crux's farbling code derives its seed.
   FarblingPRNG prng(farbling_token.high() ^ farbling_token.low());
 
   base::DictValue args;

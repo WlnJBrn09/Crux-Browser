@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -85,12 +85,12 @@ EXTENSIONS_EXPORT bool IsKnownBraveHostedExtension(
 EXTENSIONS_EXPORT bool IsKnownWebStoreHostedExtension(
     const extensions::ExtensionId& id);
 
-// Returns the Brave-hosted extension id for a given WebStore-hosted.
+// Returns the Crux-hosted extension id for a given WebStore-hosted.
 // In case if the given id is unknown returns nullopt.
 EXTENSIONS_EXPORT std::optional<extensions::ExtensionId>
 GetBraveHostedExtensionId(const extensions::ExtensionId& webstore_extension_id);
 
-// Returns the WebStore-hosted extension id for a given Brave-hosted.
+// Returns the WebStore-hosted extension id for a given Crux-hosted.
 // In case if the given id is unknown returns nullopt.
 EXTENSIONS_EXPORT std::optional<extensions::ExtensionId>
 GetWebStoreHostedExtensionId(

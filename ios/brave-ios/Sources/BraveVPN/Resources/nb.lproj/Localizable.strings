@@ -7,25 +7,25 @@
 /* Title on top the list of available servers */
 "vpn.availableServerTitle" = "TILGJENGELIGE SERVERE";
 
-/* Button text to buy Brave VPN */
+/* Button text to buy Crux VPN */
 "vpn.buyButton" = "Kjøp";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxDevicesProtect" = "Beskytt 5 enheter med 1 abonnement";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxGeoLocation" = "Velg geografisk beliggenhet/land";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
-"vpn.checkboxNoIPLog" = "Brave loggfører aldri aktiviteten din";
+/* Text for a checkbox to present the user benefits for using Crux VPN */
+"vpn.checkboxNoIPLog" = "Crux loggfører aldri aktiviteten din";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxProtectYourDevices" = "Beskytt alle apper og hele enheten";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSaferWifi" = "Tryggere for hjemmet eller offentlig wifi";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSpeedFast" = "Lynrask, opptil 100 Mbps";
 
 /* Text indicating how many cities is used for that country used as Ex: '1 City' */
@@ -41,7 +41,7 @@
 "vpn.contactFormAppVersion" = "Appversjon";
 
 /* Text to tell user to not modify support info below email's body. */
-"vpn.contactFormDoNotEditText" = "Brave sporer deg ikke og følger ikke med på hvordan du bruker appen, så vi vet ikke hvordan du har satt opp VPN-en. Fortell oss mer om problemet du opplever, så skal vi gjøre vårt beste for å løse det snarest.";
+"vpn.contactFormDoNotEditText" = "Crux sporer deg ikke og følger ikke med på hvordan du bruker appen, så vi vet ikke hvordan du har satt opp VPN-en. Fortell oss mer om problemet du opplever, så skal vi gjøre vårt beste for å løse det snarest.";
 
 /* Button name to send contact form. */
 "vpn.contactFormEmailNotConfiguredBody" = "Kan ikke sende e-post. Kontroller e-postkonfigurasjonen.";
@@ -98,9 +98,9 @@
 "vpn.contactFormTimezone" = "iOS-tidssone";
 
 /* Title for contact form email. */
-"vpn.contactFormTitle" = "Brave VPN-problem";
+"vpn.contactFormTitle" = "Crux VPN-problem";
 
-/* Button text to enable Brave VPN */
+/* Button text to enable Crux VPN */
 "vpn.enableButton" = "Aktiver";
 
 /* Used in context: All plans include a 'free 7-day trial'! */
@@ -122,15 +122,15 @@
 "vpn.installProfileButtonText" = "Installer VPN-profil";
 
 /* No comment provided by engineer. */
-"vpn.installProfileTitle" = "Brave vil nå installere en VPN-profil.";
+"vpn.installProfileTitle" = "Crux vil nå installere en VPN-profil.";
 
 /* Popup that shows after user installs the vpn for the first time. */
-"vpn.installSuccessPopup" = "Brave er nå aktivert";
+"vpn.installSuccessPopup" = "Crux er nå aktivert";
 
 /* Title for screen to install the VPN. */
 "vpn.installTitle" = "Installer VPN";
 
-/* Button text to try free Brave VPN */
+/* Button text to try free Crux VPN */
 "vpn.learnMore" = "Start 7-dagers gratis prøveperiode";
 
 /* Used in context: 'Monthly subscription, (it) renews monthly' */
@@ -145,8 +145,8 @@
 /* Text indicating how many server is used for that region used as Ex: '2 Servers' */
 "vpn.multipleServerCountTitle" = "%ld servere";
 
-/* The text that briefly explains how Brave VPN subscription is going to be charged and managed. */
-"vpn.paywallDisclaimer" = "Abonnementer belastes via Apple-kontoen din. Det som eventuelt forblir ubrukt av den gratis prøveperioden, bortfaller hvis du kjøper et abonnement.\n\nAbonnementet fornyes automatisk, med mindre det kanselleres minst 24 timer før den inneværende perioden er omme.\n\nDu kan administrere abonnementene dine i Innstillingene.\n\nVed å bruke Brave samtykker du i bruksvilkårene og personvernerklæringen.";
+/* The text that briefly explains how Crux VPN subscription is going to be charged and managed. */
+"vpn.paywallDisclaimer" = "Abonnementer belastes via Apple-kontoen din. Det som eventuelt forblir ubrukt av den gratis prøveperioden, bortfaller hvis du kjøper et abonnement.\n\nAbonnementet fornyes automatisk, med mindre det kanselleres minst 24 timer før den inneværende perioden er omme.\n\nDu kan administrere abonnementene dine i Innstillingene.\n\nVed å bruke Crux samtykker du i bruksvilkårene og personvernerklæringen.";
 
 /* The text which will be used to indicate period of payments like 10 / month */
 "vpn.paywallMonthlyPriceDividend" = "mnd";
@@ -236,10 +236,10 @@
 "vpn.settingsFAQ" = "VPN-kundestøtte";
 
 /* Button to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceipt" = "Koble kjøpet til Brave-kontoen din";
+"vpn.settingsLinkReceipt" = "Koble kjøpet til Crux-kontoen din";
 
 /* Footer text to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceiptFooter" = "Koble App Store-kjøpet til Brave-kontoen din for å bruke Brave VPN på andre enheter.";
+"vpn.settingsLinkReceiptFooter" = "Koble App Store-kjøpet til Crux-kontoen din for å bruke Crux VPN på andre enheter.";
 
 /* Button to manage your VPN subscription */
 "vpn.settingsManageSubscription" = "Administrer abonnement";
@@ -290,10 +290,10 @@
 "vpn.vpnActionUpdatePaymentMethodSettingsText" = "Oppdater betalingsmåte";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationBody" = "Selv i bakgrunnen vil Brave fortsette å beskytte deg.";
+"vpn.vpnBackgroundNotificationBody" = "Selv i bakgrunnen vil Crux fortsette å beskytte deg.";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationTitle" = "Brave VPN er PÅ";
+"vpn.vpnBackgroundNotificationTitle" = "Crux VPN er PÅ";
 
 /* Text for description of list item which chooses the optimal server for the country region */
 "vpn.vpnCityRegionOptimalDescription" = "Bruk den beste tilgjengelige serveren.";
@@ -308,7 +308,7 @@
 "vpn.vpnConfigGenericErrorTitle" = "Feil";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
-"vpn.vpnConfigPermissionDeniedErrorBody" = "Brave VPN krever at det installeres en VPN-profil på enheten din for å fungere.";
+"vpn.vpnConfigPermissionDeniedErrorBody" = "Crux VPN krever at det installeres en VPN-profil på enheten din for å fungere.";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
 "vpn.vpnConfigPermissionDeniedErrorTitle" = "Tillatelse nektet";
@@ -323,7 +323,7 @@
 "vpn.vpnErrorPurchaseFailedTitle" = "Feil";
 
 /* Disclaimer for user purchasing the VPN plan. */
-"vpn.vpnIAPBoilerPlate" = "Abonnementer belastes via iTunes-kontoen din.\n\nEnhver ubrukt del av den gratis prøveperioden, hvis den tilbys, går tapt når du kjøper et abonnement.\n\nAbonnementet ditt fornyes automatisk med mindre det blir kansellert minst 24 timer før inneværende periode utløper.\n\nDu kan administrere abonnementene dine i innstillingene.\n\nVed å bruke Brave godtar du bruksvilkårene og retningslinjene for personvern.";
+"vpn.vpnIAPBoilerPlate" = "Abonnementer belastes via iTunes-kontoen din.\n\nEnhver ubrukt del av den gratis prøveperioden, hvis den tilbys, går tapt når du kjøper et abonnement.\n\nAbonnementet ditt fornyes automatisk med mindre det blir kansellert minst 24 timer før inneværende periode utløper.\n\nDu kan administrere abonnementene dine i innstillingene.\n\nVed å bruke Crux godtar du bruksvilkårene og retningslinjene for personvern.";
 
 /* The title shown on the menu when the VPN connection is disconnected */
 "vpn.vpnOffMenuButtonTitle" = "VPN av";
@@ -338,7 +338,7 @@
 "vpn.vpnRegionChangedTitle" = "VPN-området er endret.";
 
 /* Message for alert to reset vpn configuration */
-"vpn.vpnResetAlertBody" = "Dette vil tilbakestille Brave VPN-konfigurasjonen din og fikse eventuelle feil. Denne prosessen kan ta et øyeblikk.";
+"vpn.vpnResetAlertBody" = "Dette vil tilbakestille Crux VPN-konfigurasjonen din og fikse eventuelle feil. Denne prosessen kan ta et øyeblikk.";
 
 /* Title for alert to reset vpn configuration */
 "vpn.vpnResetAlertTitle" = "Tilbakestill konfigurasjon";

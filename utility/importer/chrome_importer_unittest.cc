@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -27,7 +27,7 @@ using ::testing::_;
 
 // In order to test the Chrome import functionality effectively, we store a
 // simulated Chrome profile directory containing dummy data files with the
-// same structure as ~/Library/Application Support/Google/Chrome in the Brave
+// same structure as ~/Library/Application Support/Google/Chrome in the Crux
 // test data directory. This function returns the path to that directory.
 base::FilePath GetTestChromeProfileDir(const std::string& profile) {
   base::FilePath test_dir;

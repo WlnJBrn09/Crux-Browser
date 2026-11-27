@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -232,11 +232,11 @@ BraveBrowserViewTabbedLayoutImpl::CalculateProposedLayout(
   // final bounds will be smaller than the original bounds.
   InsetContentsContainerBounds(layout);
 
-  // Proposed layout for the Brave vertical tab strip host.
+  // Proposed layout for the Crux vertical tab strip host.
   if (delegate().ShouldShowVerticalTabs()) {
     CalculateBraveVerticalTabStripLayout(layout, params);
   } else if (views().vertical_tab_strip_host) {
-    // This is Brave specific view so the layout shouldn't be populated by
+    // This is Crux specific view so the layout shouldn't be populated by
     // upstream's logic.
     CHECK(!layout.GetLayoutFor(views().vertical_tab_strip_host));
     layout.AddChild(views().vertical_tab_strip_host, gfx::Rect(), false);
@@ -519,7 +519,7 @@ void BraveBrowserViewTabbedLayoutImpl::CalculateBraveVerticalTabStripLayout(
     const BrowserLayoutParams& params) const {
   CHECK(views().vertical_tab_strip_host);
 
-  // This is Brave specific view so the layout shouldn't be populated by
+  // This is Crux specific view so the layout shouldn't be populated by
   CHECK(!layout.GetLayoutFor(views().vertical_tab_strip_host));
 
   if (!delegate().ShouldShowVerticalTabs()) {
@@ -658,7 +658,7 @@ void BraveBrowserViewTabbedLayoutImpl::CalculateSideBarLayout(
     panel_layout->bounds = ComputeAdjustedPanelBounds(
         sidebar_leading, sidebar_bounds, panel_layout->bounds, anchor_area);
     // The upstream layout offsets the panel -1px above the contents to overlap
-    // the toolbar separator. Brave doesn't need that overlap; align the panel's
+    // the toolbar separator. Crux doesn't need that overlap; align the panel's
     // vertical extent with the contents container instead.
     panel_layout->bounds.set_y(contents_bounds.y());
     panel_layout->bounds.set_height(contents_bounds.height());
@@ -683,7 +683,7 @@ void BraveBrowserViewTabbedLayoutImpl::CalculateSideBarLayout(
 
   contents_layout->bounds = contents_bounds;
 
-  // This is a Brave-specific view; upstream must not have populated it.
+  // This is a Crux-specific view; upstream must not have populated it.
   CHECK(views().sidebar_container);
   layout.AddChild(views().sidebar_container, sidebar_bounds);
 }

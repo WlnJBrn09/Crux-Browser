@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -19,7 +19,7 @@ inline constexpr char kComponentUpdateIntervalInSec[] =
 // Valid values are: "dark" | "light".
 inline constexpr char kDarkMode[] = "dark-mode";
 
-// Allows disabling the Brave extension.
+// Allows disabling the Crux extension.
 // This is commonly used for loading the extension manually to debug things
 // in debug mode with auto-reloading.
 inline constexpr char kDisableBraveExtension[] = "disable-brave-extension";
@@ -43,7 +43,7 @@ inline constexpr char kDisableMachineId[] = "disable-machine-id";
 // and source location).
 inline constexpr char kEnableAdblockDebugMode[] = "enable-adblock-debug-mode";
 
-// Starts Brave in Tor mode.
+// Starts Crux in Tor mode.
 inline constexpr char kTor[] = "tor";
 
 // Override update feed url. Only valid on macOS.

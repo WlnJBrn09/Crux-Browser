@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -9,11 +9,11 @@
 namespace brave_ads {
 
 enum class UrlHostType {
-  // Use for requests that must not include the wallet ID or allow Brave to
+  // Use for requests that must not include the wallet ID or allow Crux to
   // link the request to a wallet in any other way.
   kAnonymous = 0,
 
-  // Use for search requests that must not include the wallet ID or allow Brave
+  // Use for search requests that must not include the wallet ID or allow Crux
   // to link the request to a wallet in any other way.
   kAnonymousSearch,
 

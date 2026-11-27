@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Brave Authors. All rights reserved.
+// Copyright (c) 2022 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -223,7 +223,7 @@ void BraveNewsTabHelper::OnReceivedRssUrls(const GURL& site_url,
   for (const auto& feed_url : feed_urls) {
     // Ignore feeds which point at the local network, as offering them would
     // allow sites to trigger requests to services running on the user's machine
-    // or local network. Users can still add these feeds manually from the Brave
+    // or local network. Users can still add these feeds manually from the Crux
     // News settings.
     if (IsKnownLocalNetworkUrl(feed_url)) {
       continue;

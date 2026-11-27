@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -87,7 +87,7 @@ constexpr CLSID kBraveWireguardServiceCLSID = {
 
 }  // namespace
 
-// Returns the Brave Vpn Service CLSID, IID, Name, and Display Name
+// Returns the Crux Vpn Service CLSID, IID, Name, and Display Name
 // respectively.
 const CLSID& GetBraveVpnWireguardServiceClsid() {
   switch (chrome::GetChannel()) {
@@ -117,22 +117,22 @@ const IID& GetBraveVpnWireguardServiceIid2() {
 std::wstring GetBraveVpnWireguardServiceDisplayName() {
   switch (chrome::GetChannel()) {
     case Channel::CANARY:
-      return L"Brave Nightly Vpn Wireguard Service";
+      return L"Crux Nightly Vpn Wireguard Service";
     case Channel::DEV:
-      return L"Brave Dev Vpn Wireguard Service";
+      return L"Crux Dev Vpn Wireguard Service";
     case Channel::BETA:
-      return L"Brave Beta Vpn Wireguard Service";
+      return L"Crux Beta Vpn Wireguard Service";
     case Channel::STABLE:
-      return L"Brave Vpn Wireguard Service";
+      return L"Crux Vpn Wireguard Service";
     case Channel::UNKNOWN:
-      return L"Brave Development Vpn Wireguard Service";
+      return L"Crux Development Vpn Wireguard Service";
   }
 
   NOTREACHED();
 }
 
 std::wstring GetBraveVpnWireguardServiceDescription() {
-  return L"WireGuard client code for Brave VPN";
+  return L"WireGuard client code for Crux VPN";
 }
 
 std::wstring GetBraveVpnWireguardServiceName() {

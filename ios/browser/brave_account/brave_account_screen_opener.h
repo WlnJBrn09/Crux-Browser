@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -18,7 +18,7 @@ namespace brave_account {
 // `BraveAccountScreenOpenerBridge` it set on `web_state`. Both do nothing if no
 // bridge was set or the weak bridge is gone.
 
-// Opens the Brave Account dialog over `web_state`.
+// Opens the Crux Account dialog over `web_state`.
 void OpenBraveAccountDialog(web::WebState& web_state,
                             mojom::DialogMode dialog_mode);
 

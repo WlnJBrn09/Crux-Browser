@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -42,7 +42,7 @@ class BraveAdsHttpClientTest : public testing::Test {
     scoped_feature_list_.InitAndEnableFeatureWithParameters(
         kAdsObliviousHttpFeature, {{"should_support", "true"}});
 
-    // Not joined Brave Rewards and no connected wallet by default, so OHTTP
+    // Not joined Crux Rewards and no connected wallet by default, so OHTTP
     // is needed by default.
     prefs_.registry()->RegisterBooleanPref(brave_rewards::prefs::kEnabled,
                                            false);

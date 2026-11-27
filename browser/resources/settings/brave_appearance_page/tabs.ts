@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Brave Authors. All rights reserved.
+// Copyright (c) 2023 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -140,7 +140,7 @@ export class SettingsBraveAppearanceTabsElement extends SettingsBraveAppearanceT
 
       // Resolved once at page load: which pref backs the "float on mouse
       // over" control depends on whether upstream's vertical tabs feature
-      // (rather than Brave's own implementation) is the one actually live.
+      // (rather than Crux's own implementation) is the one actually live.
       // See VerticalTabController::SupportsBraveVerticalTabs().
       floatingModePrefKey_: {
         type: String,
@@ -154,7 +154,7 @@ export class SettingsBraveAppearanceTabsElement extends SettingsBraveAppearanceT
 
       // Resolved once at page load: which pref backs the "Use vertical tabs"
       // toggle depends on whether upstream's vertical tabs feature (rather than
-      // Brave's own implementation) is the one actually live.
+      // Crux's own implementation) is the one actually live.
       verticalTabsEnabledPrefKey_: {
         type: String,
         readOnly: true,

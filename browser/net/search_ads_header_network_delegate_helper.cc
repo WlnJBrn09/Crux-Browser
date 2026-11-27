@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -14,7 +14,7 @@
 
 namespace {
 
-// Returns true if the `Brave-Search-Ads` header should be set (to disable
+// Returns true if the `Crux-Search-Ads` header should be set (to disable
 // search ads), and false if it should not be set (to allow search ads).
 bool ShouldSetHeaderForProfile(Profile* profile) {
   if (!profile || profile->IsOffTheRecord()) {

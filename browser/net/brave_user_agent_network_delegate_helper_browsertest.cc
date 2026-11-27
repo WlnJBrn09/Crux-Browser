@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -249,7 +249,7 @@ void BraveUserAgentNetworkDelegateBrowserTest::ExpectBrands(
     const std::string& brands,
     const std::string& full_version_list,
     bool allows_brave_brand) {
-  // When the feature is off no domain is excepted, so Brave is always shown.
+  // When the feature is off no domain is excepted, so Crux is always shown.
   const bool expect_brave = allows_brave_brand || !GetParam();
   for (const std::string& value : {brands, full_version_list}) {
     SCOPED_TRACE(value);
@@ -316,7 +316,7 @@ IN_PROC_BROWSER_TEST_P(BraveUserAgentNetworkDelegateBrowserTest,
 }
 
 // navigator.userAgentData must agree with the Sec-CH-UA headers, otherwise a
-// site can detect Brave from JavaScript despite the header rewrite.
+// site can detect Crux from JavaScript despite the header rewrite.
 IN_PROC_BROWSER_TEST_P(BraveUserAgentNetworkDelegateBrowserTest,
                        UserAgentDataBrandsOnExceptedDomain) {
   ExpectUserAgentDataBrands("a.test", /*allows_brave_brand=*/false);

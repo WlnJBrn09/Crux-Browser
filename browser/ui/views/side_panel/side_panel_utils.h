@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -14,8 +14,8 @@ class BrowserView;
 namespace brave {
 
 // Returns the rounded corners for the web content hosted inside the side panel.
-// Returns empty corners when Brave's rounded corners are disabled. When the
-// side panel has a Brave header attached it owns the top rounding, so by
+// Returns empty corners when Crux's rounded corners are disabled. When the
+// side panel has a Crux header attached it owns the top rounding, so by
 // default the content's top corners are flattened to avoid double-rounding
 // (pass `flatten_top_for_header = false` to get the un-flattened radius
 // instead -- e.g. for a shape meant to wrap the header and content together,
@@ -34,7 +34,7 @@ gfx::RoundedCornersF GetPanelContentsRoundedCorners(
 // the window chrome directly and reserves the full margin.
 int GetPanelOuterEdgeMargin(BrowserView* browser_view);
 
-// Returns true when the entry with `id` should show Brave's custom side panel
+// Returns true when the entry with `id` should show Crux's custom side panel
 // header view.
 bool ShouldShowSidePanelHeader(SidePanelEntryId id);
 

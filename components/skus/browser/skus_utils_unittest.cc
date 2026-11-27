@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -24,8 +24,8 @@ TEST(SkusUtilsUnittest, GetEnvironmentForDomain) {
   EXPECT_EQ(GetEnvironmentForDomain("account.brave.com"), kEnvProduction);
   EXPECT_EQ(GetEnvironmentForDomain("vpn.brave.com"), kEnvProduction);
 
-  EXPECT_EQ(GetEnvironmentForDomain("vpn.bravesoftware.com"), kEnvStaging);
-  EXPECT_EQ(GetEnvironmentForDomain("account.bravesoftware.com"), kEnvStaging);
+  EXPECT_EQ(GetEnvironmentForDomain("vpn.crux.browser"), kEnvStaging);
+  EXPECT_EQ(GetEnvironmentForDomain("account.crux.browser"), kEnvStaging);
 
   EXPECT_EQ(GetEnvironmentForDomain("vpn.brave.software"), kEnvDevelopment);
   EXPECT_EQ(GetEnvironmentForDomain("account.brave.software"), kEnvDevelopment);

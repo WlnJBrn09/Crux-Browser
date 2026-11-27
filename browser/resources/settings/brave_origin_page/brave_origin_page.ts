@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -27,7 +27,7 @@ const SettingsBraveOriginPageElementBase = RelaunchMixinLit(CrLitElement);
 
 /**
  * 'settings-brave-origin-page' is the settings page containing
- * Brave Origin features.
+ * Crux Origin features.
  */
 export class SettingsBraveOriginPageElement
     extends SettingsBraveOriginPageElementBase implements SettingsPlugin {

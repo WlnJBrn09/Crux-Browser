@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -97,10 +97,10 @@ void BraveProxyingWebSocket<T>::Start(
     mojo::PendingRemote<network::mojom::TrustedHeaderClient>
         trusted_header_client) {
   if (trusted_header_client) {
-    // Brave sits in front of Chrome's WebSocket factory. When Chrome does not
+    // Crux sits in front of Chrome's WebSocket factory. When Chrome does not
     // install another proxy, this is the downstream trusted-header client, so
     // bind it before OnBeforeRequestComplete() so its header changes can be
-    // merged into request_ before Brave's OnBeforeStartTransaction handling.
+    // merged into request_ before Crux's OnBeforeStartTransaction handling.
     proxy_trusted_header_client_.Bind(std::move(trusted_header_client));
   }
 
@@ -244,7 +244,7 @@ void BraveProxyingWebSocket<T>::OnConnectionEstablished(
 
   // The TrustedHeaderClient path receives response headers separately through
   // OnHeadersReceived(). Without one, reconstruct them from the handshake so
-  // Brave's response callbacks see the same data before establishment is
+  // Crux's response callbacks see the same data before establishment is
   // forwarded. This matches WebRequestProxyingWebSocket.
   if (receiver_as_header_client_.is_bound()) {
     ContinueToCompleted();
@@ -478,7 +478,7 @@ void BraveProxyingWebSocket<T>::OnHeadersReceivedComplete(int error_code) {
 
 template <template <typename> class T>
 void BraveProxyingWebSocket<T>::ContinueToCompleted() {
-  // OnConnectionEstablished is delayed until Brave and any downstream
+  // OnConnectionEstablished is delayed until Crux and any downstream
   // TrustedHeaderClient have seen the response headers, matching Chromium's
   // WebRequestProxyingWebSocket flow.
   DCHECK(forwarding_handshake_client_);

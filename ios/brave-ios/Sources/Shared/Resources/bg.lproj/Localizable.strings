@@ -92,7 +92,7 @@
 "ScanQRCodeInvalidDataErrorMessage" = "Данните са невалидни";
 
 /* Text of the prompt user to setup the camera authorization. */
-"ScanQRCodePermissionErrorMessage" = "Моля, разреши на Brave да има достъп до камерата на устройството ти в „Настройки“ -> „Поверителност“ -> „Камера“.";
+"ScanQRCodePermissionErrorMessage" = "Моля, разреши на Crux да има достъп до камерата на устройството ти в „Настройки“ -> „Поверителност“ -> „Камера“.";
 
 /* Title for the QR code scanner view. */
 "ScanQRCodeViewTitle" = "Сканиране на QR код";
@@ -118,8 +118,8 @@
 /* Title of the 'Add Pass Failed' alert. See https://support.apple.com/HT204003 for context on Wallet. */
 "UnableToAddPassErrorTitle" = "Неуспешно добавяне на пропуск";
 
-/* The message displayed to a user when they try to open a URL that cannot be handled by Brave, or any external app. */
-"UnableToOpenURLError" = "Brave не може да отвори страницата, тъй като тя има невалиден адрес.";
+/* The message displayed to a user when they try to open a URL that cannot be handled by Crux, or any external app. */
+"UnableToOpenURLError" = "Crux не може да отвори страницата, тъй като тя има невалиден адрес.";
 
 /* Title of the message shown when the user attempts to navigate to an invalid link. */
 "UnableToOpenURLErrorTitle" = "Страницата не може да се отвори";

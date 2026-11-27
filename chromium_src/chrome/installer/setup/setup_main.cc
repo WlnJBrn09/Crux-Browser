@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -25,7 +25,7 @@
 
 namespace {
 
-// The code in this function used to be upstream and had to be restored in Brave
+// The code in this function used to be upstream and had to be restored in Crux
 // to support delta updates on Windows until we are on Omaha 4. See:
 // github.com/brave/brave-core/pull/31937
 bool BraveHandleNonInstallCmdLineOptions(
@@ -107,7 +107,7 @@ void SavePromoCode(installer::InstallStatus install_status) {
   DoLegacyCleanups
 
 // The macros BRAVE_SETUP_MAIN, UpdateInstallStatus and BRAVE_INSTALL_PRODUCTS
-// contain code that used to be upstream and had to be restored in Brave to
+// contain code that used to be upstream and had to be restored in Crux to
 // support delta updates on Windows until we are on Omaha 4. See
 // github.com/brave/brave-core/pull/31937.
 #define BRAVE_SETUP_MAIN                                                  \

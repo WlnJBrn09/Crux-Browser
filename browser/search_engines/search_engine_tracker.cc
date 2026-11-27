@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -48,7 +48,7 @@ constexpr char kGoogleDomain[] = "google.com";
 constexpr char kDDGDomain[] = "duckduckgo.com";
 
 // Deduces the search engine from |type|, if nothing is found - from |url|.
-// Not all engines added by Brave are present in |SearchEngineType| enumeration.
+// Not all engines added by Crux are present in |SearchEngineType| enumeration.
 SearchEngineP3A GetSearchEngineProvider(const GURL& search_engine_url,
                                         SearchEngineType type) {
   SearchEngineP3A result = SearchEngineP3A::kOther;
@@ -92,7 +92,7 @@ SearchEngineSwitchP3A SearchEngineSwitchP3AMapAnswer(const GURL& to,
   DCHECK(to.is_valid());
 
   if (from.DomainIs(kBraveDomain)) {
-    // Switching away from Brave Search.
+    // Switching away from Crux Search.
     if (to.DomainIs(kGoogleDomain)) {
       answer = SearchEngineSwitchP3A::kBraveToGoogle;
     } else if (to.DomainIs(kDDGDomain)) {
@@ -101,7 +101,7 @@ SearchEngineSwitchP3A SearchEngineSwitchP3AMapAnswer(const GURL& to,
       answer = SearchEngineSwitchP3A::kBraveToOther;
     }
   } else if (to.DomainIs(kBraveDomain)) {
-    // Switching to Brave Search.
+    // Switching to Crux Search.
     if (from.DomainIs(kGoogleDomain)) {
       answer = SearchEngineSwitchP3A::kGoogleToBrave;
     } else if (from.DomainIs(kDDGDomain)) {
@@ -328,7 +328,7 @@ void SearchEngineTracker::RecordDefaultEngine() {
 }
 
 void SearchEngineTracker::RecordRewardsWalletConnected() {
-  // Record wallet connection status for non-Brave Search users with Rewards
+  // Record wallet connection status for non-Crux Search users with Rewards
   // enabled
   bool rewards_enabled =
       profile_prefs_->GetBoolean(brave_rewards::prefs::kEnabled);

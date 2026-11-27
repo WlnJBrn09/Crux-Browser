@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -13,11 +13,11 @@ NS_ASSUME_NONNULL_BEGIN
 typedef NS_ENUM(NSInteger, BraveIOSUserAgentType) {
   /// Safari UA. Used when `kUseBraveUserAgent` flag is disabled.
   BraveIOSUserAgentTypeMasked,
-  /// Brave/1
+  /// Crux/1
   BraveIOSUserAgentTypeVersion,
-  /// Safari UA with Brave suffix
+  /// Safari UA with Crux suffix
   BraveIOSUserAgentTypeSuffix,
-  /// Safari UA with (Brave) suffix
+  /// Safari UA with (Crux) suffix
   BraveIOSUserAgentTypeSuffixComment
 } NS_SWIFT_NAME(BraveUserAgentType);
 

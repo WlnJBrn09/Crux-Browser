@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -47,7 +47,7 @@ namespace p3a {
 
 struct P3AConfig;
 
-// Core class for Brave Privacy-Preserving Product Analytics machinery.
+// Core class for Crux Privacy-Preserving Product Analytics machinery.
 // Works on UI thread. Refcounted to receive histogram updating callbacks
 // on any thread. This class manages registration of dynamic metrics,
 // and histogram listeners. Metric value updates are propagated to the

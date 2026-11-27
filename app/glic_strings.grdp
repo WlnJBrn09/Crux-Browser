@@ -27,24 +27,24 @@
       $1<ex>Wikipedia</ex>
     </ph> - You're sharing this tab with Gemini for the duration of this conversation
   </message>
-  <message name="IDS_GLIC_PROMO_BODY" desc="Text for a promo pointing to the Gemini icon in Brave.">
+  <message name="IDS_GLIC_PROMO_BODY" desc="Text for a promo pointing to the Gemini icon in Crux.">
     Chat with voice or text to get answers, key takeaways, and more as you browse
   </message>
-  <message name="IDS_GEIC_PROMO_BODY" desc="Text for a promo pointing to the Gemini Enterprise icon in Brave.">
+  <message name="IDS_GEIC_PROMO_BODY" desc="Text for a promo pointing to the Gemini Enterprise icon in Crux.">
     Ask about anything as you browse and get answers grounded in the info you need for work
   </message>
   <if expr="is_win or is_linux or is_chromeos or is_android">
-    <message name="IDS_GLIC_STATUS_ICON_MENU_CUSTOMIZE_KEYBOARD_SHORTCUT" desc="Menu text for the Gemini icon on the system try to open Brave settings and change the keyboard shortcut for opening Gemini in Brave.">
+    <message name="IDS_GLIC_STATUS_ICON_MENU_CUSTOMIZE_KEYBOARD_SHORTCUT" desc="Menu text for the Gemini icon on the system try to open Crux settings and change the keyboard shortcut for opening Gemini in Crux.">
       Customize keyboard shortcut
     </message>
   </if>
   <if expr="is_macosx">
-    <message name="IDS_GLIC_STATUS_ICON_MENU_CUSTOMIZE_KEYBOARD_SHORTCUT" desc="Menu text for the Gemini icon on the system try to open Brave settings and change the keyboard shortcut for opening Gemini in Brave. [With ellipsis]">
+    <message name="IDS_GLIC_STATUS_ICON_MENU_CUSTOMIZE_KEYBOARD_SHORTCUT" desc="Menu text for the Gemini icon on the system try to open Crux settings and change the keyboard shortcut for opening Gemini in Crux. [With ellipsis]">
       Customize Keyboard Shortcut...
     </message>
   </if>
   <if expr="is_win or is_linux or is_chromeos or is_android">
-    <message name="IDS_GLIC_STATUS_ICON_MENU_EXIT" desc="This is the menu item for exiting Brave.">
+    <message name="IDS_GLIC_STATUS_ICON_MENU_EXIT" desc="This is the menu item for exiting Crux.">
       Exit
     </message>
   </if>
@@ -122,37 +122,37 @@
     Your organization has turned off this feature
   </message>
   <message name="IDS_GLIC_INELIGIBLE_ACCOUNT_NOTICE_HEADER" desc="This is the headline on the Gemini ineligible account notice.">
-    Your account doesn't have access to Gemini in Brave
+    Your account doesn't have access to Gemini in Crux
   </message>
   <message name="IDS_GLIC_INELIGIBLE_ACCOUNT_NOTICE" desc="This is the text of the Gemini ineligible account notice.">
     Check that you're eligible and meet the requirements
   </message>
-  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEMINI_TO_GEIC_HEADER" desc="Headline on the notice shown in the Gemini side panel when an administrator has configured Gemini Enterprise and Brave must be relaunched to apply the change.">
+  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEMINI_TO_GEIC_HEADER" desc="Headline on the notice shown in the Gemini side panel when an administrator has configured Gemini Enterprise and Crux must be relaunched to apply the change.">
     Relaunch to start browsing with Gemini Enterprise
   </message>
-  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEMINI_TO_GEIC_BODY" desc="Body text on the notice shown in the Gemini side panel when an administrator has configured Gemini Enterprise and Brave must be relaunched to apply the change.">
+  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEMINI_TO_GEIC_BODY" desc="Body text on the notice shown in the Gemini side panel when an administrator has configured Gemini Enterprise and Crux must be relaunched to apply the change.">
     Ask Gemini about anything as you browse, and get answers grounded in files and services across your organization
   </message>
-  <message name="IDS_GLIC_RELAUNCH_REQUIRED_ACTION_BUTTON" desc="Button label on the notice shown in the Gemini side panel that relaunches Brave to apply a provider change.">
-    Relaunch Brave
+  <message name="IDS_GLIC_RELAUNCH_REQUIRED_ACTION_BUTTON" desc="Button label on the notice shown in the Gemini side panel that relaunches Crux to apply a provider change.">
+    Relaunch Crux
   </message>
-  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_HEADER" desc="Headline on the notice shown in the Gemini Enterprise side panel when an administrator has turned off Gemini Enterprise and Brave must be relaunched to apply the change.">
-    Gemini Enterprise not available for Gemini in Brave
+  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_HEADER" desc="Headline on the notice shown in the Gemini Enterprise side panel when an administrator has turned off Gemini Enterprise and Crux must be relaunched to apply the change.">
+    Gemini Enterprise not available for Gemini in Crux
   </message>
-  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_1" desc="First paragraph of the body text on the notice shown in the Gemini Enterprise side panel when an administrator has turned off Gemini Enterprise but still allows Gemini in Brave, and Brave must be relaunched to switch to Gemini in Brave. Explains why Gemini Enterprise is unavailable.">
-    Gemini Enterprise in Brave isn't available due to your organization's policies.
+  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_1" desc="First paragraph of the body text on the notice shown in the Gemini Enterprise side panel when an administrator has turned off Gemini Enterprise but still allows Gemini in Crux, and Crux must be relaunched to switch to Gemini in Crux. Explains why Gemini Enterprise is unavailable.">
+    Gemini Enterprise in Crux isn't available due to your organization's policies.
   </message>
-  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_2" desc="Second paragraph of the body text on the notice shown in the Gemini Enterprise side panel when an administrator has turned off Gemini Enterprise but still allows Gemini in Brave. Explains what changes after switching to Gemini in Brave.">
-    You can continue using Gemini in Brave, but it will no longer find or reference information managed by your organization. Your chat history may not carry over.
+  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_2" desc="Second paragraph of the body text on the notice shown in the Gemini Enterprise side panel when an administrator has turned off Gemini Enterprise but still allows Gemini in Crux. Explains what changes after switching to Gemini in Crux.">
+    You can continue using Gemini in Crux, but it will no longer find or reference information managed by your organization. Your chat history may not carry over.
   </message>
-  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_3" desc="Third paragraph of the body text on the notice shown in the Gemini Enterprise side panel when an administrator has turned off Gemini Enterprise but still allows Gemini in Brave. Shown above a 'Relaunch Brave' button.">
-    Switching requires relaunching Brave.
+  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_GEMINI_BODY_3" desc="Third paragraph of the body text on the notice shown in the Gemini Enterprise side panel when an administrator has turned off Gemini Enterprise but still allows Gemini in Crux. Shown above a 'Relaunch Crux' button.">
+    Switching requires relaunching Crux.
   </message>
-  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_OTHER_GEIC_HEADER" desc="Headline on the notice shown in the Gemini Enterprise side panel when an administrator has changed the Gemini Enterprise configuration and Brave must be relaunched to apply the change.">
+  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_OTHER_GEIC_HEADER" desc="Headline on the notice shown in the Gemini Enterprise side panel when an administrator has changed the Gemini Enterprise configuration and Crux must be relaunched to apply the change.">
     Relaunch required to continue browsing with Gemini
   </message>
-  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_OTHER_GEIC_BODY" desc="Body text on the notice shown in the Gemini Enterprise side panel when an administrator has changed the Gemini Enterprise configuration and Brave must be relaunched to apply the change.">
-    Your organization has updated policies and requires you to relaunch Brave to continue using Gemini Enterprise in Brave
+  <message name="IDS_GLIC_RELAUNCH_REQUIRED_GEIC_TO_OTHER_GEIC_BODY" desc="Body text on the notice shown in the Gemini Enterprise side panel when an administrator has changed the Gemini Enterprise configuration and Crux must be relaunched to apply the change.">
+    Your organization has updated policies and requires you to relaunch Crux to continue using Gemini Enterprise in Crux
   </message>
 
   <message name="IDS_GLIC_MANAGED_BY_ORGANIZATION" desc="Text shown when the feature is managed by the organization but not disabled." formatter_data="android_java">
@@ -182,7 +182,7 @@
     Preview
   </message>
   <message name="IDS_SETTINGS_GLIC_INLINE_CUE_MENU_PREVIEW_TEXT" desc="Text displayed in the preview box with highlighted words.">
-    Brave is made possible by the Brave open source project and other <ph name="BEGIN_HIGHLIGHT">&lt;span class="preview-highlight-box"&gt;&lt;span class="preview-highlight-text"&gt;</ph>open source<ph name="END_HIGHLIGHT">&lt;/span&gt;&lt;/span&gt;</ph> software.
+    Crux is made possible by the Crux open source project and other <ph name="BEGIN_HIGHLIGHT">&lt;span class="preview-highlight-box"&gt;&lt;span class="preview-highlight-text"&gt;</ph>open source<ph name="END_HIGHLIGHT">&lt;/span&gt;&lt;/span&gt;</ph> software.
   </message>
   <message name="IDS_SETTINGS_GLIC_INLINE_CUE_MENU_BLOCKED_EXCEPTIONS" desc="Header for the list of sites blocked from showing the inline cue menu.">
     Not allowed to show text actions
@@ -190,11 +190,11 @@
   <message name="IDS_SETTINGS_GLIC_INLINE_CUE_MENU_ADD_SITE" desc="Label for the Add Site button on the inline cue menu exceptions list.">
     Add site
   </message>
-  <message name="IDS_SETTINGS_GLIC_INLINE_CUE_MENU_EXPLAIN_TOGGLE" desc="Label for the toggle on the inline cue menu settings page that lets Brave send page content to Brave to explain highlighted text.">
+  <message name="IDS_SETTINGS_GLIC_INLINE_CUE_MENU_EXPLAIN_TOGGLE" desc="Label for the toggle on the inline cue menu settings page that lets Crux send page content to Crux to explain highlighted text.">
     Use page content to explain highlighted text
   </message>
-  <message name="IDS_SETTINGS_GLIC_INLINE_CUE_MENU_EXPLAIN_TOGGLE_SUBLABEL" desc="Sublabel for the toggle on the inline cue menu settings page that lets Brave send page content to Brave to explain highlighted text.">
-    The content and URL of the page you're on, and the highlighted text, are sent to Brave to generate an explanation
+  <message name="IDS_SETTINGS_GLIC_INLINE_CUE_MENU_EXPLAIN_TOGGLE_SUBLABEL" desc="Sublabel for the toggle on the inline cue menu settings page that lets Crux send page content to Crux to explain highlighted text.">
+    The content and URL of the page you're on, and the highlighted text, are sent to Crux to generate an explanation
   </message>
   <message name="IDS_SETTINGS_GLIC_PREFERENCES_SECTION" desc="Heading on settings page for basic preferences." formatter_data="android_java">
     Preferences
@@ -215,7 +215,7 @@
     Keyboard shortcut
   </message>
   <message name="IDS_SETTINGS_GLIC_HOTKEY_GLOBAL_SCOPE_DESCRIPTION" desc="Description for the hotkey scope setting to allow it to work globally.">
-    Use this shortcut outside of Brave
+    Use this shortcut outside of Crux
   </message>
   <message name="IDS_SETTINGS_GLIC_KEYBOARD_SHORTCUT_EDIT_LABEL" desc="Label of the edit keyboard shortcut setting button.">
     Edit keyboard shortcut
@@ -223,19 +223,19 @@
   <message name="IDS_SETTINGS_GLIC_KEYBOARD_SHORTCUT_CLEAR_LABEL" desc="Label of the clear keyboard shortcut setting button.">
     Clear keyboard shortcut
   </message>
-  <message name="IDS_SETTINGS_GLIC_KEYBOARD_SHORTCUT_LEARN_MORE_LABEL" desc="Label for the 'Learn more' link in the sublabel for Gemini in Brave settings.">
+  <message name="IDS_SETTINGS_GLIC_KEYBOARD_SHORTCUT_LEARN_MORE_LABEL" desc="Label for the 'Learn more' link in the sublabel for Gemini in Crux settings.">
     Learn more
   </message>
-  <message name="IDS_SETTINGS_GLIC_KEYBOARD_SHORTCUT_LEARN_MORE_ARIA_LABEL" desc="Aria label for the 'Learn more' link for the keyboard shortcut setting in Gemini in Brave settings.">
+  <message name="IDS_SETTINGS_GLIC_KEYBOARD_SHORTCUT_LEARN_MORE_ARIA_LABEL" desc="Aria label for the 'Learn more' link for the keyboard shortcut setting in Gemini in Crux settings.">
     Learn more about the keyboard shortcut
   </message>
-  <message name="IDS_SETTINGS_GLIC_NAVIGATION_SHORTCUT_LEARN_MORE_ARIA_LABEL" desc="Aria label for the 'Learn more' link for the navigation shortcut setting in Gemini in Brave settings.">
+  <message name="IDS_SETTINGS_GLIC_NAVIGATION_SHORTCUT_LEARN_MORE_ARIA_LABEL" desc="Aria label for the 'Learn more' link for the navigation shortcut setting in Gemini in Crux settings.">
     Learn more about the navigation shortcut
   </message>
-  <message name="IDS_SETTINGS_GLIC_SELECTION_SHORTCUT_LEARN_MORE_ARIA_LABEL" desc="Aria label for the 'Learn more' link for the selection shortcut setting in Gemini in Brave settings.">
+  <message name="IDS_SETTINGS_GLIC_SELECTION_SHORTCUT_LEARN_MORE_ARIA_LABEL" desc="Aria label for the 'Learn more' link for the selection shortcut setting in Gemini in Crux settings.">
     Learn more about the selection shortcut
   </message>
-  <message name="IDS_SETTINGS_GLIC_NAVIGATION_SHORTCUT" desc="Title for the navigation shortcut setting to navigate between Gemini in Brave and your open tab." formatter_data="android_java">
+  <message name="IDS_SETTINGS_GLIC_NAVIGATION_SHORTCUT" desc="Title for the navigation shortcut setting to navigate between Gemini in Crux and your open tab." formatter_data="android_java">
     Navigation shortcut
   </message>
   <message name="IDS_SETTINGS_GLIC_NAVIGATION_SHORTCUT_EDIT_LABEL" desc="Label of the edit navigation shortcut setting button.">
@@ -244,7 +244,7 @@
   <message name="IDS_SETTINGS_GLIC_NAVIGATION_SHORTCUT_CLEAR_LABEL" desc="Label of the clear navigation shortcut setting button.">
     Clear navigation shortcut
   </message>
-  <message name="IDS_SETTINGS_GLIC_SELECTION_SHORTCUT" desc="Title for the selection shortcut setting to trigger selection mode in Gemini in Brave.">
+  <message name="IDS_SETTINGS_GLIC_SELECTION_SHORTCUT" desc="Title for the selection shortcut setting to trigger selection mode in Gemini in Crux.">
     Selection shortcut
   </message>
   <message name="IDS_SETTINGS_GLIC_SELECTION_SHORTCUT_EDIT_LABEL" desc="Label of the edit selection shortcut setting button.">
@@ -329,7 +329,7 @@
     You can easily ask Gemini questions about your current tab as you browse
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_TAB_ACCESS_CONSIDER_1" desc="First point in 'things to consider' column of the 'tab access' expando">
-    When you choose to share the current tab with Gemini, the tab’s full content, media and URL are sent to Brave.
+    When you choose to share the current tab with Gemini, the tab’s full content, media and URL are sent to Crux.
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_TAB_ACCESS_CONSIDER_1_LEARN_MORE_LABEL" desc="Label for the 'Learn more' link in the 'things to consider' section.">
     Learn more
@@ -344,7 +344,7 @@
     Tabs opened from a chat or a shared tab are also shared with Gemini.
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_DEFAULT_TAB_ACCESS_CONSIDER_1" desc="First point in 'things to consider' column of the 'default tab access' expands" formatter_data="android_java">
-    When tabs are shared, their page contents, media and URLs are sent to Brave and may be reviewed for safety.
+    When tabs are shared, their page contents, media and URLs are sent to Crux and may be reviewed for safety.
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_DEFAULT_TAB_ACCESS_CONSIDER_2" desc="Second point in 'things to consider' column of the 'default tab access' expands">
     Conversations about shared tabs may be seen by human reviewers to improve Gemini.
@@ -365,22 +365,22 @@
        and will be finalized and replaced next week. This also includes finalizing the links for
        "Learn more about Gemini tasks" and "unexpected actions". -->
   <message name="IDS_GLIC_EXPERIMENTAL_OPT_IN_TITLE" desc="Title for the experimental opt-in dialog" is_accessibility_with_no_ui="true">
-    First, turn on Brave auto browse for this device
+    First, turn on Crux auto browse for this device
   </message>
   <message name="IDS_SETTINGS_GLIC_EXPERIMENTAL_TRIGGERING_TOGGLE" desc="Label for the Gemini experimental triggering setting" formatter_data="android_java">
     Let other Gemini apps browse remotely from any device
   </message>
-  <message name="IDS_SETTINGS_GLIC_EXPERIMENTAL_TRIGGERING_SUB_LABEL" desc="Sublabel explaining the setting that lets other Gemini apps use Brave auto browse on this device." formatter_data="android_java">
-    When you start a task from other Gemini apps, including gemini.google.com and Gemini mobile apps, Gemini can use Brave auto browse on this device to interact with sites and complete tasks on your behalf. <ph name="LINK_BEGIN">&lt;a href="#"&gt;</ph>Learn more<ph name="LINK_END">&lt;/a&gt;</ph>
+  <message name="IDS_SETTINGS_GLIC_EXPERIMENTAL_TRIGGERING_SUB_LABEL" desc="Sublabel explaining the setting that lets other Gemini apps use Crux auto browse on this device." formatter_data="android_java">
+    When you start a task from other Gemini apps, including gemini.google.com and Gemini mobile apps, Gemini can use Crux auto browse on this device to interact with sites and complete tasks on your behalf. <ph name="LINK_BEGIN">&lt;a href="#"&gt;</ph>Learn more<ph name="LINK_END">&lt;/a&gt;</ph>
   </message>
-  <message name="IDS_SETTINGS_GLIC_EXPERIMENTAL_TRIGGERING_SUB_LABEL_V2" desc="Sublabel explaining the setting that lets other Gemini apps use Brave auto browse on this device, with accessible link attributes.">
-    When you start a task from other Gemini apps, including gemini.google.com and Gemini mobile apps, Gemini can use Brave auto browse on this device to interact with sites and complete tasks on your behalf. <ph name="LINK_BEGIN">&lt;a href="$1" target="_blank" aria-label="$2" aria-description="$3"&gt;</ph>Learn more<ph name="LINK_END">&lt;/a&gt;</ph>
+  <message name="IDS_SETTINGS_GLIC_EXPERIMENTAL_TRIGGERING_SUB_LABEL_V2" desc="Sublabel explaining the setting that lets other Gemini apps use Crux auto browse on this device, with accessible link attributes.">
+    When you start a task from other Gemini apps, including gemini.google.com and Gemini mobile apps, Gemini can use Crux auto browse on this device to interact with sites and complete tasks on your behalf. <ph name="LINK_BEGIN">&lt;a href="$1" target="_blank" aria-label="$2" aria-description="$3"&gt;</ph>Learn more<ph name="LINK_END">&lt;/a&gt;</ph>
   </message>
   <message name="IDS_SETTINGS_GLIC_EXPERIMENTAL_TRIGGERING_SUB_LABEL_LEARN_MORE_LINK_LABEL" desc="Accessible name for the 'Learn more' link in the experimental triggering toggle sublabel." is_accessibility_with_no_ui="true">
     Learn more about Gemini tasks
   </message>
   <message name="IDS_SETTINGS_GLIC_EXPERIMENTAL_TRIGGERING_WHEN_ON_1" desc="Bullet point explaining what happens when this setting is enabled." formatter_data="android_java">
-    Gemini can only use auto browse on this device if the device is awake and Brave is running.
+    Gemini can only use auto browse on this device if the device is awake and Crux is running.
   </message>
   <message name="IDS_SETTINGS_GLIC_EXPERIMENTAL_TRIGGERING_WHEN_ON_2" desc="Bullet point explaining notifications when this setting is enabled." formatter_data="android_java">
     Gemini will decide which actions to take based on the tasks you start or update.
@@ -389,7 +389,7 @@
     Gemini will have access to the same sites as you, including the sites you’re signed in to. It will share necessary info with third parties, which could include personal info you might find sensitive.
   </message>
   <message name="IDS_SETTINGS_GLIC_EXPERIMENTAL_TRIGGERING_CONSIDER_2" desc="Bullet point explaining access risk when enabling this setting." formatter_data="android_java">
-    Anybody with access to your Gemini apps could control your Brave browser.
+    Anybody with access to your Gemini apps could control your Crux browser.
   </message>
   <message name="IDS_SETTINGS_GLIC_EXPERIMENTAL_TRIGGERING_CONSIDER_3" desc="Bullet point explaining user responsibility and risks for this setting." formatter_data="android_java">
     Gemini may make mistakes, like sharing your info or making purchases without asking. <ph name="LINK_BEGIN">&lt;a href="$1" target="_blank"&gt;</ph>Review the risks<ph name="LINK_END">&lt;/a&gt;</ph>.
@@ -401,16 +401,16 @@
     Review the risks of using Gemini
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_CHROME_WEB_ACTUATION_TOGGLE" desc="Title for the Gemini feature introduction screen" formatter_data="android_java">
-    Let Brave browse for you
+    Let Crux browse for you
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_CHROME_WEB_ACTUATION_TOGGLE_SUBLABEL" desc="Subheader explaining what the Gemini feature does" formatter_data="android_java">
-    Gemini in Brave uses auto browse to work in your tabs and complete tasks you give it. <ph name="LINK_BEGIN">&lt;a href="#"&gt;</ph>Learn more<ph name="LINK_END">&lt;/a&gt;</ph>
+    Gemini in Crux uses auto browse to work in your tabs and complete tasks you give it. <ph name="LINK_BEGIN">&lt;a href="#"&gt;</ph>Learn more<ph name="LINK_END">&lt;/a&gt;</ph>
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_CHROME_WEB_ACTUATION_TOGGLE_SUBLABEL_V2" desc="Subheader explaining what the Gemini feature does (WebUI version)">
-    Gemini in Brave uses auto browse to work in your tabs and complete tasks you give it. <ph name="LINK_BEGIN">&lt;a href="#" target="_blank" aria-label="$1" aria-description="$2"&gt;</ph>Learn more<ph name="LINK_END">&lt;/a&gt;</ph>
+    Gemini in Crux uses auto browse to work in your tabs and complete tasks you give it. <ph name="LINK_BEGIN">&lt;a href="#" target="_blank" aria-label="$1" aria-description="$2"&gt;</ph>Learn more<ph name="LINK_END">&lt;/a&gt;</ph>
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_CHROME_WEB_ACTUATION_TOGGLE_LEARN_MORE_ARIA_LABEL" desc="Accessible label for the 'Learn more' link in the Gemini auto browse sublabel." is_accessibility_with_no_ui="true">
-    Learn more about Brave auto browse
+    Learn more about Crux auto browse
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_WHEN_ON_1" desc="First point in 'when on' column of the 'let Gemini browse for you' expands" formatter_data="android_java">
     Gemini can help you book appointments, create shopping carts, or do other tasks you give it.
@@ -419,7 +419,7 @@
     Gemini shows its steps and tries to confirm before taking sensitive ones. You can stop or take over anytime.
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_1" desc="First point in 'things to consider' column of the 'let Gemini browse for you' expands" formatter_data="android_java">
-    The page content and URLs that Gemini uses during a task will be shared with Brave and may be reviewed for safety.
+    The page content and URLs that Gemini uses during a task will be shared with Crux and may be reviewed for safety.
   </message>
   <message name="IDS_SETTINGS_GLIC_PERMISSIONS_WEB_ACTUATION_TOGGLE_CONSIDER_2" desc="Second point in 'things to consider' column of the 'let Gemini browse for you' expands" formatter_data="android_java">
     Use Gemini carefully and <ph name="BEGIN_LINK1">&lt;a href="$1" target="_blank"&gt;</ph>safely<ph name="LINK_END1">&lt;/a&gt;</ph>. You are responsible for Gemini's actions during a task, including mistakes and <ph name="BEGIN_LINK2">&lt;a href="$2" target="_blank"&gt;</ph>unexpected results<ph name="LINK_END2">&lt;/a&gt;</ph> like purchases.
@@ -547,19 +547,19 @@
   </message>
 
   <!-- Gemini tab strip button label -->
-  <message name="IDS_GLIC_SETTING_LABEL" desc="Label in setting list used to open Gemini in Brave settings." formatter_data="android_java">
-    Gemini in Brave
+  <message name="IDS_GLIC_SETTING_LABEL" desc="Label in setting list used to open Gemini in Crux settings." formatter_data="android_java">
+    Gemini in Crux
   </message>
-  <message name="IDS_GLIC_BUTTON_ENTRYPOINT_LABEL" desc="Label on the button used to open Gemini in Brave." formatter_data="android_java">
+  <message name="IDS_GLIC_BUTTON_ENTRYPOINT_LABEL" desc="Label on the button used to open Gemini in Crux." formatter_data="android_java">
     Gemini
   </message>
-  <message name="IDS_GLIC_BUTTON_ENTRYPOINT_PINNED_LABEL" desc="Label on the button used to open Gemini in Brave when pinned." formatter_data="android_java">
+  <message name="IDS_GLIC_BUTTON_ENTRYPOINT_PINNED_LABEL" desc="Label on the button used to open Gemini in Crux when pinned." formatter_data="android_java">
     Toolbar shortcut
   </message>
-  <message name="IDS_GLIC_BUTTON_ENTRYPOINT_ASK_GEMINI_LABEL" desc="Label on the button used to open Gemini in Brave." formatter_data="android_java">
+  <message name="IDS_GLIC_BUTTON_ENTRYPOINT_ASK_GEMINI_LABEL" desc="Label on the button used to open Gemini in Crux." formatter_data="android_java">
     Ask Gemini
   </message>
-  <message name="IDS_GLIC_OPEN_GEMINI_LABEL" desc="Label on the menu item used to open Gemini in Brave." formatter_data="android_java">
+  <message name="IDS_GLIC_OPEN_GEMINI_LABEL" desc="Label on the menu item used to open Gemini in Crux." formatter_data="android_java">
     Open Chat
   </message>
   <message name="IDS_GLIC_SELECTION_CTA_TELL_ME" desc="Experimental CTA label on selection button.">
@@ -568,7 +568,7 @@
   <message name="IDS_GLIC_SELECTION_CTA_EXPLAIN" desc="Experimental CTA label on selection button.">
     Explain
   </message>
-  <message name="IDS_GLIC_BUTTON_ENTRYPOINT_ASK_ABOUT_THIS_PAGE_LABEL" desc="Label on the button used to open Gemini in Brave.">
+  <message name="IDS_GLIC_BUTTON_ENTRYPOINT_ASK_ABOUT_THIS_PAGE_LABEL" desc="Label on the button used to open Gemini in Crux.">
     Ask about this page?
   </message>
   <message name="IDS_GLIC_SELECTION_AUTO_SEND_PROMPT_TELL_ME" desc="Default prompt text sent to Gemini when auto-send prompt is enabled on text selection.">
@@ -607,19 +607,19 @@
   <if expr="not use_titlecase">
     <message name="IDS_GLIC_PROMO_CONFIRM" desc="The button that a user clicks to open Gemini.">Try now</message>
   </if>
-  <message name="IDS_GLIC_TRYIT_TITLE" desc="Title for a promo pointing to the Gemini icon in Brave, that opens Gemini in Brave if selected.">
+  <message name="IDS_GLIC_TRYIT_TITLE" desc="Title for a promo pointing to the Gemini icon in Crux, that opens Gemini in Crux if selected.">
     Get help with your tasks
   </message>
-  <message name="IDS_GLIC_TRYIT_BODY" desc="Text for a promo pointing to the Gemini icon in Brave, that opens Gemini in Brave if selected.">
-    Chat with Gemini in Brave to get answers, key takeaways, and more as you browse
+  <message name="IDS_GLIC_TRYIT_BODY" desc="Text for a promo pointing to the Gemini icon in Crux, that opens Gemini in Crux if selected.">
+    Chat with Gemini in Crux to get answers, key takeaways, and more as you browse
   </message>
 
   <!-- Shortcut IPH -->
   <message name="IDS_GLIC_SHORTCUT_IPH_TEXT_TEMPLATE" desc="Placeholder for string to be shown for IPH informing users about Glic keyboard shortcut.">
-    <ph name="message">$1<ex>Use Ctrl+⌘+G to open Gemini in Brave</ex></ph>
+    <ph name="message">$1<ex>Use Ctrl+⌘+G to open Gemini in Crux</ex></ph>
   </message>
-  <message name="IDS_GLIC_SHORTCUT_IPH_TEXT" desc="Title for a promo pointing to the Gemini icon in Brave. It informs the user about a keyboard shortcut for quicly opening Gemini in Brave.">
-    Use <ph name="FOCUS_TOGGLE_HOTKEY">$1<ex>Ctrl+⌘+G</ex></ph> to open Gemini in Brave
+  <message name="IDS_GLIC_SHORTCUT_IPH_TEXT" desc="Title for a promo pointing to the Gemini icon in Crux. It informs the user about a keyboard shortcut for quicly opening Gemini in Crux.">
+    Use <ph name="FOCUS_TOGGLE_HOTKEY">$1<ex>Ctrl+⌘+G</ex></ph> to open Gemini in Crux
   </message>
 
   <!-- Selection Nudge -->
@@ -632,11 +632,11 @@
   <message name="IDS_GLIC_SELECTION_SUBMIT_PROMPT" desc="Accessibility label for the arrow button in the selection prompt box that sends the typed prompt to Gemini.">
     Send
   </message>
-  <message name="IDS_GLIC_SELECTION_FETCHING_PAGE_CONTENT" desc="Tooltip for the disabled arrow button in the selection prompt box while Brave is still getting the page content to send with the prompt.">
+  <message name="IDS_GLIC_SELECTION_FETCHING_PAGE_CONTENT" desc="Tooltip for the disabled arrow button in the selection prompt box while Crux is still getting the page content to send with the prompt.">
     Fetching the page content
   </message>
-  <message name="IDS_GLIC_SELECTION_SHARING_DISCLAIMER" desc="Notice at the bottom of the explanation card telling the user that the current page and the highlighted text are shared with Brave.">
-    This page and highlighted text are shared with Brave
+  <message name="IDS_GLIC_SELECTION_SHARING_DISCLAIMER" desc="Notice at the bottom of the explanation card telling the user that the current page and the highlighted text are shared with Crux.">
+    This page and highlighted text are shared with Crux
   </message>
   <message name="IDS_GLIC_SELECTION_HIDDEN_TOAST_BODY" desc="Body text for the toast notification when the selection widget is hidden on the current page.">
     Hidden until the page refreshes
@@ -644,10 +644,10 @@
 
   <!-- Educational Tip -->
   <message name="IDS_EDUCATIONAL_TIP_GLIC_TITLE" desc="Title for the Glic educational tip card." formatter_data="android_java">
-    Meet Gemini on Brave
+    Meet Gemini on Crux
   </message>
   <message name="IDS_EDUCATIONAL_TIP_GLIC_DESCRIPTION" desc="Description for the Glic educational tip card." formatter_data="android_java">
-    Get the best of Brave AI. Pin Gemini to your toolbar for easy access, or open it anytime from the Brave menu.
+    Get the best of Crux AI. Pin Gemini to your toolbar for easy access, or open it anytime from the Crux menu.
   </message>
   <message name="IDS_EDUCATIONAL_TIP_GLIC_BUTTON" desc="Button text for the Glic educational tip card." formatter_data="android_java">
     Pin on toolbar
@@ -675,10 +675,10 @@
     Gemini
   </message>
   <message name="IDS_GLIC_LOCATION_MISMATCH_NOTICE_HEADER" desc="Headline on the notice when Gemini is unavailable in the current dynamic location.">
-    Gemini in Brave isn't available
+    Gemini in Crux isn't available
   </message>
   <message name="IDS_GLIC_LOCATION_MISMATCH_NOTICE" desc="Text of the notice explaining location mismatch for travelers or VPN users.">
-    Gemini in Brave is expanding to different locations but isn't available everywhere
+    Gemini in Crux is expanding to different locations but isn't available everywhere
   </message>
   <message name="IDS_GLIC_GET_HELP" desc="Link or button label text to open help documentation.">
     Get help
@@ -720,39 +720,39 @@
     G
   </message>
   <if expr="is_android">
-    <message name="IDS_GLIC_FRE_DIALOG_TITLE" desc="Headline of the dialog that asks the user to turn on Gemini in Brave the first time they open it." formatter_data="android_java">
-      Ask anything, right where you are, with Gemini in Brave
+    <message name="IDS_GLIC_FRE_DIALOG_TITLE" desc="Headline of the dialog that asks the user to turn on Gemini in Crux the first time they open it." formatter_data="android_java">
+      Ask anything, right where you are, with Gemini in Crux
     </message>
-    <message name="IDS_GLIC_FRE_DIALOG_TAB_SHARING_DESCRIPTION" desc="Description in the Gemini in Brave opt-in dialog explaining that Brave uses the content and URL of shared tabs and that the current tab is shared in new chats." formatter_data="android_java">
-      Tabs are shared for more relevant answers. Brave uses the content and URL of shared tabs. Your current tab is shared in new chats. You can change this setting anytime.
+    <message name="IDS_GLIC_FRE_DIALOG_TAB_SHARING_DESCRIPTION" desc="Description in the Gemini in Crux opt-in dialog explaining that Crux uses the content and URL of shared tabs and that the current tab is shared in new chats." formatter_data="android_java">
+      Tabs are shared for more relevant answers. Crux uses the content and URL of shared tabs. Your current tab is shared in new chats. You can change this setting anytime.
     </message>
-    <message name="IDS_GLIC_FRE_DIALOG_TAB_SHARING_DESCRIPTION_BOLD" desc="Description in the Gemini in Brave opt-in dialog explaining that Brave uses the content and URL of shared tabs and that the current tab is shared in new chats, with bold lead-in." formatter_data="android_java">
-      <ph name="BEGIN_BOLD">&lt;b&gt;</ph>Tabs are shared for more relevant answers.<ph name="END_BOLD">&lt;/b&gt;</ph> Brave uses the content and URL of shared tabs. Your current tab is shared in new chats. You can change this setting anytime.
+    <message name="IDS_GLIC_FRE_DIALOG_TAB_SHARING_DESCRIPTION_BOLD" desc="Description in the Gemini in Crux opt-in dialog explaining that Crux uses the content and URL of shared tabs and that the current tab is shared in new chats, with bold lead-in." formatter_data="android_java">
+      <ph name="BEGIN_BOLD">&lt;b&gt;</ph>Tabs are shared for more relevant answers.<ph name="END_BOLD">&lt;/b&gt;</ph> Crux uses the content and URL of shared tabs. Your current tab is shared in new chats. You can change this setting anytime.
     </message>
-    <message name="IDS_GLIC_FRE_DIALOG_ENTERPRISE_DESCRIPTION" desc="Description in the Gemini in Brave opt-in dialog for enterprise users explaining that their organization's data is private and secure." formatter_data="android_java">
-      Tabs are shared for more relevant answers. Brave uses the content and URL of shared tabs. Your current tab is shared in new chats. You can change this setting anytime. Your organization’s data is private and secure. It won’t be used to improve generative AI models.
+    <message name="IDS_GLIC_FRE_DIALOG_ENTERPRISE_DESCRIPTION" desc="Description in the Gemini in Crux opt-in dialog for enterprise users explaining that their organization's data is private and secure." formatter_data="android_java">
+      Tabs are shared for more relevant answers. Crux uses the content and URL of shared tabs. Your current tab is shared in new chats. You can change this setting anytime. Your organization’s data is private and secure. It won’t be used to improve generative AI models.
     </message>
-    <message name="IDS_GLIC_FRE_DIALOG_ENTERPRISE_DESCRIPTION_BOLD" desc="Description in the Gemini in Brave opt-in dialog for enterprise users explaining that their organization's data is private and secure, with bold lead-in." formatter_data="android_java">
-      <ph name="BEGIN_BOLD_1">&lt;b1&gt;</ph>Tabs are shared for more relevant answers.<ph name="END_BOLD_1">&lt;/b1&gt;</ph> Brave uses the content and URL of shared tabs. Your current tab is shared in new chats. You can change this setting anytime. <ph name="BEGIN_BOLD_2">&lt;b2&gt;</ph>Your organization’s data is private and secure.<ph name="END_BOLD_2">&lt;/b2&gt;</ph> It won’t be used to improve generative AI models.
+    <message name="IDS_GLIC_FRE_DIALOG_ENTERPRISE_DESCRIPTION_BOLD" desc="Description in the Gemini in Crux opt-in dialog for enterprise users explaining that their organization's data is private and secure, with bold lead-in." formatter_data="android_java">
+      <ph name="BEGIN_BOLD_1">&lt;b1&gt;</ph>Tabs are shared for more relevant answers.<ph name="END_BOLD_1">&lt;/b1&gt;</ph> Crux uses the content and URL of shared tabs. Your current tab is shared in new chats. You can change this setting anytime. <ph name="BEGIN_BOLD_2">&lt;b2&gt;</ph>Your organization’s data is private and secure.<ph name="END_BOLD_2">&lt;/b2&gt;</ph> It won’t be used to improve generative AI models.
     </message>
     <!-- TODO(crbug.com/585286375): Remove translateable="false" and add screenshot. -->
-    <message name="IDS_GLIC_FRE_DIALOG_ENTERPRISE_DESCRIPTION_BOLD_V2" desc="Description in the Gemini in Brave opt-in dialog for enterprise users explaining that their organization's data is private and secure, with bold lead-in." translateable="false" formatter_data="android_java">
-      <ph name="BEGIN_BOLD_1">&lt;b1&gt;</ph>Tabs are shared for more relevant answers.<ph name="END_BOLD_1">&lt;/b1&gt;</ph> Brave uses the content and URL of shared tabs. Your current tab is shared in new chats. You can change this setting anytime. <ph name="BEGIN_BOLD_2">&lt;b2&gt;</ph>Your organization’s data is private and secure.<ph name="END_BOLD_2">&lt;/b2&gt;</ph> It won’t be used to train generative AI models.
+    <message name="IDS_GLIC_FRE_DIALOG_ENTERPRISE_DESCRIPTION_BOLD_V2" desc="Description in the Gemini in Crux opt-in dialog for enterprise users explaining that their organization's data is private and secure, with bold lead-in." translateable="false" formatter_data="android_java">
+      <ph name="BEGIN_BOLD_1">&lt;b1&gt;</ph>Tabs are shared for more relevant answers.<ph name="END_BOLD_1">&lt;/b1&gt;</ph> Crux uses the content and URL of shared tabs. Your current tab is shared in new chats. You can change this setting anytime. <ph name="BEGIN_BOLD_2">&lt;b2&gt;</ph>Your organization’s data is private and secure.<ph name="END_BOLD_2">&lt;/b2&gt;</ph> It won’t be used to train generative AI models.
     </message>
-    <message name="IDS_GLIC_FRE_DIALOG_ACCEPT" desc="Button in the Gemini in Brave opt-in dialog. Turns on Gemini in Brave and opens it. [CHAR_LIMIT=32]" formatter_data="android_java">
+    <message name="IDS_GLIC_FRE_DIALOG_ACCEPT" desc="Button in the Gemini in Crux opt-in dialog. Turns on Gemini in Crux and opens it. [CHAR_LIMIT=32]" formatter_data="android_java">
       Start chat
     </message>
-    <message name="IDS_GLIC_FRE_DIALOG_TERMS_URL" desc="URL of the Brave Terms of Service, opened from the Gemini in Brave opt-in dialog." translateable="false" formatter_data="android_java">
+    <message name="IDS_GLIC_FRE_DIALOG_TERMS_URL" desc="URL of the Crux Terms of Service, opened from the Gemini in Crux opt-in dialog." translateable="false" formatter_data="android_java">
       https://policies.google.com/terms
     </message>
-    <message name="IDS_GLIC_FRE_DIALOG_PRIVACY_NOTICE_URL" desc="URL of the Gemini Apps Privacy Notice, opened from the Gemini in Brave opt-in dialog." translateable="false" formatter_data="android_java">
+    <message name="IDS_GLIC_FRE_DIALOG_PRIVACY_NOTICE_URL" desc="URL of the Gemini Apps Privacy Notice, opened from the Gemini in Crux opt-in dialog." translateable="false" formatter_data="android_java">
       https://support.google.com/gemini/answer/13594961
     </message>
-    <message name="IDS_GLIC_FRE_BOTTOM_SHEET_BODY" desc="Body text and legal links in the Gemini in Brave bottom-sheet opt-in card. DESCRIPTION is the tab-sharing or enterprise privacy disclosure paragraph. Each link opens the named legal document. [CHAR_LIMIT=NONE]" formatter_data="android_java">
-      <ph name="DESCRIPTION">%1$s<ex>Tabs are shared for more relevant answers.</ex></ph> <ph name="BEGIN_LINK1">&lt;link1&gt;</ph>Brave Terms<ph name="END_LINK1">&lt;/link1&gt;</ph> and the <ph name="BEGIN_LINK2">&lt;link2&gt;</ph>Gemini Apps Privacy Notice<ph name="END_LINK2">&lt;/link2&gt;</ph> apply.
+    <message name="IDS_GLIC_FRE_BOTTOM_SHEET_BODY" desc="Body text and legal links in the Gemini in Crux bottom-sheet opt-in card. DESCRIPTION is the tab-sharing or enterprise privacy disclosure paragraph. Each link opens the named legal document. [CHAR_LIMIT=NONE]" formatter_data="android_java">
+      <ph name="DESCRIPTION">%1$s<ex>Tabs are shared for more relevant answers.</ex></ph> <ph name="BEGIN_LINK1">&lt;link1&gt;</ph>Crux Terms<ph name="END_LINK1">&lt;/link1&gt;</ph> and the <ph name="BEGIN_LINK2">&lt;link2&gt;</ph>Gemini Apps Privacy Notice<ph name="END_LINK2">&lt;/link2&gt;</ph> apply.
     </message>
   </if>
-  <message name="IDS_SETTINGS_GEIC_ROW_SUBLABEL" desc="Sublabel of the Gemini Enterprise row button in Brave settings leading to the Gemini Enterprise subpage.">
+  <message name="IDS_SETTINGS_GEIC_ROW_SUBLABEL" desc="Sublabel of the Gemini Enterprise row button in Crux settings leading to the Gemini Enterprise subpage.">
     Ask Gemini anything as you browse, and get answers grounded in files and services across your organization, all with enterprise-level protections
   </message>
 </grit-part>

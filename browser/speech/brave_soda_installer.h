@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -20,7 +20,7 @@ class PrefService;
 namespace speech {
 
 // The global `SodaInstaller`, replaced so that `SpeechRecognition.install()`
-// installs Brave's own model rather than SODA. Availability is answered
+// installs Crux's own model rather than SODA. Availability is answered
 // elsewhere, by `GetBraveOnDeviceSpeechAvailability`, so nothing here is
 // consulted for it.
 //
@@ -42,13 +42,13 @@ class BraveSodaInstaller final
   std::vector<std::string> GetLiveCaptionEnabledLanguages() const override;
   std::vector<std::string> GetAvailableLanguages() const override;
 
-  // Empty paths. Brave ships no SODA library and no language pack, and only
+  // Empty paths. Crux ships no SODA library and no language pack, and only
   // Live Caption and ChromeOS ask for them.
   base::FilePath GetSodaBinaryPath() const override;
   base::FilePath GetLanguagePath(std::string_view language) const override;
 
   // No-ops. SODA's own install and uninstall lifecycle acts on component ids,
-  // directories and language pack prefs Brave does not have.
+  // directories and language pack prefs Crux does not have.
   void Init(PrefService* profile_prefs, PrefService* global_prefs) override {}
   void UninstallLanguage(std::string_view language,
                          PrefService* global_prefs) override {}

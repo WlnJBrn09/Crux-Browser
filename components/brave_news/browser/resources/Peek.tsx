@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Brave Authors. All rights reserved.
+// Copyright (c) 2023 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -106,7 +106,7 @@ export default function Peek() {
   const showNewsButton = !isOptInPrefEnabled
     || feedV2 && !loadTimeData.getBoolean('featureFlagSearchWidget')
 
-  // For some reason |createGlobalStyle| doesn't seem to work in Brave Core
+  // For some reason |createGlobalStyle| doesn't seem to work in Crux Core
   // To get the background blur effect looking nice, we need to set the body
   // background to black - unfortunately we can't do this in root HTML file
   // because we want to avoid the background flash effect.

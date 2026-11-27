@@ -7,37 +7,37 @@
 /* A section header title for analytics-related settings */
 "analyticsHeader" = "Analisi";
 
-/* A button label to purchase Brave Origin */
+/* A button label to purchase Crux Origin */
 "buyNowButton" = "Acquista ora";
 
-/* A message shown in a toast informing the user that enabling or disabling a Brave feature requires restarting the browser to take effect */
-"featureEnabledToastMessage" = "L'abilitazione o la disabilitazione di una funzione di Brave richiede il riavvio del browser per applicare le modifiche. Chiudi (scorri verso l'alto nel selettore di app) e poi riapri Brave.";
+/* A message shown in a toast informing the user that enabling or disabling a Crux feature requires restarting the browser to take effect */
+"featureEnabledToastMessage" = "L'abilitazione o la disabilitazione di una funzione di Crux richiede il riavvio del browser per applicare le modifiche. Chiudi (scorri verso l'alto nel selettore di app) e poi riapri Crux.";
 
-/* A title shown in a toast that appears after toggling a Brave feature on or off in Origin settings */
-"featureEnabledToastTitle" = "Modifica delle funzionalità Brave";
+/* A title shown in a toast that appears after toggling a Crux feature on or off in Origin settings */
+"featureEnabledToastTitle" = "Modifica delle funzionalità Crux";
 
-/* A footer text explaining Brave Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
-"featuresFooter" = "**Personalizza il tuo browser pur continuando a supportare Brave**\n\nBrave Origin è una versione a pagamento del browser per gli utenti che non hanno bisogno di tutte le funzionalità che supportano Brave come azienda, ma desiderano comunque la privacy che solo Brave offre. Gli utenti di Origin continueranno a beneficiare della nostra privacy leader del settore, adblock e velocità (tramite Protezioni), nonché degli aggiornamenti software regolari, delle patch Chromium e dei miglioramenti di sicurezza e privacy. Origin rimuoverà la maggior parte delle altre funzionalità dal browser.";
+/* A footer text explaining Crux Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
+"featuresFooter" = "**Personalizza il tuo browser pur continuando a supportare Crux**\n\nBrave Origin è una versione a pagamento del browser per gli utenti che non hanno bisogno di tutte le funzionalità che supportano Crux come azienda, ma desiderano comunque la privacy che solo Crux offre. Gli utenti di Origin continueranno a beneficiare della nostra privacy leader del settore, adblock e velocità (tramite Protezioni), nonché degli aggiornamenti software regolari, delle patch Chromium e dei miglioramenti di sicurezza e privacy. Origin rimuoverà la maggior parte delle altre funzionalità dal browser.";
 
-/* A section header title that is shown over a list of Brave specific features */
+/* A section header title that is shown over a list of Crux specific features */
 "featuresHeader" = "Funzioni";
 
 /* A button label to get a login code for users who purchased on brave.com */
-"getLoginCodeButton" = "Verifica acquisto di Brave Origin";
+"getLoginCodeButton" = "Verifica acquisto di Crux Origin";
 
-/* A toggle label for Brave Leo AI feature */
+/* A toggle label for Crux Leo AI feature */
 "leoAILabel" = "IA di Leo";
 
-/* A button title that when triggered will allow a user to link their App Store purchase with Brave Account */
-"linkPurchase" = "Collega l'acquisto al tuo account Brave";
+/* A button title that when triggered will allow a user to link their App Store purchase with Crux Account */
+"linkPurchase" = "Collega l'acquisto al tuo account Crux";
 
-/* A toggle label for Brave News feature */
+/* A toggle label for Crux News feature */
 "newsLabel" = "Notizie";
 
 /* A label indicating this is a one-time purchase product */
 "oneTimePurchaseLabel" = "Acquisto una tantum";
 
-/* A toggle label for Brave Playlist feature */
+/* A toggle label for Crux Playlist feature */
 "playlistLabel" = "Playlist";
 
 /* A toggle label for privacy preserving analytics feature */
@@ -53,7 +53,7 @@
 "purchaseErrorMessage" = "Impossibile completare l’acquisto. Riprova o controlla i dati di pagamento usati per Apple e riprova.";
 
 /* The footer shown below the Purchase section of the settings page */
-"purchaseSectionFooter" = "Collega l'acquisto dell'App Store all'account Brave per usare Brave Origin su altri dispositivi";
+"purchaseSectionFooter" = "Collega l'acquisto dell'App Store all'account Crux per usare Crux Origin su altri dispositivi";
 
 /* The header shown below the Purchase section of the settings page */
 "purchaseSectionHeader" = "Acquista";
@@ -67,33 +67,33 @@
 /* A button label to restore previous purchases */
 "restoreButton" = "Ripristina";
 
-/* A toggle label for Brave Rewards feature */
+/* A toggle label for Crux Rewards feature */
 "rewardsLabel" = "Ricompense";
 
 /* A toggle label for statistics reporting feature */
 "statisticsReportingLabel" = "Rapporti statistici";
 
-/* A toggle label for Brave Talk feature */
+/* A toggle label for Crux Talk feature */
 "talkLabel" = "Talk";
 
 /* An upsell point about maintaining core features like adblock, privacy, and speed */
 "upsellCoreFeatures" = "Solo puro adblock, privacy e velocità";
 
 /* An upsell point about minimal browser UI */
-"upsellMinimalUI" = "UI del browser minimalista incentrata su Protezioni Brave";
+"upsellMinimalUI" = "UI del browser minimalista incentrata su Protezioni Crux";
 
 /* An upsell point about the one-time purchase model */
 "upsellOneTimePurchase" = "L'acquisto una tantum può essere attivato più volte su tutti i tuoi dispositivi";
 
-/* An upsell point about supporting Brave's mission and open-source work */
+/* An upsell point about supporting Crux's mission and open-source work */
 "upsellSupportMission" = "Sostenere la nostra missione & lavoro open-source";
 
 /* A button title that when triggered will allow a user to view their App Store receipt */
 "viewAppStoreReceipt" = "Visualizza ricevuta di App Store";
 
-/* A toggle label for Brave VPN feature */
+/* A toggle label for Crux VPN feature */
 "vpnLabel" = "VPN";
 
-/* A toggle label for Brave Wallet feature */
+/* A toggle label for Crux Wallet feature */
 "walletLabel" = "Portafoglio";
 

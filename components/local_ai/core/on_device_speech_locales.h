@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -13,17 +13,17 @@
 
 namespace local_ai {
 
-// A locale that Brave's on-device speech recognition serves.
+// A locale that Crux's on-device speech recognition serves.
 struct OnDeviceSpeechLocale {
   // The canonical BCP 47 tag. The speech worker gets it as the language of a
   // stream.
   std::string_view tag;
-  // The model that transcribes the locale. It does not tell whether Brave can
+  // The model that transcribes the locale. It does not tell whether Crux can
   // offer the model.
   OnDeviceSpeechModel model = OnDeviceSpeechModel::kEnglish;
 };
 
-// All the locales that Brave's on-device speech recognition serves.
+// All the locales that Crux's on-device speech recognition serves.
 base::span<const OnDeviceSpeechLocale> GetOnDeviceSpeechLocales();
 
 // The locale that serves `language`, a page's BCP 47 tag, or null when no

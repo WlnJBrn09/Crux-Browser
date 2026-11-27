@@ -1,4 +1,4 @@
-# Copyright (c) 2025 The Brave Authors. All rights reserved.
+# Copyright (c) 2025 The Crux Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -23,7 +23,7 @@ def main():
     for brand, brand_suffix in (('Browser', ''), ('Origin', '.origin')):
         bg_file = f'../dmg-background{brand_suffix}.png'
         for channel in ('', 'Nightly', 'Beta', 'Release'):
-            app_name = f'Brave {brand}' + (f' {channel}' if channel else '')
+            app_name = f'Crux {brand}' + (f' {channel}' if channel else '')
             suffix = f'.{channel.lower()}' if channel else ''
             ds_store = f'DS_Store{brand_suffix}{suffix}'
             create_ds_store(app_name, bg_file, ds_store)

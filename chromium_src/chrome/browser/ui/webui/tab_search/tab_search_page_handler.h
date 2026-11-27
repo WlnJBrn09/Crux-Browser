@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -36,7 +36,7 @@ using TabSearchPageHandler_BraveImpl = TabSearchPageHandler;
 
 #define TabSearchPageHandler TabSearchPageHandler_ChromiumImpl
 // Inject friend declaration via CreateProfileData (private method) so our
-// Brave subclass can access private members like page_, web_ui_, etc.
+// Crux subclass can access private members like page_, web_ui_, etc.
 #define CreateProfileData                \
   NotUsed();                             \
   friend TabSearchPageHandler_BraveImpl; \
@@ -56,7 +56,7 @@ enum class APIError;
 }  // namespace ai_chat
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 
-// Overrides TabSearchPageHandler to provide Brave-specific functionality.
+// Overrides TabSearchPageHandler to provide Crux-specific functionality.
 // See tab_search.mojom in chromium_src for our extended interface. Currently
 // it provides APIs needed for our tab organization feature using Leo.
 class TabSearchPageHandler : public TabSearchPageHandler_ChromiumImpl {

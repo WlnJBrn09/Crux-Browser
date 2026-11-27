@@ -217,7 +217,7 @@ After that just create the new class via `new ...` where the old class created.
 
 ## Patching Android `xml` files
 
-- AndroidManifest.xml: Brave's addition to the manifest is included in the
+- AndroidManifest.xml: Crux's addition to the manifest is included in the
   original chromium's and located in that place
   https://github.com/brave/brave-core/blob/master/android/java/AndroidManifest.xml.
   Add new items inside it.
@@ -304,7 +304,7 @@ export * from './foo-chromium.js'
 
 // replaces the chromium version
 export function getName() {
-  return `Brave`
+  return `Crux`
 }
 
 // Export markdown string crossing out the old name

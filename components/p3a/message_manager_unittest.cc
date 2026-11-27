@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Brave Authors. All rights reserved.
+// Copyright (c) 2022 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -52,8 +52,8 @@ constexpr size_t kUploadIntervalSeconds = 120;
 constexpr base::TimeDelta kEpochLenTimeDelta = base::Days(4);
 constexpr char kTestStarRandomnessHost[] = "https://localhost:9443";
 constexpr char kTestStarUploadHost[] = "https://localhost:10443";
-constexpr char kTestDefaultBrowserMetric[] = "Brave.Test.DefaultBrowserMetric";
-constexpr char kTestPriorityMetricPrefix[] = "Brave.Test.PriorityMetric.";
+constexpr char kTestDefaultBrowserMetric[] = "Crux.Test.DefaultBrowserMetric";
+constexpr char kTestPriorityMetricPrefix[] = "Crux.Test.PriorityMetric.";
 
 }  // namespace
 
@@ -247,7 +247,7 @@ class P3AMessageManagerTest : public testing::Test,
     for (auto histogram_i = histograms_begin; histogram_i != histograms_end;
          histogram_i++) {
       if (p3a_i < p3a_count &&
-          (histogram_i->first.starts_with("Brave.Core") ||
+          (histogram_i->first.starts_with("Crux.Core") ||
            log_type == MetricLogType::kExpress) &&
           (!histogram_i->second || !histogram_i->second->ephemeral)) {
         result.push_back(std::string(histogram_i->first));
@@ -662,7 +662,7 @@ TEST_F(P3AMessageManagerTest, ActivationDate) {
   for (const auto& [histogram_name, config] : kCollectedExpressHistograms) {
     if (config && config->record_activation_date) {
       activation_metric = histogram_name;
-    } else if (base::StartsWith(histogram_name, "Brave")) {
+    } else if (base::StartsWith(histogram_name, "Crux")) {
       non_activation_metric = histogram_name;
     }
   }
@@ -712,7 +712,7 @@ TEST_F(P3AMessageManagerTest, ActivationDateCleanup) {
   MessageMetainfo meta;
   meta.Init(local_state_.get(), "release", base::Time::Now() - base::Days(7));
 
-  const char metric_name[] = "Brave.NonExistentMetric";
+  const char metric_name[] = "Crux.NonExistentMetric";
   auto ref_time = base::Time::Now();
   {
     ScopedDictPrefUpdate update(local_state_.get(), kActivationDatesDictPref);
@@ -739,7 +739,7 @@ TEST_F(P3AMessageManagerTest, EphemeralMetricOnlySentOnce) {
 
   ResetInterceptorStores();
 
-  message_manager_->UpdateMetricValue("Brave.Today.UsageDaily", 1);
+  message_manager_->UpdateMetricValue("Crux.Today.UsageDaily", 1);
 
   task_environment_.FastForwardBy(base::Seconds(kUploadIntervalSeconds * 100));
 

@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -27,12 +27,12 @@ namespace update_client {
 // update request for each component, instead of one request for all components.
 // We do this for the following reason:
 // Google's ToS do not allow distributing all components. In particular, the
-// Widevine plugin must be fetched from Google servers. Brave's update server
+// Widevine plugin must be fetched from Google servers. Crux's update server
 // for components handles this as follows: When an update for a Google
 // component is requested, the server responds with a HTTP redirect to
 // Google's server. The problem is that this only works for update requests
 // for single components. But Chromium's default implementation sends a list of
-// components in one request, which in Brave's case is a mix of Google and Brave
+// components in one request, which in Crux's case is a mix of Google and Crux
 // components. To solve this, we overwrite Chromium's implementation to perform
 // separate update requests instead.
 class SequentialUpdateChecker : public UpdateChecker {

@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -61,7 +61,7 @@ void Account::SetWallet(std::optional<WalletInfo> wallet) {
 
 void Account::GetStatement(GetStatementOfAccountsCallback callback) {
   if (!UserHasJoinedBraveRewards()) {
-    // No-op if the user has not joined Brave Rewards.
+    // No-op if the user has not joined Crux Rewards.
     return std::move(callback).Run(/*statement=*/nullptr);
   }
 
@@ -118,7 +118,7 @@ void Account::ProcessDeposit(const std::string& creative_instance_id,
                              mojom::ConfirmationType mojom_confirmation_type,
                              base::DictValue user_data) {
   if (!UserHasJoinedBraveRewards()) {
-    // If the user has not joined Brave Rewards, there's no need to record
+    // If the user has not joined Crux Rewards, there's no need to record
     // transactions.
     return SuccessfullyProcessedDeposit(
         BuildTransaction(creative_instance_id, segment, value, mojom_ad_type,
@@ -196,7 +196,7 @@ void Account::MaybeInitializeUserRewards() {
   }
 
   if (!UserHasJoinedBraveRewardsAndConnectedWallet()) {
-    // No-op if the user has not joined Brave Rewards and connected a wallet,
+    // No-op if the user has not joined Crux Rewards and connected a wallet,
     // as rewards can only be earned when connected.
     return;
   }
@@ -245,7 +245,7 @@ void Account::OnNotifyDidInitializeAds() {
 
 void Account::OnNotifyPrefDidChange(const std::string& path) {
   if (DoesMatchUserHasJoinedBraveRewardsPrefPath(path)) {
-    // No need to destroy `user_rewards_`; disabling Brave Rewards resets Ads.
+    // No need to destroy `user_rewards_`; disabling Crux Rewards resets Ads.
     Initialize();
   }
 }

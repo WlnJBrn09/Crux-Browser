@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -17,7 +17,7 @@ class PersonalDataManager;
 namespace misc_metrics {
 
 inline constexpr char kPaymentMethodPresentHistogramName[] =
-    "Brave.Autofill.PaymentMethodPresent";
+    "Crux.Autofill.PaymentMethodPresent";
 
 // Reports broad metrics regarding autofill settings.
 // Currently this reports a simple boolean metric regarding

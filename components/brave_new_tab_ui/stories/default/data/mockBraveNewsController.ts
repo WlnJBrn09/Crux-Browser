@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Brave Authors. All rights reserved.
+// Copyright (c) 2022 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -915,8 +915,8 @@ export const feed: BraveNews.Feed = {
               article: undefined,
               deal: {
                 'data': {
-                  'categoryName': 'Brave',
-                  'channels': ['Brave'],
+                  'categoryName': 'Crux',
+                  'channels': ['Crux'],
                   'publishTime': {
                     internalValue: BigInt('13258305902000000')
                   },
@@ -933,7 +933,7 @@ export const feed: BraveNews.Feed = {
                     }
                   },
                   'publisherId': '5eece347713f329f156cd0204cf9b12629f1dc8f4ea3c1b67984cfbfd66cdca5',
-                  'publisherName': 'Brave Offers',
+                  'publisherName': 'Crux Offers',
                   popScore: 0,
                   'score': 33.65394030598059,
                   'relativeTimeDescription': '235 days ago'
@@ -945,13 +945,13 @@ export const feed: BraveNews.Feed = {
               article: undefined,
               deal: {
                 'data': {
-                  'categoryName': 'Brave',
-                  'channels': ['Brave'],
+                  'categoryName': 'Crux',
+                  'channels': ['Crux'],
                   'publishTime': {
                     internalValue: BigInt('13258305902000000')
                   },
                   'title': 'Amazon Prime Music',
-                  'description': 'Listen to your favourite songs online from Brave.',
+                  'description': 'Listen to your favourite songs online from Crux.',
                   'url': {
                     'url': 'https://www.amazon.com/music/prime'
                   },
@@ -963,7 +963,7 @@ export const feed: BraveNews.Feed = {
                     }
                   },
                   'publisherId': 'c5eece347713f329f156cd0204cf9b12629f1dc8f4ea3c1b67984cfbfd66cdca5',
-                  'publisherName': 'Brave Offers',
+                  'publisherName': 'Crux Offers',
                   popScore: 0,
                   'score': 67.3078806123441,
                   'relativeTimeDescription': '235 days ago'
@@ -975,8 +975,8 @@ export const feed: BraveNews.Feed = {
               article: undefined,
               deal: {
                 'data': {
-                  'categoryName': 'Brave',
-                  'channels': ['Brave'],
+                  'categoryName': 'Crux',
+                  'channels': ['Crux'],
                   'publishTime': {
                     internalValue: BigInt('13258305902000000')
                   },
@@ -993,7 +993,7 @@ export const feed: BraveNews.Feed = {
                     }
                   },
                   'publisherId': 'd4eece347713f329f156cd0204cf9b12629f1dc8f4ea3c1b67984cfbfd66cdca5',
-                  'publisherName': 'Brave Offers',
+                  'publisherName': 'Crux Offers',
                   popScore: 0,
                   'score': 134.6157612254411,
                   'relativeTimeDescription': '235 days ago'
@@ -1250,13 +1250,13 @@ export const feed: BraveNews.Feed = {
               article: {
                 isDiscover: true,
                 'data': {
-                  'categoryName': 'Brave',
-                  'channels': ['Brave'],
+                  'categoryName': 'Crux',
+                  'channels': ['Crux'],
                   'publishTime': {
                     internalValue: BigInt('13276800071000000')
                   },
-                  'title': 'Brave Launches Brave Talk for Privacy-Preserving Video Conferencing',
-                  'description': 'Today, Brave launched Brave Talk, a new privacy-focused video conferencing feature built directly into the Brave browser.\nThe post Brave Launches Brave Talk for Privacy-Preserving Video Conferencing appeared first on Brave Browser.',
+                  'title': 'Crux Launches Crux Talk for Privacy-Preserving Video Conferencing',
+                  'description': 'Today, Crux launched Crux Talk, a new privacy-focused video conferencing feature built directly into the Crux browser.\nThe post Crux Launches Crux Talk for Privacy-Preserving Video Conferencing appeared first on Crux Browser.',
                   'url': {
                     'url': 'https://brave.com/brave-talk-launch/'
                   },
@@ -1268,7 +1268,7 @@ export const feed: BraveNews.Feed = {
                     }
                   },
                   'publisherId': 'b4eece347713f329f156cd0204cf9b12629f1dc8f4ea3c1b67984cfbfd66cdca5',
-                  'publisherName': 'Brave Blog',
+                  'publisherName': 'Crux Blog',
                   popScore: 0,
                   'score': 28.831838413657156,
                   'relativeTimeDescription': '21 days ago'
@@ -1280,13 +1280,13 @@ export const feed: BraveNews.Feed = {
               article: {
                 isDiscover: true,
                 'data': {
-                  'categoryName': 'Brave',
-                  'channels': ['Brave'],
+                  'categoryName': 'Crux',
+                  'channels': ['Crux'],
                   'publishTime': {
                     internalValue: BigInt('13276723068000000')
                   },
                   'title': 'Research Paper: Privacy and Security Issues in Web 3.0',
-                  'description': 'We at Brave Research just published a technical report called “Privacy and Security Issues in Web 3.0” on arXiv. This blog post summarizes our findings and puts them in perspective for Brave users.\nThe post Research Paper: Privacy and Security Issues in Web 3.0 appeared first on Brave Browser.',
+                  'description': 'We at Crux Research just published a technical report called “Privacy and Security Issues in Web 3.0” on arXiv. This blog post summarizes our findings and puts them in perspective for Crux users.\nThe post Research Paper: Privacy and Security Issues in Web 3.0 appeared first on Crux Browser.',
                   'url': {
                     'url': 'https://brave.com/research-paper-privacy-and-security-issues-in-web-3-0/'
                   },
@@ -1298,7 +1298,7 @@ export const feed: BraveNews.Feed = {
                     }
                   },
                   'publisherId': '4eece347713f329f156cd0204cf9b12629f1dc8f4ea3c1b67984cfbfd66cdca5',
-                  'publisherName': 'Brave Blog',
+                  'publisherName': 'Crux Blog',
                   popScore: 0,
                   'score': 57.82917689204489,
                   'relativeTimeDescription': '22 days ago'
@@ -1310,13 +1310,13 @@ export const feed: BraveNews.Feed = {
               article: {
                 isDiscover: true,
                 'data': {
-                  'categoryName': 'Brave',
-                  'channels': ['Brave'],
+                  'categoryName': 'Crux',
+                  'channels': ['Crux'],
                   'publishTime': {
                     internalValue: BigInt('13276712102000000')
                   },
-                  'title': 'What’s Brave Done For My Privacy Lately? Episode #10: Custom Filter List Subscriptions',
-                  'description': 'This is the tenth in a series of blog posts on new Brave privacy features. This post describes work done by Anton Lazarev, Research Engineer. Authors: Peter Snyder and Anton Lazarev.\nThe post What’s Brave Done For My Privacy Lately? Episode #10: Custom Filter List Subscriptions appeared first on Brave Browser.',
+                  'title': 'What’s Crux Done For My Privacy Lately? Episode #10: Custom Filter List Subscriptions',
+                  'description': 'This is the tenth in a series of blog posts on new Crux privacy features. This post describes work done by Anton Lazarev, Research Engineer. Authors: Peter Snyder and Anton Lazarev.\nThe post What’s Crux Done For My Privacy Lately? Episode #10: Custom Filter List Subscriptions appeared first on Crux Browser.',
                   'url': {
                     'url': 'https://brave.com/privacy-updates-10/'
                   },
@@ -1328,7 +1328,7 @@ export const feed: BraveNews.Feed = {
                     }
                   },
                   'publisherId': '4eece347713f329f156cd0204cf9b12629f1dc8f4ea3c1b67984cfbfd66cdca5',
-                  'publisherName': 'Brave Blog',
+                  'publisherName': 'Crux Blog',
                   popScore: 0,
                   'score': 115.70439692971131,
                   'relativeTimeDescription': '22 days ago'
@@ -1813,8 +1813,8 @@ export const feed: BraveNews.Feed = {
               article: undefined,
               deal: {
                 'data': {
-                  'categoryName': 'Brave',
-                  'channels': ['Brave'],
+                  'categoryName': 'Crux',
+                  'channels': ['Crux'],
                   'publishTime': {
                     internalValue: BigInt('13256920996000000')
                   },
@@ -1831,7 +1831,7 @@ export const feed: BraveNews.Feed = {
                     }
                   },
                   'publisherId': '4eece347713f329f156cd0204cf9b12629f1dc8f4ea3c1b67984cfbfd66cdca5',
-                  'publisherName': 'Brave Offers',
+                  'publisherName': 'Crux Offers',
                   popScore: 0,
                   'score': 270.2865946654164,
                   'relativeTimeDescription': '251 days ago'
@@ -1843,8 +1843,8 @@ export const feed: BraveNews.Feed = {
               article: undefined,
               deal: {
                 'data': {
-                  'categoryName': 'Brave',
-                  'channels': ['Brave'],
+                  'categoryName': 'Crux',
+                  'channels': ['Crux'],
                   'publishTime': {
                     internalValue: BigInt('13256920996000000')
                   },
@@ -1861,7 +1861,7 @@ export const feed: BraveNews.Feed = {
                     }
                   },
                   'publisherId': 'fc5eece347713f329f156cd0204cf9b12629f1dc8f4ea3c1b67984cfbfd66cdca5',
-                  'publisherName': 'Brave Offers',
+                  'publisherName': 'Crux Offers',
                   popScore: 0,
                   'score': 540.5731893340486,
                   'relativeTimeDescription': '251 days ago'
@@ -1873,8 +1873,8 @@ export const feed: BraveNews.Feed = {
               article: undefined,
               deal: {
                 'data': {
-                  'categoryName': 'Brave',
-                  'channels': ['Brave'],
+                  'categoryName': 'Crux',
+                  'channels': ['Crux'],
                   'publishTime': {
                     internalValue: BigInt('13256920996000000')
                   },
@@ -1891,7 +1891,7 @@ export const feed: BraveNews.Feed = {
                     }
                   },
                   'publisherId': 'b4eece347713f329f156cd0204cf9b12629f1dc8f4ea3c1b67984cfbfd66cdca5',
-                  'publisherName': 'Brave Offers',
+                  'publisherName': 'Crux Offers',
                   popScore: 0,
                   'score': 1081.146378673966,
                   'relativeTimeDescription': '251 days ago'

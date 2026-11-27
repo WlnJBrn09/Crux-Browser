@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -98,7 +98,7 @@ void PageMetricsTabHelper::DidFinishNavigation(
                                                               current_url);
   bool is_otr = IsPrivateWindowEvent();
   if (is_otr) {
-    UMA_HISTOGRAM_BOOLEAN("Brave.Core.PrivateWindowUsed", true);
+    UMA_HISTOGRAM_BOOLEAN("Crux.Core.PrivateWindowUsed", true);
   } else {
     gfx::Rect window_bounds;
     auto* browser_window = tab().GetBrowserWindowInterface();
@@ -204,7 +204,7 @@ bool PageMetricsTabHelper::IsRelevantNavigationEvent(
 
   if (browser_context_ && browser_context_->IsOffTheRecord() &&
       browser_context_->IsTor()) {
-    UMA_HISTOGRAM_BOOLEAN("Brave.Core.TorWindowUsed", true);
+    UMA_HISTOGRAM_BOOLEAN("Crux.Core.TorWindowUsed", true);
     return false;
   }
   return true;

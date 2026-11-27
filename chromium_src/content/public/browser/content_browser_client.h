@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -24,7 +24,7 @@ namespace url {
 class Origin;
 }  // namespace url
 
-// Brave-specific: allows the embedder to modify the referrer string
+// Crux-specific: allows the embedder to modify the referrer string
 // according to user preferences.
 // Allow the embedder to determine the user-agent according to user preferences.
 // Allow the embedder to control if access to privileged functions that could

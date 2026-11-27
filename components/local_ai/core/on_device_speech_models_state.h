@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -17,7 +17,7 @@
 
 namespace local_ai {
 
-// Brave's on-device speech recognition models.
+// Crux's on-device speech recognition models.
 enum class OnDeviceSpeechModel {
   kEnglish,
   kMultilingual,
@@ -31,7 +31,7 @@ std::string_view GetModelDirName(OnDeviceSpeechModel model);
 // download. Only has to be close, so it need not follow every model update.
 inline constexpr base::ByteSize kApproxModelSize = base::MiB(636);
 
-// Singleton holding the install directory of each of Brave's on-device speech
+// Singleton holding the install directory of each of Crux's on-device speech
 // recognition models. The component installer of each model populates its
 // directory on `ComponentReady`.
 class OnDeviceSpeechModelsState {

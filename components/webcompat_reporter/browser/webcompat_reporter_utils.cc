@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Brave Authors. All rights reserved.
+// Copyright (c) 2024 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -19,15 +19,15 @@ namespace {
 // compile-time constant in this codebase.
 constexpr auto kComponentIdsToReport =
     base::MakeFixedFlatSet<std::string_view>({
-        "adcocjohghhfpidemphmcmlmhnfgikei",  // Brave Ad Block First Party
+        "adcocjohghhfpidemphmcmlmhnfgikei",  // Crux Ad Block First Party
                                              // Filters (plaintext)
         "bfpgedeaaibpoidldhjcknekahbikncb",  // Fanboy's Mobile Notifications
                                              // (plaintext)
         "cdbbhgbmjhfnhnmgeddbliobbofkgdhe",  // EasyList Cookie (plaintext)
         "gkboaolpopklhgplhaaiboijnklogmbc",  // Regional Catalog
-        "iodkpdagapdfkphljnddpjlldadblomo",  // Brave Ad Block Updater
+        "iodkpdagapdfkphljnddpjlldadblomo",  // Crux Ad Block Updater
                                              // (plaintext)
-        "jcfckfokjmopfomnoebdkdhbhcgjfnbi",  // Brave Experimental Adblock
+        "jcfckfokjmopfomnoebdkdhbhcgjfnbi",  // Crux Experimental Adblock
                                              // Rules (plaintext)
     });
 
@@ -36,7 +36,7 @@ constexpr auto kComponentIdsToReport =
 namespace webcompat_reporter {
 
 bool SendComponentVersionInReport(std::string_view component_id) {
-  // Brave Ad Block Updater (Resources). Computed from the pinned hash
+  // Crux Ad Block Updater (Resources). Computed from the pinned hash
   // rather than duplicated as a literal, since the hash is the only source
   // of truth for this component's identity.
   return kComponentIdsToReport.contains(component_id) ||

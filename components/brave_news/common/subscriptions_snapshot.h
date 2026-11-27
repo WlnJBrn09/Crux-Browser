@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Brave Authors. All rights reserved.
+// Copyright (c) 2024 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -42,7 +42,7 @@ struct SubscriptionsDiff {
   bool IsEmpty() const;
 };
 
-// A snapshot of the Brave News subscriptions at a point in time. Useful for
+// A snapshot of the Crux News subscriptions at a point in time. Useful for
 // posting work to a background thread. All methods on this class refer to the
 // point in time the snapshot was made.
 class SubscriptionsSnapshot {

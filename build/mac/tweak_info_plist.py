@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-# Copyright (c) 2021 The Brave Authors. All rights reserved.
+# Copyright (c) 2021 The Crux Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/.
@@ -47,7 +47,7 @@ def _RemoveKeys(plist, *keys):
 
 def _OverrideVersionKey(plist, brave_version):
     """`minor.build` version string is used for update.
-    When we begin to use the Major version component, Brave version string will
+    When we begin to use the Major version component, Crux version string will
     be `1.0.0` for example and `Minor.Build` (`0.0`) would be used for update
     check. Without modifying these numbers, update will fail as `0.0` is lower
     than `70.121` for example.

@@ -1,6 +1,6 @@
-# Brave Variations (Griffin)
+# Crux Variations (Griffin)
 
-Griffin is Brave's version of Google's Finch - a backend for Chromium's
+Griffin is Crux's version of Google's Finch - a backend for Chromium's
 variation service. The variations service is a browser component to
 progressively roll out and test new features in Chromium-based browsers. Griffin
 provides the following capabilities to improve security, reliability and user
@@ -12,7 +12,7 @@ experience:
 
 ## Staged Rollouts
 
-Griffin lets Brave roll out features gradually. Staged rollouts are a way to
+Griffin lets Crux roll out features gradually. Staged rollouts are a way to
 test feature changes on a progressively increasing fraction of the user
 population. That way product risk is reduced by detecting unintended side
 effects, like website compatibility issues, early on before rolling them out to
@@ -22,23 +22,23 @@ the whole user base.
 
 Griffin allows random browser assignment into groups, each of which then
 executes variant-conditional code. While it doesn't do telemetry itself, Griffin
-enables Brave to do statistical experiments using privacy-preserving analytics
-([P3A](https://support.brave.app/hc/en-us/articles/9140465918093-What-is-P3A-in-Brave)).
+enables Crux to do statistical experiments using privacy-preserving analytics
+([P3A](https://support.brave.app/hc/en-us/articles/9140465918093-What-is-P3A-in-Crux)).
 Statistical experiments or A/B tests are a form of randomized controlled trials
 (RCTs) and a popular method to compare different variations of a product. The
 goal is to detect a meaningful difference between the variations, e.g. a
-significant drop in the number of crashes. **If you disable P3A in Brave, you
+significant drop in the number of crashes. **If you disable P3A in Crux, you
 disable reporting on statistical experiments.**
 
 ## Parameter Updates
 
-Griffin lets Brave control configuration of features remotely. This is crucial
+Griffin lets Crux control configuration of features remotely. This is crucial
 if we want to immediately disable a vulnerable feature without having to rush a
 hotfix.
 
 ## Variations are private and transparent
 
-With these benefits in mind, Brave's privacy and security promises always trump
+With these benefits in mind, Crux's privacy and security promises always trump
 any potential upside of new features like the use of variations. This is why we
 impose the following restrictions on the service, following our usual
 privacy-first principles:
@@ -52,7 +52,7 @@ privacy-first principles:
 There are two ways that variations could affect data collection.
 
 The first are HTTP logs on the variations server since each browser has to
-periodically request the configuration file. Like with all Brave services, the
+periodically request the configuration file. Like with all Crux services, the
 file is being served through a CDN and request logs are never persisted.
 
 The second is reporting on statistical experiments. In the case of experiments
@@ -60,7 +60,7 @@ one has to either observe existing downstream metrics like crash report numbers,
 or implement a dedicated response measurement to be able to analyse the effect
 of variations. For the latter, we don't allow anything but our proven mechanism
 for
-[privacy preserving product analytics](https://brave.com/privacy-preserving-product-analytics-p3a/)
+[privacy preserving product analytics](https://crux.browser/privacy-preserving-product-analytics-p3a/)
 (P3A).
 
 ### Everything is Open Source
@@ -76,16 +76,16 @@ options. As always, the entire codebase is open source:
   [brave-core](https://github.com/brave/brave-core) repository (search for
   [base::Feature](https://github.com/brave/brave-core/search?q=base%3A%3Afeature)).
 
-To inspect active studies in the Brave browser, navigate to brave://version or
-visit [https://griffin.brave.com/](https://griffin.brave.com/).
+To inspect active studies in the Crux browser, navigate to brave://version or
+visit [https://griffin.crux.browser/](https://griffin.crux.browser/).
 
 ### Privacy Reviews
 
 Privacy reviews scrutinise any new study with respect to its impact on the
-identifiability and addressability of users. In the cases where Brave acts as a
-data controller (e.g. Brave ads), this could mean only allowing experiments to
+identifiability and addressability of users. In the cases where Crux acts as a
+data controller (e.g. Crux ads), this could mean only allowing experiments to
 run in sufficiently large markets like the US. This is to ensure that groups are
-always large enough to prevent the identification of individual users by Brave.
+always large enough to prevent the identification of individual users by Crux.
 To prevent publishers and websites from telling individual users apart, this
 could mean ensuring that page-visible changes don't increase the fingerprinting
 surface, as exposed through the JavaScript API.

@@ -32,7 +32,7 @@
 "AGMpus" = "Cấu hình Phím tắt";
 
 /* (No Comment) */
-"bUHTuL" = "Hỏi Brave";
+"bUHTuL" = "Hỏi Crux";
 
 /* (No Comment) */
 "bUXzTx" = "Loại thống kê";
@@ -47,16 +47,16 @@
 "e13lS3-0W40Cl" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Thẻ mới\"?";
 
 /* (No Comment) */
-"e13lS3-bUHTuL" = "Chúng tôi muốn xác nhận có đúng bạn muốn 'Hỏi Brave'?";
+"e13lS3-bUHTuL" = "Chúng tôi muốn xác nhận có đúng bạn muốn 'Hỏi Crux'?";
 
 /* (No Comment) */
 "e13lS3-crhbMy" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Dấu trang\"?";
 
 /* (No Comment) */
-"e13lS3-FGO5qW" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Danh sách phát Brave\"?";
+"e13lS3-FGO5qW" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Danh sách phát Crux\"?";
 
 /* (No Comment) */
-"e13lS3-jXiFQY" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Ví Brave\"?";
+"e13lS3-jXiFQY" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Ví Crux\"?";
 
 /* (No Comment) */
 "e13lS3-nthxSL" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tải xuống\"?";
@@ -77,7 +77,7 @@
 "e13lS3-vs094F" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Thẻ riêng tư mới\"?";
 
 /* (No Comment) */
-"e13lS3-XCyA8c" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tin tức Brave\"?";
+"e13lS3-XCyA8c" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tin tức Crux\"?";
 
 /* (No Comment) */
 "e13lS3-Y7TWy8" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tìm kiếm\"?";
@@ -89,16 +89,16 @@
 "EvESs0-0W40Cl" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Thẻ mới\"?";
 
 /* (No Comment) */
-"EvESs0-bUHTuL" = "Chúng tôi muốn xác nhận có đúng bạn muốn 'Hỏi Brave'?";
+"EvESs0-bUHTuL" = "Chúng tôi muốn xác nhận có đúng bạn muốn 'Hỏi Crux'?";
 
 /* (No Comment) */
 "EvESs0-crhbMy" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Dấu trang\"?";
 
 /* (No Comment) */
-"EvESs0-FGO5qW" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Danh sách phát Brave\"?";
+"EvESs0-FGO5qW" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Danh sách phát Crux\"?";
 
 /* (No Comment) */
-"EvESs0-jXiFQY" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Ví Brave\"?";
+"EvESs0-jXiFQY" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Ví Crux\"?";
 
 /* (No Comment) */
 "EvESs0-nthxSL" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tải xuống\"?";
@@ -119,13 +119,13 @@
 "EvESs0-vs094F" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Thẻ riêng tư mới\"?";
 
 /* (No Comment) */
-"EvESs0-XCyA8c" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tin tức Brave\"?";
+"EvESs0-XCyA8c" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tin tức Crux\"?";
 
 /* (No Comment) */
 "EvESs0-Y7TWy8" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tìm kiếm\"?";
 
 /* (No Comment) */
-"FGO5qW" = "Danh sách phát Brave";
+"FGO5qW" = "Danh sách phát Crux";
 
 /* (No Comment) */
 "gpCwrM" = "Cấu hình thống kê";
@@ -140,22 +140,22 @@
 "joEZJM" = "#2";
 
 /* (No Comment) */
-"jXiFQY" = "Ví Brave";
+"jXiFQY" = "Ví Crux";
 
 /* (No Comment) */
 "L1fziM-0W40Cl" = "Có ${count} tùy chọn khớp với \"Thẻ mới\".";
 
 /* (No Comment) */
-"L1fziM-bUHTuL" = "Có ${count} tùy chọn khớp với 'Hỏi Brave'.";
+"L1fziM-bUHTuL" = "Có ${count} tùy chọn khớp với 'Hỏi Crux'.";
 
 /* (No Comment) */
 "L1fziM-crhbMy" = "Có ${count} tùy chọn khớp với \"Dấu trang\".";
 
 /* (No Comment) */
-"L1fziM-FGO5qW" = "Có ${count} tùy chọn khớp với \"Danh sách phát Brave\".";
+"L1fziM-FGO5qW" = "Có ${count} tùy chọn khớp với \"Danh sách phát Crux\".";
 
 /* (No Comment) */
-"L1fziM-jXiFQY" = "Có ${count} tùy chọn khớp với \"Ví Brave\".";
+"L1fziM-jXiFQY" = "Có ${count} tùy chọn khớp với \"Ví Crux\".";
 
 /* (No Comment) */
 "L1fziM-nthxSL" = "Có ${count} tùy chọn khớp với \"Tải xuống\".";
@@ -176,7 +176,7 @@
 "L1fziM-vs094F" = "Có ${count} tùy chọn khớp với \"Thẻ riêng tư mới\".";
 
 /* (No Comment) */
-"L1fziM-XCyA8c" = "Có ${count} tùy chọn khớp với \"Tin tức Brave\".";
+"L1fziM-XCyA8c" = "Có ${count} tùy chọn khớp với \"Tin tức Crux\".";
 
 /* (No Comment) */
 "L1fziM-Y7TWy8" = "Có ${count} tùy chọn khớp với \"Tìm kiếm\".";
@@ -197,16 +197,16 @@
 "r2EI05-0W40Cl" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Thẻ mới\"?";
 
 /* (No Comment) */
-"r2EI05-bUHTuL" = "Chúng tôi muốn xác nhận có đúng bạn muốn 'Hỏi Brave'?";
+"r2EI05-bUHTuL" = "Chúng tôi muốn xác nhận có đúng bạn muốn 'Hỏi Crux'?";
 
 /* (No Comment) */
 "r2EI05-crhbMy" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Dấu trang\"?";
 
 /* (No Comment) */
-"r2EI05-FGO5qW" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Danh sách phát Brave\"?";
+"r2EI05-FGO5qW" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Danh sách phát Crux\"?";
 
 /* (No Comment) */
-"r2EI05-jXiFQY" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Ví Brave\"?";
+"r2EI05-jXiFQY" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Ví Crux\"?";
 
 /* (No Comment) */
 "r2EI05-nthxSL" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tải xuống\"?";
@@ -227,7 +227,7 @@
 "r2EI05-vs094F" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Thẻ riêng tư mới\"?";
 
 /* (No Comment) */
-"r2EI05-XCyA8c" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tin tức Brave\"?";
+"r2EI05-XCyA8c" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tin tức Crux\"?";
 
 /* (No Comment) */
 "r2EI05-Y7TWy8" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tìm kiếm\"?";
@@ -245,16 +245,16 @@
 "tNCrcE-0W40Cl" = "Có ${count} tùy chọn khớp với \"Thẻ mới\".";
 
 /* (No Comment) */
-"tNCrcE-bUHTuL" = "Có ${count} tùy chọn khớp với 'Hỏi Brave'.";
+"tNCrcE-bUHTuL" = "Có ${count} tùy chọn khớp với 'Hỏi Crux'.";
 
 /* (No Comment) */
 "tNCrcE-crhbMy" = "Có ${count} tùy chọn khớp với \"Dấu trang\".";
 
 /* (No Comment) */
-"tNCrcE-FGO5qW" = "Có ${count} tùy chọn khớp với \"Danh sách phát Brave\".";
+"tNCrcE-FGO5qW" = "Có ${count} tùy chọn khớp với \"Danh sách phát Crux\".";
 
 /* (No Comment) */
-"tNCrcE-jXiFQY" = "Có ${count} tùy chọn khớp với \"Ví Brave\".";
+"tNCrcE-jXiFQY" = "Có ${count} tùy chọn khớp với \"Ví Crux\".";
 
 /* (No Comment) */
 "tNCrcE-nthxSL" = "Có ${count} tùy chọn khớp với \"Tải xuống\".";
@@ -275,7 +275,7 @@
 "tNCrcE-vs094F" = "Có ${count} tùy chọn khớp với \"Thẻ riêng tư mới\".";
 
 /* (No Comment) */
-"tNCrcE-XCyA8c" = "Có ${count} tùy chọn khớp với \"Tin tức Brave\".";
+"tNCrcE-XCyA8c" = "Có ${count} tùy chọn khớp với \"Tin tức Crux\".";
 
 /* (No Comment) */
 "tNCrcE-Y7TWy8" = "Có ${count} tùy chọn khớp với \"Tìm kiếm\".";
@@ -287,16 +287,16 @@
 "TxuMja-0W40Cl" = "Có ${count} tùy chọn khớp với \"Thẻ mới\".";
 
 /* (No Comment) */
-"TxuMja-bUHTuL" = "Có ${count} tùy chọn khớp với 'Hỏi Brave'.";
+"TxuMja-bUHTuL" = "Có ${count} tùy chọn khớp với 'Hỏi Crux'.";
 
 /* (No Comment) */
 "TxuMja-crhbMy" = "Có ${count} tùy chọn khớp với \"Dấu trang\".";
 
 /* (No Comment) */
-"TxuMja-FGO5qW" = "Có ${count} tùy chọn khớp với \"Danh sách phát Brave\".";
+"TxuMja-FGO5qW" = "Có ${count} tùy chọn khớp với \"Danh sách phát Crux\".";
 
 /* (No Comment) */
-"TxuMja-jXiFQY" = "Có ${count} tùy chọn khớp với \"Ví Brave\".";
+"TxuMja-jXiFQY" = "Có ${count} tùy chọn khớp với \"Ví Crux\".";
 
 /* (No Comment) */
 "TxuMja-nthxSL" = "Có ${count} tùy chọn khớp với \"Tải xuống\".";
@@ -317,7 +317,7 @@
 "TxuMja-vs094F" = "Có ${count} tùy chọn khớp với \"Thẻ riêng tư mới\".";
 
 /* (No Comment) */
-"TxuMja-XCyA8c" = "Có ${count} tùy chọn khớp với \"Tin tức Brave\".";
+"TxuMja-XCyA8c" = "Có ${count} tùy chọn khớp với \"Tin tức Crux\".";
 
 /* (No Comment) */
 "TxuMja-Y7TWy8" = "Có ${count} tùy chọn khớp với \"Tìm kiếm\".";
@@ -344,7 +344,7 @@
 "xcI3h9" = "Quảng cáo Đã chặn";
 
 /* (No Comment) */
-"XCyA8c" = "Tin tức Brave";
+"XCyA8c" = "Tin tức Crux";
 
 /* (No Comment) */
 "XkwBGY" = "Cấu hình Phím tắt Khóa màn hình";
@@ -356,16 +356,16 @@
 "YQiQuz-0W40Cl" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Thẻ mới\"?";
 
 /* (No Comment) */
-"YQiQuz-bUHTuL" = "Chúng tôi muốn xác nhận có đúng bạn muốn 'Hỏi Brave'?";
+"YQiQuz-bUHTuL" = "Chúng tôi muốn xác nhận có đúng bạn muốn 'Hỏi Crux'?";
 
 /* (No Comment) */
 "YQiQuz-crhbMy" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Dấu trang\"?";
 
 /* (No Comment) */
-"YQiQuz-FGO5qW" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Danh sách phát Brave\"?";
+"YQiQuz-FGO5qW" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Danh sách phát Crux\"?";
 
 /* (No Comment) */
-"YQiQuz-jXiFQY" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Ví Brave\"?";
+"YQiQuz-jXiFQY" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Ví Crux\"?";
 
 /* (No Comment) */
 "YQiQuz-nthxSL" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tải xuống\"?";
@@ -386,7 +386,7 @@
 "YQiQuz-vs094F" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Thẻ riêng tư mới\"?";
 
 /* (No Comment) */
-"YQiQuz-XCyA8c" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tin tức Brave\"?";
+"YQiQuz-XCyA8c" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tin tức Crux\"?";
 
 /* (No Comment) */
 "YQiQuz-Y7TWy8" = "Chúng tôi muốn xác nhận có đúng bạn muốn \"Tìm kiếm\"?";
@@ -395,16 +395,16 @@
 "z517nu-0W40Cl" = "Có ${count} tùy chọn khớp với \"Thẻ mới\".";
 
 /* (No Comment) */
-"z517nu-bUHTuL" = "Có ${count} tùy chọn khớp với 'Hỏi Brave'.";
+"z517nu-bUHTuL" = "Có ${count} tùy chọn khớp với 'Hỏi Crux'.";
 
 /* (No Comment) */
 "z517nu-crhbMy" = "Có ${count} tùy chọn khớp với \"Dấu trang\".";
 
 /* (No Comment) */
-"z517nu-FGO5qW" = "Có ${count} tùy chọn khớp với \"Danh sách phát Brave\".";
+"z517nu-FGO5qW" = "Có ${count} tùy chọn khớp với \"Danh sách phát Crux\".";
 
 /* (No Comment) */
-"z517nu-jXiFQY" = "Có ${count} tùy chọn khớp với \"Ví Brave\".";
+"z517nu-jXiFQY" = "Có ${count} tùy chọn khớp với \"Ví Crux\".";
 
 /* (No Comment) */
 "z517nu-nthxSL" = "Có ${count} tùy chọn khớp với \"Tải xuống\".";
@@ -425,7 +425,7 @@
 "z517nu-vs094F" = "Có ${count} tùy chọn khớp với \"Thẻ riêng tư mới\".";
 
 /* (No Comment) */
-"z517nu-XCyA8c" = "Có ${count} tùy chọn khớp với \"Tin tức Brave\".";
+"z517nu-XCyA8c" = "Có ${count} tùy chọn khớp với \"Tin tức Crux\".";
 
 /* (No Comment) */
 "z517nu-Y7TWy8" = "Có ${count} tùy chọn khớp với \"Tìm kiếm\".";

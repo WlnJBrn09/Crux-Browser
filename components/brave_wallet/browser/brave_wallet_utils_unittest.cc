@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -442,7 +442,7 @@ TEST(BraveWalletUtilsTest, IsEndpointUsingBraveWalletProxy) {
   EXPECT_TRUE(IsEndpointUsingBraveWalletProxy(
       GURL("https://ethereum-mainnet.wallet.brave.com")));
   EXPECT_TRUE(IsEndpointUsingBraveWalletProxy(
-      GURL("https://ethereum-mainnet.wallet.bravesoftware.com")));
+      GURL("https://ethereum-mainnet.wallet.crux.browser")));
   EXPECT_TRUE(IsEndpointUsingBraveWalletProxy(
       GURL("https://ethereum-mainnet.wallet.s.brave.io")));
 
@@ -1155,7 +1155,7 @@ class BraveWalletPolicyTest : public testing::Test {
 };
 
 TEST_F(BraveWalletPolicyTest, PolicyDisablesWallet) {
-  // Set policy to disable Brave Wallet
+  // Set policy to disable Crux Wallet
   BlockWalletByPolicy(true);
 
   // Test that the policy preference is set correctly
@@ -1166,7 +1166,7 @@ TEST_F(BraveWalletPolicyTest, PolicyDisablesWallet) {
 }
 
 TEST_F(BraveWalletPolicyTest, PolicyEnablesWallet) {
-  // Set policy to enable Brave Wallet
+  // Set policy to enable Crux Wallet
   BlockWalletByPolicy(false);
 
   // Test that the policy preference is set correctly

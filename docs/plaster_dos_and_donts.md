@@ -123,7 +123,7 @@ substitutions:
   - description: |-
       Force ranker querying off.
 
-      Brave never downloads or uses a translate ranker model, regardless of
+      Crux never downloads or uses a translate ranker model, regardless of
       the upstream field trial state, so RankerModelLoaderImpl must never be
       reached.
     ...
@@ -134,7 +134,7 @@ Don't:
 ```yaml
 substitutions:
   - description: |-
-      Force ranker querying off: Brave never downloads or uses a translate
+      Force ranker querying off: Crux never downloads or uses a translate
       ranker model, regardless of the upstream field trial state.
     ...
 ```
@@ -154,7 +154,7 @@ Do:
 
 ```yaml
 substitutions:
-  - description: 'Let the Brave subclass reach private members.'
+  - description: 'Let the Crux subclass reach private members.'
     add_friend:
       class_name: MultiContentsView
       friend_type: class BraveMultiContentsView
@@ -164,7 +164,7 @@ Don't:
 
 ```yaml
 substitutions:
-  - description: 'Let the Brave subclass reach private members.'
+  - description: 'Let the Crux subclass reach private members.'
     regex:
       re_pattern: '( private:)'
       replace: '\1\n  friend class BraveMultiContentsView;'
@@ -187,7 +187,7 @@ Do — a single substitution, in the file that holds the definition:
 ```yaml
 # rewrite/foo/foo.cc.yaml
 substitutions:
-  - description: 'Leave DoSomething alone when Brave has the feature off.'
+  - description: 'Leave DoSomething alone when Crux has the feature off.'
     preempt_function_impl:
       function_name: Foo::DoSomething
       code: |-
@@ -224,7 +224,7 @@ void Foo::DoSomething() {
 ## Prefer inserting in place to subclassing, where appropriate
 
 Subclassing carries a comparable cost. Making a method virtual, dropping
-`final`, befriending the Brave class and then arranging for the subclass to be
+`final`, befriending the Crux class and then arranging for the subclass to be
 constructed in place of the original is a good deal of apparatus, and where its
 whole purpose is to bracket one upstream method, the same thing can be said in
 place instead.
@@ -234,7 +234,7 @@ Do — state the one thing we add, where the upstream body ends:
 ```yaml
 # rewrite/chrome/browser/download/bubble/download_display_controller.cc.yaml
 substitutions:
-  - description: 'Show the toolbar button for in-progress Brave downloads.'
+  - description: 'Show the toolbar button for in-progress Crux downloads.'
     after_function_impl:
       function_name: DownloadDisplayController::UpdateToolbarButtonState
       code: |-
@@ -265,7 +265,7 @@ substitutions:
 // brave/browser/download/bubble/brave_download_display_controller.cc
 void BraveDownloadDisplayController::UpdateToolbarButtonState(...) {
   DownloadDisplayController::UpdateToolbarButtonState(...);
-  // ... the one thing Brave actually wanted ...
+  // ... the one thing Crux actually wanted ...
 }
 ```
 
@@ -320,7 +320,7 @@ Don't:
 ```yaml
 # rewrite/foo/foo.cc.yaml
 substitutions:
-  - description: Add the Brave check for Foo.
+  - description: Add the Crux check for Foo.
     add_after_includes:
       code: |-
         namespace {
@@ -348,11 +348,11 @@ substitutions:
       header:
         - <memory>
 
-  - description: Forward declare the Brave delegate the hook below takes.
+  - description: Forward declare the Crux delegate the hook below takes.
     add_after_includes:
       code: class BraveFooDelegate;
 
-  - description: Let the Brave delegate observe Foo.
+  - description: Let the Crux delegate observe Foo.
     add_to_public:
       class_name: Foo
       code: void SetBraveDelegate(std::unique_ptr<BraveFooDelegate> delegate);
@@ -429,7 +429,7 @@ Do — let the plaster carry the change directly:
 ```yaml
 # rewrite/chrome/browser/ssl/ask_before_http_dialog_controller.cc.yaml
 substitutions:
-  - description: 'Point the Learn More link at the Brave support article.'
+  - description: 'Point the Learn More link at the Crux support article.'
     regex:
       re_pattern: '(kLearnMoreLink[^=]*=\s*)(?:"[^"]*"\s*)+;'
       replace: '\1"https://support.brave.app/hc/en-us/articles/15513090104717";'
@@ -508,7 +508,7 @@ Prefer `add_enum_entries` for a C++ enum extended at its end:
 
 ```yaml
 substitutions:
-  - description: 'Add the Brave properties, keeping kMaxValue last.'
+  - description: 'Add the Crux properties, keeping kMaxValue last.'
     add_enum_entries:
       enum_name: RequestType
       max_value: kMaxValue
@@ -534,7 +534,7 @@ Do:
 
 ```yaml
 substitutions:
-  - description: 'Prepend Brave entries to RequestType'
+  - description: 'Prepend Crux entries to RequestType'
     regex:
       re_pattern: '(enum class RequestType \{)'
       replace: |-
@@ -548,7 +548,7 @@ Don't:
 ```yaml
 # bad - anchors on a specific key, that could very well be removed later on.
 substitutions:
-  - description: 'Append Brave entries after kStorageAccess'
+  - description: 'Append Crux entries after kStorageAccess'
     regex:
       re_pattern: '(kStorageAccess,)'
       replace: |-

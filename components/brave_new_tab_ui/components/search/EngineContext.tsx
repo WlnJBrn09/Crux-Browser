@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Brave Authors. All rights reserved.
+// Copyright (c) 2024 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -30,7 +30,7 @@ const searchEngineConfig = () => {
     return JSON.parse(localStorageValue);
   }
   return {
-    // Default to enabling Brave Search
+    // Default to enabling Crux Search
     [defaultSearchHost]: true
   };
 }
@@ -55,7 +55,7 @@ export function EngineContextProvider(props: React.PropsWithChildren<{}>) {
     }
 
     // If the last search engine we used has been disabled or doesn't exist in the config, return the first enabled
-    // one, or Brave Search.
+    // one, or Crux Search.
     // Note: The key for `Google` is the empty string which is falsey so we need
     // to check for undefined here.
     if (last === undefined || !config[last]) {

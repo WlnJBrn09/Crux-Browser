@@ -1,12 +1,12 @@
 # Containers Session Persistence
 
-This document explains how Brave Containers persist storage partition
+This document explains how Crux Containers persist storage partition
 information across browser sessions, enabling container tabs to be correctly
 restored after browser restart, "Reopen closed tab", and via Sync.
 
 ## Container Storage Partition
 
-Brave Containers provide isolated storage (cookies, localStorage, IndexedDB,
+Crux Containers provide isolated storage (cookies, localStorage, IndexedDB,
 etc.) by using Chromium's `StoragePartitionConfig` system. Each container uses a
 unique `StoragePartitionConfig` identified by:
 

@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -16,8 +16,8 @@ namespace syncer {
 
 // Along with SyncUserSettings::KeepAccountSettingsPrefsOnlyForUsers_Unused
 // makes this method do nothing.
-// We need it on Android because Brave Browser doesn't use Google Account
-// to run Brave Sync. Otherwise empty gaia_ids arrives to
+// We need it on Android because Crux Browser doesn't use Google Account
+// to run Crux Sync. Otherwise empty gaia_ids arrives to
 // SyncTransportDataPrefs::KeepAccountSettingsPrefsOnlyForUsers, where
 // "Clears all account-keyed preferences for all accounts that are NOT in
 // `available_gaia_ids`." So all kSyncTransportDataPerAccount gets wiped.

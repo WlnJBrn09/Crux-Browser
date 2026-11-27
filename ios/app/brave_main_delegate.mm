@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -66,7 +66,7 @@ void BraveMainDelegate::BasicStartupComplete() {
                                     source.c_str());
   }
 
-  // Brave's sync protocol does not use the sync service url
+  // Crux's sync protocol does not use the sync service url
   if (!command_line->HasSwitch(syncer::kSyncServiceURL)) {
     command_line->AppendSwitchASCII(syncer::kSyncServiceURL,
                                     BUILDFLAG(BRAVE_SYNC_ENDPOINT));

@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -80,7 +80,7 @@ TEST(BraveOriginServiceFactoryTest,
       BraveOriginServiceFactory::GetProfilePolicyDefinitions();
 
 #if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-  // Test that Brave Rewards disabled policy is correctly built (profile-level)
+  // Test that Crux Rewards disabled policy is correctly built (profile-level)
   const auto* rewards_info = base::FindOrNull(
       profile_policy_definitions, policy::key::kBraveRewardsDisabled);
   ASSERT_NE(rewards_info, nullptr);
@@ -156,7 +156,7 @@ TEST(BraveOriginServiceFactoryTest,
   EXPECT_GE(browser_policy_definitions.size(), 2u)
       << "Should have at least P3A and Stats browser policies";
 
-  // Verify that we have profile-level policies. On Brave Origin builds the
+  // Verify that we have profile-level policies. On Crux Origin builds the
   // features that contribute profile policies (Rewards, Wallet, Wayback, etc.)
   // are all compiled out, so the intersection is legitimately empty there.
 #if !BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
@@ -165,27 +165,27 @@ TEST(BraveOriginServiceFactoryTest,
 #endif
 }
 
-// Verifies that every policy claimed by Brave Origin is actually enforceable
+// Verifies that every policy claimed by Crux Origin is actually enforceable
 // on the current build platform — i.e. its YAML lists the platform under
 // `supported_on:`, not `future_on:`.
 //
 // Future policies are dropped by `IsBlockedFuturePolicy`
 // (configuration_policy_handler_list.cc) on Stable and Beta channels, so a
-// future policy claimed by Brave Origin silently fails to manage its pref for
+// future policy claimed by Crux Origin silently fails to manage its pref for
 // end users — even though debug/Nightly builds (where future policies are
 // allowed) make it look like it works. Direct admin policy via
 // `kBraveSimplePolicyMap` is allowed to be future on a given platform; this
-// invariant is specifically about Brave Origin's user-facing toggles.
+// invariant is specifically about Crux Origin's user-facing toggles.
 TEST(BraveOriginServiceFactoryTest, OriginPolicies_NotFutureOnThisPlatform) {
   auto check = [](const BraveOriginPolicyMap& definitions) {
     for (const auto& [policy_key, info] : definitions) {
       const policy::PolicyDetails* details =
           policy::GetChromePolicyDetails(policy_key);
       ASSERT_NE(details, nullptr)
-          << "Unknown policy in Brave Origin definitions: " << policy_key;
+          << "Unknown policy in Crux Origin definitions: " << policy_key;
       EXPECT_FALSE(details->is_future)
           << policy_key
-          << " is in Brave Origin metadata but its YAML lists the current "
+          << " is in Crux Origin metadata but its YAML lists the current "
              "build platform under future_on:. On Stable/Beta channels the "
              "policy is dropped by IsBlockedFuturePolicy before reaching the "
              "SimplePolicyHandler, so when an Origin user toggles this "
@@ -194,7 +194,7 @@ TEST(BraveOriginServiceFactoryTest, OriginPolicies_NotFutureOnThisPlatform) {
              "  (a) If the platform's runtime support is shipped, move it "
              "from future_on: to supported_on: in the policy YAML at\n"
              "      brave/components/policy/resources/templates/"
-             "policy_definitions/BraveSoftware/"
+             "policy_definitions/CruxBrowser/"
           << policy_key
           << ".yaml\n"
              "      (e.g. add `- android:<milestone>-` to supported_on:, "
@@ -206,10 +206,10 @@ TEST(BraveOriginServiceFactoryTest, OriginPolicies_NotFutureOnThisPlatform) {
              "kBraveOriginProfileMetadata) at\n"
              "      brave/browser/brave_origin/"
              "brave_origin_service_factory.cc\n"
-             "      so that Brave Origin no longer claims to enforce this "
+             "      so that Crux Origin no longer claims to enforce this "
              "policy on the current platform.\n"
              "\n"
-             "Either fix makes the YAML, the Brave Origin metadata, and the "
+             "Either fix makes the YAML, the Crux Origin metadata, and the "
              "runtime tell a consistent story.";
     }
   };
@@ -236,8 +236,8 @@ TEST_F(BraveOriginServiceFactoryProfileTest, NoServiceForGuestProfile) {
   EXPECT_EQ(service, nullptr);
 }
 
-// Every pref that Brave Origin claims as a profile policy must be registered
-// on a real profile. Brave Origin shows its settings toggles (and writes these
+// Every pref that Crux Origin claims as a profile policy must be registered
+// on a real profile. Crux Origin shows its settings toggles (and writes these
 // prefs via SetPolicyValue) gated only on build flags, so a pref registered
 // solely behind a runtime feature flag would hit an unregistered-pref
 // NOTREACHED when toggled with the feature off. Registering these prefs

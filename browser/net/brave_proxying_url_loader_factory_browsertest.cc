@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -182,7 +182,7 @@ IN_PROC_BROWSER_TEST_F(BraveProxyingURLLoaderFactoryBrowserTest,
 // into BraveProxyingURLLoaderFactory::InProgressRequest::FollowRedirect() from
 // WebRequestProxyingURLLoaderFactory (crbug.com/497494634): without it, a
 // compromised renderer could send an unsolicited FollowRedirect() to swap the
-// request URL out from under Brave's ad-block/shields request handling.
+// request URL out from under Crux's ad-block/shields request handling.
 //
 // Mirrors WebRequestProxyingURLLoaderFactoryFollowRedirectTest in
 // chrome/browser/extensions/api/web_request/

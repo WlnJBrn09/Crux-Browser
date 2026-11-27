@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -19,7 +19,7 @@ NS_ASSUME_NONNULL_BEGIN
 /// A bridge for opening the screens that a WebUI page asks for.
 OBJC_EXPORT
 @protocol BraveAccountScreenOpenerBridge
-/// Opens the Brave Account dialog over the page.
+/// Opens the Crux Account dialog over the page.
 - (void)openBraveAccountDialogWithDialogMode:(BraveAccountDialogMode)dialogMode
     NS_SWIFT_NAME(openBraveAccountDialog(dialogMode:));
 /// Opens the settings page `page` in place of the page.

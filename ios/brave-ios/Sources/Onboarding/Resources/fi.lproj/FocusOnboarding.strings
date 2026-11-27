@@ -1,16 +1,16 @@
-/* The subtitle of the screen that explains how to add Brave to the iOS dock */
-"focusOnboarding.addToDockScreenDescription" = "Kosketa ja pidä Brave-kuvaketta painettuna, vedä se sitten telakkaan nopeaa käyttöä varten.";
+/* The subtitle of the screen that explains how to add Crux to the iOS dock */
+"focusOnboarding.addToDockScreenDescription" = "Kosketa ja pidä Crux-kuvaketta painettuna, vedä se sitten telakkaan nopeaa käyttöä varten.";
 
-/* The title of the screen that explains how to add Brave to the iOS dock */
-"focusOnboarding.addToDockScreenTitle" = "Lisää Brave telakkaasi";
+/* The title of the screen that explains how to add Crux to the iOS dock */
+"focusOnboarding.addToDockScreenTitle" = "Lisää Crux telakkaasi";
 
 /* The title of the button that changes the screen to next */
 "focusOnboarding.continueButtonTitle" = "Jatka";
 
-/* The subtitle of the screen that requests user to set Brave as default */
-"focusOnboarding.defaultBrowserScreenDescription" = "Aseta Brave oletusselaimeksi jo tänään.";
+/* The subtitle of the screen that requests user to set Crux as default */
+"focusOnboarding.defaultBrowserScreenDescription" = "Aseta Crux oletusselaimeksi jo tänään.";
 
-/* The title of the screen that requests user to set Brave as default */
+/* The title of the screen that requests user to set Crux as default */
 "focusOnboarding.defaultBrowserScreenTitle" = "Mainokset estetään jokaisella sivustolla, jolla käyt";
 
 /* The title of the button that dismisses the add-to-dock explainer opened from Settings */

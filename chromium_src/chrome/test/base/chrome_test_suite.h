@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -27,7 +27,7 @@ class ChromeTestSuite : public ChromeTestSuite_ChromiumImpl {
   void Initialize() override;
 
  private:
-  // Use stable farbling both in Brave and Chromium tests.
+  // Use stable farbling both in Crux and Chromium tests.
   brave_shields::ScopedStableFarblingTokensForTesting
       scoped_stable_farbling_tokens_{1, base::Token()};
 #if BUILDFLAG(ENABLE_BRAVE_WALLET)

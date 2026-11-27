@@ -27,7 +27,7 @@
 <translation id="1089606299949659462">Ukubuyekeza kuqedile!</translation>
 <translation id="1094555143448724771">Ukuze ubone amathebhu ukusuka kwamanye amadivayisi akho, vumelanisa amathebhu akho nomlando.</translation>
 <translation id="1100066534610197918">Vula kuthebhu elisha kuqembu</translation>
-<translation id="4660777881054855091">Siza ukuthuthukisa i-Brave?</translation>
+<translation id="4660777881054855091">Siza ukuthuthukisa i-Crux?</translation>
 <translation id="1105960400813249514">Ukuthwebusla isikrini</translation>
 <translation id="1108214977745280468">Buka imininingwane yekhasi</translation>
 <translation id="1108938384783527433">Umlando wokuvumelanisa</translation>
@@ -42,19 +42,19 @@
 <translation id="1143193470214071120">Vala iwindi noma lawula amawindi</translation>
 <translation id="1143486892058798649">Londoloza ilinki njengokuthi…</translation>
 <translation id="1149725087019908252">Iskena i-<ph name="FILE_NAME"/></translation>
-<translation id="7083341910267693582">I-<ph name="APP_NAME"/> izovuleka ku-Brave. Ngokuqhubeka, uvumelana <ph name="BEGIN_LINK1"/>Nemigomo Yesevisi ye-Brave<ph name="END_LINK1"/>, kanye <ph name="BEGIN_LINK2"/>ne-Brave Nemigomo Yesevisi ye-ChromeOS Engeziwe<ph name="END_LINK2"/>.</translation>
+<translation id="7083341910267693582">I-<ph name="APP_NAME"/> izovuleka ku-Crux. Ngokuqhubeka, uvumelana <ph name="BEGIN_LINK1"/>Nemigomo Yesevisi ye-Crux<ph name="END_LINK1"/>, kanye <ph name="BEGIN_LINK2"/>ne-Crux Nemigomo Yesevisi ye-ChromeOS Engeziwe<ph name="END_LINK2"/>.</translation>
 <translation id="7443574521624544928">Awunawo amaphasiwedi alondolozwe Kumphathi Wephasiwedi yeBrave.</translation>
 <translation id="115483310321669804">Sebenzisa iphasiwedi <ph name="PASSWORD"/></translation>
 <translation id="4489415936688888898">IGemini kuBrave</translation>
 <translation id="1161065531352634524">Vumelanisa amathebhu nomlando</translation>
 <translation id="1165109137568919258">Thatha isithombe noma ufake isithombe esivela kugalari yakho yezithombe ukuze useshe</translation>
 <translation id="1173894706177603556">Qamba kabusha</translation>
-<translation id="7947699437047020219">I-Brave izocela isayithi leselula uma isikrini sincane</translation>
+<translation id="7947699437047020219">I-Crux izocela isayithi leselula uma isikrini sincane</translation>
 <translation id="4077881064206141073">Ngena kuBrave</translation>
 <translation id="3336989427111006280">Umlawuli wakho angenza izinguquko kuphrofayela yakho nebhrawuza ekude, ahlaziye ulwazi mayelana nebhrawuza ngokubika, futhi enze eminye imisebenzi edingekayo. Umsebenzi kule divayisi ungaphinda uphathwe ngaphandle kweBrave.</translation>
 <translation id="1177863135347784049">Ngokwezifiso</translation>
 <translation id="1181037720776840403">Susa</translation>
-<translation id="4606796610935634842">Ukuze uqiniseke ukuthi ungakwazi njalo ukusebenzisa amaphasiwedi ku-Brave sync chain yakho, qinisekisa ukuthi nguwe</translation>
+<translation id="4606796610935634842">Ukuze uqiniseke ukuthi ungakwazi njalo ukusebenzisa amaphasiwedi ku-Crux sync chain yakho, qinisekisa ukuthi nguwe</translation>
 <translation id="1187810343066461819">Sula namabhukhimakhi, umlando, nokuningi kule moto</translation>
 <translation id="1191987227666124897">Isicelo sokukhetha ukuphuma</translation>
 <translation id="1193729455103054076">Sebenzisa iphasiwedi eqinile?</translation>
@@ -77,7 +77,7 @@
 <translation id="1241381048229838873">Bonisa onke amabhukhimakhi</translation>
 <translation id="124678866338384709">Vala ithebhu yamanje</translation>
 <translation id="1246905108078336582">Susa isiphakamiso kusukela kubhodi lokunamathisela?</translation>
-<translation id="1996480094660735607">I-Brave doodle: <ph name="DOODLE_DESCRIPTION"/></translation>
+<translation id="1996480094660735607">I-Crux doodle: <ph name="DOODLE_DESCRIPTION"/></translation>
 <translation id="1263231323834454256">Uhlu lokufunda</translation>
 <translation id="1269129608791067105">Uzothola umlando wakho lapha</translation>
 <translation id="1280921956537356716">Vula izaziso zamathiphu</translation>
@@ -89,11 +89,11 @@
 <translation id="1310482092992808703">Faka kuqembu amathebhu</translation>
 <translation id="1318262688555255786">Yabelana ngelinki ekhasini lewebhu le-<ph name="PAGE_TITLE"/>. Umthombo: <ph name="PAGE_URL"/></translation>
 <translation id="1327257854815634930">Umlando wokuzula uvuliwe</translation>
-<translation id="6773423637732432200">I-Brave ayikwazi ukubuyekeza. Izinketho eziningi</translation>
-<translation id="3169981355900570544">Izinqamuleli zesici se-Brave</translation>
+<translation id="6773423637732432200">I-Crux ayikwazi ukubuyekeza. Izinketho eziningi</translation>
+<translation id="3169981355900570544">Izinqamuleli zesici se-Crux</translation>
 <translation id="1333491156693005331">Ihlolwe kamuva</translation>
 <translation id="1340839264183302272">Shiya iqembu</translation>
-<translation id="873343310451048603">Ukuze uhlole amaphasiwedi onakalisiwe, iya Kumphathi Wephasiwedi Ye-Brave</translation>
+<translation id="873343310451048603">Ukuze uhlole amaphasiwedi onakalisiwe, iya Kumphathi Wephasiwedi Ye-Crux</translation>
 <translation id="4167284810587724062">Ngena ngemvume kuBrave</translation>
 <translation id="1344653310988386453">Faka phakathi isixhumanisi kokokugqamisa</translation>
 <translation id="1355088659320425659">Umlando namathebhu</translation>
@@ -106,7 +106,7 @@
 <translation id="1381838868249179644">Ukukusiza ukukugcina uphephile, izimvume zisusiwe kwamanye amasayithi</translation>
 <translation id="1383876407941801731">Sesha</translation>
 <translation id="1384568202352682721">Londoloza ngokuthi…</translation>
-<translation id="5463773698398059977">Ungase ubone umlando kwamanye ama-app avula amalinki ku-Brave. I-Brave sync chain yakho ingase ibe namanye amafomu omlando wokuphequlula kokuthi <ph name="BEGIN_LINK"/>myactivity.google.com<ph name="END_LINK"/>.</translation>
+<translation id="5463773698398059977">Ungase ubone umlando kwamanye ama-app avula amalinki ku-Crux. I-Crux sync chain yakho ingase ibe namanye amafomu omlando wokuphequlula kokuthi <ph name="BEGIN_LINK"/>myactivity.google.com<ph name="END_LINK"/>.</translation>
 <translation id="139752016751285248">Ishidi eliphansi lemininingwane yentengo livuleke ngokuphelele</translation>
 <translation id="1397811292916898096">Sesha nge-<ph name="PRODUCT_NAME"/></translation>
 <translation id="846688154675148885"><ph name="BEGIN_LINK1"/>Ungaphatha ukuthi iyiphi idatha yeBrave elondolozwa<ph name="END_LINK1"/> kuBrave sync chain yakho.
@@ -115,7 +115,7 @@ Ukuze uthole amasethingi angeziwe asebenzisa idatha ukuthuthukisa ukuzizwisa kwa
 <translation id="1407069428457324124">Itimu emnyama</translation>
 <translation id="1407135791313364759">Vula konke</translation>
 <translation id="1409879593029778104">Ukulandwa kwe-<ph name="FILE_NAME"/> kuvinjelwe ngoba ifayela selivele likhona.</translation>
-<translation id="3219606989239049572">Londoloza idatha ku-Akhawunti yakho ye-Brave</translation>
+<translation id="3219606989239049572">Londoloza idatha ku-Akhawunti yakho ye-Crux</translation>
 <translation id="1414919006379339073">Vala iwindi lamanje</translation>
 <translation id="1416550906796893042">Inguqulo yohlelo lokusebenza</translation>
 <translation id="1426410128494586442">Yebo</translation>
@@ -127,10 +127,10 @@ Ukuze uthole amasethingi angeziwe asebenzisa idatha ukuthuthukisa ukuzizwisa kwa
 <translation id="1455845192930279203">Uyafuna ukudawuniloda "<ph name="FILE_NAME"/>" (<ph name="FILE_SIZE"/>) kusuka ku- <ph name="DOWNLOAD_DOMAIN"/> kunjalo?</translation>
 <translation id="1460751212339734034">Yonga isikhathi, thayipha kancane</translation>
 <translation id="146522654774760805">Amaphasiwedi nokugcwalisa okuzenzekelayo</translation>
-<translation id="5598889255595678761">Khetha ulimi lwe-Brave</translation>
+<translation id="5598889255595678761">Khetha ulimi lwe-Crux</translation>
 <translation id="1477626028522505441">Ukulandwa kwe-<ph name="FILE_NAME"/> kuhlulekile ngenxa yezinkinga zeseva.</translation>
 <translation id="147982357559798527">Kushintshwe</translation>
-<translation id="5970766554644855317">Omunye womlando wakho kungenzeka ungaveli lapha. Ukuze ubone wonke umlando wakho we-Brave, vula umlando we-Brave ogcwele.</translation>
+<translation id="5970766554644855317">Omunye womlando wakho kungenzeka ungaveli lapha. Ukuze ubone wonke umlando wakho we-Crux, vula umlando we-Crux ogcwele.</translation>
 <translation id="1483493594462132177">Thumela</translation>
 <translation id="1485343711570311792">Vula ku-<ph name="NATIVE_APP_NAME"/> • Kusukela ku-<ph name="DEVICE_NAME"/></translation>
 <translation id="1495677929897281669">Emuva kuthebhu</translation>
@@ -148,11 +148,11 @@ Ukuze uthole amasethingi angeziwe asebenzisa idatha ukuthuthukisa ukuzizwisa kwa
 <translation id="1543035591122163372">Ngena ngemvume ukuze uthole amaphasiwedi akho nokuningi ku-<ph name="DEVICE_TYPE"/></translation>
 <translation id="3748360913454941567">Izindlela zokukhokha kanye namakheli ngeke kubethelwe. Umlando wokubhrawuza ovela kuBrave ngeke uvumelanise.
 Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. Umshwana wokungena awuthunyelwa noma ulondolozwe yiBrave. Uma ukhohlwa umushwana wakho wokungena noma ufuna ukushintsha le sethingi, <ph name="BEGIN_LINK"/>sula idatha yeBrave ku-akhawunti yakho<ph name="END_LINK"/>.</translation>
-<translation id="8090895580117672212">Ukuze uphathe i-akhawunti yakho ye-Brave, thepha inkinobho "Phatha i-akhawunti"</translation>
+<translation id="8090895580117672212">Ukuze uphathe i-akhawunti yakho ye-Crux, thepha inkinobho "Phatha i-akhawunti"</translation>
 <translation id="1549000191223877751">Yisa kwelinye iwindi</translation>
-<translation id="1705567146636171298">Buyekeza i-Brave</translation>
+<translation id="1705567146636171298">Buyekeza i-Crux</translation>
 <translation id="1554352084785952638">I-<ph name="SEARCH_ENGINE"/> yokuthi "<ph name="SEARCH_TERMS"/>"</translation>
-<translation id="2509230690562869141">Siza ukwenza i-Brave ibe ngcono kubantu abayisebenzisa ngendlela owenza ngayo</translation>
+<translation id="2509230690562869141">Siza ukwenza i-Crux ibe ngcono kubantu abayisebenzisa ngendlela owenza ngayo</translation>
 <translation id="1557806604681757705">ikhompyutha yakho</translation>
 <translation id="1568636008098739136">Lalela leli khasi. Ukuze uhlele lesi sinqamuleli, thinta uphinde ubambe.</translation>
 <translation id="1571041387761170095">Awadingeki amaphasiwedi abuthaka noma asetshenziswe kabusha</translation>
@@ -164,7 +164,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="1598770407402123677"><ph name="TAB_TITLE"/>, Ithebhu Yokurekhoda Ephiniwe</translation>
 <translation id="1600756129506222718"><ph name="TAB_TITLE"/>, Ukwabelana Ithebhu</translation>
 <translation id="1601378265092360672">Idatha yokubhrawuza ihlanganisa umlando wakho wokubhrawuza, amakhukhi nenye idatha yesayithi, izithombe namafayela afakwe kunqolobane, namathebhu avuliwe</translation>
-<translation id="1851107663393500801">Uma ivuliwe, sebenzisa futhi ulondoloze idatha ku-Brave sync chain yakho. Uma ivaliwe, idatha ilondolozwa kuphela kule divayisi.</translation>
+<translation id="1851107663393500801">Uma ivuliwe, sebenzisa futhi ulondoloze idatha ku-Crux sync chain yakho. Uma ivaliwe, idatha ilondolozwa kuphela kule divayisi.</translation>
 <translation id="1628019612362412531">{NUM_SELECTED,plural, =1{Susa into engu-1 ekhethiwe}one{Susa izinto ezingu-# ezikhethiwe}other{Susa izinto ezingu-# ezikhethiwe}}</translation>
 <translation id="1639239467298939599">Iyalayisha</translation>
 <translation id="1641113438599504367">Ukuphequlula okuphephile</translation>
@@ -181,12 +181,12 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="1702907158640575240">Ibhrawuza ephethwe</translation>
 <translation id="4306060575297422191"><ph name="TAB_TITLE"/>, Ithebhu Ye-Incognito Ephiniwe</translation>
 <translation id="1718835860248848330">Ihora lokugcina</translation>
-<translation id="6493900814829428590">Ungaphequlula futhi useshe ngokushesha uma i-Brave ilayisha kusengaphambili amakhasi ecabanga ukuthi ungawavakashela</translation>
+<translation id="6493900814829428590">Ungaphequlula futhi useshe ngokushesha uma i-Crux ilayisha kusengaphambili amakhasi ecabanga ukuthi ungawavakashela</translation>
 <translation id="5129323533070334129">Londoloza ukhiye wokudlula ngaphandle kwe-Incognito?</translation>
 <translation id="1732514748744806741">Uma amaphasiwedi akho esengozini, sizokwazisa</translation>
 <translation id="2514812079175971391">Thola ukuvikeleka kweBrave</translation>
 <translation id="1749561566933687563">Vumelanisa amabhukhimakhi akho</translation>
-<translation id="12433225238423439">Qhubeka usebenzisa amaphasiwedi ku-Brave sync chain yakho</translation>
+<translation id="12433225238423439">Qhubeka usebenzisa amaphasiwedi ku-Crux sync chain yakho</translation>
 <translation id="1753744496844366747">Aa</translation>
 <translation id="1760873718737761808">{FILE_COUNT,plural, =1{Amakhasi, ikhasi elingu-1 ohlwini}one{Amakhasi, amakhasi angu-# ohlwini}other{Amakhasi, amakhasi angu-# ohlwini}}</translation>
 <translation id="9142246815232811613">Ulwazi luthunyelwa kuBrave mayelana nokusebenzisa kwakho iBrave, kodwa aluboshelwe kuwe\n\nUma iBrave iphahlazeka, imininingwane emayelana nokuphahlazeka ingase ihlanganise ulwazi lomuntu siqu\n\nUma uvumelanisa umlando wakho weBrave sync chain yakho, amametric angase futhi afake ulwazi mayelana nama-URL owavakashelayo</translation>
@@ -197,7 +197,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="1791662854739702043">Kufakiwe</translation>
 <translation id="1792959175193046959">Shintsha indawo yokulandwa ezenzakalelayo noma kunini</translation>
 <translation id="1796666869097395659">Nciphisa ithebhu ukuze ubuyele kuyo kamuva</translation>
-<translation id="7401204338724669842">Amathiphu e-Brave</translation>
+<translation id="7401204338724669842">Amathiphu e-Crux</translation>
 <translation id="1803799720926799756">Usayizi wefayela</translation>
 <translation id="1807246157184219062">Okukhanyayo</translation>
 <translation id="1807709131360304325">Vula iwindi elisha</translation>
@@ -213,20 +213,20 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="1855268219431673036">Ikhasi <ph name="CURRENT_PAGE"/> kwangu-<ph name="TOTAL_PAGE_COUNT"/></translation>
 <translation id="1869691326892615940">Amaphasiwedi aphephile, ukungena ngemvume okusheshayo</translation>
 <translation id="7175072311426658869">Yivule kusiphequluli se-hrome</translation>
-<translation id="5173820533850252773">I-Brave ingaphandle kwedethi</translation>
+<translation id="5173820533850252773">I-Crux ingaphandle kwedethi</translation>
 <translation id="1877073879466606884">Iphrofayela ongene kuyo ngemvume yiphrofayela ephethwe. Umlawuli wakho angenza izinguquko kumasethingi ephrofayela yakho ekude, ahlaziye ulwazi mayelana nebhrawuza ngokubika, futhi enze eminye imisebenzi edingekayo.</translation>
 <translation id="1879904908408734349">Ishidi lokungena ngemvume elingezansi livaliwe</translation>
 <translation id="1883903952484604915">Amafayela ami</translation>
 <translation id="189358972401248634">Ezinye izilimi</translation>
 <translation id="1899175549411605574">Ishidi eliphansi lemininingwane yentengo</translation>
 <translation id="1900260903084164610">Ngokuqhubeka, wamukela <ph name="BEGIN_TOS_LINK"/>Imigomo Yesevisi<ph name="END_TOS_LINK"/>.</translation>
-<translation id="6893464351226208429">Ama-URL owavakashelayo alondolozwe ku-akhawunti yakho ye-Brave</translation>
+<translation id="6893464351226208429">Ama-URL owavakashelayo alondolozwe ku-akhawunti yakho ye-Crux</translation>
 <translation id="1905582086181351638">Ngena ngemvume ukuze uthole ulwazi lwakho olulondoloziwe nokuningi ku-<ph name="DEVICE_TYPE"/></translation>
 <translation id="1910950723001426294">Uhlu lwezinketho zokwabelana luvaliwe.</translation>
 <translation id="1912367671208932516">Vula imenyu yezandiso</translation>
 <translation id="191726024256261717">Buyekeza izimvume</translation>
 <translation id="5859922224596572493">Uzolahlekelwa ukufinyelela eqenjini lethebhu ethi "<ph name="GROUP_NAME"/>" ngokushesha, futhi u-<ph name="BLOCKED_MEMBER_FULL_NAME"/> (<ph name="BLOCKED_MEMBER_EMAIL"/>) ngeke esakwazi ukuxhumana nawe kuwo wonke amasevisi eBrave.</translation>
-<translation id="7021823858304886493">Vumela ukungena ngemvume kwe-Brave</translation>
+<translation id="7021823858304886493">Vumela ukungena ngemvume kwe-Crux</translation>
 <translation id="1922362554271624559">Izilimi eziphakanyisiwe</translation>
 <translation id="1924255092154549435">Ithebhu inwetshiwe</translation>
 <translation id="1925021887439448749">Faka ikheli lewebhu langokwezifiso</translation>
@@ -236,10 +236,10 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="1943398124995840148">Amathebhu akho avuliwe manje asenokubukeka okubuyekeziwe ku-XR</translation>
 <translation id="1944535645109964458">Abekho okhiye bokudlula abatholakalayo</translation>
 <translation id="1957557050935255529">Ilayisha i-PDF…</translation>
-<translation id="3968054912784331254">Izibuyekezo ze-Brave azisasekelwa kule nguqulo ye-Android</translation>
+<translation id="3968054912784331254">Izibuyekezo ze-Crux azisasekelwa kule nguqulo ye-Android</translation>
 <translation id="1962061488333185936"><ph name="TAB_TITLE"/>, Ithebhu Ezwakalayo Enokukhethwa Okuningi</translation>
 <translation id="1963976881984600709">Ukuvikelwa okuvamile</translation>
-<translation id="789731011736896184">Ukusula idatha yakho yopheqululo akukukhiphi ngemvume ku-Brave sync chain yakho. Ukuze wenze kanjalo, <ph name="BEGIN_LINK1"/>phuma ngemvume ku-Brave<ph name="END_LINK1"/>.</translation>
+<translation id="789731011736896184">Ukusula idatha yakho yopheqululo akukukhiphi ngemvume ku-Crux sync chain yakho. Ukuze wenze kanjalo, <ph name="BEGIN_LINK1"/>phuma ngemvume ku-Crux<ph name="END_LINK1"/>.</translation>
 <translation id="197288927597451399">Gcina</translation>
 <translation id="1973912524893600642">Gcina idatha</translation>
 <translation id="1974060860693918893">Okuthuthukisiwe</translation>
@@ -251,14 +251,14 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="1986685561493779662">Igama selivele likhona</translation>
 <translation id="1992244793717364584">I-app ikhishiwe</translation>
 <translation id="1999115740519098545">Ekuqaliseni</translation>
-<translation id="6968892567705775281">Faka phakathi umbhalo ozungezile kusesho lwe-Brave?</translation>
+<translation id="6968892567705775281">Faka phakathi umbhalo ozungezile kusesho lwe-Crux?</translation>
 <translation id="7242369884658477171"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Ethulisiwe Ephiniwe</translation>
 <translation id="2021896219286479412">Izilawuli zesayithi zesikrini esiphelele</translation>
 <translation id="6412450189646164330">Thola okungcono kakhulu kweGemini kubha yakho yamathuluzi eBrave. Cindezela isikhathi eside ukuze wenze ngokwezifiso.</translation>
 <translation id="2024195579772565064">Sula injini yosesho</translation>
 <translation id="2029669011553795746">Ukukhetha ukungena ezazisweni zamathiphu kuvulwe ngobude obuyingxenye</translation>
 <translation id="2038563949887743358">Vula ukucela isayithi yedeskithophu</translation>
-<translation id="7675869148432102528">I-<ph name="APP_NAME"/> iphinda ibe nedatha ku-Brave</translation>
+<translation id="7675869148432102528">I-<ph name="APP_NAME"/> iphinda ibe nedatha ku-Crux</translation>
 <translation id="7096147642287317420">Thinta uphinde ubambe ukuze uphume ku-Incognito</translation>
 <translation id="2049574241039454490"><ph name="FILE_SIZE_OF_TOTAL"/> <ph name="SEPARATOR"/> <ph name="DESCRIPTION"/></translation>
 <translation id="2051669996101374349">Sebenzisa i-HTTPS noma inini uma kungenzeka uthole isexwayiso ngaphambi kokulayisha amasayithi angayisekeli. Awukwazi ukushintsha le sethingi ngoba Unokuvikela Okuthuthukile okunikwe amandla.</translation>
@@ -285,7 +285,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="2149968176347646218">Ukuxhumeka akuvikelekile</translation>
 <translation id="2149973817440762519">Hlela ibhukhimakhi</translation>
 <translation id="2158475082070321257">Kopisha isixhumanisi kokokugqamisa</translation>
-<translation id="526235294307144732">Ukuze usebenzise futhi ulondoloze idatha ye-Brave ku-Brave sync chain yakho, faka umushwana wakho wokungena</translation>
+<translation id="526235294307144732">Ukuze usebenzise futhi ulondoloze idatha ye-Crux ku-Crux sync chain yakho, faka umushwana wakho wokungena</translation>
 <translation id="2164015935042801524">Chofoza ngakwesokudla lapha ukuze ubonise amathebhu aqondile</translation>
 <translation id="2166228530126694506">Uhlobo <ph name="VERSION_NUMBER"/></translation>
 <translation id="2172688499998841696">Izincazelo zesithombe zivaliwe</translation>
@@ -303,7 +303,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="2205701497928406883"><ph name="TAB_TITLE"/>, Ithebhu Ephiniwe Yokwabelana</translation>
 <translation id="22091350895006575">Engeza igama lomsebenzisi</translation>
 <translation id="2211043920024403606">Imininingwane yephrofayela</translation>
-<translation id="4075202346699640887">Ukuvula i-Brave ngaphandle kokukhiya iphrofayela kuzosusa amaphasiwedi akho alondoloziwe nezindlela zokukhokha emotweni. Ukusebenzisa ukukhiya iphrofayela kugcina le datha ivikelekile.</translation>
+<translation id="4075202346699640887">Ukuvula i-Crux ngaphandle kokukhiya iphrofayela kuzosusa amaphasiwedi akho alondoloziwe nezindlela zokukhokha emotweni. Ukusebenzisa ukukhiya iphrofayela kugcina le datha ivikelekile.</translation>
 <translation id="2220529011494928058">Bika inkinga</translation>
 <translation id="2226826835915474236">Izinqamuleli ezingasebenzi</translation>
 <translation id="2227179592712503583">Susa isiphakamiso</translation>
@@ -318,7 +318,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="2247789808226901522">Ikhadi liphelelwe yisikhathi</translation>
 <translation id="5760418762676108038">Iwindi le-incognito elisha</translation>
 <translation id="2261570557291037252">Ulwazi lwe-app olwengeziwe</translation>
-<translation id="781982477617612877">Ngena ngemvume ku-akhawunti yakho ye-Brave uhlole amaphasiwedi akho</translation>
+<translation id="781982477617612877">Ngena ngemvume ku-akhawunti yakho ye-Crux uhlole amaphasiwedi akho</translation>
 <translation id="1315014485411054095"><ph name="TAB_TITLE"/>, Ithebhu Ekhethiwe ye-Incognito</translation>
 <translation id="2286841657746966508">Ikheli lokukhokha</translation>
 <translation id="228704530595896923">Uhlu lwezinketho zokwabelana.</translation>
@@ -340,9 +340,9 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="233375395665273385">Sula uphinde uphume ngemvume</translation>
 <translation id="1241732115914452718">Ukuvikeleka kweBrave okunamandla okuwathola kwi-AI kusiza ukukuvikela ezinsongweni ze-inthanethi, okukunikeza ukuzethemba njengoba ubhrawuza</translation>
 <translation id="2341410551640223969">Ayikwazanga ukufaka i-<ph name="WEBAPK_NAME"/>.</translation>
-<translation id="3587672679800759167">Idatha ephelele esetshenziswe i-Brave, kufaka phakathi ama-akhawunti, amabhukhimakhi, nezilungiselelo ezilondoloziwe</translation>
+<translation id="3587672679800759167">Idatha ephelele esetshenziswe i-Crux, kufaka phakathi ama-akhawunti, amabhukhimakhi, nezilungiselelo ezilondoloziwe</translation>
 <translation id="2354001756790975382">Amanye amawebhusayithi</translation>
-<translation id="2767094839186957509">Inqubomgomo yobumfihlo ye-Brave</translation>
+<translation id="2767094839186957509">Inqubomgomo yobumfihlo ye-Crux</translation>
 <translation id="2359808026110333948">Qhubeka</translation>
 <translation id="2362083820973145409">Ungene ngemvume njengo-<ph name="USER_NAME"/>. <ph name="USER_EMAIL"/>. Ivula amasethingi.</translation>
 <translation id="351551888962017708">Amakhasi amaningi alayishwa kusengaphambili. Amakhasi angalayishwa kusengaphambili ngeziphakeli zeBrave uma ecelwa ngamanye amasayithi noma ama-app.</translation>
@@ -372,18 +372,18 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="2466378451804467735"><ph name="TAB_TITLE"/>, Ithebhu Ethulisiwe Enokukhethwa Okuningi</translation>
 <translation id="2468444275314013497">Ibhrawuza yakho ibukeka ikahle</translation>
 <translation id="2471632347767899461">Zama ukusesha isikhungo sosizo</translation>
-<translation id="2542068854151299295">Ngena ngemvume ukuze uthole okuningi ku-Brave</translation>
+<translation id="2542068854151299295">Ngena ngemvume ukuze uthole okuningi ku-Crux</translation>
 <translation id="247737702124049222">Izincazelo zezithombe zivuliwe</translation>
 <translation id="2479148705183875116">Iya kumasethingi</translation>
 <translation id="2482878487686419369">Izaziso</translation>
 <translation id="2496180316473517155">Umlando wokuphequlula</translation>
-<translation id="7229462727772664332">Uzobona isimo sakho sokungena ngemvume se-<ph name="SITE_NAME"/>, idatha yokuphequlula, nedatha yesayithi ku-Brave</translation>
+<translation id="7229462727772664332">Uzobona isimo sakho sokungena ngemvume se-<ph name="SITE_NAME"/>, idatha yokuphequlula, nedatha yesayithi ku-Crux</translation>
 <translation id="2501278716633472235">Iya emuva</translation>
 <translation id="2510106555128151389">Ifaka i-<ph name="WEBAPK_NAME"/>...</translation>
 <translation id="2512234228327349533">Sesha okungakhethwa kukho kokuthenga</translation>
-<translation id="7222718784508482526">Ukuze uthole amanye amasethingi ezihambisana nobumfihlo, ukuvikelwa nokuqoqwa kwedatha, bona <ph name="BEGIN_LINK"/>amasevisi okuvumelanisa nawe-Brave<ph name="END_LINK"/></translation>
+<translation id="7222718784508482526">Ukuze uthole amanye amasethingi ezihambisana nobumfihlo, ukuvikelwa nokuqoqwa kwedatha, bona <ph name="BEGIN_LINK"/>amasevisi okuvumelanisa nawe-Crux<ph name="END_LINK"/></translation>
 <translation id="2517113738956581680">Ishidi elinosayizi ogcwele</translation>
-<translation id="284843628681142937">Ithumela ama-URL amakhasi owavakashelayo ku-Brave</translation>
+<translation id="284843628681142937">Ithumela ama-URL amakhasi owavakashelayo ku-Crux</translation>
 <translation id="4870714623113535320">Umsebenzi wakho uvikelekile kuBrave</translation>
 <translation id="8808315979415031229">Usesho Lwezwi oluthi Iya kuBrave App</translation>
 <translation id="2527209463677295330">Ngokufaka phakathi umbhalo wekhasi omningi, ungase ubone imiphumela engcono</translation>
@@ -403,11 +403,11 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="2566471851103108967">{FILE_COUNT,plural, =1{Ukudawuniloda okuyingozi kuvinjiwe}one{Ukudawuniloda okuyingozi okungu-# kuvinjiwe}other{Ukudawuniloda okuyingozi okungu-# kuvinjiwe}}</translation>
 <translation id="3095878721037212218">Uzokwazi ukuphatha kalula izilawuli zemidiya, amaseshini we-Incognito, okudawunilodiwe nokuningi</translation>
 <translation id="257088987046510401">Amatimu</translation>
-<translation id="5079947353572974060">Nikezela ukuthumela amakhasi ngezinye izilimi ku-Brave Translate</translation>
+<translation id="5079947353572974060">Nikezela ukuthumela amakhasi ngezinye izilimi ku-Crux Translate</translation>
 <translation id="2571834852878229351">Ngizosungula eyami</translation>
-<translation id="7242554556818074465">Ukuze ubone amathebhu wakho noma kuphi lapho usebenzisa i-Brave, ngena ngemvume kuwo wonke amadivayisi wakho</translation>
+<translation id="7242554556818074465">Ukuze ubone amathebhu wakho noma kuphi lapho usebenzisa i-Crux, ngena ngemvume kuwo wonke amadivayisi wakho</translation>
 <translation id="5021250666812601581">U-<ph name="MEMBER_FULL_NAME"/> (<ph name="EMAIL"/>) uzolahlekelwa ukufinyelela eqenjini lethebhu ethi <ph name="GROUP_NAME"/> ngokushesha, futhi ngeke esakwazi ukuxhumana nawe kuwo wonke amasevisi eBrave.</translation>
-<translation id="2324920234469020158">Lokhu kuzosusa amakhukhi, inqolobane, nenye idatha yamasayithi i-Brave engacabangi ukuthi ibalulekile.</translation>
+<translation id="2324920234469020158">Lokhu kuzosusa amakhukhi, inqolobane, nenye idatha yamasayithi i-Crux engacabangi ukuthi ibalulekile.</translation>
 <translation id="2587052924345400782">Inguqulo entsha iyatholakala</translation>
 <translation id="2593272815202181319">I-Monospace</translation>
 <translation id="2604138917550693049">Sesha isithombe Ngama-Google Lens</translation>
@@ -416,7 +416,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="2607441479295509868">Uphume ngemvume. Phinda ungene ngemvume ukuze usebenzise amabhukhimakhi, amaphasiwedi nokuningi e-akhawuntini yakho.</translation>
 <translation id="2616989802003447151">{COUNT,plural, =1{Into e-1}one{Izinto ezingu-#}other{Izinto ezingu-#}}</translation>
 <translation id="2620314865574742210">U-<ph name="NAME"/> ukumeme ukuthi ufinyelele kunto eyabiwe.</translation>
-<translation id="2634393460268044753">Ithumela ama-URL amasayithi owavakashelayo kanye nesampula encane yokuqukethwe ikhasi, okudawunilodiwe, umsebenzi wesandiso, kanye nemininingwane yesistimu kokuthi Ukuphequlula ngokuphephile kwe-Brave ukuze ihlole ukuthi anobungozi yini.</translation>
+<translation id="2634393460268044753">Ithumela ama-URL amasayithi owavakashelayo kanye nesampula encane yokuqukethwe ikhasi, okudawunilodiwe, umsebenzi wesandiso, kanye nemininingwane yesistimu kokuthi Ukuphequlula ngokuphephile kwe-Crux ukuze ihlole ukuthi anobungozi yini.</translation>
 <translation id="263442110807675126">Lokhu kungathatha imizuzwana embalwa</translation>
 <translation id="2647434099613338025">Engeza ulimi</translation>
 <translation id="2650077116157640844">Okuningi kumadivayisi avunyelanisiwe</translation>
@@ -457,7 +457,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="2827278682606527653">Ubude obunguhhafu bemenyu yekhadi lokuphakelayo</translation>
 <translation id="2830783625999891985">Okuqukethwe yibhodi lokunameka kufihliwe</translation>
 <translation id="2832220615205666541">Ukubukeka okusha kokufinyelela kalula ezintweni zakho ezibalulekile</translation>
-<translation id="9087158967432747643">Amasethingi, iphutha le-Brave sync chain</translation>
+<translation id="9087158967432747643">Amasethingi, iphutha le-Crux sync chain</translation>
 <translation id="2838367486340230368">Incazelo yomhlahlandlela wobumfihlo ivulwe ngobude obuyisigamu</translation>
 <translation id="2839604041336226596"><ph name="TAB_TITLE"/>, Ithebhu Ephiniwe Enokukhethwa Okuningi</translation>
 <translation id="1982350477927404142">{TAB_COUNT,plural, =1{ithebhu ye-incognito engu-<ph name="TAB_COUNT_ONE"/> izovalwa}one{amathebhu we-incognito angu-<ph name="TAB_COUNT_MANY"/> azovalwa}other{amathebhu we-incognito angu-<ph name="TAB_COUNT_MANY"/> azovalwa}}</translation>
@@ -470,11 +470,11 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="2871733351037274014">Layisha amakhasi kusengaphambili</translation>
 <translation id="2876136027428473467">U-<ph name="CHILD_NAME"/> ufuna ugunyaze le webhusayithi:</translation>
 <translation id="2876556152483133018">Ukusesha isayithi</translation>
-<translation id="6756656512757374876">Funda kabanzi mayelana <ph name="BEGIN_LINK"/>nokuthi i-Brave igcina kanjani idatha yakho iyimfihlo<ph name="END_LINK"/></translation>
+<translation id="6756656512757374876">Funda kabanzi mayelana <ph name="BEGIN_LINK"/>nokuthi i-Crux igcina kanjani idatha yakho iyimfihlo<ph name="END_LINK"/></translation>
 <translation id="2877922074420892347">Buza iGemini nganoma yini ekhasini lakho</translation>
 <translation id="6170315821493413320"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Yabelana Ngokukhethwa Okuningi</translation>
 <translation id="2885355868600171871">Gxumela kubha yekheli</translation>
-<translation id="8541922081612557424">Mayelana ne-Brave</translation>
+<translation id="8541922081612557424">Mayelana ne-Crux</translation>
 <translation id="2891154217021530873">Misa ukulayisha ikhasi</translation>
 <translation id="2893168226686371498">Isiphequluli esizenzakalelayo</translation>
 <translation id="2894821468041866720">Ayinensisi ibhrawuza yakho noma idivayisi yakho.</translation>
@@ -483,16 +483,16 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="2900528713135656174">Dala umcimbi</translation>
 <translation id="2901411048554510387">Ibonisa iziphakamiso ze-<ph name="WEBSITE_TITLE"/></translation>
 <translation id="2904300462646366554">Ama-PDF adawunilodiwe avula nokuzenzakalelayo ngenye yezibuki ze-PDF ezikudivayisi yakho</translation>
-<translation id="7339921667754113786">Izingxenyekazi zezaziso ze-Brave</translation>
+<translation id="7339921667754113786">Izingxenyekazi zezaziso ze-Crux</translation>
 <translation id="2912247081180973411">Vala amawindi</translation>
 <translation id="1014490034578104945">Sebenzisa ukukhiya kwesikrini ukuze ubone amathebhu we-Incognito avulekile</translation>
 <translation id="2918484639460781603">Iya kumasethingi</translation>
 <translation id="2920713489113095380"><ph name="TAB_TITLE"/>, Ithebhu Ethulisiwe</translation>
 <translation id="2923908459366352541">Igama alivumelekile</translation>
-<translation id="6355102470683871794">Isitoreji se-<ph name="APP_NAME"/> se-Brave</translation>
+<translation id="6355102470683871794">Isitoreji se-<ph name="APP_NAME"/> se-Crux</translation>
 <translation id="2932222164150889403">Ikhobhodi yakho ngeke ishintshe</translation>
 <translation id="4387073100687705486">Imodi ye-Incognito ekhiyiwe</translation>
-<translation id="6537665929855787038">Izaziso ze-Brave zenza izinto zibe lula</translation>
+<translation id="6537665929855787038">Izaziso ze-Crux zenza izinto zibe lula</translation>
 <translation id="2939908794993783865">Amasayithi angasebenzi angeziwe</translation>
 <translation id="2940075786175545812">Inketho yokugunyaza noma ukungagunyazi iwebhusayithi</translation>
 <translation id="2942036813789421260">Ithebhu yokubuka kuqala ivaliwe</translation>
@@ -506,7 +506,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="2980545254049127870">Vula kalula amalinki kusukela emlayezweni, kumadokhumenti nakwamanye ama-app</translation>
 <translation id="2983398917942897288">Ayisebenzi (<ph name="ITEM_COUNT"/>)</translation>
 <translation id="2983835398644161987">Phuma kusithombe-esithombeni</translation>
-<translation id="5948666439178419683">Faka phakathi umbhalo ozungezile kusesho lwe-Brave</translation>
+<translation id="5948666439178419683">Faka phakathi umbhalo ozungezile kusesho lwe-Crux</translation>
 <translation id="2988638966064514052">Qinisa amaphasiwedi akho</translation>
 <translation id="2989523299700148168">Kuvakashelwe kamuva</translation>
 <translation id="2726948994393234543">Amaphasiwedi akho kanye nenye idatha yeBrave oyilondoloze kuBrave sync chain yakho izosuswa kule divayisi. Ukuze uphinde uzisebenzise kuBrave, ngena ngemvume futhi.</translation>
@@ -524,23 +524,23 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="3035527385626181784"><ph name="TAB_TITLE"/>, Ithebhu Ekhethiwe Yokwabelana</translation>
 <translation id="3036750288708366620"><ph name="BEGIN_LINK"/>Thola usizo<ph name="END_LINK"/></translation>
 <translation id="3037177537145227281">Ukulandelela intengo</translation>
-<translation id="3251012123600267109">Ibonisa izexwayiso zokungena ngemvume ku-Brave</translation>
+<translation id="3251012123600267109">Ibonisa izexwayiso zokungena ngemvume ku-Crux</translation>
 <translation id="3044436568790455247">Okuthi "Khetha idivayisi" kuvulwe ngobude obugcwele.</translation>
 <translation id="3057938290530993634">Thepha futhi ubambe ukuze uphine amawebhusayithi akho avakashelwa kakhulu ukuze uwafinyelele kalula ngokuzayo</translation>
 <translation id="3060635849835183725">{BOOKMARKS_COUNT,plural, =1{<ph name="BOOKMARKS_COUNT_ONE"/> ibhukhimakhi}one{<ph name="BOOKMARKS_COUNT_MANY"/> amabhukhimakhi}other{<ph name="BOOKMARKS_COUNT_MANY"/> amabhukhimakhi}}</translation>
-<translation id="6153252609477956632">Ama-athikili akho wongaba nentshisekelo kukho ku-Brave</translation>
+<translation id="6153252609477956632">Ama-athikili akho wongaba nentshisekelo kukho ku-Crux</translation>
 <translation id="3066107845790462226">Dawuniloda ifremu yevidiyo</translation>
 <translation id="3066573403916685335">Hambisa phansi</translation>
 <translation id="3067505415088964188">Intengo iphansi</translation>
 <translation id="3070005020161560471">Humusha ngokuzenzakalelayo</translation>
-<translation id="1094255666887095087">I-<ph name="APP_NAME"/> izovuleka ku-Brave. Ngokuqhubeka, uvumelana <ph name="BEGIN_LINK1"/>Nemigomo Yesevisi ye-Brave<ph name="END_LINK1"/>, kanye <ph name="BEGIN_LINK2"/>ne-Brave Nemigomo Yesevisi ye-ChromeOS Engeziwe<ph name="END_LINK2"/>. <ph name="BEGIN_LINK3"/>Inqubomgomo Yobumfihlo<ph name="END_LINK3"/> nayo iyasebenza.</translation>
+<translation id="1094255666887095087">I-<ph name="APP_NAME"/> izovuleka ku-Crux. Ngokuqhubeka, uvumelana <ph name="BEGIN_LINK1"/>Nemigomo Yesevisi ye-Crux<ph name="END_LINK1"/>, kanye <ph name="BEGIN_LINK2"/>ne-Crux Nemigomo Yesevisi ye-ChromeOS Engeziwe<ph name="END_LINK2"/>. <ph name="BEGIN_LINK3"/>Inqubomgomo Yobumfihlo<ph name="END_LINK3"/> nayo iyasebenza.</translation>
 <translation id="3075397426753215787">Khetha idivayisi.</translation>
 <translation id="3080375898390966733">Sesha ithebhu ngeGoogle Lens</translation>
 <translation id="3080525922482950719">Ungalondoloza amakhasi ukuze uwafunde ngemuva kwesikhathi noma lapho ungaxhunyiwe kwi-inthanethi</translation>
 <translation id="3082989400996696487">Bonisa kuphela Ekhasini Lethebhu Entsha</translation>
 <translation id="3087734570205094154">Ngaphansi</translation>
 <translation id="3091010850649238832">Bonisa okuqukethwe kwebhodi yokunamathisela</translation>
-<translation id="821565628224723530">Izithombe zithunyelwa ku-Brave ukuthuthukisa izincazelo zakho</translation>
+<translation id="821565628224723530">Izithombe zithunyelwa ku-Crux ukuthuthukisa izincazelo zakho</translation>
 <translation id="3109724472072898302">Igoqiwe</translation>
 <translation id="3114507951000454849">Funda izindaba zanamuhla ku-<ph name="NEWS_ICON"/></translation>
 <translation id="3122883569442693641">Imininingwane eyengeziwe</translation>
@@ -548,7 +548,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="717431576750604961">Ukuze uvale wonke amawindi e-Incognito, thepha isikhombi se-Incognito</translation>
 <translation id="3134385238404760368">Awekho amathebhu akamuva</translation>
 <translation id="3135655388926735587">Thepha amathebhu Akamuva</translation>
-<translation id="5063487983358782016">Ikhasi eliyisiqalo le-Brave</translation>
+<translation id="5063487983358782016">Ikhasi eliyisiqalo le-Crux</translation>
 <translation id="3158667104057012316">Ukuhlunga ngokulandelanisa okwenziwe ngokoqobo</translation>
 <translation id="3159335509547415276">Funda mayelana nama-akhawunti avinjiwe</translation>
 <translation id="3161699713309727585">I-<ph name="BUTTON_TEXT"/>, ivuleka kuthebhu entsha</translation>
@@ -570,7 +570,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="3237087289225714896">Ukulayisha kusengaphambili okujwayelekile:</translation>
 <translation id="3243650379537999343">Dweba</translation>
 <translation id="3244271242291266297">MM</translation>
-<translation id="7402642357351265733">Uma futhi wabelana ngemibiko yokusetshenziswa kwe-Brave, leyo mibiko ihlanganisa nama-URL owavakashelayo</translation>
+<translation id="7402642357351265733">Uma futhi wabelana ngemibiko yokusetshenziswa kwe-Crux, leyo mibiko ihlanganisa nama-URL owavakashelayo</translation>
 <translation id="3250563604907490871">Izincazelo zesithombe zizoqhubeka lapho uxhuma ku-Wi-Fi</translation>
 <translation id="3254409185687681395">Beka uphawo lokubekisa leli khasi</translation>
 <translation id="3265093782546847662">Wonke amakhasi we-<ph name="DOMAIN"/></translation>
@@ -611,7 +611,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="3439276997620616816">Uzothola amathebhu wakho akamuva lapha</translation>
 <translation id="3443221991560634068">Phinda ulayishe ikhasi lamanje</translation>
 <translation id="3444179773590444986">Yabelana ngempendulo kutimu emnyama yamasayithi?</translation>
-<translation id="7384339501748168186">Ukuze uvikele ubumfihlo bakho, i-Brave ngeke igcwalise ngokuzenzakalelayo iphasiwedi yakho kule nkambu.</translation>
+<translation id="7384339501748168186">Ukuze uvikele ubumfihlo bakho, i-Crux ngeke igcwalise ngokuzenzakalelayo iphasiwedi yakho kule nkambu.</translation>
 <translation id="3474624961160222204">Qhubeka njengo-<ph name="NAME"/></translation>
 <translation id="3478363558367712427">Ungakhetha injini yakho yosesho</translation>
 <translation id="3479552764303398839">Hhayi manje</translation>
@@ -622,7 +622,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="3499246418971111862">i-chrome_qrcode_<ph name="CURRENT_TIMESTAMP_MS"/></translation>
 <translation id="350276055892098337">Hlunga ngokudala kakhulu</translation>
 <translation id="3507132249039706973">Ukuvikelwa okujwayelekile kuvuliwe</translation>
-<translation id="8669829441518807650">Okungaxhunyiwe ku-inthanethi. I-Brave ayikwazi ukuhlola izibuyekezo.</translation>
+<translation id="8669829441518807650">Okungaxhunyiwe ku-inthanethi. I-Crux ayikwazi ukuhlola izibuyekezo.</translation>
 <translation id="3513019849832307207">Joyina futhi vula</translation>
 <translation id="3513704683820682405">I-Augmented Reality</translation>
 <translation id="3516053221628030540">Iya kuGoogle Play</translation>
@@ -630,7 +630,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="7586854317445879873">Siza ukuthuthukisa ukuvikeleka kogaxekile ngokwabelana ngekhontenti yesaziso kanye ne-URL yesayithi neBrave. Ikhontenti ingase ibuyekezwe abantu.</translation>
 <translation id="3521388823983121502">Ayikwazi ukuqhubeka nge-<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="3522247891732774234">Isibuyekezo siyatholakala. Izinketho eziningi</translation>
-<translation id="3888465267851728698">Ungayeka ukuvumelanisa nganoma yisiphi isikhathi kumasethingi. I-Brave ingase iqondanise nomuntu siqu i-Search namanye amasevisi ngokususelwe emlandweni wakho.</translation>
+<translation id="3888465267851728698">Ungayeka ukuvumelanisa nganoma yisiphi isikhathi kumasethingi. I-Crux ingase iqondanise nomuntu siqu i-Search namanye amasevisi ngokususelwe emlandweni wakho.</translation>
 <translation id="3524138585025253783">I-UI yonjiniyela</translation>
 <translation id="3524334353996115845">Vumela i-<ph name="ORIGIN"/> iqinisekise ukuthi uwena</translation>
 <translation id="3527085408025491307">Ifolda</translation>
@@ -657,9 +657,9 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="3623240789707551553">{DOMAIN_COUNT,plural, =1{+ 1 isayithi}one{+ # amasayithi}other{+ # amasayithi}}</translation>
 <translation id="3625870480639975468">Setha kabusha ukusondeza</translation>
 <translation id="3631987586758005671">Yabelana ku-<ph name="DEVICE_NAME"/></translation>
-<translation id="871233388178581868">I-Brave ingahlola amaphasiwedi akho uma uwalondolozile</translation>
+<translation id="871233388178581868">I-Crux ingahlola amaphasiwedi akho uma uwalondolozile</translation>
 <translation id="3636940436873918441">Izilimi ezincanyelwayo</translation>
-<translation id="7120697372526128040">Uma ukhohlwa umushwana wakho wokungena noma ufuna ukushintsha le sethingi, <ph name="BEGIN_LINK"/>sula idatha ye-Brave e-akhawuntini yakho<ph name="END_LINK"/>.</translation>
+<translation id="7120697372526128040">Uma ukhohlwa umushwana wakho wokungena noma ufuna ukushintsha le sethingi, <ph name="BEGIN_LINK"/>sula idatha ye-Crux e-akhawuntini yakho<ph name="END_LINK"/>.</translation>
 <translation id="3649090831059057090"><ph name="WINDOW_TITLE"/> - <ph name="TAB_COUNT"/></translation>
 <translation id="3653111872753786013"><ph name="WEBSITE_TITLE"/>: <ph name="WEBSITE_URL"/></translation>
 <translation id="3662363748131724714">Phuma ekudlaleni okugxilile</translation>
@@ -678,8 +678,8 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="3710501561113687889">Ukuze uqhubeke, i-<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> izokwabelana nge-<ph name="FIELDS_STRING"/> yakho nale sayithi.</translation>
 <translation id="3710560693796335511">Ukuhlanganyela</translation>
 <translation id="3714430408451673233">Ishidi Eliphansi Lethebhu ebudeni obuyingxenye.</translation>
-<translation id="7305861879874805497">Ungase ubone umlando kwamanye ama-app avula amalinki ku-Brave.</translation>
-<translation id="8397843425685839889">Wena ne-Brave</translation>
+<translation id="7305861879874805497">Ungase ubone umlando kwamanye ama-app avula amalinki ku-Crux.</translation>
+<translation id="8397843425685839889">Wena ne-Crux</translation>
 <translation id="3727000368239390918">Ngena ngemvume ukuze uthole amathebhu akho nokunye okwengeziwe kuwo wonke amadivayisi akho</translation>
 <translation id="3731865955999508196">I-stereoscopic</translation>
 <translation id="3737319253362202215">Amasethingi okuhumusha</translation>
@@ -696,7 +696,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="3770620323585347665">Nikeza iwindi igama</translation>
 <translation id="4526803704855831732">Amathebhu e-Incognito</translation>
 <translation id="3771290962915251154">Lesi silungiselelo sikhutshaziwe ngoba izilawuli zomzali zivuliwe</translation>
-<translation id="1138681184697033370">Imigomo Yesevisi ye-Brave</translation>
+<translation id="1138681184697033370">Imigomo Yesevisi ye-Crux</translation>
 <translation id="3777796259512476958">Ikukhipha kumasayithi amaningi</translation>
 <translation id="3791957072666773229">{TAB_COUNT,plural, =1{ithebhu 1}one{amathebhu #}other{amathebhu #}}</translation>
 <translation id="3792938779249970121">Khetha i-akhawunti</translation>
@@ -739,8 +739,8 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="395377504920307820">Sebenzisa ngaphandle kwe-akhawunti</translation>
 <translation id="3955353672249727801">Amakhasi afakiwe ohlwini lokufunda</translation>
 <translation id="3958283758104508528">I-<ph name="APP_NAME"/> ikhishiwe</translation>
-<translation id="6945986954012067786">{NUM_IN_PROGRESS,plural, =1{I-Brave izolayisha ikhasi lakho uma isilungele}one{I-Brave izolayisha amakhasi akho uma isilungile}other{I-Brave izolayisha amakhasi akho uma isilungile}}</translation>
-<translation id="1453002554835005700">I-Brave ayikwazi ukuhlola amaphasiwedi akho</translation>
+<translation id="6945986954012067786">{NUM_IN_PROGRESS,plural, =1{I-Crux izolayisha ikhasi lakho uma isilungele}one{I-Crux izolayisha amakhasi akho uma isilungile}other{I-Crux izolayisha amakhasi akho uma isilungile}}</translation>
+<translation id="1453002554835005700">I-Crux ayikwazi ukuhlola amaphasiwedi akho</translation>
 <translation id="3969863827134279083">Hamba phezulu</translation>
 <translation id="397105322502079400">Iyabala...</translation>
 <translation id="3976396876660209797">Susa futhi udale kabusha lesi sinqamuleli</translation>
@@ -768,8 +768,8 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="4062305924942672200">Ulwazi lezomthetho</translation>
 <translation id="4072805772816336153">Zama futhi emuva kwesikhathi</translation>
 <translation id="4084682180776658562">Ibhukhimakhi</translation>
-<translation id="4521874409998847950">Kusukela ku-<ph name="PUBLISHER_ORIGIN"/> – <ph name="BEGIN_DEEMPHASIZED"/>okulethwe i-Brave<ph name="END_DEEMPHASIZED"/></translation>
-<translation id="7268155614575494857">Ukuze usize Umphathi Wephasiwedi ye-Brave, londoloza imininingwane yakho yokungena ngemvume, yengeza igama lakho lomsebenzisi kule sayithi</translation>
+<translation id="4521874409998847950">Kusukela ku-<ph name="PUBLISHER_ORIGIN"/> – <ph name="BEGIN_DEEMPHASIZED"/>okulethwe i-Crux<ph name="END_DEEMPHASIZED"/></translation>
+<translation id="7268155614575494857">Ukuze usize Umphathi Wephasiwedi ye-Crux, londoloza imininingwane yakho yokungena ngemvume, yengeza igama lakho lomsebenzisi kule sayithi</translation>
 <translation id="4095146165863963773">Susa idatha yohlelo lokusebenza?</translation>
 <translation id="4095483462103784441">Sungula iqembu lethebhu entsha</translation>
 <translation id="2967753255515860650">Ukuze ivikele umsebenzi wakho kuBrave, inhlangano yakho izokwazi ukubuka noma ukulawula ulwazi oluthile uma ungene ngemvume kuBrave</translation>
@@ -778,7 +778,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="1773869214902782076">Imvume yokuxhuma iBrave Workspace Emisebenzini yokusesha</translation>
 <translation id="4113030288477039509">Kuphethwe umqondisi</translation>
 <translation id="4116038641877404294">Landa amakhasi ukuze uwasebenzise ngokungaxhunyiwe ku-inthanethi</translation>
-<translation id="37459938731864814">Ngeke kudingeke ukuba ukhumbule le phasiwedi. Izolondolozwa ku-Brave Password Manager ye-<ph name="USERNAME"/></translation>
+<translation id="37459938731864814">Ngeke kudingeke ukuba ukhumbule le phasiwedi. Izolondolozwa ku-Crux Password Manager ye-<ph name="USERNAME"/></translation>
 <translation id="8224394968561330811">Khiya amathebhu akho e-Incognito</translation>
 <translation id="4132137475637520539">Vumela noma ubani onelinki ukujoyina</translation>
 <translation id="4136632885151622181"><ph name="TAB_TITLE"/>, Ithebhu Yokurekhoda Ephiniwe Enokukhethwa Okuningi</translation>
@@ -806,7 +806,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="4198268995694216131">Amasayithi angeziwe</translation>
 <translation id="4198423547019359126">Azikho izindawo ezitholakalayo zokulanda</translation>
 <translation id="4209029522667123437"><ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> • Usetshenziswe kule sayithi</translation>
-<translation id="1675646381334855139">Uma uvumela amakhukhi, i-Brave ingase iwasebenzisele ukulayisha kusengaphambili.</translation>
+<translation id="1675646381334855139">Uma uvumela amakhukhi, i-Crux ingase iwasebenzisele ukulayisha kusengaphambili.</translation>
 <translation id="421517251707893998">Thepha okuthi phina lesi sinqamuleli</translation>
 <translation id="421590277191613555"><ph name="GROUP_DESCRIPTION"/>, <ph name="COLLAPSED_STATE"/></translation>
 <translation id="4216511743389425832">Lalela leli khasi</translation>
@@ -814,7 +814,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="421881184879612737">Ungaqamba ngokwabahlinzekelwayo Ikhasi eliyisiqalo <ph name="BEGIN_LINK"/>kumasethingi<ph name="END_LINK"/>. Iya ekhasini Lethebhu Entsha ngokuzenzakalelayo uma kungekho okusethiwe.</translation>
 <translation id="4225895483398857530">Isinqamuleli sebha yamathuluzi</translation>
 <translation id="4242533952199664413">Vula izilungiselelo</translation>
-<translation id="7445061995866044926">Phuma ngemvume ku-Brave?</translation>
+<translation id="7445061995866044926">Phuma ngemvume ku-Crux?</translation>
 <translation id="425582637250725228">Ushintsho olwenzile kungenzeka lungalondolozwa.</translation>
 <translation id="4847510842720497216">Isivikelo sesikhathi sangempela, esithola amandla ku-AI kumasayithi ayingozi, ukudawuniloda, nezandiso ezisuselwa kudatha yakho yokubhrawuza ethunyelwa kuBrave</translation>
 <translation id="4256782883801055595">Amalayisensi womthombo ovulekile</translation>
@@ -822,7 +822,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="4269820728363426813">Kopisha ikheli lesixhumanisi</translation>
 <translation id="4277529130885813215">Sebenzisa enye idivayisi</translation>
 <translation id="427987768447457592">Iqembu lethebhu elisha</translation>
-<translation id="6553929648301062677">Inhlangano yakho, i-<ph name="MANAGED_DOMAIN"/> iphatha i-akhawunti ongena kuyo ngemvume kanye nendlela engasetshenziswa ngayo i-Brave. Umlawuli wakho angasetha noma abeke umkhawulo ezicini ezithile.</translation>
+<translation id="6553929648301062677">Inhlangano yakho, i-<ph name="MANAGED_DOMAIN"/> iphatha i-akhawunti ongena kuyo ngemvume kanye nendlela engasetshenziswa ngayo i-Crux. Umlawuli wakho angasetha noma abeke umkhawulo ezicini ezithile.</translation>
 <translation id="2228077448589249209"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Yesithombe-Esithombeni</translation>
 <translation id="4285498937028063278">Susa ukuphina</translation>
 <translation id="4285846616383034558">Amakhukhi, inqolobane, nenye idatha yesayithi</translation>
@@ -841,9 +841,9 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="4313895677475587452">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Okungase kube ugaxekile}one{Okungase kube ogaxekile oku-(#)}other{Okungase kube ogaxekile oku-(#)}}</translation>
 <translation id="1471080727375670503">Ngena ngemvume kuleli sayithi nakuBrave ukuze uthole amaphasiwedi akho nokuningi ku-<ph name="DEVICE_TYPE"/></translation>
 <translation id="4320177379694898372">Alukho uxhumano lwe-inthanethi</translation>
-<translation id="6329878711227695496">Ukuze usebenzise futhi ulondoloze idatha ye-Brave ku-Brave sync chain yakho, qinisekisa ukuthi nguwe</translation>
+<translation id="6329878711227695496">Ukuze usebenzise futhi ulondoloze idatha ye-Crux ku-Crux sync chain yakho, qinisekisa ukuthi nguwe</translation>
 <translation id="4335835283689002019">Ukuphequlula okuphephile kuvaliwe</translation>
-<translation id="3147982553903764426">Ukusetha isayithi noma ingxenye ethile ye-Brave, thayipha isinqamuleli sayo kubha yekheli, kulandelwa isinqamuleli sekhibhodi esincanyelwayo.</translation>
+<translation id="3147982553903764426">Ukusetha isayithi noma ingxenye ethile ye-Crux, thayipha isinqamuleli sayo kubha yekheli, kulandelwa isinqamuleli sekhibhodi esincanyelwayo.</translation>
 <translation id="4351244548802238354">Vala ingxoxo</translation>
 <translation id="4352287748243729941">Usebenzisa iphasiwedi yakho ye-<ph name="PROVIDER"/>?</translation>
 <translation id="4355272626458588338">Ungabuyela ekhasini elibalulekile kuwe ngokwengeza ibhukhimakhi</translation>
@@ -870,7 +870,7 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="4412123112245770507">Goqa isigaba</translation>
 <translation id="4412698727486357573">Isikhungo sosizo</translation>
 <translation id="4414179633735763985">I-<ph name="TAB_GROUPS_AND_TABS_PART"/> isusiwe</translation>
-<translation id="5749788945734786627">Lawula i-akhawunti yakho ye-Brave</translation>
+<translation id="5749788945734786627">Lawula i-akhawunti yakho ye-Crux</translation>
 <translation id="4425140285732600465">Ukulandelela intengo. Thola izexwayiso uma intengo yehla kunoma yiliphi isayithi.</translation>
 <translation id="4425173294238317796">Ishidi lokuqinisekisa ukhiye wokudlula</translation>
 <translation id="442518031075347249">Ngeke usakwazi ukusebenzisa ikhadi lakho le-virtual nge-Google Pay. <ph name="BEGIN_LINK1"/>Funda kabanzi ngamakhadi we-virtual<ph name="END_LINK1"/></translation>
@@ -883,15 +883,15 @@ Ngumuntu onomushwana wakho wokungena kuphela ongafunda idatha yakho ebetheliwe. 
 <translation id="4460861538906892109">{ITEMS_COUNT,plural, =1{Ibhukhimakhi engu-1}one{Amabhukhimakhi angu-#}other{Amabhukhimakhi angu-#}}</translation>
 <translation id="4464892890754749268">Sula umlando wakho wokubhrawuza ngokuthepha okukodwa</translation>
 <translation id="4478161224666880173">Ungasebenzisa i-akhawunti yakho ye-<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/> kuleli sayithi. Ukuze uqhubeke, ngena ngemvume ku-<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/>.</translation>
-<translation id="3133489217401741157">Ifaka i-<ph name="MODULE"/> ye-Brave…</translation>
-<translation id="53119194224775367">Yonke idatha yohlelo lokusebenza le-Brave izosuswa ngunaphakade. Lokhu kufaka phakathi onke amafayela, izilungiselelo, ama-akhawunti, isizindalwazi, njll.</translation>
+<translation id="3133489217401741157">Ifaka i-<ph name="MODULE"/> ye-Crux…</translation>
+<translation id="53119194224775367">Yonke idatha yohlelo lokusebenza le-Crux izosuswa ngunaphakade. Lokhu kufaka phakathi onke amafayela, izilungiselelo, ama-akhawunti, isizindalwazi, njll.</translation>
 <translation id="4494806687727322324">Ukulondolozwa kwephasiwedi kuvulwe ngumlawuli wakho</translation>
 <translation id="4508528996305412043">Imenyu yekhadi lokuphakelayo ivuliwe</translation>
 <translation id="4513387527876475750">{DAYS,plural, =1{# usuku oludlule}one{# izinsuku ezedlule}other{# izinsuku ezedlule}}</translation>
 <translation id="451872707440238414">Sesha amabhukhimakhi akho</translation>
-<translation id="1664855196866195614">Idatha ekhethiwe isusiwe kusukela ku-Brave kanye namadivayisi akho avunyelanisiwe.
+<translation id="1664855196866195614">Idatha ekhethiwe isusiwe kusukela ku-Crux kanye namadivayisi akho avunyelanisiwe.
 
-I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nosesho nomsebenzi kusukela kwamanye amasevisi e-Brave ku-<ph name="BEGIN_LINK"/>myactivity.google.com<ph name="END_LINK"/>.</translation>
+I-akhawunti yakho ye-Crux ingaba namanye amafomu omlando okuphequlula afana nosesho nomsebenzi kusukela kwamanye amasevisi e-Crux ku-<ph name="BEGIN_LINK"/>myactivity.google.com<ph name="END_LINK"/>.</translation>
 <translation id="4521637321901000942">Lawula izandiso zakho kubha yamathuluzi</translation>
 <translation id="4523326818319942067">Ihora lokugcina</translation>
 <translation id="4532845899244822526">Khetha ifolda</translation>
@@ -910,13 +910,13 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="4594952190837476234">Leli khasi elingaxhunyiwe kwi-inthanethi livele ngo-<ph name="CREATION_TIME"/> futhi lingahluka kusukela kunguqulo eku-inthanethi.</translation>
 <translation id="4595237294768457124">Vula ikhasi Lethebhu entsha</translation>
 <translation id="4595276580892809760">Namathisela izithombe ezivela kugalari</translation>
-<translation id="2724914440849807699">Iphutha le-Brave sync chain</translation>
+<translation id="2724914440849807699">Iphutha le-Crux sync chain</translation>
 <translation id="4599585406846903742">Ukubuka ikhasi elilodwa</translation>
 <translation id="4601095002996233687">Ukuskena okujulile kokudawunilodwa okusolisayo.</translation>
 <translation id="7697093278702043002">Yeka iBrave</translation>
 <translation id="3047078595137661468">Uma isayithi noma i-app icela ukulayisha amalinki kusengaphambili ngokuyimfihlo ekhasini labo, iBrave iyabethela futhi ilayishe kusengaphambili amakhasi ngamaseva eBrave ngaphandle kwamakhukhi. Lokhu kufihla ubuwena kusayithi elilayishwe kusengaphambili.</translation>
 <translation id="4619615317237390068">Amathebhu kusuka kwamanye amadivayisi</translation>
-<translation id="2589970573128789862">I-Brave Incognito</translation>
+<translation id="2589970573128789862">I-Crux Incognito</translation>
 <translation id="4628972300801601502">I-sterioscopic Esingu-360°</translation>
 <translation id="4634124774493850572">Sebenzisa iphasiwedi</translation>
 <translation id="6005362221286220739">{PASSWORDS_COUNT,plural, =1{Iphasiwedi eyodwa nezinye izinto kulondolozwe kule divayisi kuphela. Ukuze ukusebenzise kwamanye amadivayisi akho, kulondoloze kuBrave sync chain yakho}one{Amaphasiwedi angu-# kanye nezinye izinto zilondolozwe kuphela kule divayisi. Ukuze ukusebenzise kwamanye amadivayisi akho, kulondoloze kuBrave sync chain yakho}other{Amaphasiwedi angu-# kanye nezinye izinto zilondolozwe kuphela kule divayisi. Ukuze ukusebenzise kwamanye amadivayisi akho, kulondoloze kuBrave sync chain yakho}}</translation>
@@ -932,7 +932,7 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="4668347365065281350">Yonke idatha egcinwe amasayithi, okufaka phakathi amakhukhi nenye idatha egcinwe endaweni</translation>
 <translation id="408336132633586393">Iwindi le-incognito</translation>
 <translation id="4675298276894277358">Le sayithi ngeke iphinde iboniswe</translation>
-<translation id="6904731820418823295">Itimu emnyama yamasayithi ivuliwe ku-Brave</translation>
+<translation id="6904731820418823295">Itimu emnyama yamasayithi ivuliwe ku-Crux</translation>
 <translation id="4685741273709472646">Khetha ohlwini lokwehlayo</translation>
 <translation id="468924408576231679">Kopisha ilinki ekhasini lewebhu ye-<ph name="PAGE_TITLE"/>. Umthombo: <ph name="PAGE_URL"/></translation>
 <translation id="4692623383562244444">Izinjini zosesho</translation>
@@ -950,7 +950,7 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="4738836084190194332">Ukuvumelanisa kokugcina: <ph name="WHEN"/></translation>
 <translation id="474121291218385686">Hlunga nge-app</translation>
 <translation id="4741753828624614066">Uzothola iziphakamiso ezithuthukisiwe kwibha yekheli</translation>
-<translation id="5788625372408165654">Idatha ye-Brave isuliwe</translation>
+<translation id="5788625372408165654">Idatha ye-Crux isuliwe</translation>
 <translation id="4742970037960872810">Susa ukugqama</translation>
 <translation id="4749960740855309258">Vula ithebhu entsha</translation>
 <translation id="5122326460832678317">Ungene ngemvume njengo-<ph name="USER_NAME"/>. <ph name="USER_EMAIL"/>. Iphutha leBrave sync chain. Ivula amasethingi.</translation>
@@ -968,7 +968,7 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="4782929588435725897">I-<ph name="SEARCH_ENGINE"/> iyinjini yakho sokusesha ezenzekelayo</translation>
 <translation id="4784349455504343791">I-<ph name="WEBSITE_ORIGIN"/> ifuna ukusebenzisa ulwazi lomuntu siqu oluphuma ku-wallet yakho edijithali.</translation>
 <translation id="4787736314074622408">Ingabe ufuna ukusula i-<ph name="ITEM_TITLE"/>?</translation>
-<translation id="4194619960643453552">Funda ukuthi i-Brave ikugcina kanjani uphephile</translation>
+<translation id="4194619960643453552">Funda ukuthi i-Crux ikugcina kanjani uphephile</translation>
 <translation id="4794291718671962615">(<ph name="MEGABYTES"/>) <ph name="URL"/></translation>
 <translation id="4807098396393229769">Igama kukhadi</translation>
 <translation id="2417506209221736982">Ngena ngemvume kule sayithi nakuBrave ukuze uthole ulwazi lwakho olulondoloziwe nokuningi kuwo wonke amadivayisi akho</translation>
@@ -977,13 +977,13 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="4816492930507672669">Linganisa kukhasi</translation>
 <translation id="4819558594335204796">Vula Ikhasi Lasekhaya</translation>
 <translation id="4822710610088666676">Iqembu lethebhu ye-<ph name="TAB_GROUP_TITLE"/> livaliwe futhi lalondolozwa</translation>
-<translation id="2593289874938379417">I-Brave ayinakho ukufinyelela kusisetshenziswa esiceliwe.</translation>
+<translation id="2593289874938379417">I-Crux ayinakho ukufinyelela kusisetshenziswa esiceliwe.</translation>
 <translation id="483742037940503070">{TAB_COUNT,plural, =1{Buyisela iqembu lethebhu yethebhu e-<ph name="TAB_COUNT_ONE"/>, umbala <ph name="COLOR_NAME"/>, njengeqembu lethebhu elisha lengemuva.}one{Buyisela ithebhu yeqembu lamathebhu angu-<ph name="TAB_COUNT_MANY"/>, umbala <ph name="COLOR_NAME"/>, njengeqembu lethebhu elisha lengemuva.}other{Buyisela ithebhu yeqembu lamathebhu angu-<ph name="TAB_COUNT_MANY"/>, umbala <ph name="COLOR_NAME"/>, njengeqembu lethebhu elisha lengemuva.}}</translation>
 <translation id="4849731766219625109">Sebenzisa i-akhawunti yakho ye-<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="4850886885716139402">Buka</translation>
 <translation id="4860895144060829044">Shaya</translation>
 <translation id="4864369630010738180">Iyangena ngemvume...</translation>
-<translation id="5131234170665854056">Ayikwazi ukufaka i-<ph name="MODULE"/> ye-Brave</translation>
+<translation id="5131234170665854056">Ayikwazi ukufaka i-<ph name="MODULE"/> ye-Crux</translation>
 <translation id="4875775213178255010">Iziphakamiso zokuqukethwe</translation>
 <translation id="4876880121961092787">Fihla ibha yamabhukhimakhi</translation>
 <translation id="8448127664493413656">Ngena kumodi ye-incognito</translation>
@@ -992,7 +992,7 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="4880827082731008257">Umlando wosesho</translation>
 <translation id="4881695831933465202">Vula</translation>
 <translation id="488187801263602086">Qamba kabusha ifayela</translation>
-<translation id="1248710015876067820">Inombolo yezikhathi ezingasekelwe ye-Brave.</translation>
+<translation id="1248710015876067820">Inombolo yezikhathi ezingasekelwe ye-Crux.</translation>
 <translation id="8743324804589176795">Awekho amaphasiwedi alondolozwe kuBrave sync chain yakho</translation>
 <translation id="490375751687810070">Okuqondile</translation>
 <translation id="4910889077668685004">Izinhlelo zokusebenza zenkokhelo</translation>
@@ -1009,9 +1009,9 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="4959115606310463263">Ishidi lokungena ngemvume elingezansi livulwe ngobude obuyingxenye</translation>
 <translation id="4961107849584082341">Humushela leli khasi kunoma iliphi ulimi</translation>
 <translation id="6785504257633294906">IBrave ikuxwayisa mayelana namasayithi angaphephile kanye nokudawunilodiwe</translation>
-<translation id="8367947725773962458">Ukuze ulondoloze uphinde usebenzise amaphasiwedi amasha ku-Brave sync chain yakho, buyekeza amasevisi e-Google Play</translation>
+<translation id="8367947725773962458">Ukuze ulondoloze uphinde usebenzise amaphasiwedi amasha ku-Crux sync chain yakho, buyekeza amasevisi e-Google Play</translation>
 <translation id="4971526871834232950"><ph name="GROUP_DESCRIPTION"/>, <ph name="TABS_DESCRIPTION"/></translation>
-<translation id="1885435884843655635">Zama ukuseshela enye into noma uvule umlando ogcwele we-Brave ukuze ubone imiphumela eminingi.</translation>
+<translation id="1885435884843655635">Zama ukuseshela enye into noma uvule umlando ogcwele we-Crux ukuze ubone imiphumela eminingi.</translation>
 <translation id="497421865427891073">Iya phambili</translation>
 <translation id="497983151715419057">Buyekeza amathebhu namaqembu akho angasebenzi lapha</translation>
 <translation id="498624032394115435">Noma ngubani onelinki angahlela wonke amathebhu.</translation>
@@ -1088,14 +1088,14 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="5284295735376057059">Izakhiwo zedokhumenti</translation>
 <translation id="5286907366254680517">Okutholiwe</translation>
 <translation id="5290322819358431297">Gcwalisa amaphasiwedi wakho</translation>
-<translation id="1078957913029848404">Ungene ngemvume njengo-<ph name="EMAIL"/>. Ungayeka ukuvumelanisa nganoma yisiphi isikhathi kumasethingi. I-Brave ingase iqondanise nomuntu siqu i-Search namanye amasevisi ngokususelwe emlandweni wakho.</translation>
+<translation id="1078957913029848404">Ungene ngemvume njengo-<ph name="EMAIL"/>. Ungayeka ukuvumelanisa nganoma yisiphi isikhathi kumasethingi. I-Crux ingase iqondanise nomuntu siqu i-Search namanye amasevisi ngokususelwe emlandweni wakho.</translation>
 <translation id="5304593522240415983">Le nkambu ayikwazi ukungabi nalutho</translation>
 <translation id="5306014156308790439">Kukhutshazwe okuthi Engeza eqoqweni</translation>
 <translation id="5308380583665731573">Xhuma</translation>
 <translation id="5313967007315987356">Engeza isayithi</translation>
 <translation id="5316947901395241499">Ukulondolozwa kwephasiwedi kuvalwe ngumlawuli wakho</translation>
 <translation id="5317780077021120954">Londoloza</translation>
-<translation id="989239400026154074">I-Brave incoma i-Brave</translation>
+<translation id="989239400026154074">I-Crux incoma i-Crux</translation>
 <translation id="2334093076041322971">Lawula kuBrave sync chain yakho</translation>
 <translation id="5326246328175179736">Awukwazi ukungena ngemvume usebenzisa le akhawunti</translation>
 <translation id="5327248766486351172">Igama</translation>
@@ -1108,7 +1108,7 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="5375374982898812658">Ngokushesha uzolahlekelwa ukufinyelela eqenjini lethebhu ethi "<ph name="GROUP_NAME"/>", futhi lizosuswa kuwo wonke amadivayisi akho</translation>
 <translation id="537865165090710757">Londoloza ubuye wabelane</translation>
 <translation id="5390367025924544771">I-<ph name="WEBSITE_ORIGIN"/> ifuna ukusebenzisa ulwazi lomuntu siqu oluphuma ku-wallet yakho edijithali. Qhubeka kuphela uma uyithemba le sayithi. Amasayithi ayingozi angase akukhohlise ukuthi uveze izinto ezifana negama lakho elisemthethweni noma inombolo ye-ID.</translation>
-<translation id="4799771635362945886">Qinisekisa ukuthi ungakwazi njalo ukusebenzisa idatha ye-Brave ku-Brave sync chain yakho</translation>
+<translation id="4799771635362945886">Qinisekisa ukuthi ungakwazi njalo ukusebenzisa idatha ye-Crux ku-Crux sync chain yakho</translation>
 <translation id="5397794290049113714">Wena</translation>
 <translation id="539881862970320163">Kuphakanyiswe iphasiwedi eqinile. Ikhibhodi ifihliwe.</translation>
 <translation id="5404274604891474619">Ayikwazi ukuhlela i-PDF</translation>
@@ -1122,7 +1122,7 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="9155597906448699781"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Yesithombe-Esithombeni Ekhethwe Ngokuningi</translation>
 <translation id="5436928407363358055">Ukuze uqhubeke kalula lapho ugcine khona, vumelanisa umlando wakho namathebhu</translation>
 <translation id="5438292632479953702">Landa futhi</translation>
-<translation id="2766925507720001104">Ikuxwayisa mayelana namasayithi ayingozi, ngisho nalawo i-Brave ebingazi ngawo ngaphambilini, ngokuhlaziya idatha eningi evela kumasayithi kunokuvikela okujwayelekile. Ungakhetha ukweqa izexwayiso ze-Brave.</translation>
+<translation id="2766925507720001104">Ikuxwayisa mayelana namasayithi ayingozi, ngisho nalawo i-Crux ebingazi ngawo ngaphambilini, ngokuhlaziya idatha eningi evela kumasayithi kunokuvikela okujwayelekile. Ungakhetha ukweqa izexwayiso ze-Crux.</translation>
 <translation id="5441466871879044658">Humushela kulolu limi</translation>
 <translation id="4174952142323379142">Ngena ngemvume kule sayithi nakuBrave ukuze uthole amabhukhimakhi akho nokuningi ku-<ph name="DEVICE_TYPE"/></translation>
 <translation id="5444999712122199445">Buyela esayithini</translation>
@@ -1142,7 +1142,7 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="5532536403031755365">Yengeza isendlalelo esengeziwe sezokuphepha ngokumelene nezinsongo eziku-inthanethi ngokuvikelwa okuthuthukisiwe</translation>
 <translation id="5540127996007641535">{NUM_BOOKMARKS,plural, =1{Vula ibhukhimakhi}one{Vula wonke (#)}other{Vula wonke (#)}}</translation>
 <translation id="5548606607480005320">Ukuhlolwa kokuphepha</translation>
-<translation id="4362225295386962644">Uma usebenzisa iphasiwedi, i-Brave iyakuxwayisa uma ishicilelwe ku-inthanethi. Uma yenza lokhu, amaphasiwedi akho namagama abasebenzisi ayabethelwa, ngakho awakwazi ukufundwa yinoma ubani, kubandakanya ne-Brave.</translation>
+<translation id="4362225295386962644">Uma usebenzisa iphasiwedi, i-Crux iyakuxwayisa uma ishicilelwe ku-inthanethi. Uma yenza lokhu, amaphasiwedi akho namagama abasebenzisi ayabethelwa, ngakho awakwazi ukufundwa yinoma ubani, kubandakanya ne-Crux.</translation>
 <translation id="5555525474779371165">Khetha isivikelo sakho Sokuphequlula Okuphephile</translation>
 <translation id="5556459405103347317">Phinda ulayishe</translation>
 <translation id="555671485580955310">Vumelanisa umlando namathebhu</translation>
@@ -1156,7 +1156,7 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="558563010977877295">Vula ikhasi elithile noma isethi yamakhasi</translation>
 <translation id="5596627076506792578">Izinketho eziningi</translation>
 <translation id="4968908871398201967">Imodi ye-incognito</translation>
-<translation id="6894318537270274409">Ukuze uthole amasethingi engeziwe asebenzisa idatha ukuthuthukisa ukuzizwisa kwakho kwe-Brave, iya <ph name="BEGIN_LINK"/>Kumasevisi e-Brave<ph name="END_LINK"/>.</translation>
+<translation id="6894318537270274409">Ukuze uthole amasethingi engeziwe asebenzisa idatha ukuthuthukisa ukuzizwisa kwakho kwe-Crux, iya <ph name="BEGIN_LINK"/>Kumasevisi e-Crux<ph name="END_LINK"/>.</translation>
 <translation id="5601924940067278327">Thola amathebhu akho nokuningi kuwo wonke amadivayisi akho</translation>
 <translation id="5611398002774823980">Londoloza ku-akhawunti</translation>
 <translation id="5614625640221885312">Ngena ngemvume ukuze uthole amabhukhimakhi, amaphasiwedi, nokuningi kwakho kuwo wonke amadivayisi wakho</translation>
@@ -1168,17 +1168,17 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="5632485077360054581">Ngibonise ukuthi kanjani</translation>
 <translation id="5639031457248936693">I-<ph name="WEBSITE"/> idinga imvume yakho ukuqalisa i-<ph name="EXTENSION_NAME"/></translation>
 <translation id="8459994515707449554">Ungene ngemvume njengo-<ph name="USER_NAME"/>. Iphutha leBrave sync chain. Ivula amasethingi.</translation>
-<translation id="3801854459269566477"><ph name="BEGIN_LINK1"/>Umlando wokusesha<ph name="END_LINK1"/> <ph name="BEGIN_LINK2"/>nezinye izindlela zomsebenzi<ph name="END_LINK2"/> zingahle zilondolozwe ku-Brave sync chain yakho</translation>
+<translation id="3801854459269566477"><ph name="BEGIN_LINK1"/>Umlando wokusesha<ph name="END_LINK1"/> <ph name="BEGIN_LINK2"/>nezinye izindlela zomsebenzi<ph name="END_LINK2"/> zingahle zilondolozwe ku-Crux sync chain yakho</translation>
 <translation id="5648166631817621825">Izinsuku zokugcina ezingu-7</translation>
 <translation id="5655963694829536461">Sesha ukulanda kwakho</translation>
 <translation id="5657871969392618475">Ulwazi lwakho luvikelwe ngokukhiya iphrofayela</translation>
 <translation id="5659593005791499971">I-imeyili</translation>
 <translation id="5665379678064389456">Dala umcimbi ku-<ph name="APP_NAME"/></translation>
-<translation id="5668833306439455813">I-Brave ayikwazi ukuhlola izibuyekezo</translation>
+<translation id="5668833306439455813">I-Crux ayikwazi ukuhlola izibuyekezo</translation>
 <translation id="5683916195767086779">Iqembu lethebhu</translation>
 <translation id="5686790454216892815">Igama lefayela lide kakhulu</translation>
 <translation id="569536719314091526">Humusha leli khasi ukuya kunoma iluphi ulimi kusukela kunkinobho yezinketho zokuningi</translation>
-<translation id="2320748512701464301">I-Brave ingakusiza ukukugcina uphephile ekuphulweni kwesivumelwano sedatha, kumawebhusayithi angaphephile, nokuningi</translation>
+<translation id="2320748512701464301">I-Crux ingakusiza ukukugcina uphephile ekuphulweni kwesivumelwano sedatha, kumawebhusayithi angaphephile, nokuningi</translation>
 <translation id="5698878456427040674">Hlola ukuthi i-akhawunti ekhethiwe iyasekelwa yini.</translation>
 <translation id="5709213329446699338"><ph name="SITE"/> ifuna ukuxhuma embobeni yesiriyeli</translation>
 <translation id="5715150588940290235">Sula amakhodi okuphepha alondoloziwe?</translation>
@@ -1188,7 +1188,7 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="2992277330597269179"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Ephiniwe Ezwakalayo</translation>
 <translation id="5744751019568455640">Nawa amazwi ongawakhetha ukuze afunde amakhasi akho ewebhu. Uma uthanda leli zwi futhi ufuna ukuqhubeka nokulisebenzisa vele uthephe igama lezwi.</translation>
 <translation id="574845902699630049">Yaba njengo-<ph name="OWNER_FULL_NAME"/></translation>
-<translation id="3088191967551450609">I-Brave idinga ukufinyelela kwesitoreji ukuze ilande amafayela.</translation>
+<translation id="3088191967551450609">I-Crux idinga ukufinyelela kwesitoreji ukuze ilande amafayela.</translation>
 <translation id="5749237766298580851">Valiwe <ph name="SEPARATOR"/> Akunconywa</translation>
 <translation id="5752232708629533680">Yabelana i-GIF kuphela</translation>
 <translation id="5753570386948603678">Sula emlandweni</translation>
@@ -1200,17 +1200,17 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="5793665092639000975">Kusetshenziswa okungu-<ph name="SPACE_USED"/> kokungu-<ph name="SPACE_AVAILABLE"/></translation>
 <translation id="580893287573699959">Phatha izihloko namasayithi onentshisekelo kuwo</translation>
 <translation id="5809361687334836369">{HOURS,plural, =1{# ihora eledlule}one{# amahora adlule}other{# amahora adlule}}</translation>
-<translation id="5311273890481188673">© <ph name="YEAR"/> Brave LLC. Wonke amalungelo agodliwe.</translation>
+<translation id="5311273890481188673">© <ph name="YEAR"/> Crux LLC. Wonke amalungelo agodliwe.</translation>
 <translation id="581030587084991751">{NUM_SUSPICIOUS_NOTIFICATIONS,plural, =1{Bonisa isaziso}one{Bonisa izaziso}other{Bonisa izaziso}}</translation>
 <translation id="5811144606237321538"><ph name="TAB_TITLE"/>, Ithebhu Ephiniwe Ethulisiwe Enokukhethwa Okuningi</translation>
 <translation id="5814872768903482128">I-stereoscopic Esingu-180°</translation>
 <translation id="5823093032261493462">Uyafuna ukudawuniloda "<ph name="FILE_NAME"/>" kusuka ku- <ph name="DOWNLOAD_DOMAIN"/> kunjalo?</translation>
 <translation id="8433094421066568876">Ngemva kokuthi iBrave iqale kabusha, ulwazi lwakho olulondolozwe kusukela kumhlinzeki wakho omusha luzosetshenziselwa ukugcwalisa ngokuzenzakalela amaphasiwedi, okhiye bokudlula, amakheli, izindlela zokukhokha, nolunye ulwazi.</translation>
-<translation id="2326452470420653225">Ungayisula idatha kokuthi Amasethingi e-Brave</translation>
+<translation id="2326452470420653225">Ungayisula idatha kokuthi Amasethingi e-Crux</translation>
 <translation id="5829586821381540080">Kulondolozwe ku-<ph name="FOLDER_NAME"/></translation>
 <translation id="583281660410589416">Akwaziwa</translation>
 <translation id="5833984609253377421">Yabelana ngesixhumanisi</translation>
-<translation id="2225291765389142805">I-Brave Dino</translation>
+<translation id="2225291765389142805">I-Crux Dino</translation>
 <translation id="5841444063256914865">Uyafuna ukudawuniloda "<ph name="FILE_NAME"/>" kunjalo?</translation>
 <translation id="4783542788057285695">IBrave imise amasayithi ahlukumezayo nangasetshenziswa ekuthumeleni izaziso</translation>
 <translation id="5848257610304005265">Ivule i-PDF nge-<ph name="APP_NAME"/>?</translation>
@@ -1224,7 +1224,7 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="5860033963881614850">Valiwe</translation>
 <translation id="5860491529813859533">Vula</translation>
 <translation id="5864419784173784555">Ilindele okunye ukulandwa…</translation>
-<translation id="6538479075382111079">Ithumela ngokuzenzakalela izibalo zokusetshenziswa nemibiko yokuphahlazeka ku-Brave</translation>
+<translation id="6538479075382111079">Ithumela ngokuzenzakalela izibalo zokusetshenziswa nemibiko yokuphahlazeka ku-Crux</translation>
 <translation id="5869522115854928033">Amaphasiwedi alondoloziwe</translation>
 <translation id="5870416898561279542">Amathebhu namaqembu ayimpinda noma lawo angasetshenzisiwe izinsuku ezingu-<ph name="DAYS_INACTIVE"/> ahanjiswa lapha<ph name="AUTODELETE_SECTION"/>. Ungashintsha lokhu noma nini kokuthi <ph name="DECLUTTER_SETTINGS_TITLE"/></translation>
 <translation id="2496394743292988533">Izaziso <ph name="SEPARATOR"/> IBrave isuse lezi zimvume ngenxa yokuthi le sayithi iyingozi</translation>
@@ -1234,10 +1234,10 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="5907542076239273525">Ibhukhimakhi ilondolozwe ku-<ph name="FOLDER_NAME"/></translation>
 <translation id="3062140369264283831"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Ekhethiwe Ezwakalayo</translation>
 <translation id="5932881020239635062">Umkhiqizo</translation>
-<translation id="6103327872225198548">Isebenzisa i-Brave ukuze iseshe</translation>
+<translation id="6103327872225198548">Isebenzisa i-Crux ukuze iseshe</translation>
 <translation id="5945035219773565305">Isincomo samanje:  <ph name="RECOMMENDATION"/></translation>
 <translation id="5951119116059277034">Ibuka ikhasi elibukhoma</translation>
-<translation id="305870044889644984">Vula isikhungo sosizo se-Brave kuthebhu entsha</translation>
+<translation id="305870044889644984">Vula isikhungo sosizo se-Crux kuthebhu entsha</translation>
 <translation id="59577092665511740">Khetha i-akhawunti.</translation>
 <translation id="5958275228015807058">Thola amafayela akho namakhasi kokulandiwe</translation>
 <translation id="4262327329851675629">{NUM_REVOKED_PERMISSIONS,plural, =1{IBrave imise isayithi ongakaze uyivakashele muva nje ekuthumeleleni izaziso}one{IBrave imise amasayithi ongakaze uwavakashele muva nje ekukuthumeleleni izaziso}other{IBrave imise amasayithi ongakaze uwavakashele muva nje ekukuthumeleleni izaziso}}</translation>
@@ -1248,11 +1248,11 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="5978661847409534366">{ITEMS_COUNT,plural, =1{Ikhasi 1 ohlwini lwakho lokufunda}one{Amakhasi angu-# ohlwini lwakho lokufunda}other{Amakhasi angu-# ohlwini lwakho lokufunda}}</translation>
 <translation id="2373832261299530145"><ph name="PERMISSION_1"/>, <ph name="PERMISSION_2"/> <ph name="SEPARATOR"/> IBrave isuse lezi zimvume ngenxa yokuthi awukaze uvakashe muva nje</translation>
 <translation id="5995726099713306770">Dawuniloda futhi ikhasi?</translation>
-<translation id="6456271171669383967">Gcina i-Brave</translation>
+<translation id="6456271171669383967">Gcina i-Crux</translation>
 <translation id="6002122790816966947">Amadivayisi akho</translation>
 <translation id="6011308810877101166">Thuthukisa iziphakamiso zokusesha</translation>
 <translation id="6013305291643746595">Ukuhlunga ngokokudala kakhulu</translation>
-<translation id="296137235951584143">Yenza i-Brave kube eyakho</translation>
+<translation id="296137235951584143">Yenza i-Crux kube eyakho</translation>
 <translation id="6023820583797130428">Vula imenyu ukuze ubuyele emuva</translation>
 <translation id="6026538407078977628">Nwebela kusikrini esigcwele</translation>
 <translation id="6039379616847168523">Yeqela kuthebhu elandelayo</translation>
@@ -1265,13 +1265,13 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="605721222689873409">YY</translation>
 <translation id="606985262342505139">Ishidi Eliphansi Lethebhu ngobude obugcwele</translation>
 <translation id="6070608977567243308">Thenga isithombe ngeGoogle Lens</translation>
-<translation id="4701065218405772222">Ukuze uhlole amaphasiwedi onakalisiwe, ngena ngemvume ku-Brave sync chain yakho</translation>
+<translation id="4701065218405772222">Ukuze uhlole amaphasiwedi onakalisiwe, ngena ngemvume ku-Crux sync chain yakho</translation>
 <translation id="6078323886959318429">Engeza isinqamuleli</translation>
 <translation id="6085886413119427067">Kunquma ukuthi uzoxhuma kanjani kuwebhusayithi ngokuxhuma okuphephile</translation>
 <translation id="6087286598828478206">Vimba bese ushiya iqembu?</translation>
 <translation id="6091464625487374759">IGemini manje isekubha yakho yamathuluzi. Ukuze ushintshe ithuluzi lakho eliphiniwe noma nini, cindezela isikhathi eside isithonjana.</translation>
 <translation id="60923314841986378"><ph name="HOURS"/> amahora asele</translation>
-<translation id="4726571606794511368">Uma i-Brave iphinda ibe yinjini yakho yokusesha ezenzakalelayo, uzobona iziphakamiso ezingcono, ezihambisana nomongo</translation>
+<translation id="4726571606794511368">Uma i-Crux iphinda ibe yinjini yakho yokusesha ezenzakalelayo, uzobona iziphakamiso ezingcono, ezihambisana nomongo</translation>
 <translation id="6104768972315313991">Ikhodi ye-QR Ekhiqiziwe</translation>
 <translation id="610630277578876674">Vula ngokushesha amalinki emilayezweni nokuningi</translation>
 <translation id="6112702117600201073">Ivuselela ikhasi</translation>
@@ -1292,16 +1292,16 @@ I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando okuphequlula afana nos
 <translation id="6142183503755612900">Ungashintsha okuzenzakalelayo kwakho nganoma isiphi isikhathi kumasethingi</translation>
 <translation id="6146563240635539929">Amavidiyo</translation>
 <translation id="6150320133806434356">Ibhukhimakhi lilondoloziwe</translation>
-<translation id="1224606669200461217">Ukuze usebenzise futhi ilondoloze idatha ye-Brave ku-Brave sync chain yakho, buyekeza i-Brave</translation>
+<translation id="1224606669200461217">Ukuze usebenzise futhi ilondoloze idatha ye-Crux ku-Crux sync chain yakho, buyekeza i-Crux</translation>
 <translation id="6154478581116148741">Vula ukukhiya isikrini kuzilungiselelo ukuze uthumele amaphasiwedi akho kusukela kule divayisi</translation>
 <translation id="6156323911414505561">Bonisa ibha yamabhukhimakhi</translation>
-<translation id="7087658909840709934">Ilayisha ngaphambilini amakhasi i-Brave ecabanga ukuthi kungenzeka uwavakashele.</translation>
+<translation id="7087658909840709934">Ilayisha ngaphambilini amakhasi i-Crux ecabanga ukuthi kungenzeka uwavakashele.</translation>
 <translation id="6165508094623778733">Funda kabanzi</translation>
 <translation id="1680640928700916313"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Ethulisiwe</translation>
 <translation id="6186394685773237175">Awekho amaphasiwedi onakalisiwe atholakele</translation>
 <translation id="6192907950379606605">Thola incazelo yesithombe</translation>
 <translation id="6193448654517602979">Khetha amathebhu</translation>
-<translation id="8367262879301982880">Amaphasiwedi alondolozwa ku-Brave Password Manager kule divayisi</translation>
+<translation id="8367262879301982880">Amaphasiwedi alondolozwa ku-Crux Password Manager kule divayisi</translation>
 <translation id="6200780647297916498">Indawo yethebhu</translation>
 <translation id="7766137781166927396">IBrave ithole okungase kube ugaxekile okuvela ku-<ph name="DOMAIN"/>.</translation>
 <translation id="6211386937064921208">Buka kuqala leli khasi</translation>
@@ -1313,11 +1313,11 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="6235349850462976369">Humusha isithombe ngeGoogle Lens</translation>
 <translation id="623755660902014047">Imodi yokufunda</translation>
 <translation id="6246073558347462570">Iwindi le-popup yomongo</translation>
-<translation id="8883879481897424949">Umphathi Wephasiwedi ye-Brave</translation>
+<translation id="8883879481897424949">Umphathi Wephasiwedi ye-Crux</translation>
 <translation id="6248988683584659830">Izilungiselelo zosesho</translation>
 <translation id="6250046936554288508">Isinqamuleli Semodi ye-AI</translation>
 <translation id="8511632746183549739"><ph name="TAB_TITLE"/>, Ithebhu Ye-incognito Ephiniwe Enokukhethwa Okuningi</translation>
-<translation id="2715956954609894918">Buka umlando wakho we-Brave lapha</translation>
+<translation id="2715956954609894918">Buka umlando wakho we-Crux lapha</translation>
 <translation id="6254139308321626268">Ubuka ifayela lePDF</translation>
 <translation id="725280687245147974">Ngamathuluzi avela kuBrave, ungabhrawuza ngokuphepha futhi uhlale ulawula</translation>
 <translation id="6259107733340311168">Ishidi eliphansi lesimangalo sezimpawu zebhizinisi livulwe ngobude obugcwele</translation>
@@ -1360,14 +1360,14 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="6350745006329795504">Lawula amadivayisi wakho</translation>
 <translation id="6356893102071098867">Hlola ukuthi ukhethe i-akhawunti efanele</translation>
 <translation id="6364438453358674297">Susa isiphakamiso kusukela kumlando?</translation>
-<translation id="806493401838431801">Iwalayisha kakhulu kusengaphambili amakhasi i-Brave ecabanga ukuthi ungawavakashela. Leli sethingi lingase liphumele ekwenyukeni kokusetshenziswa kwedatha.</translation>
+<translation id="806493401838431801">Iwalayisha kakhulu kusengaphambili amakhasi i-Crux ecabanga ukuthi ungawavakashela. Leli sethingi lingase liphumele ekwenyukeni kokusetshenziswa kwedatha.</translation>
 <translation id="6382848304055775421">Iyakhipha</translation>
 <translation id="6388152137132427505">Hlala wabelana ngokuhlakanipha. Amalinki aphelelwa isikhathi emahoreni angu-48.</translation>
 <translation id="6389513857577090038">Vumela isandiso esithi "<ph name="EXTENSION_NAME"/>"?</translation>
 <translation id="6394791151443660613">Sesha: <ph name="SEARCH_QUERY"/></translation>
 <translation id="6397616442223433927">Usuxhunyiwe futhi ku-inthanethi</translation>
 <translation id="6399363707848566877">Manje usungafaka kalula amathebhu emaqenjini lapha</translation>
-<translation id="8789425457808164956">Ukuze uthumele le thebhu kwenye idivayisi, ngena ngemvume ku-Brave lapho</translation>
+<translation id="8789425457808164956">Ukuze uthumele le thebhu kwenye idivayisi, ngena ngemvume ku-Crux lapho</translation>
 <translation id="6404511346730675251">Hlela ibhukhimakhi</translation>
 <translation id="8863593791818172234"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Yokwabelana Ephiniwe Ekhethiwe</translation>
 <translation id="6410883413783534063">Vula amathebhu ukuvakashela amakhasi ahlukile ngesikhathi esisodwa</translation>
@@ -1387,30 +1387,30 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="6452534462676960500">Umsebenzi omusha</translation>
 <translation id="6459045781120991510">Izinhlolovo</translation>
 <translation id="6461962085415701688">Ayikwazanga ukuvula ifayela</translation>
-<translation id="9055113864158719823">Ungabona amasayithi owavakashelayo ku-Brave uphinde usethe izibali zesikhathi zawo.\n\nI-Brave ithola ulwazi olumayelana namasayithi owasethela izibali sikhathi nokuthi uwavakashela izikhathi ezinde kangakanani. Lolu lwazi lusetshenziselwa ukwenza i-Digital Wellbeing ibe ngcono.</translation>
+<translation id="9055113864158719823">Ungabona amasayithi owavakashelayo ku-Crux uphinde usethe izibali zesikhathi zawo.\n\nI-Crux ithola ulwazi olumayelana namasayithi owasethela izibali sikhathi nokuthi uwavakashela izikhathi ezinde kangakanani. Lolu lwazi lusetshenziselwa ukwenza i-Digital Wellbeing ibe ngcono.</translation>
 <translation id="6468703991511753953">Okwamanje ibha yekheli ingezansi</translation>
 <translation id="6469702164109431067">Amaphasiwedi kanye nokhiye bokudlula</translation>
-<translation id="1774272248732824119">Amakhasi owavule ku-Brave ngenkathi usebenzisa okuthi <ph name="APP_LABEL"/> azovela lapha.</translation>
+<translation id="1774272248732824119">Amakhasi owavule ku-Crux ngenkathi usebenzisa okuthi <ph name="APP_LABEL"/> azovela lapha.</translation>
 <translation id="6473086018775716761">Uhlu lwezinketho zokwabelana luvulwe ukuphakama okuhhafu.</translation>
 <translation id="6475951671322991020">Landa ividiyo</translation>
 <translation id="6477928892249167417">La masayithi abukeka abalulekile kuwe:</translation>
-<translation id="8428257636009471988">Vakashela Isitolo Sewebhu Se-Brave</translation>
-<translation id="387105482057676379">Linka i-Brave namanye amasevisi e-Brave ngokwenza ngokomuntu ngamunye nezinye izinjongo</translation>
+<translation id="8428257636009471988">Vakashela Isitolo Sewebhu Se-Crux</translation>
+<translation id="387105482057676379">Linka i-Crux namanye amasevisi e-Crux ngokwenza ngokomuntu ngamunye nezinye izinjongo</translation>
 <translation id="6482749332252372425">Ukulandwa kwe-<ph name="FILE_NAME"/> kuhlulekile ngenxa yokushoda kwesikhala sesitoreji.</translation>
 <translation id="6486420406192123355">Leli fayela le-PDF livela esayithini elisebenzisa uxhumo olungavikelekile</translation>
 <translation id="650224091954855786">{FILE_COUNT,plural, =1{Ifayela elidawunilodiwe}one{Okudawunilodiwe okungu-# kuqediwe}other{Okudawunilodiwe okungu-# kuqediwe}}</translation>
-<translation id="3960299545138990065">Qalisa kabusha i-Brave</translation>
+<translation id="3960299545138990065">Qalisa kabusha i-Crux</translation>
 <translation id="6513924416597632811">Kopisha ilinki ekhasini lemiphumela yosesho: <ph name="SEARCH_QUERY"/>. Umthombo: <ph name="PAGE_URL"/></translation>
 <translation id="6518133107902771759">Qinisekisa</translation>
 <translation id="6521218807522232085">Sungula, ulondoloze, futhi ulawule amaphasiwedi akho ukuze ungene ngemvume kalula</translation>
 <translation id="6527303717912515753">Yabelana</translation>
-<translation id="3700405816184340252">Umlando we-Brave</translation>
-<translation id="708829030563435351">Amasayithi owavakashelayo ku-Brave ngeke aze avele. Zonke izibali sikhathi zesayithi zizosuswa.</translation>
+<translation id="3700405816184340252">Umlando we-Crux</translation>
+<translation id="708829030563435351">Amasayithi owavakashelayo ku-Crux ngeke aze avele. Zonke izibali sikhathi zesayithi zizosuswa.</translation>
 <translation id="6541983376925655882">{NUM_HOURS,plural, =1{Kuhlolwe ehoreni eli-1 eledlule}one{Kuhlolwe emahoreni angu-# adlule}other{Kuhlolwe emahoreni angu-# adlule}}</translation>
 <translation id="6545017243486555795">Sula yonke idatha</translation>
 <translation id="6546511553472444032">Ifayela lingaba ingozi</translation>
 <translation id="654871471440386944">Uvula isiphequluli se-caret?</translation>
-<translation id="6702167990458635422">Akukuvikeli kumawebusayithi ayingozi, okudawunilodwayo, kanye nezandiso. Amasethingi akho okubhrawuza okuphephile kweminye imikhiqizo ye-Brave ngeke athinteke.</translation>
+<translation id="6702167990458635422">Akukuvikeli kumawebusayithi ayingozi, okudawunilodwayo, kanye nezandiso. Amasethingi akho okubhrawuza okuphephile kweminye imikhiqizo ye-Crux ngeke athinteke.</translation>
 <translation id="6554822972009632311">Ukuhlunga kokuqukethwe kuvuliwe</translation>
 <translation id="6556501700899673703">Lexend</translation>
 <translation id="6560414384669816528">Isesha nge-Sogou</translation>
@@ -1426,17 +1426,17 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="6590471736817333463">Londoloza idatha efikela ku-60%</translation>
 <translation id="6593061639179217415">Isayithi ledeskithophu</translation>
 <translation id="6594347733515723558">Hlunga futhi ubuke okukethwa kukho</translation>
-<translation id="2466982615210189224">Izithombe zithunyelwa ku-Brave ukuthuthukisa izincazelo zakho.</translation>
+<translation id="2466982615210189224">Izithombe zithunyelwa ku-Crux ukuthuthukisa izincazelo zakho.</translation>
 <translation id="6602173570135186741">Ukugcwalisa okuzenzakalelayo namaphasiwedi</translation>
 <translation id="661266467055912436">Kuthuthukisa ukuvikeleka kwakho nawo wonke umuntu okuwebhu.</translation>
 <translation id="6615455863669487791">Ngibonise</translation>
-<translation id="8127050479140582768">Ukuze uthumele le thebhu kwenye idivayisi, ngena ngemvume ku-Brave kuwo womabili amadivayisi</translation>
+<translation id="8127050479140582768">Ukuze uthumele le thebhu kwenye idivayisi, ngena ngemvume ku-Crux kuwo womabili amadivayisi</translation>
 <translation id="6627583120233659107">Hlela ifolda</translation>
 <translation id="4660964651149493586">Vula i-Incognito</translation>
 <translation id="6636623428211296678">Hlola amasethingi amaningi ngezansi noma uqede manje</translation>
-<translation id="7939692063031538305">Ukusiza ekuthuthukiseni i-app, i-Brave ithumela idatha yokusetshenziswa neyokuphahlazeka ku-Brave. <ph name="BEGIN_UMA_LINK"/>Phatha<ph name="END_UMA_LINK"/></translation>
+<translation id="7939692063031538305">Ukusiza ekuthuthukiseni i-app, i-Crux ithumela idatha yokusetshenziswa neyokuphahlazeka ku-Crux. <ph name="BEGIN_UMA_LINK"/>Phatha<ph name="END_UMA_LINK"/></translation>
 <translation id="6642299196749785472">Namathisela amathebhu</translation>
-<translation id="7556503430569358637">Ama-URL owavakashelayo athunyelwa ku-Brave ukuze ibikezele ukuthi yimaphi amasayithi ongase uwavakashele ngokulandelayo</translation>
+<translation id="7556503430569358637">Ama-URL owavakashelayo athunyelwa ku-Crux ukuze ibikezele ukuthi yimaphi amasayithi ongase uwavakashele ngokulandelayo</translation>
 <translation id="6648977384226967773">{CONTACT,plural, =1{<ph name="CONTACT_PREVIEW"/>\u2026 nokungu-<ph name="NUMBER_OF_ADDITIONAL_CONTACTS"/> ngaphezulu}one{<ph name="CONTACT_PREVIEW"/>\u2026 nokungu-<ph name="NUMBER_OF_ADDITIONAL_CONTACTS"/> ngaphezulu}other{<ph name="CONTACT_PREVIEW"/>\u2026 nokungu-<ph name="NUMBER_OF_ADDITIONAL_CONTACTS"/> ngaphezulu}}</translation>
 <translation id="6659594942844771486">Ithebhu</translation>
 <translation id="666731172850799929">Vula ku-<ph name="APP_NAME"/></translation>
@@ -1444,9 +1444,9 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="6671495933530132209">Kopisha isithombe</translation>
 <translation id="6672697278890207089">Faka umushwana wakho wokungena</translation>
 <translation id="6675622031235530028">Bamba u-Ctrl+Q ukuze uyeke</translation>
-<translation id="3683330416566109578">Ngena ngemvume kuleli sayithi naku-Brave</translation>
+<translation id="3683330416566109578">Ngena ngemvume kuleli sayithi naku-Crux</translation>
 <translation id="6684262542644248484">Ngena ngemvume kuwebhusayithi</translation>
-<translation id="3385384709865894288">Yenza i-Brave ibe ngcono</translation>
+<translation id="3385384709865894288">Yenza i-Crux ibe ngcono</translation>
 <translation id="6689436252814043643">Imodi yokufunda ayitholakali</translation>
 <translation id="669971068476817798">Thepha okuthi londoloza</translation>
 <translation id="6700279777779583398">Okukhethayo kulondoloziwe</translation>
@@ -1454,7 +1454,7 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="6710213216561001401">Okwedlule</translation>
 <translation id="671481426037969117">Isibalisikhathi sakho se-<ph name="FQDN"/> siphelile. Sizoqala futhi kusasa.</translation>
 <translation id="6716434912087331834">Ukuze ubuyisele iwindi elisha, yehlisa inani eliphelele lamawindi asebenzayo libe ngu-<ph name="MAX_WINDOW_COUNT_MINUS_ONE"/> noma ngaphansi. Amawindi angasebenzi ayasulwa ngemva kwezinyanga eziyi-6.</translation>
-<translation id="7499197548870160669">Ku-akhawunti yakho ye-Brave</translation>
+<translation id="7499197548870160669">Ku-akhawunti yakho ye-Crux</translation>
 <translation id="6725340821578440069">Hlunga ngedivaysi</translation>
 <translation id="6734310707649923383">Ungakwazi ukubona amakhasi owavakashele noma uwasule emlandweni wakho</translation>
 <translation id="4874829852890191285"><ph name="TAB_TITLE"/>, Ithebhu Yokurekhoda Ephiniwe ye-Incognito</translation>
@@ -1467,7 +1467,7 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="6762511428368667596"><ph name="NAME"/>, <ph name="EMAIL"/>.</translation>
 <translation id="6764137532716892442">Iqembu lethebhu le-<ph name="GROUP_TITLE"/> elabelwe ngomsebenzi omusha</translation>
 <translation id="7019870729880056499">{TAB_COUNT,plural, =1{I-incognito engu-<ph name="INCOGNITO_TAB_COUNT"/> kanye nethebhu e-<ph name="TAB_COUNT_ONE"/> izovalwa}one{I-incognito engu-<ph name="INCOGNITO_TAB_COUNT"/> kanye namathebhu angu-<ph name="TAB_COUNT_MANY"/> ngaphezulu azovalwa}other{I-incognito engu-<ph name="INCOGNITO_TAB_COUNT"/> kanye namathebhu angu-<ph name="TAB_COUNT_MANY"/> ngaphezulu azovalwa}}</translation>
-<translation id="8174975477247159780">Imigomo Yesevisi ye-Brave neye-ChromeOS Engeziwe</translation>
+<translation id="8174975477247159780">Imigomo Yesevisi ye-Crux neye-ChromeOS Engeziwe</translation>
 <translation id="6786747875388722282">Izandiso</translation>
 <translation id="6787600234697426339">Umkhawulo wewindi le-<ph name="MAX_INSTANCE_COUNT"/> ufinyelelwe</translation>
 <translation id="6795633245022906657">Vula ithebhu entsha ngokushesha. Ukuhlela lesi sinqamuleli, iya kokuthi Amasethingi.</translation>
@@ -1478,7 +1478,7 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="5556722972306334687">Vula ewindini le-incognito</translation>
 <translation id="6811034713472274749">Ikhasi lilindele ukubukwa</translation>
 <translation id="6813359536773993594">{FILE_COUNT,plural, =1{Izithombe, isithombe esi-1 ohlwini}one{Izithombe, izithombe ezi-# ohlwini}other{Izithombe, izithombe ezi-# ohlwini}}</translation>
-<translation id="8418237809013783651">Ukungena ngemvume ku-Brave, kuvuliwe.</translation>
+<translation id="8418237809013783651">Ukungena ngemvume ku-Crux, kuvuliwe.</translation>
 <translation id="6815692190508268848">Kusetshenziswe okuncamelayo kwakho kokubukeka</translation>
 <translation id="6817747507826986771">Yaba leli khasi ngokushesha. Ukuze uhlele lesi sinqamuleli, thinta uphinde ubambe.</translation>
 <translation id="6820686453637990663">I-CVC</translation>
@@ -1493,13 +1493,13 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="6852437757508328589">{NUM_RESULTS,plural, =1{Umphumela otholiwe o-1}one{Imiphumela etholiwe engu-#}other{Imiphumela etholiwe engu-#}}</translation>
 <translation id="685340923442249391">{FILE_COUNT,plural, =1{Amafayela okulalelwayo, ifayela lokulalelwayo eli-1 ohlwini}one{Amafayela okulalelwayo, amafayela angu-# ohlwini}other{Amafayela okulalelwayo, amafayela angu-# ohlwini}}</translation>
 <translation id="6857043990326114901">Engeza ifolda…</translation>
-<translation id="4046835482356054431">I-Discover nge-Brave - ivaliwe</translation>
+<translation id="4046835482356054431">I-Discover nge-Crux - ivaliwe</translation>
 <translation id="6858893072923394368">Faka ikhasi…</translation>
 <translation id="6864459304226931083">Landa isithombe</translation>
 <translation id="686490460830618322">Ishidi lesihlungi se-app</translation>
 <translation id="6865313869410766144">Gcwalisa ngokuzenzakalela idatha yefomu</translation>
 <translation id="4167670741834902166">Ithebhu entsha ye-Incognito</translation>
-<translation id="1565666992559765293">Amakheli awakhiyiwe ngomushwana wokungena. Lokhu kukuvumela ukuba uwasebenzise kwamanye aamasevisi e-Brave.</translation>
+<translation id="1565666992559765293">Amakheli awakhiyiwe ngomushwana wokungena. Lokhu kukuvumela ukuba uwasebenzise kwamanye aamasevisi e-Crux.</translation>
 <translation id="6870625088374152862">Ungene ngemvume njengo-<ph name="USER_EMAIL_ADDRESS"/></translation>
 <translation id="6871397658902960384">Qala ukubhrawuza</translation>
 <translation id="687838958001010630">Noma ngubani onelinki angahlela wonke amathebhu</translation>
@@ -1510,10 +1510,10 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="6886500155621657325">{ITEMS_COUNT,plural, =1{Iphasiwedi engu-1}one{amaphasiwedi angu-#}other{amaphasiwedi angu-#}}</translation>
 <translation id="5241784838196645561">Ukuze usebenzise lesi sandiso, ngena ngemvume kuBrave. Uzokwazi futhi ukusebenzisa nokulondoloza amaphasiwedi akho nokunye okwengeziwe okutholakala kuBrave sync chain yakho.</translation>
 <translation id="6896758677409633944">Kopisha</translation>
-<translation id="3677019108032076044">Sebenzisa umushwana wokungena ukuze ubhale ngokufihla yonke idatha ye-Brave ku-Brave sync chain yakho</translation>
+<translation id="3677019108032076044">Sebenzisa umushwana wokungena ukuze ubhale ngokufihla yonke idatha ye-Crux ku-Crux sync chain yakho</translation>
 <translation id="6900532703269623216">Ukuvikelwa okugqanyisiwe</translation>
 <translation id="6900654715912436255">Uqinisekile ukuthi ufuna ukusula le njini yosesho?</translation>
-<translation id="748044163560741026">Qinisekisa ukuthi ungakwazi njalo ukusebenzisa amaphasiwedi ku-Brave sync chain yakho</translation>
+<translation id="748044163560741026">Qinisekisa ukuthi ungakwazi njalo ukusebenzisa amaphasiwedi ku-Crux sync chain yakho</translation>
 <translation id="6908998565271542516">Inketho yokugunyaza noma ukungagunyazi iwebhusayithi ivulwe ebudeni obugcwele</translation>
 <translation id="6909589135458168665">Layisha Amakhasi Kusengaphambili</translation>
 <translation id="6910211073230771657">Kususiwe</translation>
@@ -1554,16 +1554,16 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="7053256416619638731">Qinisa amaphasiwedi akho kule divayisi</translation>
 <translation id="7053983685419859001">Vimba</translation>
 <translation id="7054588988317389591">Thola incazelo yesithombe?</translation>
-<translation id="754645164710303412">Vula umlando we-Brave ogcwele</translation>
+<translation id="754645164710303412">Vula umlando we-Crux ogcwele</translation>
 <translation id="7063106218165698546">Hlela ngendlela oyithandayo iqembu lethebhu bese uchofoza okuthi kwenziwe</translation>
 <translation id="576288884052793146"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Yesithombe-Esithombeni Ephiniwe Enokukhethwa Okuningi</translation>
 <translation id="7076293881109082629">Ukungena ngemvume</translation>
 <translation id="7077143737582773186">Ikhadi le-SD</translation>
 <translation id="7080145768121641840"><ph name="TAB_TITLE"/>, Ithebhu Ekhethiwe Ephiniwe Ethulisiwe</translation>
 <translation id="7084115944294706056">Khetha Indawo yebha lekheli</translation>
-<translation id="5499149312981370855">Khetha ukuthi ufake phakathi umlando we-Brave ukuze uthole umuzwa womuntu siqu kumasevisi e-Brave</translation>
+<translation id="5499149312981370855">Khetha ukuthi ufake phakathi umlando we-Crux ukuze uthole umuzwa womuntu siqu kumasevisi e-Crux</translation>
 <translation id="7087066066828635014">Izaziso zamathiphu zivuliwe</translation>
-<translation id="8208853227947884571">I-Brave isesimweni sakamuva</translation>
+<translation id="8208853227947884571">I-Crux isesimweni sakamuva</translation>
 <translation id="8287091239183102737"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Ethulisiwe Enokukhethwa Okuningi</translation>
 <translation id="7106762743910369165">Isiphequluli sakho siphethwe inhlangano yakho</translation>
 <translation id="7111822978084196600">Qamba leli windi</translation>
@@ -1582,7 +1582,7 @@ Isibonelo, amanye amawebhusayithi angaphendula lesi sicelo ngokukubonisa izikhan
 <translation id="7149893636342594995">Amahora angu-24 okugcina</translation>
 <translation id="1206376179559420424">Ukubethelwa komushwana wokungena akubandakanyi izindlela zokukhokha namakheli asuka ku-Google Pay.
 
-Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e-akhawuntini yakho<ph name="END_LINK"/>.</translation>
+Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Crux e-akhawuntini yakho<ph name="END_LINK"/>.</translation>
 <translation id="7159399361248977424">Londoloza isithombe ngokuthi…</translation>
 <translation id="2679203756569766105">Funda mayelana nokuthi kungani iBrave ivimbela amanye amafayela</translation>
 <translation id="7168323970702333693">Ungene ngemvume njengo-<ph name="USER_NAME"/>. Ivula amasethingi.</translation>
@@ -1594,7 +1594,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="7182051712900867547">Sebenzisa i-akhawunti ehlukile</translation>
 <translation id="7182520625618447753">Shintsha indawo yebha yakho yekheli phezulu noma phansi ukuze uthole umuzwa oqanjwe ngokwabahlinzekelwayo wokubhrawuza</translation>
 <translation id="7183517696921903380">Ishidi lesihlungi se-app livuliwe.</translation>
-<translation id="6475793992224120104">Lawula ukuthi umlando wokuphequlula usetshenziswa kanjani nenye idatha yakho kumasevisi e-Brave onkana</translation>
+<translation id="6475793992224120104">Lawula ukuthi umlando wokuphequlula usetshenziswa kanjani nenye idatha yakho kumasevisi e-Crux onkana</translation>
 <translation id="7189516830800112767">{NUM_TABS,plural, =1{Cindezela okuthi ^W futhi ukuze uvale ithebhu ephiniwe}one{Cindezela okuthi ^W futhi ukuze uvale amathebhu aphiniwe}other{Cindezela okuthi ^W futhi ukuze uvale amathebhu aphiniwe}}</translation>
 <translation id="7190921792980745354">Vimba u-<ph name="MEMBER_FULL_NAME"/>?</translation>
 <translation id="7191430249889272776">Ithebhu ivulwe ngemuva.</translation>
@@ -1605,7 +1605,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="719791532916917144">Isinqamuleli sekhibhodi</translation>
 <translation id="7203150201908454328">Inwetshiwe</translation>
 <translation id="7207760545532569765">Buyisela amathebhu we-<ph name="TAB_COUNT"/> njengamathebhu amasha angemuva.</translation>
-<translation id="6302653771627628530">Amathebhu we-Incognito azokhiywa uma ushiya i-Brave</translation>
+<translation id="6302653771627628530">Amathebhu we-Incognito azokhiywa uma ushiya i-Crux</translation>
 <translation id="7221869452894271364">Phinda ulayishe leli khasi</translation>
 <translation id="722681077040152344">Uzikhiphile ohlwini lwamasayithi angu-<ph name="COUNT"/></translation>
 <translation id="7227218174981371415">{FILE_COUNT,plural, =1{1 ukulanda kulindile}one{# ukulanda kulindile}other{# ukulanda kulindile}}</translation>
@@ -1621,7 +1621,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="7274013316676448362">Isayithi elivinjiwe</translation>
 <translation id="7276868533747677875">Uma ngaphambilini uthumele amaphasiwedi, bheka ifayela le-CSV kudivayisi yakho bese uwangenisa kusiphathi sephasiwedi osithandayo.</translation>
 <translation id="728377807486816582">Thepha Ibha lekheli</translation>
-<translation id="2700309900785251885">Unokuvikeleka okuqine kakhulu kwe-Brave</translation>
+<translation id="2700309900785251885">Unokuvikeleka okuqine kakhulu kwe-Crux</translation>
 <translation id="7289303553784750393">Uma uku-inthanethi kodwa le nkinga iqhubeka yenzeka, ungazama ezinye izindlela zokuqhubeka ku-<ph name="SITE_ETLD_PLUS_ONE"/>.</translation>
 <translation id="7290209999329137901">Ukuqamba kabusha akutholakali</translation>
 <translation id="7291910923717764901">Izincazelo zesithombe zingeziwe mayelana naleli khasi</translation>
@@ -1651,12 +1651,12 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="7387951778417998929">Ukuze usebenzise injini yokusesha ngaphandle kokuzenzakalelayo, thayipha isinqamuleli sayo kubha yekheli kulandelwa isinqamuleli sekhibhodi sakho esincanyelwayo. Futhi ungashintsha injini yakho yosesho ezenzakalelayo lapha.</translation>
 <translation id="7400003506822844357">{FILE_COUNT,plural, =1{Elinye ifayela elingu-1 ohlwini}one{Amanye amafayela angu-# ohlwini}other{Amanye amafayela angu-# ohlwini}}</translation>
 <translation id="7400418766976504921">I-URL</translation>
-<translation id="724102042129299115">Umuzwa wokuqalisa kokuqala we-Brave</translation>
-<translation id="5341476184053934779">Umsebenzisi we-Brave sync chain</translation>
+<translation id="724102042129299115">Umuzwa wokuqalisa kokuqala we-Crux</translation>
+<translation id="5341476184053934779">Umsebenzisi we-Crux sync chain</translation>
 <translation id="7419565702166471774">Sebenzisa njalo uxhumano oluvikelekile</translation>
 <translation id="7421293530411019405">Shiya iqembu lethebhu?</translation>
 <translation id="7435356471928173109">Ivalwe ngumlawuli wakho</translation>
-<translation id="6234515504547364178">Phuma ku-Brave</translation>
+<translation id="6234515504547364178">Phuma ku-Crux</translation>
 <translation id="7439467816829380878">Hambisa ithebhu eqenjini</translation>
 <translation id="7439749340204407129">Vula Isiphathi Samabhukhimakhi</translation>
 <translation id="7453810262525006706">Goqa ekubukeni okuseceleni</translation>
@@ -1683,7 +1683,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="7507207699631365376">Buka <ph name="BEGIN_LINK"/>inqubomgomo yobumfihlo<ph name="END_LINK"/> yalomhlinzeki</translation>
 <translation id="750886945254958667">Gcina leli qembu ukuze wengeze amathebhu kamuva, noma ulishiye uma ungasafuni ukufinyelela kulo</translation>
 <translation id="7514365320538308">Landa</translation>
-<translation id="9075033240840348521">Sebenzisa ubhalomfihlo oluzenzakalelayo lwe-Brave kumaphasiwedi we-Brave sync chain yakho</translation>
+<translation id="9075033240840348521">Sebenzisa ubhalomfihlo oluzenzakalelayo lwe-Crux kumaphasiwedi we-Crux sync chain yakho</translation>
 <translation id="7518079994230200553">Lokhu okukhethwa kukho akutholakali okwamanje.</translation>
 <translation id="751961395872307827">Ayikwazi ukuxhumeka kusayithi</translation>
 <translation id="7523960634226602883">Sesha ngekhamera yakho usebenzisa Ama-Google Lens</translation>
@@ -1704,11 +1704,11 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="7603168929588204083">Usuku olungavumelekile</translation>
 <translation id="7605594153474022051">Ukuvumelanisa akusebenzi</translation>
 <translation id="3521275212779698128">IBrave ithola ukukhetha ukungena kuvuliwe ngobude obuphelele</translation>
-<translation id="649070405679044769">Ingene ngemvume ku-Brave njenge-</translation>
+<translation id="649070405679044769">Ingene ngemvume ku-Crux njenge-</translation>
 <translation id="7612989789287281429">Ikungenisa ngemvume…</translation>
 <translation id="1523322630961631757">IBrave iphethwe</translation>
 <translation id="7619072057915878432">Ukulandwa kwe-<ph name="FILE_NAME"/> kuhlulekile ngenxa yokuhluleka kwenethiwekhi.</translation>
-<translation id="7207456302801184289">Siyakwamukela ku-Brave</translation>
+<translation id="7207456302801184289">Siyakwamukela ku-Crux</translation>
 <translation id="7628417132421583481">Iya Kusiphathi Sephasiwedi</translation>
 <translation id="7630202231528827509">Umhlinzeki we-URL</translation>
 <translation id="7638584964844754484">Umushwana wokungena ongalungile</translation>
@@ -1724,7 +1724,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="7666185984446444960">I-<ph name="TAB_GROUPS_AND_TABS_PART"/> ivaliwe</translation>
 <translation id="4561249691379785743">Ngena ngemvume kule sayithi nakuBrave ukuze uthole amabhukhimakhi akho kanye nokuningi kuwo wonke amadivayisi akho.</translation>
 <translation id="7682724950699840886">Zama amathiphu alandelayo: qiniseka ukuthi kunesikhala esanele kudivayisi yakho, zama ukukhipha futhi.</translation>
-<translation id="7795837497684113327">Idivayisi yakho ayikwazanga ukuvula i-Brave. Ukuze ulungise inkinga, dawuniloda isibuyekezo sakamuva se-Brave esitolo sakho se-app.</translation>
+<translation id="7795837497684113327">Idivayisi yakho ayikwazanga ukuvula i-Crux. Ukuze ulungise inkinga, dawuniloda isibuyekezo sakamuva se-Crux esitolo sakho se-app.</translation>
 <translation id="7692761875510935111">Vula ibhrawuza ngokushesha. Ukuze uhlele lesi sinqamuleli, thinta uphinde ubambe.</translation>
 <translation id="8546125063338682890">Okutholwa yiBrave</translation>
 <translation id="2804049397454982258">Amasayithi, okuhlanganisa neBrave, asebenzisa ukuzikhethela kwawo lapho ephendula lesi sicelo.</translation>
@@ -1747,7 +1747,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="7772375229873196092">Vala i-<ph name="APP_NAME"/></translation>
 <translation id="7774125747223422443">Ngokusekelwe emthethweni endaweni yangakini, udinga ukukhetha ibhrawuza yakho kanye nenjini yokusesha</translation>
 <translation id="7774809984919390718">{PAYMENT_METHOD,plural, =1{<ph name="PAYMENT_METHOD_PREVIEW"/>\u2026 nokungu-<ph name="NUMBER_OF_ADDITIONAL_PAYMENT_METHODS"/> ngaphezulu}one{<ph name="PAYMENT_METHOD_PREVIEW"/>\u2026 nokungu-<ph name="NUMBER_OF_ADDITIONAL_PAYMENT_METHODS"/> ngaphezulu}other{<ph name="PAYMENT_METHOD_PREVIEW"/>\u2026 nokungu-<ph name="NUMBER_OF_ADDITIONAL_PAYMENT_METHODS"/> ngaphezulu}}</translation>
-<translation id="5614774692683309331">Uma ungene ngemvume, ikuvikela kuwo wonke amasevisi e-Brave.</translation>
+<translation id="5614774692683309331">Uma ungene ngemvume, ikuvikela kuwo wonke amasevisi e-Crux.</translation>
 <translation id="7778840695157240389">Phinda uhlole kamuva mayelana nezindaba ezintsha</translation>
 <translation id="7780992949171378848">Thumela isicelo sokuphuma kumasayithi mayelana nokusetshenziswa kwedatha yakho</translation>
 <translation id="7791543448312431591">Engeza</translation>
@@ -1761,13 +1761,13 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="7815680994978050279">Ukulanda okuyingozi kuvinjiwe</translation>
 <translation id="7819605256207059717">Ivinjwe inhlangano yakho</translation>
 <translation id="7821130663268546430">Ungathola wonke amathebhu avuliwe kusishintshi sethebhu</translation>
-<translation id="8439902729344548970">Uma ungene ngemvume, le datha ixhunywe ku-akhawunti yakho ku-Brave sync chain ukuze ikuvikele kuwo wonke amasevisi e-Brave, ngokwesibonelo ukukhulisa ukuvikeleka ku-Gmail ngemva kwesigameko sokuvikeleka.</translation>
+<translation id="8439902729344548970">Uma ungene ngemvume, le datha ixhunywe ku-akhawunti yakho ku-Crux sync chain ukuze ikuvikele kuwo wonke amasevisi e-Crux, ngokwesibonelo ukukhulisa ukuvikeleka ku-Gmail ngemva kwesigameko sokuvikeleka.</translation>
 <translation id="7824665136384946951">Inhlangano yakho ivale Ukuphequlula Okuphephile</translation>
 <translation id="782590969421016895">Sebenzisa amakhasi wamanje</translation>
 <translation id="7825973332242257878">Amaqembu ethebhu</translation>
 <translation id="7845155831233417403">Ungaba namawinidi afinyelela kwangu-<ph name="MAX_INSTANCE_COUNT"/>. Vala iwindi ukuze uqhubeke.</translation>
 <translation id="7846161022626028328">Kube nephutha. Zama futhi.</translation>
-<translation id="7068829570137757602">Amasevisi we-Brave</translation>
+<translation id="7068829570137757602">Amasevisi we-Crux</translation>
 <translation id="784652447248278262">Iwindi elisebenzayo manje</translation>
 <translation id="784934925303690534">Ibanga lesikhathi</translation>
 <translation id="7851858861565204677">Amanye amadivayisi</translation>
@@ -1777,7 +1777,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="7866213166286285359">Humusha amakhasi lapha</translation>
 <translation id="7875915731392087153">Dala i-imeyili</translation>
 <translation id="7876243839304621966">Susa konke</translation>
-<translation id="6143689084714664628">Ukusebenza ku-Brave</translation>
+<translation id="6143689084714664628">Ukusebenza ku-Crux</translation>
 <translation id="7887174313503389866">Thatha uhambo oluqondiswayo lwezilawuli ezinhloko zobumfihlo nokuvikeleka. Ukuze uthole izinketho ezengeziwe, iya kumasethingi omuntu ngamunye.</translation>
 <translation id="7913993612870913335">{FILE_COUNT,plural, =1{Oku-1 kuvinjelwe inhlangano yakho}one{Okungu-# kuvinjelwe inhlangano yakho}other{Okungu-# kuvinjelwe inhlangano yakho}}</translation>
 <translation id="7914399737746719723">I-App ifakiwe</translation>
@@ -1794,7 +1794,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="7957413488482743710">Ikhadi le-virtual lifihla ikhadi lakho langempela ukusiza ukukuvikela ekukhwabaniseni okungase kube khona. <ph name="BEGIN_LINK1"/>Funda kabanzi ngamakhadi we-virtual<ph name="END_LINK1"/></translation>
 <translation id="7959485987650214982">Amathebhu kule divayisi</translation>
 <translation id="7961926449547174351">Ukhubaze ukufinyelela Kusitoreji, sicela uye kokuthi Amasethingi ukuze ukunike amandla.</translation>
-<translation id="2939504940637874963">Ungasebenzisa amaphasiwedi alondoloziwe kunoma iyiphi idivayisi. Alondolozwe ku-Brave Password Manager ye-<ph name="ACCOUNT"/>.</translation>
+<translation id="2939504940637874963">Ungasebenzisa amaphasiwedi alondoloziwe kunoma iyiphi idivayisi. Alondolozwe ku-Crux Password Manager ye-<ph name="ACCOUNT"/>.</translation>
 <translation id="7968014550143838305">Kungezwe kuhlu lokufunda</translation>
 <translation id="7968982339740310781">Buka imininingwane</translation>
 <translation id="7969391000881506217">Ilanga lokuphelelwa isikhathi*</translation>
@@ -1820,7 +1820,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="804335162455518893">Ikhadi le-SD alitholiwe</translation>
 <translation id="5048396920203761159">{TAB_COUNT,plural, =1{ithebhu ye-incognito <ph name="TAB_COUNT_ONE"/>}one{amathebhu e-incognito <ph name="TAB_COUNT_NORMAL"/>}other{amathebhu e-incognito <ph name="TAB_COUNT_NORMAL"/>}}</translation>
 <translation id="8051695050440594747"><ph name="MEGABYTES"/> MB etholakalayo</translation>
-<translation id="2317945146070194624">Vula kuthebhu ye-Brave entsha</translation>
+<translation id="2317945146070194624">Vula kuthebhu ye-Crux entsha</translation>
 <translation id="8062594758852531064">Ukulayisha ngaphambilini okunwetshiwe:</translation>
 <translation id="8063895661287329888">Yehlulekile ukungeza ibhukhimakhi.</translation>
 <translation id="8064081231614696741">Khetha enye ifolda</translation>
@@ -1832,16 +1832,16 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="8078096376109663956">Yabelana umbhalo kuphela</translation>
 <translation id="8078348702936632821">Phina lesi sinqamuleli</translation>
 <translation id="8079031581361219619">Layisha kabusha isayithi?</translation>
-<translation id="1718138320251931534">Lawula idatha ye-akhawunti yakho ye-Brave</translation>
-<translation id="6213630783726251371">Omunye womlando wakho kungenzeka ungaveli lapha. Ukuze ubone wonke umlando wakho we-Brave, vula umlando we-Brave ogcwele. Futhi, i-Brave sync chain yakho ingaba nezinye izindlela zomlando wokuphequlula kokuthi <ph name="BEGIN_LINK"/>myactivity.google.com<ph name="END_LINK"/>.</translation>
+<translation id="1718138320251931534">Lawula idatha ye-akhawunti yakho ye-Crux</translation>
+<translation id="6213630783726251371">Omunye womlando wakho kungenzeka ungaveli lapha. Ukuze ubone wonke umlando wakho we-Crux, vula umlando we-Crux ogcwele. Futhi, i-Crux sync chain yakho ingaba nezinye izindlela zomlando wokuphequlula kokuthi <ph name="BEGIN_LINK"/>myactivity.google.com<ph name="END_LINK"/>.</translation>
 <translation id="8088176524274673045">Ukuze wabelane nabantu abaseduze, bavumele ukuthi baskene le khodi ye-QR</translation>
 <translation id="8090732854597034573">Uma udinga usizo, cela umzali wakho</translation>
 <translation id="5662817446273085598">IBrave inebha yamathuluzi entsha, eyakhelwe ukunethezeka. Ungashintsha ubuyele emuva noma nini <ph name="BEGIN_LINK"/>kumasethingi<ph name="END_LINK"/>.</translation>
 <translation id="8101414242770404289">Awekho amathebhu angomhla ka-<ph name="TIME_PERIOD"/></translation>
 <translation id="810433609302852">Ishidi eliphansi lephromo efakiwe yezaziso zamathiphu kanye nezinyathelo zokusetshenziswa</translation>
 <translation id="8105893657415066307"><ph name="DESCRIPTION"/> <ph name="SEPARATOR"/> <ph name="FILE_SIZE"/></translation>
-<translation id="2919733817273403520">Siza ukuthuthukisa izakhi nokusebenza kwe-Brave\u2019</translation>
-<translation id="4565206163201411670">Bonisa umsebenzi wakho we-Brave ku-Digital Wellbeing?</translation>
+<translation id="2919733817273403520">Siza ukuthuthukisa izakhi nokusebenza kwe-Crux\u2019</translation>
+<translation id="4565206163201411670">Bonisa umsebenzi wakho we-Crux ku-Digital Wellbeing?</translation>
 <translation id="8118117428362942925">Uma udinga usizo, cela umzali wakho (u-<ph name="PARENT_NAME"/>)</translation>
 <translation id="8120286190326371840">Awekho amaphasiwedi onakalisiwe kule divayisi</translation>
 <translation id="8122623268651408616">Ukuhlunga ngokusekusha kakhulu</translation>
@@ -1851,12 +1851,12 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="813082847718468539">Buka ulwazi lwesayithi</translation>
 <translation id="8135406045838672858">Ama-PDF adawunilodiwe avula ngokuzenzakalelayo nge-<ph name="APP_NAME"/></translation>
 <translation id="8136382224326893">{NUM_TABS,plural, =1{Ilinki eyamukelwe}one{Amalinki amukelwe angu-#}other{Amalinki amukelwe angu-#}}</translation>
-<translation id="6337533477704327362">Ngeke kudingeke ukuba ukhumbule le phasiwedi. Izolondolozwa Kumphathi Wephasiwedi Ye-Brave.</translation>
+<translation id="6337533477704327362">Ngeke kudingeke ukuba ukhumbule le phasiwedi. Izolondolozwa Kumphathi Wephasiwedi Ye-Crux.</translation>
 <translation id="8151185429379586178">Amathuluzi wonjiniyela</translation>
 <translation id="8152331954420209374">Iya kuLens</translation>
 <translation id="8153206878708357851">Guqula ukubhrawuza kwe-caret</translation>
 <translation id="8154784523622173959">Qondanisa nawe siqu ingemuva laleli khasi</translation>
-<translation id="6779735068647643024">Ukuze usebenzise futhi ulondoloze amaphasiwedi ku-Brave sync chain yakho, qinisekisa ukuthi nguwe</translation>
+<translation id="6779735068647643024">Ukuze usebenzise futhi ulondoloze amaphasiwedi ku-Crux sync chain yakho, qinisekisa ukuthi nguwe</translation>
 <translation id="8174047975335711832">Ulwazi lwedivayisi</translation>
 <translation id="8175940240143658258">{ARCHIVED_TAB_COUNT,plural, =1{Into e-(1) engasebenzi}one{Izinto ezingu-(#) ezingasebenzi}other{Izinto ezingu- (#) ezingasebenzi}}</translation>
 <translation id="8186512483418048923"><ph name="FILES"/> amafayela asele</translation>
@@ -1882,7 +1882,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="8250920743982581267">Amadokhumenti</translation>
 <translation id="8257429805444572809">Uzikhiphile ohlwini lwe-<ph name="DOMAIN"/></translation>
 <translation id="8258999165172757081">Kungeziwe</translation>
-<translation id="2876689296031086375">Ngenxa yokuthi amakhasi alayishwe kusengaphambili abethelwe, i-Brave ngeke ifunde lutho mayelana nokuqukethwe kwekhasi elilayishwe kusengaphambili. Iziphakeli ze-Brave zizofunda ukuthi yimaphi amasayithi alayishwe kusengaphambili ngokuyimfihlo. Lolu lwazi lusetshenziselwa ukulayisha kusengaphambili amakhasi kuphela, futhi aluxhunyanisiwe nolunye ulwazi olusuka ku-Brave sync chain yakho.</translation>
+<translation id="2876689296031086375">Ngenxa yokuthi amakhasi alayishwe kusengaphambili abethelwe, i-Crux ngeke ifunde lutho mayelana nokuqukethwe kwekhasi elilayishwe kusengaphambili. Iziphakeli ze-Crux zizofunda ukuthi yimaphi amasayithi alayishwe kusengaphambili ngokuyimfihlo. Lolu lwazi lusetshenziselwa ukulayisha kusengaphambili amakhasi kuphela, futhi aluxhunyanisiwe nolunye ulwazi olusuka ku-Crux sync chain yakho.</translation>
 <translation id="8261506727792406068">Susa</translation>
 <translation id="82619448491672958">Bona amanye amathebhu</translation>
 <translation id="3895752892853969272">Vula imenyu yeBrave</translation>
@@ -1916,12 +1916,12 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="8401904657382223224">Hlunga ngomsingathi</translation>
 <translation id="3629742817163747481">Ukuze uvikele umsebenzi wakho kuBrave, inhlangano yakho izokwazi ukubuka noma ukulawula ulwazi oluthile uma ungene ngemvume kuBrave. <ph name="BEGIN_LINK"/>Funda kabanzi<ph name="END_LINK"/></translation>
 <translation id="8413126021676339697">Bonisa umlando ophelele</translation>
-<translation id="5348884013239264115">Ivikela kumasayithi, okudawunilodwayo, nezandiso ezaziwa njengeziyingozi. Uma uvakashela isayithi, i-Brave ithumela ingxenye engaqondani ye-URL ku-Brave isebenzisa iseva eyimfihlo efihla ikheli lakho lasesizindeni se-inthanethi. Uma isayithi ingakusekeli okuthile okusolisayo, kuzothunyelwa wonke ama-URL kanye nokuqukethwe okuncane kwekhasi.</translation>
+<translation id="5348884013239264115">Ivikela kumasayithi, okudawunilodwayo, nezandiso ezaziwa njengeziyingozi. Uma uvakashela isayithi, i-Crux ithumela ingxenye engaqondani ye-URL ku-Crux isebenzisa iseva eyimfihlo efihla ikheli lakho lasesizindeni se-inthanethi. Uma isayithi ingakusekeli okuthile okusolisayo, kuzothunyelwa wonke ama-URL kanye nokuqukethwe okuncane kwekhasi.</translation>
 <translation id="8414396119627470038">Ngena ngemvume ku-<ph name="SITE_ETLD_PLUS_ONE"/> no-<ph name="IDENTITY_PROVIDER_ETLD_PLUS_ONE"/></translation>
 <translation id="8419144699778179708">Kusula umlando, kuhlanganise nosebhokisini losesho</translation>
 <translation id="8419244640277402268">Faka</translation>
 <translation id="8422250855136581222">Awekho amathebhu kule divayisi</translation>
-<translation id="78656282836782594">Amathuluzi okuphepha e-Brave</translation>
+<translation id="78656282836782594">Amathuluzi okuphepha e-Crux</translation>
 <translation id="8427875596167638501">Ithebhu lokubuka kuqala livulwe ngohhafu</translation>
 <translation id="8428213095426709021">Izilungiselelo</translation>
 <translation id="8430824733382774043">Yabelana ngezithombe-skrini kuphela</translation>
@@ -1929,7 +1929,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="8438566539970814960">Yenza usesho nokuphequlula kube ngcono</translation>
 <translation id="8439974325294139057"><ph name="LANG"/> - Ulimi lulungile, qala kabusha i-<ph name="APP_NAME"/>.</translation>
 <translation id="8442258441309440798">Azikho izindaba ezitholakalayo</translation>
-<translation id="4058091506841967397">I-Brave ayikwazi ukubuyekeza</translation>
+<translation id="4058091506841967397">I-Crux ayikwazi ukubuyekeza</translation>
 <translation id="8443600937324357591">Hambisa ithebhu kwelinye iwindi</translation>
 <translation id="8445448999790540984">Ayikwazi ukukhipha amaphasiwedi</translation>
 <translation id="8446884382197647889">Funda kabanzi</translation>
@@ -1939,7 +1939,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="8455675988389029454">Thola amabhukhimakhi wakho, amaphasiwedi nokuningi kuwo wonke amadivayisi wakho</translation>
 <translation id="8458341576712814616">Isinqamuleli</translation>
 <translation id="8458413889418591446">Ukuze ubuyele ngokushesha kumasayithi owavakashele, vumelanisa umlando wakho namathebhu</translation>
-<translation id="7018408824172283743">Qhubekisa usebenzisa idatha ye-Brave ku-Brave sync chain yakho</translation>
+<translation id="7018408824172283743">Qhubekisa usebenzisa idatha ye-Crux ku-Crux sync chain yakho</translation>
 <translation id="8460008946585880786">Hudula udedele ithebhu eyodwa phezu kwenye</translation>
 <translation id="8460448946170646641">Buyekeza izilawuli eziyinhloko zobumfihlo nokuvikeleka</translation>
 <translation id="8460932807646981183">Phatha izinjinis zosesho namasayithi wosesho</translation>
@@ -1964,7 +1964,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="8538291624121505885"><ph name="TAB_TITLE"/>, Ithebhu Ephiniwe Enokukhethwa Okuningi Yesithombe-Esithombeni</translation>
 <translation id="8540136935098276800">Faka i-URL efomethwe ngokulungile</translation>
 <translation id="854522910157234410">Vula leli khasi</translation>
-<translation id="5711390076756601471">Khiya amathebhu we-Incognito lapho ushiya i-Brave</translation>
+<translation id="5711390076756601471">Khiya amathebhu we-Incognito lapho ushiya i-Crux</translation>
 <translation id="8559990750235505898">Nika ukuhumusha amakhasi nezinye izilimi</translation>
 <translation id="8560602726703398413">Thola uhlu lwakho lokufunda kumabhukhimakhi</translation>
 <translation id="85618473456579127">Thepha iphrofayela phezulu kwesokudla</translation>
@@ -1977,10 +1977,10 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="859046281437143747">Landelela intengo kusukela kwinkinobho yezinketho Ezengeziwe</translation>
 <translation id="859064343657890103">Iqembu lethebhu ye-<ph name="TAB_GROUP_TITLE"/> lisuliwe</translation>
 <translation id="860043288473659153">Igama lomnikazi wekhadi</translation>
-<translation id="1673533133011266617">Ukungena ngemvume ku-Brave, kuvaliwe.</translation>
+<translation id="1673533133011266617">Ukungena ngemvume ku-Crux, kuvaliwe.</translation>
 <translation id="860282621117673749">Izexwayiso zokwehla kwentengo</translation>
 <translation id="8611922158252451755">Noma ngubani onelinki angahlela wonke amathebhu, ngakho yabelana ngawo ngokuhlakanipha. Ilinki iphelelwa yisikhathi emahoreni angama-48.</translation>
-<translation id="5784514951651328424">I-akhawunti yakho ye-Brave ingaba namanye amafomu omlando wokuphequlula ku-<ph name="BEGIN_LINK"/>myactivity.google.com<ph name="END_LINK"/>.</translation>
+<translation id="5784514951651328424">I-akhawunti yakho ye-Crux ingaba namanye amafomu omlando wokuphequlula ku-<ph name="BEGIN_LINK"/>myactivity.google.com<ph name="END_LINK"/>.</translation>
 <translation id="6089523089512126744">Imodi ye-AI yeBrave Search nama-app axhunyiwe</translation>
 <translation id="8626572875733549102">Humushela kusi-<ph name="LANGUAGE"/></translation>
 <translation id="5601608515527024348">Vula imenyu yeBrave &gt; Amasethingi</translation>
@@ -2005,7 +2005,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="8715300232952757586"><ph name="TAB_TITLE"/> izovalwa</translation>
 <translation id="8723453889042591629">Humusha leli khasi ngokushesha. Ukuze uhlele lesi sinqamuleli, thinta uphinde ubambe.</translation>
 <translation id="8725066075913043281">Zama futhi</translation>
-<translation id="6614332522102257453">Zuza okuningi ku-Brave</translation>
+<translation id="6614332522102257453">Zuza okuningi ku-Crux</translation>
 <translation id="8728810647305130936">Vula amathebhu amasha</translation>
 <translation id="8731268612289859741">Ikhodi yokuvikeleka</translation>
 <translation id="8738163682604285902">Buka Imodi yokufunda?</translation>
@@ -2014,7 +2014,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="874918643257405732">Yenza ibhukhimakhi leli thebhu</translation>
 <translation id="8754448020583829686">Kopisha ngaphandle kwelinki</translation>
 <translation id="8756969031206844760">Buyekeza iphasiwedi?</translation>
-<translation id="79269250264141507">Uma uthayipha ibha yekheli noma ibhokisi losesho, i-Brave ithumela lokho okuthayiphayo kunjini yakho yosesho yokuzenzakalelayo ukuze uthole iziphakamiso ezingcono. Lokhu kuvaliwe ku-Incognito.</translation>
+<translation id="79269250264141507">Uma uthayipha ibha yekheli noma ibhokisi losesho, i-Crux ithumela lokho okuthayiphayo kunjini yakho yosesho yokuzenzakalelayo ukuze uthole iziphakamiso ezingcono. Lokhu kuvaliwe ku-Incognito.</translation>
 <translation id="5237925635961014228">{NUM_PASSWORDS,plural, =1{IBrave ithole iphasiwedi engaqinile ongayithuthukisa}one{IBrave ithole amaphasiwedi angaqinile angu-# ongawathuthukisa}other{IBrave ithole amaphasiwedi angaqinile angu-# ongawathuthukisa}}</translation>
 <translation id="8766529642647037772">Dala ilinki egqanyisiwe efana nale?</translation>
 <translation id="8769783688897433958">Buka ulwazi lwesayithi nezimvume</translation>
@@ -2023,7 +2023,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="8790193082819560975">Thepha ukuze useshe okungakhethwa kukho kokuthenga umkhiqizo kuthebhu entsha.</translation>
 <translation id="8798449543960971550">Funda</translation>
 <translation id="8803526663383843427">Lapho kuvuliwe</translation>
-<translation id="2508649107031454563">{ITEMS_COUNT,plural, =1{Into elondolozwe ku-Brave sync chain, <ph name="ACCOUNT_EMAIL"/>.}one{Izinto ezilondolozwe ku-Brave sync chain, <ph name="ACCOUNT_EMAIL"/>.}other{Izinto ezilondolozwe ku-Brave sync chain, <ph name="ACCOUNT_EMAIL"/>.}}</translation>
+<translation id="2508649107031454563">{ITEMS_COUNT,plural, =1{Into elondolozwe ku-Crux sync chain, <ph name="ACCOUNT_EMAIL"/>.}one{Izinto ezilondolozwe ku-Crux sync chain, <ph name="ACCOUNT_EMAIL"/>.}other{Izinto ezilondolozwe ku-Crux sync chain, <ph name="ACCOUNT_EMAIL"/>.}}</translation>
 <translation id="8804742093141782941">Gcina iqembu</translation>
 <translation id="8812260976093120287">Kwamanye amawebhusayithi, ungakhokha ngezinhlelo zokusebenza ezisekelwayo ezingenhla kudivayisi yakho.</translation>
 <translation id="8816556050903368450">Kuhlanganise nelinki: <ph name="ORIGIN"/></translation>
@@ -2039,21 +2039,21 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="8856607253650333758">Thola izincazelo</translation>
 <translation id="8863714995118816041">Izimvume zivunyelwe futhi nge-<ph name="SITE_NAME"/></translation>
 <translation id="8864055848767439877">Yabelana nge-<ph name="TAB_NAME"/> ku-<ph name="APP_NAME"/></translation>
-<translation id="7261356974224431851">Idatha ye-Brave eku-akhawunti yakho</translation>
+<translation id="7261356974224431851">Idatha ye-Crux eku-akhawunti yakho</translation>
 <translation id="886968456388055613">Hlunga ngokuthi ubani obhrawuzile</translation>
 <translation id="8872506776304248286">Vula kuhlelo lokusebenza</translation>
 <translation id="8880275451109933094">Ukubuka amakhasi amabili</translation>
 <translation id="4325212706000356062">Sesha amathebhu akho e-incognito</translation>
 <translation id="8892234476517513962">Ungenile kakade ngemvume</translation>
 <translation id="3283916276541821076"><ph name="TAB_TITLE"/>, Ithebhu Yokurekhoda Ekhethiwe ye-Incognito</translation>
-<translation id="1984646864943401749">Thumela ama-URL wamanye amakhasi owavakashelayo, ulwazi lwesistimu olulinganiselwe, nokunye okuqukethe kwekhasi ku-Brave, ukusiza ukuthola izingozi ezintsha nokuvikela wonke umuntu kuwebhu.</translation>
+<translation id="1984646864943401749">Thumela ama-URL wamanye amakhasi owavakashelayo, ulwazi lwesistimu olulinganiselwe, nokunye okuqukethe kwekhasi ku-Crux, ukusiza ukuthola izingozi ezintsha nokuvikela wonke umuntu kuwebhu.</translation>
 <translation id="8903921497873541725">Sondeza</translation>
 <translation id="8909135823018751308">Yabelana…</translation>
 <translation id="8918299437379122615">Yabelana ngelinki ekhasini lemiphumela yosesho: <ph name="SEARCH_QUERY"/>. Umthombo: <ph name="PAGE_URL"/></translation>
 <translation id="8922289737868596582">Amakhasi okulanda kusuka kuzinketho eziningi ongawasebenzisa ngokungaxhunyiwe ku-inthanethi</translation>
 <translation id="8924575305646776101"><ph name="BEGIN_LINK"/>Funda kabanzi<ph name="END_LINK"/></translation>
 <translation id="892496902842311796"><ph name="LANG"/> ilungile</translation>
-<translation id="1174893863889683998">Susa umsebenzi wakho we-Brave kusukela ku-Digital Wellbeing?</translation>
+<translation id="1174893863889683998">Susa umsebenzi wakho we-Crux kusukela ku-Digital Wellbeing?</translation>
 <translation id="8942627711005830162">Vula kwelinye iwindi</translation>
 <translation id="8945143127965743188"><ph name="LANG"/> - Lolu limi alukwazanga ukudawunilodiwa. Zama futhi emuva kwesikhathi.</translation>
 <translation id="8945348199139712719">Namathisela bese uya embhalweni okopishiwe</translation>
@@ -2067,19 +2067,19 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="8970887620466824814">Okuthile akuhambanga kahle.</translation>
 <translation id="8972098258593396643">Landela kufonda yokuzenzakalelayo?</translation>
 <translation id="8987736167266086032">Qalisa lapho ushiye khona</translation>
-<translation id="2481553173340651149">Idatha yakho ibhalwe ngokufihla ngomushwana wokungena. Ifake ukuze usebenzise futhi wonge idatha ye-Brave ku-akhawunti yakho ye-Brave.</translation>
+<translation id="2481553173340651149">Idatha yakho ibhalwe ngokufihla ngomushwana wokungena. Ifake ukuze usebenzise futhi wonge idatha ye-Crux ku-akhawunti yakho ye-Crux.</translation>
 <translation id="2280910239864711607">Vula kuthebhu entsha kumodi ye-Incognito</translation>
 <translation id="8995521496079646922">Ama-app owakhethile azosetshenziswa ngokuzenzakalela. Uma i-app ingekho kakade kule divayisi, izodawunilodwa maduzane.</translation>
 <translation id="8996847606757455498">Khetha omunye umhlinzeki</translation>
 <translation id="8998837250940831980">Ayikwazanga ukunciphisa ithebhu. Zama futhi emuva kwesikhathi.</translation>
 <translation id="9000089900434778519">Injini yakho yokusesha iyi-<ph name="DSE_NAME"/>. Bona imiyalelo yabo yokusula umlando wakho wosesho, uma kusebenza.</translation>
-<translation id="2656327481457116654">Vula kuthebhu ye-Incognito Brave</translation>
+<translation id="2656327481457116654">Vula kuthebhu ye-Incognito Crux</translation>
 <translation id="9010094279589497751">Vula ngokushesha iGemini lapho uyidinga</translation>
-<translation id="9012585441087414258">Ivikela kumasayithi, okudawunilodwayo, nezandiso ezaziwa njengeziyingozi. Uma ikhasi lenza okuthile okusolisayo, ama-URL nezingcezu zokuqukethwe kwekhasi kuthunyelwa Ekuphequluleni Okuphephile kwe-Brave.</translation>
+<translation id="9012585441087414258">Ivikela kumasayithi, okudawunilodwayo, nezandiso ezaziwa njengeziyingozi. Uma ikhasi lenza okuthile okusolisayo, ama-URL nezingcezu zokuqukethwe kwekhasi kuthunyelwa Ekuphequluleni Okuphephile kwe-Crux.</translation>
 <translation id="9015111999662965458">Ukuqinisekisa ukuthi le divayisi ingasetshenziswa ngokuphephile, inhlangano yakho kungenzeka ifune ukubona ulwazi olumayelana nesistimu yalo yokusebenza, ibhrawuza, amasethingi nokuthi iyiphi isofthiwe efakwe kudivayisi</translation>
 <translation id="9019199799064251516">Qhubeka ngaphandle kokukhiya iphrofayela yemoto?</translation>
 <translation id="9022774213089566801">Okuvakashelwa njalo</translation>
-<translation id="5687542525349822727">Setha i-Brave njengezenzakalelayo</translation>
+<translation id="5687542525349822727">Setha i-Crux njengezenzakalelayo</translation>
 <translation id="9027728231343310283">Hlehlisa <ph name="SITE"/></translation>
 <translation id="9035378196785279980">Hambisa ku-\u2026</translation>
 <translation id="9038316201889095704">Okuthi thola okungaphakathi ekhasini kuvaliwe ngenkathi kunezinguquko ezingalondoloziwe.</translation>
@@ -2092,7 +2092,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="9063400323119781058">Uzikhiphe ohlwini</translation>
 <translation id="9063523880881406963">Vala ukucela isayithi yedeskithophu</translation>
 <translation id="9065203028668620118">Hlela</translation>
-<translation id="5496925146144075335">Idatha egciniwe i-Brave engacabangi ukuthi ibalulekile (isb. amasayithi angenawo amasethingi alondoloziwe noma lawo ongawavakasheli njalo)</translation>
+<translation id="5496925146144075335">Idatha egciniwe i-Crux engacabangi ukuthi ibalulekile (isb. amasayithi angenawo amasethingi alondoloziwe noma lawo ongawavakasheli njalo)</translation>
 <translation id="9067341854474068781">Awekho amashidi okhiye bokudlula abavulwe ngobude bawo</translation>
 <translation id="906781307897697745">ku-<ph name="PRODUCT_NAME"/></translation>
 <translation id="1341862956440141606"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Ephiniwe Ezwakalayo Enokukhethwa Okuningi</translation>
@@ -2104,7 +2104,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="1961291599064731706">Amasayithi owavakashelayo awalondolozwa ku-Incognito</translation>
 <translation id="9086455579313502267">Ayikwazi ukufinyelela kunethiwekhi</translation>
 <translation id="7708077127614889658">Vula ewindini leBrave</translation>
-<translation id="2324185818196590038">Ukuze uthole ukujabulela okuqondaniswe nomuntu siqu kakhulu, hlanganisa i-Brave kokuthi Umsebenzi Wewebhu Nowohlelo Lokusebenza kanye nemisebenzi ye-Brave exhunyiwe</translation>
+<translation id="2324185818196590038">Ukuze uthole ukujabulela okuqondaniswe nomuntu siqu kakhulu, hlanganisa i-Crux kokuthi Umsebenzi Wewebhu Nowohlelo Lokusebenza kanye nemisebenzi ye-Crux exhunyiwe</translation>
 <translation id="9099674669267916096">Ukubalwa kwekhasi</translation>
 <translation id="9100610230175265781">Kudingeka umushwana wokungena</translation>
 <translation id="9101137867221042551">Ukuphatha</translation>
@@ -2140,10 +2140,10 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="9212845824145208577">Ayikwazi ukuya phansi. Zama ukuqala phansi kakhulu ekhasini.</translation>
 <translation id="9218430445555521422">Setha njengokuzenzakalelayo</translation>
 <translation id="9219103736887031265">Izithombe</translation>
-<translation id="142389341645668510">Yenza i-Brave ngokwezifiso</translation>
-<translation id="7625138338483121345">Yenza i-Brave isiphequluli sakho esizenzakalelayo</translation>
-<translation id="4596514158372210596">Susa umsebenzi wakho we-Brave kusukela ku-Digital Wellbeing</translation>
-<translation id="2830145431802238213">Sebenzisa Imodi elula ku-Brave</translation>
+<translation id="142389341645668510">Yenza i-Crux ngokwezifiso</translation>
+<translation id="7625138338483121345">Yenza i-Crux isiphequluli sakho esizenzakalelayo</translation>
+<translation id="4596514158372210596">Susa umsebenzi wakho we-Crux kusukela ku-Digital Wellbeing</translation>
+<translation id="2830145431802238213">Sebenzisa Imodi elula ku-Crux</translation>
 <translation id="930124987204876019">Sula umlando, amakhukhi, idatha yesayithi, inqolobane…</translation>
 <translation id="930834144334005936">Sethela kabusha imodi yamanje ye-<ph name="MODE_NAME"/> kuSearch</translation>
 <translation id="938850635132480979">Iphutha: <ph name="ERROR_CODE"/></translation>
@@ -2152,7 +2152,7 @@ Ukuze ushintshe le sethingi, <ph name="BEGIN_LINK"/>sula idatha yakho ye-Brave e
 <translation id="1888307590966923120"><ph name="TAB_TITLE"/>, Ithebhu ye-Incognito Yesithombe-Esithombeni Ephiniwe</translation>
 <translation id="945522503751344254">Thumela impendulo</translation>
 <translation id="948276827484905248">Yenza ikhodi ye-QR</translation>
-<translation id="5406914950576900927">I-Brave ingasebenzisa i-<ph name="BEGIN_BOLD"/>Sogou<ph name="END_BOLD"/> ukusesha e-China. Ungashintsha lokhu <ph name="BEGIN_LINK"/>kuzilungiselelo<ph name="END_LINK"/>.</translation>
+<translation id="5406914950576900927">I-Crux ingasebenzisa i-<ph name="BEGIN_BOLD"/>Sogou<ph name="END_BOLD"/> ukusesha e-China. Ungashintsha lokhu <ph name="BEGIN_LINK"/>kuzilungiselelo<ph name="END_LINK"/>.</translation>
 <translation id="738722687801342563">Inhlangano yakho idinga ukuba ungene ngemvume ukuze usebenzise iBrave</translation>
 <translation id="961856697154696964">Sula idatha yopheqululo</translation>
 <translation id="963246339335003378">Vula Isiphathi Somsebenzi</translation>

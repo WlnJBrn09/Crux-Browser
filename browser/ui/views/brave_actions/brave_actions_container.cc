@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -73,7 +73,7 @@ void BraveActionsContainer::Init() {
   AddChildViewAt(brave_button_separator, 0);
 
 #if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-  // React to Brave Rewards preferences changes.
+  // React to Crux Rewards preferences changes.
   show_brave_rewards_button_.Init(
       brave_rewards::prefs::kShowLocationBarButton,
       browser_window_interface_->GetProfile()->GetPrefs(),
@@ -178,7 +178,7 @@ void BraveActionsContainer::ChildPreferredSizeChanged(views::View* child) {
 }
 
 #if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-// Brave Rewards preferences change observers callback
+// Crux Rewards preferences change observers callback
 void BraveActionsContainer::OnBraveRewardsPreferencesChanged() {
   if (rewards_action_btn_) {
     rewards_action_btn_->SetVisible(ShouldShowBraveRewardsAction());

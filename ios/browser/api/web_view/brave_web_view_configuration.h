@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -41,7 +41,7 @@ CWV_EXPORT
 
 CWV_EXPORT
 @interface BraveWebViewConfiguration (SkusJS)
-// Set a closure to be executed when a Brave Account page requests a SKUs
+// Set a closure to be executed when a Crux Account page requests a SKUs
 // credential summary for a given domain. `message` is the result from the skus
 // service.
 - (void)setSkusCredentialsFetchedCallback:(void (^)(NSString* domain,

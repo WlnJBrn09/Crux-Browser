@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -24,7 +24,7 @@ import { TopSitesPanel } from './top_sites_panel'
 jest.mock('$web-common/locale', () => ({
   getLocale: (key: string) => {
     if (key === 'NEW_TAB_SPONSORED_SITES_DESCRIPTION') {
-      return 'New tab page ads help keep Brave free. $1Learn more/$1.'
+      return 'New tab page ads help keep Crux free. $1Learn more/$1.'
     }
     return key
   },
@@ -138,7 +138,7 @@ describe('TopSitesPanel', () => {
   it('should render the sponsored sites description with a learn more link', () => {
     renderPanel({ showTopSites: true })
     expect(
-      screen.getByText('New tab page ads help keep Brave free.', {
+      screen.getByText('New tab page ads help keep Crux free.', {
         exact: false,
       }),
     ).toBeInTheDocument()

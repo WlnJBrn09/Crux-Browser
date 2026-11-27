@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Brave Authors. All rights reserved.
+// Copyright (c) 2024 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -57,7 +57,7 @@ class BraveNewsInitializationPromiseTest : public testing::Test {
     prefs::RegisterProfilePrefs(pref_service_.registry());
 
     pref_manager_ = std::make_unique<BraveNewsPrefManager>(pref_service_);
-    // Ensure Brave News is enabled.
+    // Ensure Crux News is enabled.
     pref_manager_->SetConfig(mojom::Configuration::New(true, true, true));
 
     publishers_controller_ =

@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -13,7 +13,7 @@ namespace brave_account::prefs {
 // the whole dictionary in one shot, so observers see one consistent state per
 // notification.
 //
-// First launch, no Brave Account ever used — equivalent to logged-out:
+// First launch, no Crux Account ever used — equivalent to logged-out:
 // The "account" dict in Preferences doesn't exist.
 //
 // Registration in progress — logged-out, with verification:

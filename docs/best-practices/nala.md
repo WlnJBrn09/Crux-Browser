@@ -101,7 +101,7 @@ inconsistency across themes and platforms.
 **In WebUI React code, use Leo components from `@brave/nala/react/*` instead of
 native HTML elements or custom re-implementations.** Leo components are
 design-system-approved, theme-aware, and accessible. Using raw HTML or
-hand-rolling equivalents produces visual inconsistency, bypasses Brave's design
+hand-rolling equivalents produces visual inconsistency, bypasses Crux's design
 tokens, and requires manual accessibility work.
 
 > **Reviewer note:** Tag `@brave/nala-token-reviewers` when flagging this

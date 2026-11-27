@@ -1,4 +1,4 @@
-// Copyright (c) 2020 The Brave Authors. All rights reserved.
+// Copyright (c) 2020 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -9,24 +9,24 @@ namespace brave_shields::features {
 
 BASE_FEATURE(kAdBlockDefaultResourceUpdateInterval,
              base::FEATURE_ENABLED_BY_DEFAULT);
-// When enabled, Brave will block first-party requests that appear in a filter
-// list when Shields is in "standard" blocking mode. When disabled, Brave will
+// When enabled, Crux will block first-party requests that appear in a filter
+// list when Shields is in "standard" blocking mode. When disabled, Crux will
 // allow first-party requests in "standard" blocking mode regardless of whether
 // or not they appear in a filter list.
 BASE_FEATURE(kBraveAdblockDefault1pBlocking, base::FEATURE_DISABLED_BY_DEFAULT);
-// When enabled, Brave will issue DNS queries for requests that the adblock
+// When enabled, Crux will issue DNS queries for requests that the adblock
 // engine has not blocked, then check them again with the original hostname
 // substituted for any canonical name found.
 BASE_FEATURE(kBraveAdblockCnameUncloaking, base::FEATURE_ENABLED_BY_DEFAULT);
-// When enabled, Brave will apply HTML element collapsing to all images and
+// When enabled, Crux will apply HTML element collapsing to all images and
 // iframes that initiate a blocked network request.
 BASE_FEATURE(kBraveAdblockCollapseBlockedElements,
              base::FEATURE_ENABLED_BY_DEFAULT);
-// When enabled, Brave will enable "Easylist-Cookie List" by default unless
+// When enabled, Crux will enable "Easylist-Cookie List" by default unless
 // overridden by a locally set preference.
 BASE_FEATURE(kBraveAdblockCookieListDefault, base::FEATURE_ENABLED_BY_DEFAULT);
 BASE_FEATURE(kBraveAdblockCosmeticFiltering, base::FEATURE_ENABLED_BY_DEFAULT);
-// Brave will apply cosmetic filters with procedural operators like
+// Crux will apply cosmetic filters with procedural operators like
 // `:has-text(...)` and `:upward(...)`.
 BASE_FEATURE(kBraveAdblockProceduralFiltering,
              base::FEATURE_ENABLED_BY_DEFAULT);
@@ -35,34 +35,34 @@ BASE_FEATURE(kBraveAdblockScriptletDebugLogs,
 BASE_FEATURE(kBraveAdblockCspRules, base::FEATURE_ENABLED_BY_DEFAULT);
 BASE_FEATURE(kBraveAdblockShowHiddenComponents,
              base::FEATURE_DISABLED_BY_DEFAULT);
-// When enabled, Brave will enable "Fanboy's Mobile Notifications List" by
+// When enabled, Crux will enable "Fanboy's Mobile Notifications List" by
 // default unless overridden by a locally set preference.
 BASE_FEATURE(kBraveAdblockMobileNotificationsListDefault,
              base::FEATURE_ENABLED_BY_DEFAULT);
-// When enabled, Brave will enable "Brave Experimental Adblock Rules" list by
+// When enabled, Crux will enable "Crux Experimental Adblock Rules" list by
 // default unless overridden by a locally set preference.
 // NOTE: this should only be turned on by default in Nightly and Beta.
 BASE_FEATURE(kBraveAdblockExperimentalListDefault,
              base::FEATURE_DISABLED_BY_DEFAULT);
-// When enabled, Brave will block domains listed in the user's selected adblock
+// When enabled, Crux will block domains listed in the user's selected adblock
 // filters and present a security interstitial with choice to proceed and
 // optionally whitelist the domain.
 // Domain block filters look like this:
 // ||ads.example.com^
 BASE_FEATURE(kBraveDomainBlock, base::FEATURE_ENABLED_BY_DEFAULT);
-// When enabled, Brave will attempt to enable 1PES mode in a standard blocking
+// When enabled, Crux will attempt to enable 1PES mode in a standard blocking
 // mode when a user visists a domain that is present in currently active adblock
 // filters. 1PES will be enabled only if neither cookies nor localStorage data
 // is stored for the website.
 BASE_FEATURE(kBraveDomainBlock1PES, base::FEATURE_ENABLED_BY_DEFAULT);
 // When enabled, network requests initiated by extensions will be checked and
-// potentially blocked by Brave Shields.
+// potentially blocked by Crux Shields.
 BASE_FEATURE(kBraveExtensionNetworkBlocking, base::FEATURE_DISABLED_BY_DEFAULT);
-// Enables Brave farbling (randomization of fingerprinting-susceptible WebAPIs).
+// Enables Crux farbling (randomization of fingerprinting-susceptible WebAPIs).
 BASE_FEATURE(kBraveFarbling, base::FEATURE_ENABLED_BY_DEFAULT);
 // Enables different farbling token across browser restarts.
 BASE_FEATURE(kBraveFarblingTokenReset, base::FEATURE_ENABLED_BY_DEFAULT);
-// When enabled, language headers and APIs may be altered by Brave Shields.
+// When enabled, language headers and APIs may be altered by Crux Shields.
 BASE_FEATURE(kBraveReduceLanguage, base::FEATURE_ENABLED_BY_DEFAULT);
 // When enabled, brave shred feature will be available
 BASE_FEATURE(kBraveShredFeature,
@@ -83,7 +83,7 @@ BASE_FEATURE(kBraveShredCacheData,
 BASE_FEATURE(kBraveIOSDebugAdblock, base::FEATURE_DISABLED_BY_DEFAULT);
 // When enabled, will farble navigator.plugins.
 BASE_FEATURE(kBraveIOSEnableFarblingPlugins, base::FEATURE_ENABLED_BY_DEFAULT);
-// When enabled, show Strict (aggressive) fingerprinting mode in Brave Shields.
+// When enabled, show Strict (aggressive) fingerprinting mode in Crux Shields.
 BASE_FEATURE(kBraveShowStrictFingerprintingMode,
              base::FEATURE_DISABLED_BY_DEFAULT);
 // load the cosmetic filter rules using sync ipc
@@ -121,7 +121,7 @@ BASE_FEATURE(kWebKitAdvancedPrivacyProtections,
 // navigation requests.
 BASE_FEATURE(kWebKitGlobalPrivacyControl, base::FEATURE_ENABLED_BY_DEFAULT);
 
-// Use upstream's HTTPS upgrade implementation instead of Brave's own.
+// Use upstream's HTTPS upgrade implementation instead of Crux's own.
 BASE_FEATURE(kTransitionToUpstreamHttpsUpgrades,
              base::FEATURE_DISABLED_BY_DEFAULT);
 

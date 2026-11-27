@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "A Leo egy mesterséges intelligencián alapuló, intelligens asszisztens, közvetlenül a böngészőbe építve.";
 
-/* The subtitle for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Kapcsolja össze App Store-vásárlását a Brave-fiókjával, hogy más eszközökön is használni tudja a Leót.";
+/* The subtitle for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Kapcsolja össze App Store-vásárlását a Crux-fiókjával, hogy más eszközökön is használni tudja a Leót.";
 
-/* The title for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "Kapcsolja a vásárlást a Brave-fiókjához";
+/* The title for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "Kapcsolja a vásárlást a Crux-fiókjához";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "Aktiváljon egy parancsikont a Leo gyorskereső sávból történő elindításához.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "Ön még nem csatlakoztatott modellt";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "Csatlakoztassa a saját üzemeltetésű vagy harmadik fél által üzemeltetett LLM-et a Leo-hoz, és használja őket a böngészőben. Használjon bármilyen OpenAI Chat Protocol kompatibilis keretrendszert, például az Ollama-t. [További információ](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
+"aichat.byomSectionHeaderDescription" = "Csatlakoztassa a saját üzemeltetésű vagy harmadik fél által üzemeltetett LLM-et a Leo-hoz, és használja őket a böngészőben. Használjon bármilyen OpenAI Chat Protocol kompatibilis keretrendszert, például az Ollama-t. [További információ](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "Hozza el saját modelljét";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "Címke";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "A megadott cím úgy tűnik, hogy egy privát hálózatról származik – például az Ön routeréről vagy egy helyi szerverről. A Brave automatikusan blokkolja ezeket az Ön biztonsága érdekében, de engedélyezheti őket, ha biztos abban, hogy biztonságos.\n\nA folytatáshoz látogasson el a brave://flags/ oldalra, keressen rá a \"brave-ai-chat-allow-private-ips\" kifejezésre, és engedélyezze a funkciót. Az engedélyezés után privát hálózati címeket használhat a Leo beállításaiban.";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "A megadott cím úgy tűnik, hogy egy privát hálózatról származik – például az Ön routeréről vagy egy helyi szerverről. A Crux automatikusan blokkolja ezeket az Ön biztonsága érdekében, de engedélyezheti őket, ha biztos abban, hogy biztonságos.\n\nA folytatáshoz látogasson el a brave://flags/ oldalra, keressen rá a \"brave-ai-chat-allow-private-ips\" kifejezésre, és engedélyezze a funkciót. Az engedélyezés után privát hálózati címeket használhat a Leo beállításaiban.";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "A modell neve abban a formában, ahogyan a kiszolgáló keretrendszerhez küldött kérésben meg kell jelennie, pl. phi-3 (vegye figyelembe, hogy ha ez a név nem egyezik meg pontosan azzal, amit a kiszolgáló keretrendszer elvár, az integráció nem fog működni).";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "Mentés";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "Az az URL-cím, ahol az Ön kiszolgáló keretrendszere figyeli a kéréseket. Ha nem biztos benne, nézze meg a kiszolgáló keretrendszer dokumentációját. Például az Ollama esetében ez mindig a `http://localhost:11434/v1/chat/completions`. A Brave nem proxyzol ezeket a kéréseket, kérjük, olvassa el a kiválasztott szolgáltató adatvédelmi feltételeit.";
+"aichat.customModelFormServerEndpointFieldFooter" = "Az az URL-cím, ahol az Ön kiszolgáló keretrendszere figyeli a kéréseket. Ha nem biztos benne, nézze meg a kiszolgáló keretrendszer dokumentációját. Például az Ollama esetében ez mindig a `http://localhost:11434/v1/chat/completions`. A Crux nem proxyzol ezeket a kéréseket, kérjük, olvassa el a kiválasztott szolgáltató adatvédelmi feltételeit.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "Kiszolgálói végpont";

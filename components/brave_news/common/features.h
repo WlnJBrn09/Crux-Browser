@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -20,7 +20,7 @@ BASE_DECLARE_FEATURE(kBraveNewsSidebar);
 
 BASE_DECLARE_FEATURE(kBraveNewsFeedUpdate);
 
-// When enabled, first-run users are automatically opted into Brave News.
+// When enabled, first-run users are automatically opted into Crux News.
 BASE_DECLARE_FEATURE(kBraveNewsNewUserOptIn);
 // The minimum number of cards (following the hero) in a block.
 extern const base::FeatureParam<int> kBraveNewsMinBlockCards;
@@ -34,7 +34,7 @@ extern const base::FeatureParam<double> kBraveNewsPopScoreHalfLife;
 
 // Used as the fallback |pop_score| value for articles we
 // don't have a |pop_score| for, such as articles from a direct feed, or just
-// articles that Brave Search doesn't have enough information about.
+// articles that Crux Search doesn't have enough information about.
 extern const base::FeatureParam<double> kBraveNewsPopScoreMin;
 
 // The ratio at which inline cards present discovery options (i.e. a source the

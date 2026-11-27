@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -39,10 +39,10 @@ constexpr char kTestPatterns[] = R"(
   },
   {
     "include": [
-      "https://dev-pages.bravesoftware.com/clean-urls/*"
+      "https://dev-pages.crux.browser/clean-urls/*"
     ],
     "exclude": [
-      "https://dev-pages.bravesoftware.com/clean-urls/exempted/*"
+      "https://dev-pages.crux.browser/clean-urls/exempted/*"
     ],
     "params": [
       "brave_testing1",
@@ -97,19 +97,19 @@ TEST_F(URLSanitizerServiceUnitTest, ClearURLS) {
 
   EXPECT_EQ(
       SanitizeURL(
-          GURL("https://dev-pages.bravesoftware.com/clean-urls/"
+          GURL("https://dev-pages.crux.browser/clean-urls/"
                "exempted/"
                "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&&;b&"
                "d&utm_content=removethis&e=&f=g&=end")),
-      GURL("https://dev-pages.bravesoftware.com/clean-urls/"
+      GURL("https://dev-pages.crux.browser/clean-urls/"
            "exempted/?brave_testing1=foo&brave_testing2=bar&brave_"
            "testing3=keep&&;b&d&e=&f=g&=end"));
   EXPECT_EQ(
       SanitizeURL(GURL(
-          "https://dev-pages.bravesoftware.com/clean-urls/"
+          "https://dev-pages.crux.browser/clean-urls/"
           "?brave_testing1=foo&brave_testing2=bar&brave_testing3=keep&&;b&d&"
           "utm_content=removethis&e=&f=g&=end")),
-      GURL("https://dev-pages.bravesoftware.com/clean-urls/"
+      GURL("https://dev-pages.crux.browser/clean-urls/"
            "?brave_testing3=keep&&;b&d&e=&f=g&=end"));
 
   WaitInitialization(R"([

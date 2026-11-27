@@ -5,19 +5,19 @@
 "vpn.autoRenewActionButtonTitle" = "הפעלת חידוש אוטומטי";
 
 /* Pop up title for renewing VPN subscription with discount */
-"vpn.autoRenewDiscountPopOverTitle" = "מחדשים אוטומטית את מנוי VPN של Brave עכשיו ומקבלים 20% הנחה למשך 3 חודשים!";
+"vpn.autoRenewDiscountPopOverTitle" = "מחדשים אוטומטית את מנוי VPN של Crux עכשיו ומקבלים 20% הנחה למשך 3 חודשים!";
 
 /* Pop up title for renewing VPN subscription with month free */
-"vpn.autoRenewFreeMonthPopOverTitle" = "מחשים אוטומטית את מנוי VPN של Brave עכשיו ומקבלים חודש 1 חינם!";
+"vpn.autoRenewFreeMonthPopOverTitle" = "מחשים אוטומטית את מנוי VPN של Crux עכשיו ומקבלים חודש 1 חינם!";
 
 /* Pop up description for VPN subscription is about expire */
-"vpn.autoRenewSoonExpirePopOverDescription" = "זה אומר שתאבד/י את ההגנה הנוספת של Brave על כל אפליקציה בטלפון שלך.";
+"vpn.autoRenewSoonExpirePopOverDescription" = "זה אומר שתאבד/י את ההגנה הנוספת של Crux על כל אפליקציה בטלפון שלך.";
 
 /* Pop up title for VPN subscription is about expire */
-"vpn.autoRenewSoonExpireTitle" = "אוי לא! מנוי VPN של Brave עומד לפוג תוקף.";
+"vpn.autoRenewSoonExpireTitle" = "אוי לא! מנוי VPN של Crux עומד לפוג תוקף.";
 
 /* Title for screen to buy the VPN. */
-"vpn.buyVPNTitle" = "Brave VPN";
+"vpn.buyVPNTitle" = "Crux VPN";
 
 /* Message for an alert when the VPN can't get prices from the App Store */
 "vpn.errorCantGetPricesBody" = "לא ניתן להתחבר ל-App Store, נא לנסות שוב בעוד מספר דקות.";
@@ -25,43 +25,43 @@
 /* Title for an alert when the VPN can't get prices from the App Store */
 "vpn.errorCantGetPricesTitle" = "שגיאת App Store";
 
-/* Information shown to users for using Brave VPN */
+/* Information shown to users for using Crux VPN */
 "vpn.infoCheckAudition" = "בדוק עצמאי";
 
-/* Information shown to users for using Brave VPN */
+/* Information shown to users for using Crux VPN */
 "vpn.infoCheckConnectionSpeed" = "חיבור במהירות שיא";
 
-/* Information shown to users for using Brave VPN */
+/* Information shown to users for using Crux VPN */
 "vpn.infoCheckLimitDevice" = "הגנה על עד 10 מכשירים בתוכנית אחת";
 
-/* Information Text shown to users for using Brave VPN */
+/* Information Text shown to users for using Crux VPN */
 "vpn.infoCheckLocation" = "הסתר את כתובת ה-IP שלך &שנה את מיקומך";
 
-/* Information shown to users for using Brave VPN */
+/* Information shown to users for using Crux VPN */
 "vpn.infoCheckNoLogs" = "מדיניות ללא רישום";
 
-/* Information text shown to users for using Brave VPN */
+/* Information text shown to users for using Crux VPN */
 "vpn.infoCheckPrivacy" = "פרטיות ואבטחה מוגברות באינטרנט";
 
-/* Information Text shown to users for using Brave VPN */
+/* Information Text shown to users for using Crux VPN */
 "vpn.infoCheckServers" = "מאות שרתים ברחבי העולם";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckboxBlockAds" = "חוסם חיבורי רשת לא רצויים";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckboxBlockAdsAlternate" = "חסימת מודעות וכלי מעקב בכל האפליקציות ";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckboxFast" = "תומך במהירויות של עד 100 Mbps";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckboxFastAlternate" = "מהיר וללא הגבלה עד 100 Mbps";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckmark247Support" = "תמיכה 24/7";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.popupCheckmarkSecureConnections" = "מאבטח את כל החיבורים";
 
 /* It is used in context: 'Powered by BRAND_NAME' */
@@ -74,7 +74,7 @@
 "vpn.regionPickerAutomaticModeCellText" = "אוטומטי";
 
 /* Alert description to show when the VPN session has expired */
-"vpn.sessionExpiredDescription" = "יש להתחבר לחשבון Brave שלך כדי לרענן את סשן ה-VPN.";
+"vpn.sessionExpiredDescription" = "יש להתחבר לחשבון Crux שלך כדי לרענן את סשן ה-VPN.";
 
 /* Dismiss button to close the alert showing that the vpn session has expired */
 "vpn.sessionExpiredDismissButton" = "סגור";
@@ -98,22 +98,22 @@
 "vpn.subscribeVPNActionButtonTitle" = "הרשמה כעת";
 
 /* Pop up description the subscription for VPN can be used for all platforms */
-"vpn.subscribeVPNAllDevicesPopOverDescription" = "זה לא חלום: מנוי VPN של Brave עכשיו תקף לעד 5 מכשירים. זה אומר שיש לך אפשרות להירשם ב-iOS ולהשתמש במנוי גם ב-Mac, Windows, ומכשירי Android לגמרי בחינם.";
+"vpn.subscribeVPNAllDevicesPopOverDescription" = "זה לא חלום: מנוי VPN של Crux עכשיו תקף לעד 5 מכשירים. זה אומר שיש לך אפשרות להירשם ב-iOS ולהשתמש במנוי גם ב-Mac, Windows, ומכשירי Android לגמרי בחינם.";
 
 /* Pop up title the subscription for VPN can be used for all platforms */
-"vpn.subscribeVPNAllDevicesPopOverTitle" = "עכשיו אפשר להשתמש ב-VPN של Brave בכל המכשירים עבור אותו מחיר!";
+"vpn.subscribeVPNAllDevicesPopOverTitle" = "עכשיו אפשר להשתמש ב-VPN של Crux בכל המכשירים עבור אותו מחיר!";
 
 /* Pop up title for subscribing VPN with discount */
-"vpn.subscribeVPNDiscountPopOverTitle" = "נותנים ל-VPN של Brave עוד צ׳אנס ומקבלים 20% הנחה למשך 3 חודשים!";
+"vpn.subscribeVPNDiscountPopOverTitle" = "נותנים ל-VPN של Crux עוד צ׳אנס ומקבלים 20% הנחה למשך 3 חודשים!";
 
 /* Pop up sub description the subscription for VPN can be used for all platforms */
-"vpn.subscribeVPNPopOverSubDescription" = "מוכנ/ה להגן על כל אפליקציה בטלפון שלך? צריך רק לחזור ל-VPN של Brave ולקבל 20% הנחה למשך 3 החודשים הבאים.";
+"vpn.subscribeVPNPopOverSubDescription" = "מוכנ/ה להגן על כל אפליקציה בטלפון שלך? צריך רק לחזור ל-VPN של Crux ולקבל 20% הנחה למשך 3 החודשים הבאים.";
 
-/* Pop up description for subscribing VPN explaning VPN protects user outside the Brave */
-"vpn.subscribeVPNProtectionPopOverDescription" = "VPN של Brave תמיד חסם כלי מעקב בכל אפליקציה, גם מחוץ לדפדפן Brave. עכשיו אפשר לראות מי ניסה לעקוב אחריך עם מרכז הפרטיות של Brave.";
+/* Pop up description for subscribing VPN explaning VPN protects user outside the Crux */
+"vpn.subscribeVPNProtectionPopOverDescription" = "VPN של Crux תמיד חסם כלי מעקב בכל אפליקציה, גם מחוץ לדפדפן Crux. עכשיו אפשר לראות מי ניסה לעקוב אחריך עם מרכז הפרטיות של Crux.";
 
-/* Pop up title for subscribing VPN explaning VPN protects user outside the Brave */
-"vpn.subscribeVPNProtectionPopOverTitle" = "ידעת ש-VPN של Brave מגן עליך מחוץ לדפדפן Brave?";
+/* Pop up title for subscribing VPN explaning VPN protects user outside the Crux */
+"vpn.subscribeVPNProtectionPopOverTitle" = "ידעת ש-VPN של Crux מגן עליך מחוץ לדפדפן Crux?";
 
 /* Cell title indicates update payment method */
 "vpn.updateActionCellTitle" = "עדכן";
@@ -122,13 +122,13 @@
 "vpn.updateBillingExpiredPopOverDescription" = "אין מה לדאוג. נשאיר את VPN פעיל לעוד כמה ימים בזמן שתעדכנ/י את פרטי התשלום שלך.";
 
 /* Pop up title for billing issue for subcription VPN already expired */
-"vpn.updateBillingExpiredPopOverTitle" = "מעדכנים את פרטי התשלום כדי להישאר מוגנים עם VPN של Brave.";
+"vpn.updateBillingExpiredPopOverTitle" = "מעדכנים את פרטי התשלום כדי להישאר מוגנים עם VPN של Crux.";
 
 /* Pop up description for billing issue of subcription VPN about to expire */
 "vpn.updateBillingSoonExpirePopOverDescription" = "רוצה להמשיך להגן על כל אפליקציה בטלפון שלך? צריך רק לעדכן את פרטי התשלום.";
 
 /* Pop up title for billing issue for subcription VPN about to expire */
-"vpn.updateBillingSoonExpirePopOverTitle" = "יש בעיית חיוב בחשבון שלך, מה שאומר שמנוי VPN של Brave עומד לפוג תוקף.";
+"vpn.updateBillingSoonExpirePopOverTitle" = "יש בעיית חיוב בחשבון שלך, מה שאומר שמנוי VPN של Crux עומד לפוג תוקף.";
 
 /* Action button title that updates method payment */
 "vpn.updatePaymentActionButtonTitle" = "עדכון תשלום";

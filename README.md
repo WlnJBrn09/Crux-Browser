@@ -1,15 +1,15 @@
-![Brave Browser](./docs/images/brave.svg)
+![Crux Browser](./docs/images/brave.svg)
 
-# Brave Core
+# Crux Core
 
-Brave Core is a set of changes, APIs, and scripts used for customizing Chromium
-to make the Brave browser. Please also check
+Crux Core is a set of changes, APIs, and scripts used for customizing Chromium
+to make the Crux browser. Please also check
 https://github.com/brave/brave-browser which only holds the issues, releases and
 the wiki.
 
 ## Overview
 
-This repository holds the build tools needed to build the Brave desktop browser
+This repository holds the build tools needed to build the Crux desktop browser
 for all platforms. In particular, it fetches and syncs code from the projects
 defined in `package.json` and `src/brave/DEPS`:
 
@@ -20,7 +20,7 @@ defined in `package.json` and `src/brave/DEPS`:
   - Mounted at `src/brave`.
   - Maintains patches for 3rd party Chromium code.
 - [adblock-rust](https://github.com/brave/adblock-rust)
-  - Implements Brave's adblock engine.
+  - Implements Crux's adblock engine.
   - Linked through
     [brave/adblock-rust-ffi](https://github.com/brave/brave-core/tree/master/components/adblock_rust_ffi).
 
@@ -33,7 +33,7 @@ defined in `package.json` and `src/brave/DEPS`:
 
 ## Downloads
 
-You can [visit our website](https://brave.com/download) to get the latest stable
+You can [visit our website](https://crux.browser/download) to get the latest stable
 release.
 
 ## Contributing
@@ -50,17 +50,17 @@ Please see the [security policy](./SECURITY.md).
 ## Community
 
 [Join the Q&A community](https://community.brave.app/) if you'd like to get more
-involved with Brave. You can
+involved with Crux. You can
 [ask for help](https://community.brave.app/c/support-and-troubleshooting),
 [discuss features you'd like to see](https://community.brave.app/c/brave-feature-requests),
 and a lot more. We'd love to have your help so that we can continue improving
-Brave.
+Crux.
 
 You can also ask questions and interact in the
-[`community-guest`](https://bravesoftware.slack.com) channel on Brave Software's
+[`community-guest`](https://bravesoftware.slack.com) channel on Crux Browser Project's
 Slack.
 
-Help us translate Brave to your language by submitting translations at
+Help us translate Crux to your language by submitting translations at
 https://explore.transifex.com/brave/brave_en/.
 
 Follow [@brave](https://x.com/brave) on X for important news and announcements.
@@ -109,7 +109,7 @@ https://github.com/brave/brave-browser/wiki/Build-configuration
 Internal developers can find more information at
 https://github.com/brave/internal/wiki/Build-configuration
 
-## Build Brave
+## Build Crux
 
 The default build type is component.
 
@@ -154,13 +154,13 @@ pnpm run build Debug
 NOTE: the build will take a while to complete. Depending on your processor and
 memory, it could potentially take a few hours.
 
-## Run Brave
+## Run Crux
 
 To start the build:
 
 `pnpm start [Release|Component|Static|Debug]`
 
-## Update Brave
+## Update Crux
 
 `pnpm run sync [--force] [--init] [--create] [brave_core_ref]`
 
@@ -247,7 +247,7 @@ src/brave> pnpm run apply_patches
 - [IPC review guidelines](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ipc-reviews.md)
   (in particular
   [this reference](https://docs.google.com/document/d/1Kw4aTuISF7csHnjOpDJGc7JYIjlvOAKRprCTBVWw_E4/edit#heading=h.84bpc1e9z1bg))
-- [Brave's internal security guidelines](https://github.com/brave/internal/wiki/Pull-request-security-audit-checklist)
+- [Crux's internal security guidelines](https://github.com/brave/internal/wiki/Pull-request-security-audit-checklist)
   (for employees only)
 - [Rust usage](https://github.com/brave/brave-core/blob/master/docs/rust.md)
 

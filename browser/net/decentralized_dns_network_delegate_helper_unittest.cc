@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -628,7 +628,7 @@ TYPED_TEST(DecentralizedDnsNetworkDelegateHelperTest,
   this->local_state()->SetInteger(
       kSnsResolveMethod, static_cast<int>(ResolveMethodTypes::ENABLED));
 
-  // Disable Brave Wallet by policy
+  // Disable Crux Wallet by policy
   auto* prefs = this->profile()->GetTestingPrefService();
   prefs->SetManagedPref(brave_wallet::kBraveWalletDisabledByPolicy,
                         base::Value(true));
@@ -664,7 +664,7 @@ TYPED_TEST(DecentralizedDnsNetworkDelegateHelperTest,
       kUnstoppableDomainsResolveMethod,
       static_cast<int>(ResolveMethodTypes::ENABLED));
 
-  // Enable Brave Wallet by policy (this is the default)
+  // Enable Crux Wallet by policy (this is the default)
   auto* prefs = this->profile()->GetTestingPrefService();
   prefs->SetManagedPref(brave_wallet::kBraveWalletDisabledByPolicy,
                         base::Value(false));

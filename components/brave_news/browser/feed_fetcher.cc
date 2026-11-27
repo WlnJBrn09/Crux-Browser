@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Brave Authors. All rights reserved.
+// Copyright (c) 2023 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -71,7 +71,7 @@ std::tuple<FeedItems, ETags, bool> FeedFetcher::CombineFeedSourceResults(
   }
   VLOG(1) << "All feed item fetches done with item count: " << total_size;
 
-  // Only report a connection error if we failed to reach Brave's feed server
+  // Only report a connection error if we failed to reach Crux's feed server
   // and no source succeeded. If any source (including a direct feed) loaded, we
   // know we're online, so an empty feed is a "no articles" state rather than a
   // connection failure.
@@ -141,7 +141,7 @@ void FeedFetcher::OnFetchFeedFetchedPublishers(
     FetchFeedCallback callback,
     const Publishers& publishers) {
   if (publishers.empty()) {
-    LOG(ERROR) << "Brave News Publisher list was empty";
+    LOG(ERROR) << "Crux News Publisher list was empty";
     std::move(callback).Run({}, {}, /*connection_error=*/false);
     return;
   }
@@ -321,7 +321,7 @@ void FeedFetcher::OnIsUpdateAvailableFetchedHead(
   // the header right now, so we assume we should
   // always fetch the body at these times.
   if (etag.empty()) {
-    LOG(ERROR) << "Brave News did not get correct etag, "
+    LOG(ERROR) << "Crux News did not get correct etag, "
                   "therefore assuming etags aren't working and feed "
                   "changed.";
     has_update_callback.Run(true);

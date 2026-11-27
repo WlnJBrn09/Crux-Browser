@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -610,7 +610,7 @@ TEST_F(BraveAdsInternalsHandlerTest,
   mojo::Remote<bat_ads::mojom::AdsInternals> ads_internals_remote;
   handler.BindInterface(ads_internals_remote.BindNewPipeAndPassReceiver());
 
-  // Simulates a reversible bat-ads-only restart, e.g. a Brave Rewards pref
+  // Simulates a reversible bat-ads-only restart, e.g. a Crux Rewards pref
   // toggle, which shuts down and later reinitializes bat ads without
   // destroying the `AdsService` object itself.
   ads_service_mock_.NotifyObserversOnDidShutdownAdsServiceForTesting();

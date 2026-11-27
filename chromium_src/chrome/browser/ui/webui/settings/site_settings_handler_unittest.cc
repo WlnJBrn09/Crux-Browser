@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -14,7 +14,7 @@
 namespace settings {
 
 // Confirm that when the user clears unpartitioned storage, or the eTLD+1 group,
-// Brave Shields Metadata is also cleared.
+// Crux Shields Metadata is also cleared.
 TEST_F(SiteSettingsHandlerTest, ClearBraveShieldMetadata) {
   const GURL urls[] = {
       GURL("https://example.com/"),

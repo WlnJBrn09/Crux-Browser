@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -30,7 +30,7 @@ namespace {
 constexpr char kBraveWireguardProcessType[] = "brave-vpn-wireguard-service";
 
 // The service starts under sytem user so we save crashes to
-// %PROGRAMDATA%\BraveSoftware\{service name}\Crashpad
+// %PROGRAMDATA%\CruxBrowser\{service name}\Crashpad
 base::FilePath GetBraveWireguardServiceProfileDir() {
   auto program_data = install_static::GetEnvironmentString("PROGRAMDATA");
   if (program_data.empty()) {

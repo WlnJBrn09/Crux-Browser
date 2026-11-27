@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Brave Authors. All rights reserved.
+// Copyright (c) 2023 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -230,9 +230,9 @@ void DirectFeedFetcher::DownloadFeedHelper(
   auto url_loader = network::SimpleURLLoader::Create(
       std::move(request), GetNetworkTrafficAnnotationTag());
   // Having an |initiator_origin| means this feed URL came from a web page (it
-  // was discovered in the page's markup, or the user clicked it in the Brave
+  // was discovered in the page's markup, or the user clicked it in the Crux
   // News toolbar bubble for that page). Such a page must not be able to use
-  // Brave News to reach services running on the user's machine or local
+  // Crux News to reach services running on the user's machine or local
   // network, so ask the network service to fail the request if it resolves to a
   // loopback or local address. This check happens *after* DNS resolution, so it
   // also covers public hostnames which resolve to a local address.

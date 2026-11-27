@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -10,7 +10,7 @@
 // implementation. The original function is used in upstream unit tests.
 #define GetStarterPackEngines GetStarterPackEngines_ChromiumImpl
 
-// Add an enum value for any Brave-defined search engine starter packs.
+// Add an enum value for any Crux-defined search engine starter packs.
 #define BRAVE_TEMPLATE_URL_STARTER_PACK_ID_ENUM kAskBraveSearch,
 
 #include <components/search_engines/template_url_starter_pack_data.h>  // IWYU pragma: export

@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Brave Authors. All rights reserved.
+// Copyright (c) 2022 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -24,7 +24,7 @@ class JSONValueConverter;
 
 namespace brave_shields {
 
-// Represents an entry of the catalog of filter lists that Brave makes
+// Represents an entry of the catalog of filter lists that Crux makes
 // available. Corresponds to the entries in
 // https://github.com/brave/adblock-resources/blob/master/filter_lists/regional.json.
 // See https://github.com/brave/adblock-resources#filter-list-description-format

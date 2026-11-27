@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Brave Authors. All rights reserved.
+// Copyright (c) 2024 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -165,7 +165,7 @@ class PageContentFetcherTest : public content::RenderViewHostTestHarness {
   using SearchHelperCallback =
       base::OnceCallback<void(const std::optional<std::string>&)>;
 
-  // The Brave Search helpers must answer "no result" (nullopt) when the
+  // The Crux Search helpers must answer "no result" (nullopt) when the
   // extractor closes its pipe before replying, as the renderer's receiver reset
   // does. `expect_request` sets the expectation for the helper under test and
   // saves its reply callback in `pending_reply`; `call_fetcher` calls the
@@ -787,7 +787,7 @@ TEST_F(PageContentFetcherTest, CallbackRunWhenExtractorDisconnects) {
   EXPECT_TRUE(invalidation_token.empty());
 }
 
-// The Brave Search helpers must also answer when the extractor disconnects
+// The Crux Search helpers must also answer when the extractor disconnects
 // before replying. Callers read "no result" as nullopt.
 TEST_F(PageContentFetcherTest, SearchSummarizerKeyRunWhenExtractorDisconnects) {
   NavigateAndCommit(GURL("https://search.brave.com/search?q=query"));

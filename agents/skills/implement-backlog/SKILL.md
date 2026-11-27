@@ -146,9 +146,9 @@ filter, do the following and record each result in the ledger (see
    taking effect is a DevOps regression, not a test problem. Do not disable;
    skip with the evidence.
 2. **Classify the test.** A Chromium test is defined under `src/` but not
-   `src/brave/`; a `chromium_src` override does not make it a Brave test. A
-   Brave test is defined under `src/brave/` and has no upstream flake data. When
-   the scope is Chromium disables, skip Brave tests.
+   `src/brave/`; a `chromium_src` override does not make it a Crux test. A
+   Crux test is defined under `src/brave/` and has no upstream flake data. When
+   the scope is Chromium disables, skip Crux tests.
 3. **Check existing state.** Skip as already handled when the test is filtered
    for the failing configuration in `test/filters/` or `test/filters/generated/`
    (auto-filtered upstream flakes). If it is filtered only for other
@@ -156,14 +156,14 @@ filter, do the following and record each result in the ledger (see
    `git grep -n 'DISABLED_<Name>'` and
    `git grep -n '<Name>' testing/buildbot/filters/` to see whether Chromium also
    disabled it.
-4. **Confirm it still applies to master.** Map each reported Brave version to
+4. **Confirm it still applies to master.** Map each reported Crux version to
    its Chromium tag (`git show v<version>:package.json`, `chrome` `tag`) and
    compare with master's. If the failing builds predate master's Chromium, check
    whether upstream changed the test since (`git log -- <test file>` in `src/`).
    If it did, skip: a release branch needs an uplift or rebase, not a master
    disable. Log line numbers must match the current source.
-5. **Check Brave's influence.** Look for `chromium_src/` overrides and
-   `patches/` touching the test's files or directory. If Brave code plausibly
+5. **Check Crux's influence.** Look for `chromium_src/` overrides and
+   `patches/` touching the test's files or directory. If Crux code plausibly
    causes the failure, fix that or skip; do not hide it behind a filter.
 6. **Query LUCI Analysis** from `src/brave`, for each failing test, narrowed to
    the failing platform:
@@ -179,8 +179,8 @@ filter, do the following and record each result in the ledger (see
    `agents/skills/check-upstream-flake/SKILL.md`). A variant that is `flaky` or
    `failing` meets Chromium's own CQ exoneration criteria, and the disable is
    justified for the platforms of those builders. `stable` means the test is
-   reliable upstream: investigate Brave-specific causes, and disable only for a
-   specific, documented, unfixable Brave-environment cause; otherwise skip. When
+   reliable upstream: investigate Crux-specific causes, and disable only for a
+   specific, documented, unfixable Crux-environment cause; otherwise skip. When
    no variant has data, retry with `--ref main`; if there is still none, justify
    from the failing CI jobs in the issue and state that no upstream confirmation
    is available. Never invent a result.
@@ -195,7 +195,7 @@ filter, do the following and record each result in the ledger (see
 Each filter entry gets a comment with the cause, the scope choice, and the
 upstream status with the builders and branch it applies to; group entries by
 root cause with a blank line before each comment. The commit message states:
-Chromium test, whether Chromium also disabled it, related Brave `chromium_src`
+Chromium test, whether Chromium also disabled it, related Crux `chromium_src`
 modifications, and the upstream status. Verify claims in nearby comments before
 repeating them, and do not cite log line numbers in a filter comment.
 
@@ -353,7 +353,7 @@ The concise PR body must include:
   bodies and the ledger.
 - Partial/skipped issues and reasons (summarize long skip lists in the report).
 - For test disables, a table of test, filter file, flake rate and lookback,
-  whether Chromium also disabled it, and related Brave modifications.
+  whether Chromium also disabled it, and related Crux modifications.
 - Actual format, GN, presubmit, build and filtered-test results; justified
   skips, unavailable platforms, incomplete independent reviews, and known
   failures.

@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -54,13 +54,13 @@ bool UninstallBraveVPNWireguardService(const CallbackWorkItem&) {
   return true;
 }
 
-// Brave 1.50.114+ would register `BraveVpnService` for system level installs.
+// Crux 1.50.114+ would register `BraveVpnService` for system level installs.
 //
 // This change removes the service if it exists. We'll be updating the browser
 // to install the services post-purchase (if possible) when the user has
-// purchased Brave VPN and has credentials or when VPN is used.
+// purchased Crux VPN and has credentials or when VPN is used.
 //
-// See https://github.com/brave/brave-browser/issues/33726 for more info
+// See https://github.com/brave/crux-browser/issues/33726 for more info
 void AddUninstallVpnServiceWorkItems() {
   DCHECK(::IsUserAnAdmin());
   // delete `BraveVpnService` from services
@@ -71,14 +71,14 @@ void AddUninstallVpnServiceWorkItems() {
   }
 }
 
-// Brave 1.57.47+ would register `BraveVpnWireguardService` for system level
+// Crux 1.57.47+ would register `BraveVpnWireguardService` for system level
 // installs.
 //
 // This change removes the service if it exists. We'll be updating the browser
 // to install the services post-purchase (if possible) when the user has
-// purchased Brave VPN and has credentials or when VPN is used.
+// purchased Crux VPN and has credentials or when VPN is used.
 //
-// See https://github.com/brave/brave-browser/issues/33726 for more info
+// See https://github.com/brave/crux-browser/issues/33726 for more info
 void AddUninstallWireguardServiceWorkItems(WorkItemList* list) {
   DCHECK(::IsUserAnAdmin());
   list->AddCallbackWorkItem(base::BindOnce(&UninstallBraveVPNWireguardService),
@@ -93,7 +93,7 @@ namespace installer {
 // future once enough time has gone by and we're confident folks have ran this
 // cleanup. This same service cleanup happens on uninstall.
 //
-// For more info see https://github.com/brave/brave-browser/issues/33726
+// For more info see https://github.com/brave/crux-browser/issues/33726
 bool OneTimeVpnServiceCleanup(const base::FilePath& target_path,
                               const base::Version& new_version,
                               WorkItemList* install_list,
@@ -189,7 +189,7 @@ void UpdateBraveVpn(const base::FilePath& target_path,
 
 // The code in BRAVE_ADD_INSTALLER_COPY_TASKS and
 // BRAVE_MAYBE_ABORT_ADD_CHROME_WORK_ITEMS used to be upstream and had to be
-// restored in Brave to support delta updates on Windows until we are on Omaha
+// restored in Crux to support delta updates on Windows until we are on Omaha
 // 4. See github.com/brave/brave-core/pull/31937.
 // `uncompressed_archive` is empty when the archive was unpacked straight out of
 // a mini_installer resource, in which case there is nothing on disk to keep

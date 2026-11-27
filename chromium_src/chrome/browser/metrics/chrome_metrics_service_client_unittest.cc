@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,7 +21,7 @@ TEST_F(ChromeMetricsServiceClientTest, BraveTestRegisterUKMProviders) {
   size_t observed_count = chrome_metrics_service_client->GetUkmService()
                               ->metrics_providers_.GetProviders()
                               .size();
-  // In Brave, we expect 0 UKM providers regardless of feature flag
+  // In Crux, we expect 0 UKM providers regardless of feature flag
   EXPECT_EQ(0ul, observed_count);
 }
 
@@ -30,7 +30,7 @@ TEST_F(ChromeMetricsServiceClientTest, BraveRegisterMetricsServiceProviders) {
       chrome_metrics_service_client = TestChromeMetricsServiceClient::Create(
           metrics_state_manager_.get(), synthetic_trial_registry_.get());
 
-  // In Brave, we expect only 2 metrics providers (the ones added in the
+  // In Crux, we expect only 2 metrics providers (the ones added in the
   // MetricsService constructor)
   EXPECT_EQ(2ul, chrome_metrics_service_client->GetMetricsService()
                      ->GetDelegatingProviderForTesting()

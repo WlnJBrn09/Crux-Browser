@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -127,7 +127,7 @@ IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, IsBraveWalletDisabled) {
   }
 }
 
-// Verify that Wallet service doesn't get created when Brave Wallet is
+// Verify that Wallet service doesn't get created when Crux Wallet is
 // disabled by policy.
 IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, GetWalletService) {
   if (IsBraveWalletDisabledTest()) {
@@ -141,7 +141,7 @@ IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, GetWalletService) {
   }
 }
 
-// Verify that Wallet menu item isn't enabled in the app menu when Brave
+// Verify that Wallet menu item isn't enabled in the app menu when Crux
 // Wallet is disabled by policy.
 IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, AppMenuItemDisabled) {
   auto* command_controller = chrome::BrowserCommandController::From(browser());
@@ -152,7 +152,7 @@ IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, AppMenuItemDisabled) {
   }
 }
 
-// Verify that brave://wallet page isn't reachable when Brave Wallet is
+// Verify that brave://wallet page isn't reachable when Crux Wallet is
 // disabled by policy.
 IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, WalletPageAccess) {
   const GURL url("chrome://wallet");
@@ -161,7 +161,7 @@ IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, WalletPageAccess) {
   EXPECT_EQ(IsBraveWalletDisabledTest(), rfh->IsErrorDocument());
 }
 
-// Verify that the wallet item is not shown in the sidebar when Brave Wallet is
+// Verify that the wallet item is not shown in the sidebar when Crux Wallet is
 // disabled by policy.
 IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, WalletInSidebar) {
   sidebar::SidebarController* controller =
@@ -183,7 +183,7 @@ IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, WalletInSidebar) {
   }
 }
 
-// Verify that Web3 settings pages are not accessible when Brave Wallet is
+// Verify that Web3 settings pages are not accessible when Crux Wallet is
 // disabled by policy.
 IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, Web3SettingsPagesAccess) {
   std::vector<GURL> web3_urls = {
@@ -212,7 +212,7 @@ IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, Web3SettingsPagesAccess) {
   }
 }
 
-// Verify that Web3 menu item is not available when Brave Wallet is disabled by
+// Verify that Web3 menu item is not available when Crux Wallet is disabled by
 // policy.
 IN_PROC_BROWSER_TEST_P(BraveWalletPolicyTest, Web3MenuVisibility) {
   // Navigate to the main settings page

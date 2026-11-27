@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -239,12 +239,12 @@ TEST_F(SidebarModelTest, TopItemTest) {
   EXPECT_EQ(first_item.built_in_item_type,
             SidebarItem::BuiltInItemType::kChatUI);
 #elif BUILDFLAG(ENABLE_BRAVE_TALK)
-  // Brave Talk should be the top item when AI Chat is disabled but Talk is
+  // Crux Talk should be the top item when AI Chat is disabled but Talk is
   // enabled.
   EXPECT_EQ(first_item.built_in_item_type,
             SidebarItem::BuiltInItemType::kBraveTalk);
 #else
-  // When AI Chat and Brave Talk are disabled, Bookmarks is first
+  // When AI Chat and Crux Talk are disabled, Bookmarks is first
   // (Wallet is only shown when brave_wallet::IsAllowed() returns true).
   EXPECT_EQ(first_item.built_in_item_type,
             SidebarItem::BuiltInItemType::kBookmarks);

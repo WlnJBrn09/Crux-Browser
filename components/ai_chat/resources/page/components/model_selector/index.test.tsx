@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -29,7 +29,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           category: Mojom.ModelCategory.CHAT,
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
@@ -49,7 +49,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           category: Mojom.ModelCategory.CHAT,
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
@@ -69,7 +69,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           category: Mojom.ModelCategory.CHAT,
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
@@ -89,7 +89,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           category: Mojom.ModelCategory.CHAT,
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
@@ -109,7 +109,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           category: Mojom.ModelCategory.CHAT,
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
@@ -119,7 +119,7 @@ describe('ModelSelector', () => {
     },
     {
       key: 'chat-brave-summary',
-      displayName: 'Brave Summary',
+      displayName: 'Crux Summary',
       isSuggestedModel: false,
       isNearModel: false,
       visionSupport: true,
@@ -129,7 +129,7 @@ describe('ModelSelector', () => {
         customModelOptions: undefined,
         leoModelOptions: {
           name: 'A summary model',
-          displayMaker: 'Brave',
+          displayMaker: 'Crux',
           longConversationWarningCharacterLimit: 1,
           maxAssociatedContentLength: 2,
           category: Mojom.ModelCategory.SUMMARY,
@@ -305,14 +305,14 @@ describe('ModelSelector', () => {
     })
 
     const menu = getMenu()
-    expect(menu).not.toHaveTextContent('Brave Ocelot')
+    expect(menu).not.toHaveTextContent('Crux Ocelot')
 
     const showAllModelsButton = getShowAllModelsButton()
     await act(async () => {
       showAllModelsButton?.click()
     })
 
-    expect(menu).not.toHaveTextContent('Brave Ocelot')
+    expect(menu).not.toHaveTextContent('Crux Ocelot')
   })
 
   it('should call setCurrentModel when a model is clicked', async () => {

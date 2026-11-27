@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Brave Authors. All rights reserved.
+// Copyright (c) 2021 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -255,10 +255,10 @@ bool AdBlockEngine::OnFilterSetLoaded(
 
   TRACE_EVENT_END("brave.adblock");
   if (is_default_engine_) {
-    base::UmaHistogramTimes("Brave.Adblock.MakeEngineWithRules.Default",
+    base::UmaHistogramTimes("Crux.Adblock.MakeEngineWithRules.Default",
                             timer.Elapsed());
   } else {
-    base::UmaHistogramTimes("Brave.Adblock.MakeEngineWithRules.Additional",
+    base::UmaHistogramTimes("Crux.Adblock.MakeEngineWithRules.Additional",
                             timer.Elapsed());
   }
 
@@ -284,10 +284,10 @@ bool AdBlockEngine::OnListSourceLoaded(
 
   TRACE_EVENT_END("brave.adblock");
   if (is_default_engine_) {
-    base::UmaHistogramTimes("Brave.Adblock.MakeEngineWithRules.Default",
+    base::UmaHistogramTimes("Crux.Adblock.MakeEngineWithRules.Default",
                             timer.Elapsed());
   } else {
-    base::UmaHistogramTimes("Brave.Adblock.MakeEngineWithRules.Additional",
+    base::UmaHistogramTimes("Crux.Adblock.MakeEngineWithRules.Additional",
                             timer.Elapsed());
   }
 
@@ -319,10 +319,10 @@ bool AdBlockEngine::OnDATLoaded(
 
   TRACE_EVENT_END("brave.adblock");
   if (is_default_engine_) {
-    base::UmaHistogramTimes("Brave.Adblock.EngineDeserialize.Default",
+    base::UmaHistogramTimes("Crux.Adblock.EngineDeserialize.Default",
                             timer.Elapsed());
   } else {
-    base::UmaHistogramTimes("Brave.Adblock.EngineDeserialize.Additional",
+    base::UmaHistogramTimes("Crux.Adblock.EngineDeserialize.Additional",
                             timer.Elapsed());
   }
 

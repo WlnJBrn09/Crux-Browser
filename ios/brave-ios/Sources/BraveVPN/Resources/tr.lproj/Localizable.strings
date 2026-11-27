@@ -7,25 +7,25 @@
 /* Title on top the list of available servers */
 "vpn.availableServerTitle" = "KULLANILABİLİR SUNUCULAR";
 
-/* Button text to buy Brave VPN */
+/* Button text to buy Crux VPN */
 "vpn.buyButton" = "Satın al";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxDevicesProtect" = "1 abonelikle 5 cihazı koruyun";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxGeoLocation" = "Coğrafi/ülke konumunuzu seçin";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
-"vpn.checkboxNoIPLog" = "Brave, sizin aktivitenizi asla kaydetmez";
+/* Text for a checkbox to present the user benefits for using Crux VPN */
+"vpn.checkboxNoIPLog" = "Crux, sizin aktivitenizi asla kaydetmez";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxProtectYourDevices" = "Her uygulamayı ve tüm cihazınızı koruyun";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSaferWifi" = "Ev veya ortak Wi-Fi için daha güvenlidir";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSpeedFast" = "Çok hızlıdır, 100 Mbps'ye kadar";
 
 /* Text indicating how many cities is used for that country used as Ex: '1 City' */
@@ -41,7 +41,7 @@
 "vpn.contactFormAppVersion" = "Uygulama Sürümü";
 
 /* Text to tell user to not modify support info below email's body. */
-"vpn.contactFormDoNotEditText" = "Brave sizi takip etmediği veya uygulamanızı nasıl kullandığınızı bilmediği için VPN'İ nasıl kurduğunuzu bilemeyiz. Lütfen yaşadığınız sorunu paylaşın, en kısa süre içinde çözmeye çalışacağız.";
+"vpn.contactFormDoNotEditText" = "Crux sizi takip etmediği veya uygulamanızı nasıl kullandığınızı bilmediği için VPN'İ nasıl kurduğunuzu bilemeyiz. Lütfen yaşadığınız sorunu paylaşın, en kısa süre içinde çözmeye çalışacağız.";
 
 /* Button name to send contact form. */
 "vpn.contactFormEmailNotConfiguredBody" = "E-posta gönderilemiyor. Lütfen e-posta yapılandırmanızı kontrol edin.";
@@ -98,9 +98,9 @@
 "vpn.contactFormTimezone" = "iOS Saat Dilimi";
 
 /* Title for contact form email. */
-"vpn.contactFormTitle" = "Brave VPN Sorunu";
+"vpn.contactFormTitle" = "Crux VPN Sorunu";
 
-/* Button text to enable Brave VPN */
+/* Button text to enable Crux VPN */
 "vpn.enableButton" = "Etkinleştir";
 
 /* Used in context: All plans include a 'free 7-day trial'! */
@@ -116,13 +116,13 @@
 "vpn.iapDisclaimer" = "Tüm abonelikler otomatik olarak yenilenir, ancak yenilemeden önce iptal edilebilir.";
 
 /* Text explaining how the VPN works. */
-"vpn.installProfileBody" = "Bu profil, VPN'in cihazınızdaki trafiği her zaman otomatik olarak bağlamasını ve güvenli hale almasını sağlar. Bu VPN bağlantısı, zararlı ve istilacı olabilecek bağlantıları engellemek için Brave'in akıllı güvenlik duvarı üzerinden şifrelenecek ve yönlendirilecektir.";
+"vpn.installProfileBody" = "Bu profil, VPN'in cihazınızdaki trafiği her zaman otomatik olarak bağlamasını ve güvenli hale almasını sağlar. Bu VPN bağlantısı, zararlı ve istilacı olabilecek bağlantıları engellemek için Crux'in akıllı güvenlik duvarı üzerinden şifrelenecek ve yönlendirilecektir.";
 
 /* Text for 'install vpn profile' button */
 "vpn.installProfileButtonText" = "VPN Profili Yükle";
 
 /* No comment provided by engineer. */
-"vpn.installProfileTitle" = "Brave şimdi bir VPN profili yükleyecek.";
+"vpn.installProfileTitle" = "Crux şimdi bir VPN profili yükleyecek.";
 
 /* Popup that shows after user installs the vpn for the first time. */
 "vpn.installSuccessPopup" = "VPN artık etkin";
@@ -130,7 +130,7 @@
 /* Title for screen to install the VPN. */
 "vpn.installTitle" = "VPN yükle";
 
-/* Button text to try free Brave VPN */
+/* Button text to try free Crux VPN */
 "vpn.learnMore" = "7 Günlük Ücretsiz Denemeyi Başlat";
 
 /* Used in context: 'Monthly subscription, (it) renews monthly' */
@@ -145,7 +145,7 @@
 /* Text indicating how many server is used for that region used as Ex: '2 Servers' */
 "vpn.multipleServerCountTitle" = "%ld Sunucu";
 
-/* The text that briefly explains how Brave VPN subscription is going to be charged and managed. */
+/* The text that briefly explains how Crux VPN subscription is going to be charged and managed. */
 "vpn.paywallDisclaimer" = "Abonelikler Apple hesabınız üzerinden ücretlendirilir. Ücretsiz deneme sürümünün kullanılmayan herhangi bir kısmı, teklif edilirse, bir abonelik satın ettiğinizde kaybedilir. \n\nGeçerli dönemin bitiminden en az 24 saat önce iptal edilmediği sürece aboneliğiniz otomatik olarak yenilenir.\n\nAboneliklerinizi Ayarlar'dan yönetebilirsiniz.\n\nBrave'i kullanarak Kullanım Koşullarını ve Gizlilik Politikasını kabul etmiş olursunuz.";
 
 /* The text which will be used to indicate period of payments like 10 / month */
@@ -236,10 +236,10 @@
 "vpn.settingsFAQ" = "VPN Desteği";
 
 /* Button to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceipt" = "Satın alımı Brave hesabınıza bağlayın";
+"vpn.settingsLinkReceipt" = "Satın alımı Crux hesabınıza bağlayın";
 
 /* Footer text to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceiptFooter" = "Brave VPN'i ve diğer cihazlarda kullanmak için App Store satın alımınızı Brave hesabınıza bağlayın";
+"vpn.settingsLinkReceiptFooter" = "Crux VPN'i ve diğer cihazlarda kullanmak için App Store satın alımınızı Crux hesabınıza bağlayın";
 
 /* Button to manage your VPN subscription */
 "vpn.settingsManageSubscription" = "Aboneliği Yönet";
@@ -290,10 +290,10 @@
 "vpn.vpnActionUpdatePaymentMethodSettingsText" = "Ödeme Yöntemini Güncelle";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationBody" = "Arka planda bile Brave seni korumaya devam edecek.";
+"vpn.vpnBackgroundNotificationBody" = "Arka planda bile Crux seni korumaya devam edecek.";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationTitle" = "Brave VPN AÇIK";
+"vpn.vpnBackgroundNotificationTitle" = "Crux VPN AÇIK";
 
 /* Text for description of list item which chooses the optimal server for the country region */
 "vpn.vpnCityRegionOptimalDescription" = "Mevcut en iyi sunucuyu kullan";
@@ -308,7 +308,7 @@
 "vpn.vpnConfigGenericErrorTitle" = "Hata";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
-"vpn.vpnConfigPermissionDeniedErrorBody" = "Brave VPN'in çalışması için cihazınıza bir VPN profilinin yüklenmesi gerekir. ";
+"vpn.vpnConfigPermissionDeniedErrorBody" = "Crux VPN'in çalışması için cihazınıza bir VPN profilinin yüklenmesi gerekir. ";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
 "vpn.vpnConfigPermissionDeniedErrorTitle" = "İzin reddedildi";
@@ -338,7 +338,7 @@
 "vpn.vpnRegionChangedTitle" = "VPN Bölgesi Değişti";
 
 /* Message for alert to reset vpn configuration */
-"vpn.vpnResetAlertBody" = "Bu, Brave VPN yapılandırmanızı sıfırlar ve hataları düzeltir. Bu işlem bir dakika sürebilir.";
+"vpn.vpnResetAlertBody" = "Bu, Crux VPN yapılandırmanızı sıfırlar ve hataları düzeltir. Bu işlem bir dakika sürebilir.";
 
 /* Title for alert to reset vpn configuration */
 "vpn.vpnResetAlertTitle" = "Yapılandırmayı sıfırla";

@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -62,7 +62,7 @@ UserActivityManager& UserActivityManager::GetInstance() {
 
 void UserActivityManager::RecordEvent(UserActivityEventType event_type) {
   if (!UserHasJoinedBraveRewards()) {
-    // User has not joined Brave Rewards, so we don't need to track user
+    // User has not joined Crux Rewards, so we don't need to track user
     // activity.
     return;
   }

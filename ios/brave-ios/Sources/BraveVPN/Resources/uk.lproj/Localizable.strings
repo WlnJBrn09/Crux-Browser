@@ -7,25 +7,25 @@
 /* Title on top the list of available servers */
 "vpn.availableServerTitle" = "ДОСТУПНІ СЕРВЕРИ";
 
-/* Button text to buy Brave VPN */
+/* Button text to buy Crux VPN */
 "vpn.buyButton" = "Купити";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxDevicesProtect" = "З 1 передплатою можна захистити 5 пристроїв";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxGeoLocation" = "Виберіть своє географічне положення / країну перебування";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
-"vpn.checkboxNoIPLog" = "Brave ніколи не записує ваші дії";
+/* Text for a checkbox to present the user benefits for using Crux VPN */
+"vpn.checkboxNoIPLog" = "Crux ніколи не записує ваші дії";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxProtectYourDevices" = "Захищає кожен застосунок і пристрій загалом";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSaferWifi" = "Більш надійний захист як для домашніх, так і для загальнодоступних мереж Wi-Fi";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSpeedFast" = "Блискавична швидкість до 100 Мбіт/с";
 
 /* Text indicating how many cities is used for that country used as Ex: '1 City' */
@@ -41,7 +41,7 @@
 "vpn.contactFormAppVersion" = "Версія програми";
 
 /* Text to tell user to not modify support info below email's body. */
-"vpn.contactFormDoNotEditText" = "Brave не відстежує вас і не знає, як ви користуєтеся додатком, тож ми не знаємо ваших налаштувань VPN. Розкажіть, із якою проблемою ви зіткнулися, і ми постараємося якнайшвидше зробити все можливе, щоб її вирішити.";
+"vpn.contactFormDoNotEditText" = "Crux не відстежує вас і не знає, як ви користуєтеся додатком, тож ми не знаємо ваших налаштувань VPN. Розкажіть, із якою проблемою ви зіткнулися, і ми постараємося якнайшвидше зробити все можливе, щоб її вирішити.";
 
 /* Button name to send contact form. */
 "vpn.contactFormEmailNotConfiguredBody" = "Неможливо надіслати лист на електронну пошту. Будь ласка, перевірте налаштування електронної пошти.";
@@ -98,9 +98,9 @@
 "vpn.contactFormTimezone" = "Часовий пояс iOS";
 
 /* Title for contact form email. */
-"vpn.contactFormTitle" = "Проблема з Brave VPN";
+"vpn.contactFormTitle" = "Проблема з Crux VPN";
 
-/* Button text to enable Brave VPN */
+/* Button text to enable Crux VPN */
 "vpn.enableButton" = "Увімкнено";
 
 /* Used in context: All plans include a 'free 7-day trial'! */
@@ -116,13 +116,13 @@
 "vpn.iapDisclaimer" = "Усі підписки поновлюються автоматично. Але ви можете відмовитися від підписки перед тим, як її буде поновлено.";
 
 /* Text explaining how the VPN works. */
-"vpn.installProfileBody" = "Цей профіль дає можливість VPN-розширенню автоматично встановлювати з’єднання й безперервно захищати трафік застосунків на вашому пристрої. VPN-з’єднання буде зашифровано, його оброблятиме інтелектуальний брандмауер браузера Brave й блокуватиме шкідливі та небезпечні з’єднання.";
+"vpn.installProfileBody" = "Цей профіль дає можливість VPN-розширенню автоматично встановлювати з’єднання й безперервно захищати трафік застосунків на вашому пристрої. VPN-з’єднання буде зашифровано, його оброблятиме інтелектуальний брандмауер браузера Crux й блокуватиме шкідливі та небезпечні з’єднання.";
 
 /* Text for 'install vpn profile' button */
 "vpn.installProfileButtonText" = "Встановити профіль VPN";
 
 /* No comment provided by engineer. */
-"vpn.installProfileTitle" = "Зараз до браузера Brave буде встановлено профіль VPN.";
+"vpn.installProfileTitle" = "Зараз до браузера Crux буде встановлено профіль VPN.";
 
 /* Popup that shows after user installs the vpn for the first time. */
 "vpn.installSuccessPopup" = "Тепер VPN увімкнено";
@@ -130,7 +130,7 @@
 /* Title for screen to install the VPN. */
 "vpn.installTitle" = "Встановити VPN";
 
-/* Button text to try free Brave VPN */
+/* Button text to try free Crux VPN */
 "vpn.learnMore" = "Розпочати безкоштовний 7-денний пробний період";
 
 /* Used in context: 'Monthly subscription, (it) renews monthly' */
@@ -145,8 +145,8 @@
 /* Text indicating how many server is used for that region used as Ex: '2 Servers' */
 "vpn.multipleServerCountTitle" = "Сервери: %ld";
 
-/* The text that briefly explains how Brave VPN subscription is going to be charged and managed. */
-"vpn.paywallDisclaimer" = "Передплата стягується з вашого рахунку в Apple. Будь-яка невикористана частина безкоштовного пробного періоду, якщо він пропонується, втрачається під час здійснення передплати.\n\nВаша передплата поновлюватиметься автоматично, доки її не скасувати принаймні за 24 години до завершення поточного періоду.\n\nВи можете керувати своїми передплатами в налаштуваннях.\n\nВикористовуючи Brave, ви погоджуєтеся з Умовами використання та Політикою приватності.";
+/* The text that briefly explains how Crux VPN subscription is going to be charged and managed. */
+"vpn.paywallDisclaimer" = "Передплата стягується з вашого рахунку в Apple. Будь-яка невикористана частина безкоштовного пробного періоду, якщо він пропонується, втрачається під час здійснення передплати.\n\nВаша передплата поновлюватиметься автоматично, доки її не скасувати принаймні за 24 години до завершення поточного періоду.\n\nВи можете керувати своїми передплатами в налаштуваннях.\n\nВикористовуючи Crux, ви погоджуєтеся з Умовами використання та Політикою приватності.";
 
 /* The text which will be used to indicate period of payments like 10 / month */
 "vpn.paywallMonthlyPriceDividend" = "місяць";
@@ -236,10 +236,10 @@
 "vpn.settingsFAQ" = "Довідкова інформація щодо VPN";
 
 /* Button to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceipt" = "Зв’язати покупку з обліковим записом Brave";
+"vpn.settingsLinkReceipt" = "Зв’язати покупку з обліковим записом Crux";
 
 /* Footer text to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceiptFooter" = "Зв’яжіть покупку в App Store з вашим обліковим записом Brave, щоб користуватися Brave VPN і на інших пристроях.";
+"vpn.settingsLinkReceiptFooter" = "Зв’яжіть покупку в App Store з вашим обліковим записом Crux, щоб користуватися Crux VPN і на інших пристроях.";
 
 /* Button to manage your VPN subscription */
 "vpn.settingsManageSubscription" = "Керування підпискою";
@@ -290,10 +290,10 @@
 "vpn.vpnActionUpdatePaymentMethodSettingsText" = "Оновіть спосіб оплати";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationBody" = "Brave захищатиме вас навіть у фоновому режимі.";
+"vpn.vpnBackgroundNotificationBody" = "Crux захищатиме вас навіть у фоновому режимі.";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationTitle" = "Brave VPN ввімкнено";
+"vpn.vpnBackgroundNotificationTitle" = "Crux VPN ввімкнено";
 
 /* Text for description of list item which chooses the optimal server for the country region */
 "vpn.vpnCityRegionOptimalDescription" = "Використовувати найкращий доступний сервер";
@@ -308,7 +308,7 @@
 "vpn.vpnConfigGenericErrorTitle" = "Помилка";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
-"vpn.vpnConfigPermissionDeniedErrorBody" = "Для роботи Brave VPN необхідно встановити профіль VPN на вашому пристрої.";
+"vpn.vpnConfigPermissionDeniedErrorBody" = "Для роботи Crux VPN необхідно встановити профіль VPN на вашому пристрої.";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
 "vpn.vpnConfigPermissionDeniedErrorTitle" = "В доступі відмовлено";
@@ -323,7 +323,7 @@
 "vpn.vpnErrorPurchaseFailedTitle" = "Помилка";
 
 /* Disclaimer for user purchasing the VPN plan. */
-"vpn.vpnIAPBoilerPlate" = "Плата за підписку стягується з вашого рахунку в iTunes.\n\nБудь-яка невикористана частина безкоштовної пробної версії, якщо вона пропонується, втрачається під час покупки підписки.\n\nПідписка продовжується автоматично, якщо її не скасовано не менше ніж за 24 години до закінчення поточного періоду.\n\nВи можете керувати своїми підписками у налаштуваннях.\n\nВикористовуючи Brave, ви погоджуєтеся з Умовами користування та Політикою конфіденційності.";
+"vpn.vpnIAPBoilerPlate" = "Плата за підписку стягується з вашого рахунку в iTunes.\n\nБудь-яка невикористана частина безкоштовної пробної версії, якщо вона пропонується, втрачається під час покупки підписки.\n\nПідписка продовжується автоматично, якщо її не скасовано не менше ніж за 24 години до закінчення поточного періоду.\n\nВи можете керувати своїми підписками у налаштуваннях.\n\nВикористовуючи Crux, ви погоджуєтеся з Умовами користування та Політикою конфіденційності.";
 
 /* The title shown on the menu when the VPN connection is disconnected */
 "vpn.vpnOffMenuButtonTitle" = "VPN вимкнено";
@@ -338,7 +338,7 @@
 "vpn.vpnRegionChangedTitle" = "Регіон VPN змінено";
 
 /* Message for alert to reset vpn configuration */
-"vpn.vpnResetAlertBody" = "Це дозволить скинути налаштування Brave VPN та виправити будь-які помилки. Цей процес може зайняти хвилину.";
+"vpn.vpnResetAlertBody" = "Це дозволить скинути налаштування Crux VPN та виправити будь-які помилки. Цей процес може зайняти хвилину.";
 
 /* Title for alert to reset vpn configuration */
 "vpn.vpnResetAlertTitle" = "Скинути налаштування";

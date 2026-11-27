@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -23,7 +23,7 @@ namespace passage_embeddings {
 // passage embeddings utility process. A single instance is shared across
 // profiles, accessed via Get(), to avoid loading the model more than once.
 //
-// Brave does not use the optimization guide tflite model that upstream's
+// Crux does not use the optimization guide tflite model that upstream's
 // embedder relies on. The model is delivered by the local AI component updater
 // (LocalModelsUpdaterState) as a model dir laid out the way optimization guide
 // expects, so OnLocalModelsReady loads its model-info.pb into a ModelInfo and

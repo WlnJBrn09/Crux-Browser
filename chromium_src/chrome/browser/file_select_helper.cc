@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -19,7 +19,7 @@ namespace brave {
 
 // This is defined in
 // brave/browser/file_select/brave_file_select_image_metadata_stripper.cc, but
-// declared here so that chrome/browser does not depend on Brave targets.
+// declared here so that chrome/browser does not depend on Crux targets.
 bool MaybeStripImageMetadataForUpload(
     content::WebContents* web_contents,
     bool& already_processed,

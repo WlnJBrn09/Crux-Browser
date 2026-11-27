@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leo on tekoälyllä toimiva älykäs avustaja, joka on rakennettu suoraan selaimeen.";
 
-/* The subtitle for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Linkitä App Store -ostoksesi Brave-tiliisi, jotta voit käyttää Leoa muilla laitteilla.";
+/* The subtitle for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Linkitä App Store -ostoksesi Crux-tiliisi, jotta voit käyttää Leoa muilla laitteilla.";
 
-/* The title for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "Linkitä ostos Brave-tiliisi";
+/* The title for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "Linkitä ostos Crux-tiliisi";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "Mahdollistaa pikakuvakkeen, jolla Leo voidaan käynnistää pikahakukonepalkista.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "Et ole vielä yhdistänyt mallia";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "Yhdistä omistamasi tai kolmannen osapuolen isännöimä LLM Leohon ja käytä sitä selaimen sisällä. Käytä mitä tahansa OpenAI Chat Protocol -yhteensopivaa kehystä, kuten Ollamaa. [Lisätietoja](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
+"aichat.byomSectionHeaderDescription" = "Yhdistä omistamasi tai kolmannen osapuolen isännöimä LLM Leohon ja käytä sitä selaimen sisällä. Käytä mitä tahansa OpenAI Chat Protocol -yhteensopivaa kehystä, kuten Ollamaa. [Lisätietoja](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "Tuo oma mallisi";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "Merkintä";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "Osoite, jonka olet syöttänyt, näyttää olevan yksityisestä verkosta – kuten reitittimestä tai paikallisesta palvelimesta. Brave estää nämä automaattisesti turvallisuutesi vuoksi, mutta voit ottaa ne käyttöön, jos olet varma, että ne ovat turvallisia.\n\nJatkaaksesi käy osoitteessa brave://flags/, etsi \"brave-ai-chat-allow-private-ips\" ja ota ominaisuus käyttöön. Kun se on otettu käyttöön, voit käyttää yksityisiä verkon osoitteita Leon asetuksissa.";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "Osoite, jonka olet syöttänyt, näyttää olevan yksityisestä verkosta – kuten reitittimestä tai paikallisesta palvelimesta. Crux estää nämä automaattisesti turvallisuutesi vuoksi, mutta voit ottaa ne käyttöön, jos olet varma, että ne ovat turvallisia.\n\nJatkaaksesi käy osoitteessa brave://flags/, etsi \"brave-ai-chat-allow-private-ips\" ja ota ominaisuus käyttöön. Kun se on otettu käyttöön, voit käyttää yksityisiä verkon osoitteita Leon asetuksissa.";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "Mallin nimi sellaisena kuin sen pitäisi näkyä palveluntarjoajan viitekehykselle osoitetussa pyynnössä, esim. phi-3. (Huomaa, että jos tämä nimi ei vastaa täysin palveluntarjoajan viitekehyksen odottamaa nimeä, integraatio ei toimi.)";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "Tallenna";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "URL-osoite, jossa tarjoajan viitekehys kuuntelee pyyntöjä. Jos et ole varma, tarkista palveluntarjoajan viitekehyksen asiakirjat. Esimerkiksi Ollamalla se on aina `http://localhost:11434/v1/chat/completions`. Brave ei välitä näitä pyyntöjä, lue valitsemasi palveluntarjoajan yksityisyyden ehdot.";
+"aichat.customModelFormServerEndpointFieldFooter" = "URL-osoite, jossa tarjoajan viitekehys kuuntelee pyyntöjä. Jos et ole varma, tarkista palveluntarjoajan viitekehyksen asiakirjat. Esimerkiksi Ollamalla se on aina `http://localhost:11434/v1/chat/completions`. Crux ei välitä näitä pyyntöjä, lue valitsemasi palveluntarjoajan yksityisyyden ehdot.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "Palvelimen päätepiste";

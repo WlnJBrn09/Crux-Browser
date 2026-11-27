@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -116,7 +116,7 @@ class BraveConfirmInfoBar : public infobars::InfoBar, public views::View {
   int GetElementSpacing() const;
   void LinkClicked(const ui::Event& event);
 
-  // Brave-specific.
+  // Crux-specific.
   void MaybeLayoutMultiLineLabelAndLink();
   void OkButtonPressed();
   void CancelButtonPressed();

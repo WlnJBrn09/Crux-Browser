@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -38,16 +38,16 @@ TEST(BraveChannelInfoTest, ChannelByNameTest) {
 TEST(BraveChannelInfoTest, ParentDirectoryOfUserDataDirectoryTest) {
   base::FilePath path;
   EXPECT_TRUE(chrome::GetDefaultUserDataDirectory(&path));
-  EXPECT_EQ("BraveSoftware", path.DirName().BaseName().AsUTF8Unsafe());
+  EXPECT_EQ("CruxBrowser", path.DirName().BaseName().AsUTF8Unsafe());
 }
 
 TEST(BraveChannelInfoTest, DefaultUserDataDirectoryAndChannelTest) {
   base::FilePath path;
 
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
-  constexpr char kProduct[] = "Brave-Origin";
+  constexpr char kProduct[] = "Crux-Origin";
 #else
-  constexpr char kProduct[] = "Brave-Browser";
+  constexpr char kProduct[] = "Crux-Browser";
 #endif
 
 #if defined(OFFICIAL_BUILD)

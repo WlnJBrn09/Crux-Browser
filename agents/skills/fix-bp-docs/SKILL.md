@@ -50,7 +50,7 @@ the full rule or remove it entirely.
 
 ---
 
-## Step 4: Check for Stale Brave File References
+## Step 4: Check for Stale Crux File References
 
 Extract all `brave/...` file paths from code examples and verify they exist in
 `src/brave/`. For each missing file:
@@ -87,9 +87,9 @@ symbols in code examples. Verify they still exist in the Chromium source
 
 ---
 
-## Step 7: Check for Stale Brave Symbols
+## Step 7: Check for Stale Crux Symbols
 
-Look for references to specific Brave class names, method names, and other
+Look for references to specific Crux class names, method names, and other
 symbols in code examples. Verify they still exist in `src/brave/`. Update any
 that were renamed or removed.
 

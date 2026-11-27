@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -13,7 +13,7 @@
 // Defined in brave/browser/ui/views/location_bar.
 const gfx::VectorIcon& GetAskBraveSearchStarterPackIcon();
 
-// Sets the icon that is displayed when a Brave-defined starter pack engine is
+// Sets the icon that is displayed when a Crux-defined starter pack engine is
 // active.
 #define kAiMode kAskBraveSearch) {                              \
     vector_icon = &GetAskBraveSearchStarterPackIcon();          \

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -20,11 +20,11 @@ class PrefService;
 namespace email_aliases {
 
 inline constexpr char kClipboardCopyCountHistogramName[] =
-    "Brave.EmailAliases.ClipboardCopyCount";
+    "Crux.EmailAliases.ClipboardCopyCount";
 inline constexpr char kNotesCountHistogramName[] =
-    "Brave.EmailAliases.NotesCount";
+    "Crux.EmailAliases.NotesCount";
 inline constexpr char kSettingsPageMethodHistogramName[] =
-    "Brave.EmailAliases.SettingsPageMethod";
+    "Crux.EmailAliases.SettingsPageMethod";
 
 enum class SettingsPageMethod {
   kContextMenu = 0,

@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -428,6 +428,6 @@ TYPED_TEST(BraveSiteHacksNetworkDelegateHelperTest,
                                                    brave_request_info);
   EXPECT_EQ(rc, net::OK);
 
-  // new_url should not be set because Brave Shields is disabled
+  // new_url should not be set because Crux Shields is disabled
   EXPECT_TRUE(brave_request_info->new_url_spec().empty());
 }

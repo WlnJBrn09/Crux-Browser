@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -8,7 +8,7 @@
 
 #include "chrome/browser/download/download_ui_model.h"
 
-// Replaces DownloadItemModel imeplementation from Upstream with Brave's one.
+// Replaces DownloadItemModel imeplementation from Upstream with Crux's one.
 #define DownloadItemModel DownloadItemModel_Chromium
 
 #include <chrome/browser/download/download_item_model.h>  // IWYU pragma: export

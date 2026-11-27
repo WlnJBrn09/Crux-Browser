@@ -1,4 +1,4 @@
-# Copyright (c) 2023 The Brave Authors. All rights reserved.
+# Copyright (c) 2023 The Crux Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -16,20 +16,20 @@ import("//build/config/chrome_build.gni")
 import("//build/util/branding.gni")
 
 brave_updater_branding = {
-  browser_name = "Brave"
+  browser_name = "Crux"
   browser_product_name = chrome_product_full_name
-  crash_product_name = "BraveUpdater"
-  crash_upload_url = "https://cr.brave.com"
-  help_center_url = "https://support.brave.app/hc/sections/360003286112"
-  updater_company_full_name = "Brave Software, Inc"
-  updater_company_short_name = "BraveSoftware"
-  updater_company_short_name_lowercase = "bravesoftware"
-  updater_company_short_name_uppercase = "BRAVESOFTWARE"
-  updater_copyright = "Copyright 2024 The Brave Authors. All rights reserved."
-  updater_product_full_name = "BraveUpdater"
-  updater_product_full_name_dashed_lowercase = "brave-updater"
-  updater_product_full_display_name = "Brave Updater"
-  updater_metainstaller_name = "Brave Updater Setup"
+  crash_product_name = "CruxUpdater"
+  crash_upload_url = "https://cr.crux.browser"
+  help_center_url = "https://support.crux.browser/hc/sections/360003286112"
+  updater_company_full_name = "Crux Browser Project, Inc"
+  updater_company_short_name = "CruxBrowser"
+  updater_company_short_name_lowercase = "cruxbrowser"
+  updater_company_short_name_uppercase = "CRUXBROWSER"
+  updater_copyright = "Copyright 2024 The Crux Authors. All rights reserved."
+  updater_product_full_name = "CruxUpdater"
+  updater_product_full_name_dashed_lowercase = "crux-updater"
+  updater_product_full_display_name = "Crux Updater"
+  updater_metainstaller_name = "Crux Updater Setup"
   mac_team_identifier = "KL8N8XSYF4"
   grdfile_name = "brave_strings"
 
@@ -37,28 +37,28 @@ brave_updater_branding = {
   # kBravePublisherKeyHash in chromium_src/components/crx_file/crx_verifier.cc.
   crx_pkhash = "uLnThdUdN52SVqDwp/UbsI4+tWSrhb0Z1v9JpzUZhPc="
 
-  # The updater (Omaha 4) is shared between Brave Browser and Brave Origin.
+  # The updater (Omaha 4) is shared between Crux Browser and Crux Origin.
   # It manages multiple applications, so we don't need separate updater
   # installations - just different app registrations within the same updater.
   # The following vars are intentionally the same for both brands:
-  keystone_app_name = "BraveSoftwareUpdate"
-  keystone_bundle_identifier = "com.brave.Keystone"
-  mac_updater_bundle_identifier = "com.brave.BraveUpdater"
-  privileged_helper_bundle_name = "BraveUpdaterPrivilegedHelper"
+  keystone_app_name = "CruxBrowserUpdate"
+  keystone_bundle_identifier = "org.crux.Keystone"
+  mac_updater_bundle_identifier = "com.brave.CruxUpdater"
+  privileged_helper_bundle_name = "CruxUpdaterPrivilegedHelper"
   updater_app_icon_path = "//brave/app/theme/brave/mac/app.icns"
 
-  # Brave Origin uses a separate browser bundle identifier for side-by-side
-  # installation with Brave Browser.
+  # Crux Origin uses a separate browser bundle identifier for side-by-side
+  # installation with Crux Browser.
   if (is_brave_origin_branded) {
-    mac_browser_bundle_identifier = "com.brave.Browser.origin"
+    mac_browser_bundle_identifier = "org.crux.Browser.origin"
   } else {
-    mac_browser_bundle_identifier = "com.brave.Browser"
+    mac_browser_bundle_identifier = "org.crux.Browser"
   }
   privileged_helper_name =
       "${mac_browser_bundle_identifier}.UpdaterPrivilegedHelper"
 
   # The following values come from our Omaha 3 implementation:
-  legacy_service_name_prefix = "brave"
+  legacy_service_name_prefix = "crux"
   UpdaterLegacyLibGUID = "6FF4F468-0B5A-4878-ACEB-86263DAAD877"
   GoogleUpdate3WebUserClassGUID = "2F78AECB-0A7F-4474-89D5-C325293DE960"
   GoogleUpdate3WebSystemClassGUID = "00B16F95-319A-4F01-AC81-CE69B8F4E387"
@@ -120,9 +120,9 @@ brave_updater_branding = {
   declare_args() {
     # Omaha 4 update server:
     update_check_url =
-        "https://updates.bravesoftware.com/prod/service/update2/json"
+        "https://updates.crux.browser/prod/service/update2/json"
 
     # The Windows install UI fetches application logos from here.
-    app_logo_url = "https://updates.bravesoftware.com/prod/icons/"
+    app_logo_url = "https://updates.crux.browser/prod/icons/"
   }
 }

@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <grit-part>
-  <message name="IDS_BRAVE_RECAP_TITLE" desc="Title of the Brave Recap page, a summary of what Brave Shields has blocked and saved for the user" formatter_data="webui=BraveRecap">
-    Brave Shields recap
+  <message name="IDS_BRAVE_RECAP_TITLE" desc="Title of the Crux Recap page, a summary of what Crux Shields has blocked and saved for the user" formatter_data="webui=BraveRecap">
+    Crux Shields recap
   </message>
-  <message name="IDS_BRAVE_RECAP_INTRO_HEADING" desc="Heading of the first Brave Recap slide" formatter_data="webui=BraveRecap">
-    Your Brave Shields recap is here!
+  <message name="IDS_BRAVE_RECAP_INTRO_HEADING" desc="Heading of the first Crux Recap slide" formatter_data="webui=BraveRecap">
+    Your Crux Shields recap is here!
   </message>
   <message name="IDS_BRAVE_RECAP_INTRO_SINCE" desc="Text on the first slide. $1 is a month and year, e.g. 'October 2024', and is highlighted." formatter_data="webui=BraveRecap">
-    Since <ph name="MONTH_YEAR">$1<ex>October 2024</ex></ph>, Brave Shields has been keeping you safe by blocking third-party ads and trackers
+    Since <ph name="MONTH_YEAR">$1<ex>October 2024</ex></ph>, Crux Shields has been keeping you safe by blocking third-party ads and trackers
   </message>
   <message name="IDS_BRAVE_RECAP_INTRO_DAYS" desc="Text on the first slide. $1 is a number of days with its unit, already formatted for the locale, and is highlighted." formatter_data="webui=BraveRecap">
     That's <ph name="DAYS">$1<ex>731 days</ex></ph> of browsing with peace of mind!
   </message>
   <message name="IDS_BRAVE_RECAP_INTRO_NO_DATE" desc="Text on the first slide when the install date is unknown." formatter_data="webui=BraveRecap">
-    Brave Shields keeps you safe by blocking third-party ads and trackers
+    Crux Shields keeps you safe by blocking third-party ads and trackers
   </message>
-  <message name="IDS_BRAVE_RECAP_HELP_LABEL" desc="Accessible label for the button on the first slide that shows how Brave Recap handles the user's data" formatter_data="webui=BraveRecap">
+  <message name="IDS_BRAVE_RECAP_HELP_LABEL" desc="Accessible label for the button on the first slide that shows how Crux Recap handles the user's data" formatter_data="webui=BraveRecap">
     About your recap data
   </message>
   <message name="IDS_BRAVE_RECAP_GET_STARTED" desc="Button on the first slide that starts the recap" formatter_data="webui=BraveRecap">
@@ -39,8 +39,8 @@
   <message name="IDS_BRAVE_RECAP_DATA_TEXT" desc="Explanation on the data saved slide" formatter_data="webui=BraveRecap">
     Every ad costs data, and yours went to what you actually wanted
   </message>
-  <message name="IDS_BRAVE_RECAP_PRIVACY_NOTE" desc="Tooltip on the first slide saying the stats are stored only on the device and Brave never receives them" formatter_data="webui=BraveRecap">
-    Brave never sees your browsing. These rough counts stay on your device.
+  <message name="IDS_BRAVE_RECAP_PRIVACY_NOTE" desc="Tooltip on the first slide saying the stats are stored only on the device and Crux never receives them" formatter_data="webui=BraveRecap">
+    Crux never sees your browsing. These rough counts stay on your device.
   </message>
   <message name="IDS_BRAVE_RECAP_DOWNLOAD" desc="Button to download the share image" formatter_data="webui=BraveRecap">
     Download image
@@ -58,19 +58,19 @@
     Couldn't copy the image. Download it instead.
   </message>
   <message name="IDS_BRAVE_RECAP_SHARE_POST_TEXT" desc="Prefilled social post on X, and the body of the prefilled Reddit post. $1 is a count of ads and trackers, $2 a duration, $3 an amount of data." formatter_data="webui=BraveRecap">
-    Brave has blocked <ph name="BLOCKED">$1<ex>184,213</ex></ph> ads and trackers for me, saving <ph name="TIME_SAVED">$2<ex>2.14 days</ex></ph> and <ph name="DATA_SAVED">$3<ex>6.9 GB</ex></ph> of data. Try it:
+    Crux has blocked <ph name="BLOCKED">$1<ex>184,213</ex></ph> ads and trackers for me, saving <ph name="TIME_SAVED">$2<ex>2.14 days</ex></ph> and <ph name="DATA_SAVED">$3<ex>6.9 GB</ex></ph> of data. Try it:
   </message>
   <message name="IDS_BRAVE_RECAP_SHARE_POST_TITLE" desc="Prefilled Reddit post title, required by Reddit. $1 is a count of ads and trackers." formatter_data="webui=BraveRecap">
-    Brave has blocked <ph name="BLOCKED">$1<ex>184,213</ex></ph> ads and trackers for me
+    Crux has blocked <ph name="BLOCKED">$1<ex>184,213</ex></ph> ads and trackers for me
   </message>
   <message name="IDS_BRAVE_RECAP_CARD_TITLE" desc="Title on the share image" formatter_data="webui=BraveRecap">
-    My Brave recap
+    My Crux recap
   </message>
   <message name="IDS_BRAVE_RECAP_CARD_SINCE" desc="Subtitle on the share image. $1 is a month and year." formatter_data="webui=BraveRecap">
     Since <ph name="MONTH_YEAR">$1<ex>October 2024</ex></ph>
   </message>
   <message name="IDS_BRAVE_RECAP_CARD_CTA" desc="Call to action at the bottom of the share image" formatter_data="webui=BraveRecap">
-    Get Brave at brave.com
+    Get Crux at crux.browser
   </message>
   <message name="IDS_BRAVE_RECAP_NEXT" desc="Button to go to the next slide" formatter_data="webui=BraveRecap">
     Next
@@ -88,6 +88,6 @@
     Nothing to recap yet
   </message>
   <message name="IDS_BRAVE_RECAP_EMPTY_TEXT" desc="Text when there are no stats yet" formatter_data="webui=BraveRecap">
-    Brave hasn't blocked much yet. Browse for a while and come back to see what Shields has done for you.
+    Crux hasn't blocked much yet. Browse for a while and come back to see what Shields has done for you.
   </message>
 </grit-part>

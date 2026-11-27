@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -23,7 +23,7 @@
 // {
 //   "application": {
 //     "clientId": "4c2b665ca060d912fec5c735c734859a06118cc8",
-//     "name": "Brave Browser"
+//     "name": "Crux Browser"
 //   },
 //   "createdAt": "2022-12-08T18:05:13.374Z",
 //   "denomination": {
@@ -38,7 +38,7 @@
 //     "base": "0.05",
 //     "commission": "0.00",
 //     "currency": "BAT",
-//     "description": "Brave Browser",
+//     "description": "Crux Browser",
 //     "fee": "0.00",
 //     "node": {
 //       "type": "anonymous"
@@ -48,7 +48,7 @@
 //   },
 //   "fees": [],
 //   "id": "ba1ba438-49a8-4618-8c0b-099b69afc722",
-//   "message": "5% transaction fee collected by Brave Software International",
+//   "message": "5% transaction fee collected by Crux Browser Project International",
 //   "network": "uphold",
 //   "normalized": [
 //     {

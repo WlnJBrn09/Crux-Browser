@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -22,7 +22,7 @@ namespace brave_component_updater {
 class LocalDataFilesObserver;
 
 inline constexpr char kLocalDataFilesComponentName[] =
-    "Brave Local Data Updater";
+    "Crux Local Data Updater";
 inline constexpr uint8_t kLocalDataFilesComponentPublicKeySHA256[32] = {
     0x05, 0x0b, 0x0a, 0xfb, 0x55, 0xdd, 0xdb, 0xad, 0x29, 0x71, 0xc0,
     0x79, 0x59, 0x7c, 0xba, 0x0b, 0xd5, 0xac, 0x2b, 0x73, 0xca, 0xfc,

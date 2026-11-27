@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -231,7 +231,7 @@ class SidebarServiceTest : public testing::Test {
     SidebarService::RegisterProfilePrefs(
         prefs_.registry(), SidebarService::ShowSidebarOption::kShowAlways);
 #if BUILDFLAG(ENABLE_BRAVE_TALK)
-    // Register the Brave Talk policy preference that SidebarService now checks
+    // Register the Crux Talk policy preference that SidebarService now checks
     prefs_.registry()->RegisterBooleanPref(brave_talk::prefs::kDisabledByPolicy,
                                            false);
 #endif
@@ -242,8 +242,8 @@ class SidebarServiceTest : public testing::Test {
                                            true);
 #endif
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    // Register the Brave News opt-in pref that SidebarService now observes to
-    // gate the Brave News item.
+    // Register the Crux News opt-in pref that SidebarService now observes to
+    // gate the Crux News item.
     prefs_.registry()->RegisterBooleanPref(brave_news::prefs::kBraveNewsOptedIn,
                                            false);
 #endif
@@ -458,7 +458,7 @@ TEST_F(SidebarServiceTest, UpdateItem) {
 
   SidebarItem brave_item;
   const GURL brave_url("https://brave.com/");
-  const std::u16string brave_title(u"Brave software");
+  const std::u16string brave_title(u"Crux software");
   brave_item.url = brave_url;
   brave_item.title = brave_title;
   brave_item.type = SidebarItem::Type::kTypeWeb;
@@ -474,15 +474,15 @@ TEST_F(SidebarServiceTest, UpdateItem) {
   update.title_updated = true;
   update.url_updated = false;
   EXPECT_CALL(observer_, OnItemUpdated(testing::_, update)).Times(1);
-  service_->UpdateItem(brave_url, brave_url, brave_title, u"Brave");
+  service_->UpdateItem(brave_url, brave_url, brave_title, u"Crux");
   testing::Mock::VerifyAndClearExpectations(&observer_);
-  EXPECT_EQ(u"Brave", service_->items()[last_item_index].title);
+  EXPECT_EQ(u"Crux", service_->items()[last_item_index].title);
 
   // Update title & url.
   update.title_updated = true;
   update.url_updated = true;
   EXPECT_CALL(observer_, OnItemUpdated(testing::_, update)).Times(1);
-  service_->UpdateItem(brave_url, GURL("https://a.com/"), u"Brave", u"a");
+  service_->UpdateItem(brave_url, GURL("https://a.com/"), u"Crux", u"a");
   testing::Mock::VerifyAndClearExpectations(&observer_);
   EXPECT_EQ(u"a", service_->items()[last_item_index].title);
   EXPECT_EQ(GURL("https://a.com/"), service_->items()[last_item_index].url);
@@ -913,7 +913,7 @@ TEST_F(SidebarServiceTest, BuiltInItemUpdateTestWithBuiltInItemTypeKey) {
   {
     base::DictValue dict;
     dict.Set(sidebar::kSidebarItemURLKey, "https://deprecated.brave.com/");
-    dict.Set(sidebar::kSidebarItemTitleKey, "Brave together");
+    dict.Set(sidebar::kSidebarItemTitleKey, "Crux together");
     dict.Set(sidebar::kSidebarItemTypeKey,
              static_cast<int>(SidebarItem::Type::kTypeBuiltIn));
     dict.Set(sidebar::kSidebarItemBuiltInItemTypeKey,
@@ -926,7 +926,7 @@ TEST_F(SidebarServiceTest, BuiltInItemUpdateTestWithBuiltInItemTypeKey) {
 
   InitService();
 
-  // Brave Talk and Reading list.
+  // Crux Talk and Reading list.
   auto expected_count = 2UL;
 #if BUILDFLAG(ENABLE_PLAYLIST)
   if (base::FeatureList::IsEnabled(playlist::features::kPlaylist)) {
@@ -1126,7 +1126,7 @@ class SidebarServiceTestWithBraveNews : public SidebarServiceTest {
   }
   ~SidebarServiceTestWithBraveNews() override = default;
 
-  // The base fixture's default item list omits Brave News, so provide one that
+  // The base fixture's default item list omits Crux News, so provide one that
   // includes it in order to exercise the opt-in gating.
   void InitServiceWithBraveNews() {
     std::vector<SidebarItem::BuiltInItemType> default_item_types{
@@ -1140,7 +1140,7 @@ class SidebarServiceTestWithBraveNews : public SidebarServiceTest {
   base::test::ScopedFeatureList scoped_feature_list_;
 };
 
-// Until the user opts in to Brave News, the sidebar item must not be shown even
+// Until the user opts in to Crux News, the sidebar item must not be shown even
 // when the kBraveNewsSidebar feature is enabled.
 TEST_F(SidebarServiceTestWithBraveNews, HiddenOnStartupWhenNotOptedIn) {
   InitServiceWithBraveNews();
@@ -1431,7 +1431,7 @@ TEST_F(SidebarServiceWithoutWebPanelTest, WebPanelItemTest) {
 }
 
 #if BUILDFLAG(ENABLE_BRAVE_TALK)
-// Brave Talk is declared as a web panel item, but opens in a tab while the
+// Crux Talk is declared as a web panel item, but opens in a tab while the
 // feature is disabled.
 TEST_F(SidebarServiceWithoutWebPanelTest, BraveTalkPanelTypeTest) {
   InitService();

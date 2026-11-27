@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -135,7 +135,7 @@ class BraveExternalProcessImporterHostUnitTest : public testing::Test {
   void SetUp() override {
     ASSERT_TRUE(brave_profile_dir_.CreateUniqueTempDir());
     TestingProfile::Builder profile_builder;
-    profile_builder.SetPath(GetProductProfilePath("Brave"));
+    profile_builder.SetPath(GetProductProfilePath("Crux"));
     profile_ = profile_builder.Build();
     base::CreateDirectory(profile_->GetPath().AppendASCII("IndexedDB"));
 
@@ -202,7 +202,7 @@ class BraveExternalProcessImporterHostUnitTest : public testing::Test {
   }
 
   std::string ReadTargetStore(const std::string& id) {
-    return ReadStore(GetExtensionLocalSettingsPath("Brave", id), id);
+    return ReadStore(GetExtensionLocalSettingsPath("Crux", id), id);
   }
 
 #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
@@ -255,7 +255,7 @@ class BraveExternalProcessImporterHostUnitTest : public testing::Test {
   std::string ReadTargetIndexedDB(const std::string& id,
                                   const std::string& type) {
     base::ScopedAllowBlockingForTesting allow_io;
-    const auto base_path = GetProductProfilePath("Brave")
+    const auto base_path = GetProductProfilePath("Crux")
                                .AppendASCII("IndexedDB")
                                .AppendASCII(base::StrCat(
                                    {"chrome-extension_", id, "_0.indexeddb"}));
@@ -318,7 +318,7 @@ TEST_F(BraveExternalProcessImporterHostUnitTest, ImportPasswordsLifecycle) {
   base::HistogramTester histogram_tester;
 
   user_data_importer::SourceProfile source_profile;
-  source_profile.source_path = GetProductProfilePath("Brave");
+  source_profile.source_path = GetProductProfilePath("Crux");
   source_profile.importer_type = user_data_importer::TYPE_BRAVE;
   source_profile.services_supported = user_data_importer::PASSWORDS;
   ASSERT_NO_FATAL_FAILURE(SetUpPasswordImport(source_profile.source_path));
@@ -329,6 +329,6 @@ TEST_F(BraveExternalProcessImporterHostUnitTest, ImportPasswordsLifecycle) {
   EXPECT_EQ(1, observer.import_ended_count());
   EXPECT_EQ(1, observer.item_started_count(user_data_importer::PASSWORDS));
   EXPECT_EQ(1, observer.item_ended_count(user_data_importer::PASSWORDS));
-  histogram_tester.ExpectTotalCount("Brave.Importer.ImporterSource.2", 1);
+  histogram_tester.ExpectTotalCount("Crux.Importer.ImporterSource.2", 1);
 }
 #endif  // BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)

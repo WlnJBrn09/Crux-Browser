@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -151,7 +151,7 @@ TEST_F(PolkadotSubstrateRpcUnitTest, GetChainName) {
 TEST_F(PolkadotSubstrateRpcUnitTest, BraveServicesKey) {
   base::MockCallback<PolkadotSubstrateRpc::GetChainNameCallback> callback;
 
-  // A user-configured (non-Brave-proxy) RPC endpoint must not receive the
+  // A user-configured (non-Crux-proxy) RPC endpoint must not receive the
   // services key.
   network_manager_->SetNetworkURLForTesting(
       mojom::kPolkadotTestnet, GURL("https://polkadot-test.example.com/"));
@@ -164,7 +164,7 @@ TEST_F(PolkadotSubstrateRpcUnitTest, BraveServicesKey) {
 
   url_loader_factory_.pending_requests()->clear();
 
-  // The default Brave wallet proxy URLs must receive the services key.
+  // The default Crux wallet proxy URLs must receive the services key.
   network_manager_->SetNetworkURLForTesting(mojom::kPolkadotTestnet, GURL());
   polkadot_substrate_rpc_->GetChainName(mojom::kPolkadotTestnet,
                                         callback.Get());

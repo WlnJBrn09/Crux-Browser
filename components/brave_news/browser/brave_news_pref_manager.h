@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Brave Authors. All rights reserved.
+// Copyright (c) 2024 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -22,7 +22,7 @@ namespace brave_news {
 class SubscriptionsSnapshot;
 struct DirectFeed;
 
-// Helper class providing a consistent interface for interacting with Brave News
+// Helper class providing a consistent interface for interacting with Crux News
 // storage and provides utilities for change notifications.
 // Currently this backs onto PrefService.
 class BraveNewsPrefManager {
@@ -62,7 +62,7 @@ class BraveNewsPrefManager {
                             const std::string& channel,
                             bool subscribed);
 
-  // Clears all Brave News related preferences.
+  // Clears all Crux News related preferences.
   void ClearPrefs();
 
  private:

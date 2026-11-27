@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -28,7 +28,7 @@ inline constexpr char kNotificationAdTitleKey[] = "title";
 inline constexpr char kNotificationAdBodyKey[] = "body";
 inline constexpr char kNotificationAdTargetUrlKey[] = "target_url";
 
-// Brave Ads per hour are user configurable within the brave://rewards ads UI.
+// Crux Ads per hour are user configurable within the brave://rewards ads UI.
 #if !BUILDFLAG(IS_IOS)
 inline constexpr int64_t kDefaultBraveRewardsNotificationAdsPerHour = 10;
 #else

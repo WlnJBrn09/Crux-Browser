@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -53,8 +53,8 @@ bool BraveProfilePolicyProvider::IsInitializationComplete(
   // Short-circuit when the factory has not been registered in this process.
   // This is the case for upstream unit tests (e.g.
   // `ProfilePolicyConnectorTest`) that build `ProfilePolicyConnector` directly
-  // without going through Brave's keyed-service-factory startup -- those tests
-  // have no Brave Origin source to wait for, so we report ready and let the
+  // without going through Crux's keyed-service-factory startup -- those tests
+  // have no Crux Origin source to wait for, so we report ready and let the
   // upstream `OnPolicyServiceInitialized` signal fire normally.
   if (!manager->IsExpectedToBeInitialized()) {
     return true;
@@ -64,10 +64,10 @@ bool BraveProfilePolicyProvider::IsInitializationComplete(
   // `AdBlockOnlyModePolicyManager` is initialised synchronously at process
   // start while `BraveOriginPolicyManager` is initialised lazily during
   // profile keyed-service build. The first `RefreshPolicies` triggered by
-  // AdBlockOnlyMode's `OnBravePoliciesReady` produces a bundle without Brave
+  // AdBlockOnlyMode's `OnBravePoliciesReady` produces a bundle without Crux
   // Origin policies and would otherwise flip `first_policies_loaded_` to true
-  // prematurely. Gate on Brave Origin's `IsInitialized()` so consumers don't
-  // observe an empty managed pref store before Brave Origin policies (e.g.
+  // prematurely. Gate on Crux Origin's `IsInitialized()` so consumers don't
+  // observe an empty managed pref store before Crux Origin policies (e.g.
   // `BraveRewardsDisabled`) have been merged.
   return first_policies_loaded_ && manager->IsInitialized();
 }
@@ -80,7 +80,7 @@ bool BraveProfilePolicyProvider::IsFirstPolicyLoadComplete(
 void BraveProfilePolicyProvider::OnBravePoliciesReady() {
   policies_ready_ = true;
 
-  // Once we have Brave policies and a profile ID trigger Refresh policies
+  // Once we have Crux policies and a profile ID trigger Refresh policies
   if (!profile_id_.empty()) {
     // `OnBravePoliciesReady()` can be called multiple times, so we need to
     // choose the appropriate reason for the policies refresh basing on the

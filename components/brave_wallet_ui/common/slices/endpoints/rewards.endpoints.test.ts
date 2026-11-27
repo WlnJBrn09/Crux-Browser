@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Brave Authors. All rights reserved.
+// Copyright (c) 2023 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -29,7 +29,7 @@ const mockedRewardsData: BraveRewardsProxyOverrides = {
   rewardsEnabled: true,
 }
 
-describe('api slice Brave Rewards endpoints', () => {
+describe('api slice Crux Rewards endpoints', () => {
   describe('useGetRewardsInfoQuery', () => {
     it('should fetch & cache external rewards wallet data', async () => {
       const store = createMockStore({}, {}, mockedRewardsData)

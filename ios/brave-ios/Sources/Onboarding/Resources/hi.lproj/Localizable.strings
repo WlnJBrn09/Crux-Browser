@@ -1,4 +1,4 @@
-/* A button title shown below language introducing the Brave Playlist feature. i.e. 'Discover how to use use this feature' */
+/* A button title shown below language introducing the Crux Playlist feature. i.e. 'Discover how to use use this feature' */
 "advanceInitialOnboardingButtonTitle" = "इसका तरीका जानें";
 
 /* A button title that when tapped will advance the onboarding to guide a user to add some content to Playlist */
@@ -13,7 +13,7 @@
 /* A text element that explains we're translating pages. */
 "BraveTranslateOnboarding.translateTitle" = "पेज के अनुवाद";
 
-/* A button title that when tapped opens Brave Playlist */
+/* A button title that when tapped opens Crux Playlist */
 "confirmationActionButtonTitle" = "मुझे प्लेलिस्ट पर ले जाएँ";
 
 /* Shown above a button that will let the user open the playlist feature */
@@ -25,17 +25,17 @@
 /* Guides the user to tap on an icon where the onboarding is pointing to. '%@' will be replaced with said icon. */
 "confirmationTitle" = "बहुत बढ़िया";
 
-/* A button title that allows the user to dismiss the popup explaining the Brave Playlist feature */
+/* A button title that allows the user to dismiss the popup explaining the Crux Playlist feature */
 "dismissOnboardingButtonTitle" = "खारिज करें";
 
-/* A button title that allows the user to dismiss the popup explaining the Brave Playlist feature */
+/* A button title that allows the user to dismiss the popup explaining the Crux Playlist feature */
 "dismissStep2OnboardingButtonTitle" = "शायद बाद में";
 
-/* A button title that allows the user to dismiss the popup explaining the Brave Playlist feature */
+/* A button title that allows the user to dismiss the popup explaining the Crux Playlist feature */
 "dismissStep4OnboardingButtonTitle" = "बंद करें";
 
-/* A title shown on the first 2 steps of onboarding for Brave Playlist. Brave Playlist is a product name */
-"introducingBravePlaylist" = "पेश है Brave Playlist";
+/* A title shown on the first 2 steps of onboarding for Crux Playlist. Crux Playlist is a product name */
+"introducingBravePlaylist" = "पेश है Crux Playlist";
 
 /* A list of features in Playlist */
 "playlistInfoFeaturePointSubtitleOne" = "अपने पसंदीदा कंटेंट की प्लेलिस्ट बनाएँ. मोबाइल का डेटा बचाएँ. बिना विज्ञापन के चलाएँ.";
@@ -47,7 +47,7 @@
 "playlistInfoFeaturePointSubtitleTwo" = "कोई रुकावट नहीं : ब्राउज़ करते समय वीडियो डालें, बाद में देखें.";
 
 /* A list of features in Playlist */
-"playlistInfoFeaturePointTitleOne" = "Brave Playlist में वीडियो जोड़ें।";
+"playlistInfoFeaturePointTitleOne" = "Crux Playlist में वीडियो जोड़ें।";
 
 /* A list of features in Playlist */
 "playlistInfoFeaturePointTitleThree" = "प्लेलिस्ट में चलाना बेहतर है";
@@ -55,7 +55,7 @@
 /* A list of features in Playlist */
 "playlistInfoFeaturePointTitleTwo" = "प्लेलिस्ट में वीडियो डालने के लिए बस एक बटन दबाएँ";
 
-/* A body of text explaining the feature that will be displayed under a title reading 'Introducing Brave Playlist' */
+/* A body of text explaining the feature that will be displayed under a title reading 'Introducing Crux Playlist' */
 "playlistOnboardingDescription" = "अपनी पसंद के कॉन्टेंट से प्लेलिस्ट बनाएँ। किसी भी पेज से मीडिया जोड़ें।";
 
 /* %@ will be replaced by the text 'Add to Playlist' and an icon. Guides the user to tap an icon just above to add some content to the playlist feature */

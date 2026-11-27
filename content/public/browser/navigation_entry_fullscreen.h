@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -12,7 +12,7 @@ namespace content {
 
 class NavigationEntry;
 
-// Tracks, per NavigationEntry, whether a Brave-managed fullscreen request is in
+// Tracks, per NavigationEntry, whether a Crux-managed fullscreen request is in
 // flight for the page the user acted on. It is set in the browser layer (the
 // YouTube PiP tab helper) and read in the content layer
 // (BraveScreenOrientationDelegateAndroid) to suppress the screen-orientation

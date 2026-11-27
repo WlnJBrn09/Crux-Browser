@@ -1,6 +1,6 @@
 # Test best-practices verification brief
 
-An earlier audit pass over Brave's **{TYPE_NAME}** produced findings of the form
+An earlier audit pass over Crux's **{TYPE_NAME}** produced findings of the form
 "this test code breaks best-practice rule X". These findings may become public
 GitHub issues. Your job is to **independently verify each finding** and decide
 whether it is a real violation worth fixing. Assume the audit made mistakes.

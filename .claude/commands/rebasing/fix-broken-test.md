@@ -1,14 +1,14 @@
 ---
 name: fix-broken-test
 description:
-  Diagnose and fix a broken Brave unit or browser test with minimal,
+  Diagnose and fix a broken Crux unit or browser test with minimal,
   review-ready changes
 ---
 
 Goal:
 
-- Identify why a Brave unit test or browser test is failing.
-- Determine whether the failure is caused by Brave changes or upstream Chromium
+- Identify why a Crux unit test or browser test is failing.
+- Determine whether the failure is caused by Crux changes or upstream Chromium
   changes.
 - Implement the smallest possible clean fix.
 - Verify by rebuilding and rerunning the test.
@@ -23,7 +23,7 @@ Phases:
 
 1. Build and reproduce failure
 
-- Build Brave and the Brave unit tests or browser tests (whichever is
+- Build Crux and the Crux unit tests or browser tests (whichever is
   applicable)
 - Reuse existing out directories when valid; avoid full clean builds unless
   necessary
@@ -50,13 +50,13 @@ Phases:
   - Timing / async issue
 - Determine the _first point of divergence_ from expected behavior
 
-3. Check recent Brave changes
+3. Check recent Crux changes
 
 - Inspect recent commits (last ~1-2 weeks) affecting:
   - The failing test
   - Related components/files in the stack trace
 - Use `git blame` on failing lines
-- Identify any Brave-specific patches that could explain:
+- Identify any Crux-specific patches that could explain:
   - API changes
   - Behavior overrides
   - Feature flags or guards
@@ -74,12 +74,12 @@ Phases:
   - Signature changes
   - Behavior changes
   - Test expectation updates
-- Compare Brave code vs upstream to detect divergence
+- Compare Crux code vs upstream to detect divergence
 
 5. Determine root cause
 
 - Decide whether the failure is due to:
-  - Brave regression
+  - Crux regression
   - Upstream API/behavior change
   - Test becoming outdated
   - Integration mismatch
@@ -93,13 +93,13 @@ Phases:
   - Fixes the root cause
   - Preserves intended behavior
 - Prefer:
-  - Updating Brave adaptation layer over patching upstream code
+  - Updating Crux adaptation layer over patching upstream code
   - Adjusting test expectations only if behavior change is correct
 - Avoid:
   - Broad refactors
   - Unnecessary formatting or unrelated edits
 - Keep diff minimal and localized
-- Prefer aligning Brave behavior with upstream unless Brave intentionally
+- Prefer aligning Crux behavior with upstream unless Crux intentionally
   diverges
 
 7. Validate fix
@@ -124,7 +124,7 @@ Phases:
   Root cause:
 
   - Explanation of what caused the issue
-  - Reference Brave or upstream change
+  - Reference Crux or upstream change
 
   Fix:
 
@@ -143,7 +143,7 @@ Phases:
 Heuristics:
 
 - If failure is due to API mismatch -> likely upstream change
-- If failure involves brave/ or chromium_src/ code -> likely Brave regression
+- If failure involves brave/ or chromium_src/ code -> likely Crux regression
 - If test expectations differ from upstream -> check upstream test updates first
 - If null/segfault -> prioritize ownership and lifetime changes in recent
   commits

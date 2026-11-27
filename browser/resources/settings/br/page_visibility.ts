@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -49,7 +49,7 @@ const alwaysTrueProxy = new Proxy({}, alwaysTrue)
 
 function getPageVisibility () {
   // Use Chromium value defined in page_visibility.ts in guest mode
-  // which hides most sections, and add Brave sections to hide.
+  // which hides most sections, and add Crux sections to hide.
   if (loadTimeData.getBoolean('isGuest')) {
     // Hide appropriate brave sections as well as chromium ones
     return {
@@ -85,7 +85,7 @@ function getPageVisibility () {
   // notifies after a property is set.
   // Use proxy objects here so we only need to write out the attributes we
   // would like to hide.
-  // See brave/browser/resources/settings/br/basic_page.ts for Brave's list,
+  // See brave/browser/resources/settings/br/basic_page.ts for Crux's list,
   // and chrome/browser/resources/settings/page_visibility.ts for Chromium's list.
   const staticProps = {
     // future-proof chromium actually defining something,

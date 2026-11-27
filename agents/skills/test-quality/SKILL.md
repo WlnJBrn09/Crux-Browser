@@ -1,7 +1,7 @@
 ---
 name: test-quality
 description:
-  'Audit Brave tests two ways: for ones that would still pass if the code they
+  'Audit Crux tests two ways: for ones that would still pass if the code they
   test broke (effectiveness), and for ones that break the documented test best
   practices (best-practices). Independently verifies every finding and drafts
   one GitHub issue per test file (plus production-bug issues found along the
@@ -113,7 +113,7 @@ finishes.
 
 Agent prompt, `effectiveness` lane:
 
-> You are auditing shard NN of Brave's <type name> for weak tests: for each
+> You are auditing shard NN of Crux's <type name> for weak tests: for each
 > test, "if the base functionality this test covers broke, would the test fail?"
 > Read-only audit — don't modify repo files, build, run tests, or post anywhere.
 > Read DIR/AUDIT_BRIEF.md first and follow it exactly. NN = <NN>: file list
@@ -123,7 +123,7 @@ Agent prompt, `effectiveness` lane:
 
 Agent prompt, `best-practices` lane:
 
-> You are auditing shard NN of Brave's <type name> against the project's test
+> You are auditing shard NN of Crux's <type name> against the project's test
 > best practices: for each test file, does it break any rule in
 > DIR/PRACTICES.md? Read-only audit — don't modify repo files, build, run tests,
 > or post anywhere. Read DIR/AUDIT_BRIEF.md first and follow it exactly. NN =
@@ -155,7 +155,7 @@ its first-pass confidence; in the reference run the `effectiveness` audit's
 
 Agent prompt, `effectiveness` lane:
 
-> You are independently verifying "weak test" findings in Brave's <type name>
+> You are independently verifying "weak test" findings in Crux's <type name>
 > before they become public GitHub issues (shard NN). For each finding decide
 > CONFIRMED, NARROWED, REFUTED or UNCERTAIN. Assume the audit made mistakes.
 > Read-only: don't modify repo files, build, run tests, or post anywhere. Read
@@ -166,7 +166,7 @@ Agent prompt, `effectiveness` lane:
 Agent prompt, `best-practices` lane:
 
 > You are independently verifying "breaks a test best practice" findings in
-> Brave's <type name> before they become public GitHub issues (shard NN). For
+> Crux's <type name> before they become public GitHub issues (shard NN). For
 > each finding decide CONFIRMED, NARROWED, REFUTED or UNCERTAIN. Assume the
 > audit made mistakes. Read-only: don't modify repo files, build, run tests, or
 > post anywhere. Read DIR/VERIFY_BRIEF.md first and follow it exactly. NN =

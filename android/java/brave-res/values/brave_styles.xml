@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Copyright (c) 2019 The Brave Authors. All rights reserved.
+<!-- Copyright (c) 2019 The Crux Authors. All rights reserved.
      This Source Code Form is subject to the terms of the Mozilla Public
      License, v. 2.0. If a copy of the MPL was not distributed with this file,
      You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -43,7 +43,7 @@
         <item name="android:background">@drawable/rounded_set_default_top_corners</item>
     </style>
 
-    <!-- Brave Wallet -->
+    <!-- Crux Wallet -->
     <style name="BraveWalletTextView" parent="Widget.AppCompat.TextView">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
@@ -101,7 +101,7 @@
         <item name="cursorErrorColor">@color/system_feedback_error</item>
     </style>
 
-    <!--  Brave Wallet buttons  -->
+    <!--  Crux Wallet buttons  -->
     <style name="BraveWalletButton" parent="Widget.AppCompat.Button">
         <item name="buttonStyle">?android:attr/borderlessButtonStyle</item>
         <item name="android:layout_width">wrap_content</item>
@@ -160,7 +160,7 @@
         <item name="android:textCursorDrawable">@null</item>
     </style>
 
-    <!-- Buttons for Brave Sync -->
+    <!-- Buttons for Crux Sync -->
     <style name="BraveSyncButton">
         <item name="android:textColor">?attr/globalFilledButtonTextColor</item>
         <item name="android:background">@drawable/brave_sync_btn</item>
@@ -272,7 +272,7 @@
          settings pattern (theme-level statusBarColor/navigationBarColor with the
          shared window_light_* bools for icon contrast). -->
     <style
-        name="Theme.Brave.VpnProfile"
+        name="Theme.Crux.VpnProfile"
         parent="Theme.Chromium.Activity"
         tools:ignore="UnusedResources">
         <item name="android:statusBarColor">@color/schemes_surface_container</item>
@@ -364,7 +364,7 @@
         <item name="bottomSheetStyle">@style/ApproveTxBottomSheetDialogStyle</item>
     </style>
 
-    <!-- Brave Ads Notifications -->
+    <!-- Crux Ads Notifications -->
     <style name="WebNotificationSmallIcon">
         <item name="android:alpha">0.6</item>
     </style>
@@ -386,7 +386,7 @@
         <item name="android:background">@drawable/timer_rounded_bottomsheet</item>
     </style>
 
-    <!-- Brave Shields -->
+    <!-- Crux Shields -->
     <style name="BraveShieldsBlockCookieModeText" parent="DefaultRegular">
         <item name="android:textSize">16sp</item>
     </style>
@@ -401,7 +401,7 @@
     <!-- Nala tokens styles  -->
 
     <style name="DefaultRegular">
-        <!-- Default Brave UI size -->
+        <!-- Default Crux UI size -->
         <item name="android:textSize">@dimen/default_regular</item>
         <item name="lineHeight">20sp</item>
         <item name="fontStyle">normal</item>
@@ -445,12 +445,12 @@
         <item name="android:textColor">@color/systemfeedback_error_text</item>
     </style>
 
-    <style name="TextAppearance.Brave.PreferenceTitle.TextButton"
+    <style name="TextAppearance.Crux.PreferenceTitle.TextButton"
            parent="TextAppearance.TextLarge.Primary">
         <item name="android:textColor">?attr/globalTextButtonTextColor</item>
     </style>
 
-    <style name="TextAppearance.Brave.PreferenceTitle.DestructiveAction"
+    <style name="TextAppearance.Crux.PreferenceTitle.DestructiveAction"
            parent="TextAppearance.TextLarge.Primary">
         <item name="android:textColor">@color/systemfeedback_error_text</item>
     </style>
@@ -477,7 +477,7 @@
     </style>
 
     <style name="DefaultSemibold">
-        <!-- Default Brave UI size -->
+        <!-- Default Crux UI size -->
         <item name="android:textSize">@dimen/default_semibold</item>
         <item name="android:textStyle">bold</item>
         <item name="lineHeight">20sp</item>
@@ -694,7 +694,7 @@
 
     <!--  Customized enter animation to provide a smooth transition between splash screen and
       welcome onboarding activity. -->
-    <style name="Theme.Brave.WelcomeOnboarding" parent="Theme.Chromium.Activity.Fullscreen">
+    <style name="Theme.Crux.WelcomeOnboarding" parent="Theme.Chromium.Activity.Fullscreen">
         <item name="android:windowAnimationStyle">@style/FadeEnterAnimation</item>
     </style>
 

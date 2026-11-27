@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Brave Authors. All rights reserved.
+// Copyright (c) 2022 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -406,7 +406,7 @@ void BraveRewardsActionView::ToggleRewardsPanel() {
     return;
   }
 
-  // If the Rewards WebUI has just been disabled (e.g. via Brave Origin or
+  // If the Rewards WebUI has just been disabled (e.g. via Crux Origin or
   // enterprise policy) but the browser has not yet been restarted, the WebUI
   // config has been unregistered. Attempting to show the bubble in that state
   // would dereference a null `TopChromeWebUIConfig` and crash.

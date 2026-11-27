@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -39,7 +39,7 @@ const mockTabs = [
   },
   {
     contentId: 2,
-    title: 'GitHub - Brave Browser',
+    title: 'GitHub - Crux Browser',
     url: { url: 'https://github.com/brave/brave-browser' },
     id: 2,
   },
@@ -151,7 +151,7 @@ describe('Attachments Component', () => {
 
     await waitFor(() => {
       expect(screen.getByText('Google Search')).toBeInTheDocument()
-      expect(screen.getByText('GitHub - Brave Browser')).toBeInTheDocument()
+      expect(screen.getByText('GitHub - Crux Browser')).toBeInTheDocument()
       expect(screen.getByText('Stack Overflow')).toBeInTheDocument()
     })
   })
@@ -371,7 +371,7 @@ describe('Attachments Component', () => {
       await waitFor(() => {
         // All tabs should be visible when no search is active
         expect(screen.getByText('Google Search')).toBeInTheDocument()
-        expect(screen.getByText('GitHub - Brave Browser')).toBeInTheDocument()
+        expect(screen.getByText('GitHub - Crux Browser')).toBeInTheDocument()
         expect(screen.getByText('Stack Overflow')).toBeInTheDocument()
       })
     })
@@ -469,7 +469,7 @@ describe('Attachments Component', () => {
     const mockBookmarks: Bookmark[] = [
       {
         id: BigInt(1),
-        title: 'Brave Browser',
+        title: 'Crux Browser',
         url: { url: 'https://brave.com' },
       },
       {
@@ -496,7 +496,7 @@ describe('Attachments Component', () => {
 
       // Check bookmarks are rendered using UrlContentItem
       await waitFor(() => {
-        expect(screen.getByText('Brave Browser')).toBeInTheDocument()
+        expect(screen.getByText('Crux Browser')).toBeInTheDocument()
         expect(screen.getByText('MDN Web Docs')).toBeInTheDocument()
         expect(screen.getByText('https://brave.com')).toBeInTheDocument()
         expect(
@@ -594,7 +594,7 @@ describe('Attachments Component', () => {
 
       // Check tabs are rendered using TabItem
       expect(screen.getByText('Google Search')).toBeInTheDocument()
-      expect(screen.getByText('GitHub - Brave Browser')).toBeInTheDocument()
+      expect(screen.getByText('GitHub - Crux Browser')).toBeInTheDocument()
       expect(screen.getByText('https://google.com')).toBeInTheDocument()
     })
 
@@ -623,7 +623,7 @@ describe('Attachments Component', () => {
     const mockHistory: HistoryEntry[] = [
       {
         id: BigInt(1),
-        title: 'Brave Privacy Browser',
+        title: 'Crux Privacy Browser',
         url: { url: 'https://brave.com/privacy' },
       },
       {
@@ -650,7 +650,7 @@ describe('Attachments Component', () => {
 
       // Check history items are rendered using UrlContentItem
       await waitFor(() => {
-        expect(screen.getByText('Brave Privacy Browser')).toBeInTheDocument()
+        expect(screen.getByText('Crux Privacy Browser')).toBeInTheDocument()
         expect(screen.getByText('Web3 Standards')).toBeInTheDocument()
         expect(
           screen.getByText('https://brave.com/privacy'),

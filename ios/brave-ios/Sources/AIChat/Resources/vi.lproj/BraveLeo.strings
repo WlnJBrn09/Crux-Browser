@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leo là trợ lý thông minh được hỗ trợ bởi AI, được tích hợp ngay trên trình duyệt.";
 
-/* The subtitle for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Liên kết giao dịch mua trên App Store với tài khoản Brave của bạn để sử dụng Leo trên các thiết bị khác.";
+/* The subtitle for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Liên kết giao dịch mua trên App Store với tài khoản Crux của bạn để sử dụng Leo trên các thiết bị khác.";
 
-/* The title for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "Liên kết mua hàng với tài khoản Brave của bạn";
+/* The title for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "Liên kết mua hàng với tài khoản Crux của bạn";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "Bật phím tắt để bắt đầu Leo từ thanh công cụ tìm kiếm nhanh.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "Bạn vẫn chưa kết nối mô hình";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "Kết nối LLM tự lưu trữ hoặc được lưu trữ bởi bên thứ ba của bạn với Leo và sử dụng chúng trong trình duyệt. Sử dụng bất kỳ khung công tác tương thích với Giao thức Trò chuyện OpenAI nào như Ollama. [Tìm hiểu thêm](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
+"aichat.byomSectionHeaderDescription" = "Kết nối LLM tự lưu trữ hoặc được lưu trữ bởi bên thứ ba của bạn với Leo và sử dụng chúng trong trình duyệt. Sử dụng bất kỳ khung công tác tương thích với Giao thức Trò chuyện OpenAI nào như Ollama. [Tìm hiểu thêm](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "Mang theo mô hình của riêng bạn";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "Nhãn";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "Địa chỉ bạn nhập dường như đến từ một mạng riêng—như bộ định tuyến hoặc máy chủ cục bộ của bạn. Brave tự động chặn những cái này để bảo vệ bạn, nhưng bạn có thể bật chúng nếu bạn chắc chắn rằng nó an toàn.\n\nĐể tiếp tục, hãy truy cập brave://flags/, tìm kiếm \"brave-ai-chat-allow-private-ips\" và bật tính năng này. Sau khi bật, bạn có thể sử dụng địa chỉ mạng riêng trong cài đặt Leo.";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "Địa chỉ bạn nhập dường như đến từ một mạng riêng—như bộ định tuyến hoặc máy chủ cục bộ của bạn. Crux tự động chặn những cái này để bảo vệ bạn, nhưng bạn có thể bật chúng nếu bạn chắc chắn rằng nó an toàn.\n\nĐể tiếp tục, hãy truy cập brave://flags/, tìm kiếm \"brave-ai-chat-allow-private-ips\" và bật tính năng này. Sau khi bật, bạn có thể sử dụng địa chỉ mạng riêng trong cài đặt Leo.";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "Tên của mô hình khi sẽ xuất hiện trong yêu cầu tới khung phục vụ, ví dụ phi-3 (lưu ý rằng nếu tên này không khớp chính xác với những gì khung phục vụ mong đợi thì sẽ không tích hợp được).";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "Lưu";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "URL nơi khung phục vụ của bạn đang lắng nghe các yêu cầu. Nếu bạn không chắc chắn thì hãy kiểm tra tài liệu về khung phục vụ. Ví dụ: đối với Ollama, đây luôn là `http://localhost:11434/v1/chat/completions`. Brave không chuyển tiếp những yêu cầu này, vui lòng đọc điều khoản bảo mật của nhà cung cấp được chọn.";
+"aichat.customModelFormServerEndpointFieldFooter" = "URL nơi khung phục vụ của bạn đang lắng nghe các yêu cầu. Nếu bạn không chắc chắn thì hãy kiểm tra tài liệu về khung phục vụ. Ví dụ: đối với Ollama, đây luôn là `http://localhost:11434/v1/chat/completions`. Crux không chuyển tiếp những yêu cầu này, vui lòng đọc điều khoản bảo mật của nhà cung cấp được chọn.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "Điểm cuối máy chủ";

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -8,8 +8,8 @@
 
 namespace brave_origin::switches {
 
-// Skips the Brave Origin startup dialog. Only honored on Linux, where
-// Brave Origin can be used without a purchase.
+// Skips the Crux Origin startup dialog. Only honored on Linux, where
+// Crux Origin can be used without a purchase.
 inline constexpr char kSkipOriginStartupDialog[] = "skip-origin-startup-dialog";
 
 }  // namespace brave_origin::switches

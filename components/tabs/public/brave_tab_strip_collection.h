@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -28,7 +28,7 @@ class TreeTabNodeTabCollection;
 // BraveTabStripCollection is a TabStripCollection that allows a delegate to
 // override certain behaviors such as adding, removing, and moving tabs
 // recursively. This is useful for implementing custom tab strip behaviors in
-// Brave, while still leveraging the existing TabStripCollection logic.
+// Crux, while still leveraging the existing TabStripCollection logic.
 //
 // While the delegate handles the tab manipulation, observers are notified of
 // the hierarchy with tree tab node collections unwrapped, i.e. as if their

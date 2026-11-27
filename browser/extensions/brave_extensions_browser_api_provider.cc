@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -17,7 +17,7 @@ BraveExtensionsBrowserAPIProvider::~BraveExtensionsBrowserAPIProvider() =
 
 void BraveExtensionsBrowserAPIProvider::RegisterExtensionFunctions(
     ExtensionFunctionRegistry* registry) {
-  // Generated APIs from Brave.
+  // Generated APIs from Crux.
   api::BraveGeneratedFunctionRegistry::RegisterAll(registry);
 }
 

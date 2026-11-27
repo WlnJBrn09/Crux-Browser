@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leo הוא עוזר חכם שמופעל על ידי AI ומובנה ישירות בדפדפן.";
 
-/* The subtitle for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "באפשרותך לקשר את הרכישה שלך ב-App Store לחשבון Brave כדי להשתמש ב-Leo במכשירים אחרים.";
+/* The subtitle for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "באפשרותך לקשר את הרכישה שלך ב-App Store לחשבון Crux כדי להשתמש ב-Leo במכשירים אחרים.";
 
-/* The title for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "קישור רכישה לחשבון ה-Brave שלך";
+/* The title for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "קישור רכישה לחשבון ה-Crux שלך";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "מאפשר קיצור דרך כדי להפעיל את Leo מסרגל מנועי החיפוש המהיר.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "עדיין לא חיברתם מודל";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "חברו את ה-LLM המתארח בעצמו או המתארח על ידי צד שלישי שלכם ל-Leo והשתמשו בו בדפדפן. השתמשו בכל מסגרת תואמת OpenAI Chat Protocol כגון Ollama. [מידע נוסף](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
+"aichat.byomSectionHeaderDescription" = "חברו את ה-LLM המתארח בעצמו או המתארח על ידי צד שלישי שלכם ל-Leo והשתמשו בו בדפדפן. השתמשו בכל מסגרת תואמת OpenAI Chat Protocol כגון Ollama. [מידע נוסף](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "הביאו מודל משלכם";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "תווית";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "כתובת שהזנת נראית שהיא מרשת פרטית—כמו נתב שלך או שרת מקומי. Brave חוסמת אלה באופן אוטומטי כדי לשמור עליך, אך אתה יכול להפעיל אותן אם אתה בטוח שהן מאובטחות.\n\nכדי להמשיך, בקר ב-brave://flags/, חפש \"brave-ai-chat-allow-private-ips,\" והפעל את התכונה. לאחר הפעלה, תוכל להשתמש בכתובות רשת פרטיות בהגדרות Leo.";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "כתובת שהזנת נראית שהיא מרשת פרטית—כמו נתב שלך או שרת מקומי. Crux חוסמת אלה באופן אוטומטי כדי לשמור עליך, אך אתה יכול להפעיל אותן אם אתה בטוח שהן מאובטחות.\n\nכדי להמשיך, בקר ב-brave://flags/, חפש \"brave-ai-chat-allow-private-ips,\" והפעל את התכונה. לאחר הפעלה, תוכל להשתמש בכתובות רשת פרטיות בהגדרות Leo.";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "שם הדגם כפי שהוא אמור להופיע בבקשה למסגרת השירות, למשל, phi-3 (שים לב שאם השם לא תואם בדיוק למה שמצופה על ידי מסגרת השירות, השילוב לא יפעל).";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "שמור";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "כתובת ה-URL שבה מסגרת השירות שלך מאזינה לבקשות. אם אינך בטוח, בדוק את תיעוד מסגרת השירות. למשל עבור Ollama, היא תמיד `http://localhost:11434/v1/chat/completions`. Brave לא משדרת בחזרה בקשות אלה, אנא קרא את תנאי הפרטיות של הספק שנבחר.";
+"aichat.customModelFormServerEndpointFieldFooter" = "כתובת ה-URL שבה מסגרת השירות שלך מאזינה לבקשות. אם אינך בטוח, בדוק את תיעוד מסגרת השירות. למשל עבור Ollama, היא תמיד `http://localhost:11434/v1/chat/completions`. Crux לא משדרת בחזרה בקשות אלה, אנא קרא את תנאי הפרטיות של הספק שנבחר.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "נקודת קצה של שרת";

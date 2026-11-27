@@ -1,19 +1,19 @@
-/* A button title shown on the menu that presents the Brave News feature. */
-"ActionTitles.braveNews" = "Brave 新闻";
+/* A button title shown on the menu that presents the Crux News feature. */
+"ActionTitles.braveNews" = "Crux 新闻";
 
-/* A button title shown on the menu that opens a link to the Brave Talk feature. */
-"ActionTitles.braveTalk" = "Brave 通话";
+/* A button title shown on the menu that opens a link to the Crux Talk feature. */
+"ActionTitles.braveTalk" = "Crux 通话";
 
-/* A button title shown on the menu that presents the Brave Leo AI feature. */
+/* A button title shown on the menu that presents the Crux Leo AI feature. */
 "ActionTitles.leoAIChat" = "AI 聊天";
 
-/* A button title shown on the menu that presents the Brave Playlist feature */
+/* A button title shown on the menu that presents the Crux Playlist feature */
 "ActionTitles.playlist" = "播放列表";
 
 /* A button title shown on the menu that when tapped lets the user print the page they're viewing */
 "ActionTitles.print" = "打印";
 
-/* A button title shown on the menu that presents the Brave Rewards feature. */
+/* A button title shown on the menu that presents the Crux Rewards feature. */
 "ActionTitles.rewards" = "奖赏";
 
 /* A button title shown on the menu that when tapped lets the user share the current URL or document they're viewing */
@@ -22,7 +22,7 @@
 /* A button title shown on the menu that translates the page into a different language. */
 "ActionTitles.translate" = "翻译页面";
 
-/* A button title shown on the menu that when tapped presents a Brave VPN paywall */
+/* A button title shown on the menu that when tapped presents a Crux VPN paywall */
 "ActionTitles.vpn" = "VPN";
 
 /* The title of a button that presents the settings screen */
@@ -53,7 +53,7 @@
 "BrowserMenu.resetToDefault" = "重置为默认设置";
 
 /* A message presented in a confirmation dialog explaining the destructive action of resetting the menu to its default state */
-"BrowserMenu.resetToDefaultDialogMessage" = "如果选择重置为默认设置，您将丢失在 Brave 中进行的任何自定义设置。此操作无法撤销。您确定要继续吗？";
+"BrowserMenu.resetToDefaultDialogMessage" = "如果选择重置为默认设置，您将丢失在 Crux 中进行的任何自定义设置。此操作无法撤销。您确定要继续吗？";
 
 /* A button title that when taps shows all actions that are hidden by default */
 "BrowserMenu.showAllButtonTitle" = "显示全部…";

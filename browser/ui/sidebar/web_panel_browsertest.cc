@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -198,7 +198,7 @@ class WebPanelSessionRestoreBrowserTest : public WebPanelBrowserTest {
 };
 
 #if BUILDFLAG(ENABLE_BRAVE_TALK)
-// Brave Talk is the only built-in item declared as a web panel.
+// Crux Talk is the only built-in item declared as a web panel.
 IN_PROC_BROWSER_TEST_F(WebPanelBrowserTest, BraveTalkOpensWebPanel) {
   const auto talk_index =
       model()->GetIndexOf(SidebarItem::BuiltInItemType::kBraveTalk);
@@ -1805,7 +1805,7 @@ IN_PROC_BROWSER_TEST_F(WebPanelSplitViewBrowserTest,
                    ->GetIndexOfCommandId(TabStripModel::CommandAddToSplit));
 }
 
-// The split commands Brave owns are disabled for the same reason.
+// The split commands Crux owns are disabled for the same reason.
 IN_PROC_BROWSER_TEST_F(WebPanelSplitViewBrowserTest,
                        SplitCommandsDisabledWhilePanelIsActive) {
   OpenWebPanel(GURL(kTestWebPanelURL));

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -17,7 +17,7 @@
 namespace brave_wallet {
 
 inline constexpr char kPolkadotSr25519KeypairType[] = "sr25519";
-inline constexpr char kPolkadotObfuscatedAccountName[] = "Brave Wallet Account";
+inline constexpr char kPolkadotObfuscatedAccountName[] = "Crux Wallet Account";
 
 class KeyringService;
 

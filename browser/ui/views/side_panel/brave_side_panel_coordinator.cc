@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -190,7 +190,7 @@ void BraveSidePanelCoordinator::PopulateSidePanel(
     std::optional<std::unique_ptr<views::View>> content_view) {
   CHECK(entry);
 
-  // Brave has its own side panel header, so hide the built-in entry headers.
+  // Crux has its own side panel header, so hide the built-in entry headers.
   entry->set_should_show_header(false);
 
   actions::ActionItem* const action_item =

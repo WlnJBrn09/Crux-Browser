@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -148,7 +148,7 @@ class BraveNewTabButton::NewTabButtonContainersMenuDelegate
 
 gfx::Size BraveNewTabButton::CalculatePreferredSize(
     const views::SizeBounds& available_size) const {
-  // Overridden so that we use Brave's custom button size
+  // Overridden so that we use Crux's custom button size
   gfx::Size size = GetButtonSize();
   const auto insets = GetInsets();
   size.Enlarge(insets.width(), insets.height());

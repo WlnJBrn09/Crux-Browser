@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -186,7 +186,7 @@ class BraveWebViewWebStatePolicyDecider : public web::WebStatePolicyDecider {
       // status code will abort without calling any further delegate methods.
       // Due to a bug in Chromium's handling of the frame load interruption
       // error code (https://crbug.com/488310974) we have to handle these
-      // responses in Brave as a workaround.
+      // responses in Crux as a workaround.
       if (auto http_response =
               base::apple::ObjCCast<NSHTTPURLResponse>(response)) {
         auto status_code = net::TryToGetHttpStatusCode(http_response.statusCode)
@@ -900,7 +900,7 @@ class FaviconDriverObserver : public favicon::FaviconDriverObserver {
 
 @implementation BraveWebView (BraveTalk)
 
-/// A bridge for handling Brave Talk tab features
+/// A bridge for handling Crux Talk tab features
 - (void)setBraveTalkHelper:(id<BraveTalkTabHelperBridge>)braveTalkHelper {
 #if BUILDFLAG(ENABLE_BRAVE_TALK)
   _braveTalkHelper = braveTalkHelper;

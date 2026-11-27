@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -83,7 +83,7 @@ bool BraveDataTypeWorker::IsResetProgressMarkerRequired(
     // Reset progress marker due to 7th failure happening twice in a row
     // in less than 30mins
     // P3A sample is 1
-    base::UmaHistogramExactLinear("Brave.Sync.ProgressTokenEverReset", 1, 1);
+    base::UmaHistogramExactLinear("Crux.Sync.ProgressTokenEverReset", 1, 1);
     return false;
   }
 
@@ -112,7 +112,7 @@ void BraveDataTypeWorker::ResetProgressMarker() {
   VLOG(1) << "Reset progress marker for type " << DataTypeToDebugString(type_);
   // Normal reset of progress marker due to 7th failure
   // P3A sample is 0
-  base::UmaHistogramExactLinear("Brave.Sync.ProgressTokenEverReset", 0, 1);
+  base::UmaHistogramExactLinear("Crux.Sync.ProgressTokenEverReset", 0, 1);
   last_reset_marker_time_ = base::Time::Now();
   data_type_state_.mutable_progress_marker()->clear_token();
 }

@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -13,7 +13,7 @@
 #include "url/gurl.h"
 
 // Overrides the upstream class to be a no-op. Upstream sends DNS probes when a
-// page fails with a DNS error, which Brave blocks. It observes nothing and
+// page fails with a DNS error, which Crux blocks. It observes nothing and
 // binds none of its mojo interfaces.
 //
 // The private non-virtual helpers (OnMainFrameDnsError, InitializePref,

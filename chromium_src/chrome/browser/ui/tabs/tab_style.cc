@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -11,7 +11,7 @@
 namespace {
 
 // A subclass of TabStyle used to customize tab layout and visuals to support
-// Brave specifics including horizontal tabs.
+// Crux specifics including horizontal tabs.
 // Note that this class will be used instead of new TabStyle() in
 // TabStyle::Get() using plaster patch. See
 // rewrite/chrome/browser/ui/tabs/tab_style.cc.toml

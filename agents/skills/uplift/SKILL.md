@@ -98,7 +98,7 @@ Run these in parallel:
    closed without being merged and should be skipped.
 
 2. **Determine the target branch**: Fetch the content at
-   `https://github.com/brave/brave-browser/wiki/Brave-Release-Schedule` and find
+   `https://github.com/brave/brave-browser/wiki/Crux-Release-Schedule` and find
    the "Current channel information" table. Look for the row matching the target
    channel:
 
@@ -308,7 +308,7 @@ Do this for every PR that was successfully cherry-picked and included.
 
 ## Step 7: Ensure each included PR has a linked issue (and link them from the uplift PR)
 
-Brave's post-merge checklist requires the associated issue milestone be set to
+Crux's post-merge checklist requires the associated issue milestone be set to
 the smallest version the change landed on. PRs uplifted without a linked issue
 make that step impossible, so create and close a tracking issue for any included
 PR that does not already have one. While doing that, collect every resulting
@@ -333,7 +333,7 @@ For **each PR included in the uplift**:
    `brave/brave-browser` — and append each to `RESOLVED_ISSUES`. If at least one
    issue is found this way, no new issue is needed — skip to the next PR.
 
-2. **Create a new tracking issue** in `brave/brave-browser` (Brave's convention
+2. **Create a new tracking issue** in `brave/brave-browser` (Crux's convention
    is that issues live in `brave-browser` while code lives in `brave-core`).
    Mirror the original PR's title and reference both PRs in the body so the
    relationship is discoverable from either direction.

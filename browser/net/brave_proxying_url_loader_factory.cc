@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -328,7 +328,7 @@ void BraveProxyingURLLoaderFactory<T>::InProgressRequest::RejectFollowRedirect(
   // This proxy is also used for navigations, service worker script loads and
   // browser-initiated prefetches, whose client lives in the browser process.
   // Reporting a bad message there would take down the browser for what would be
-  // a Brave-side bug, so only fail the request in that case. This matches
+  // a Crux-side bug, so only fail the request in that case. This matches
   // WebRequestProxyingURLLoaderFactory::InProgressRequest::
   // RejectFollowRedirect().
   using URLLoaderFactoryType =
@@ -410,7 +410,7 @@ void BraveProxyingURLLoaderFactory<T>::InProgressRequest::OnTransferSizeUpdated(
 template <template <typename> class T>
 void BraveProxyingURLLoaderFactory<T>::InProgressRequest::OnComplete(
     const network::URLLoaderCompletionStatus& status) {
-  UMA_HISTOGRAM_TIMES("Brave.ProxyingURLLoader.TotalRequestTime",
+  UMA_HISTOGRAM_TIMES("Crux.ProxyingURLLoader.TotalRequestTime",
                       elapsed_timer_.Elapsed());
   if (status.error_code != net::OK) {
     OnRequestError(status);

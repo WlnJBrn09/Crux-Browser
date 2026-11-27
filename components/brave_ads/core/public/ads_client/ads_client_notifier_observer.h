@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -37,7 +37,7 @@ class AdsClientNotifierObserver : public base::CheckedObserver {
   // Invoked when a resource component with `id` has been unregistered.
   virtual void OnNotifyDidUnregisterResourceComponent(const std::string& id) {}
 
-  // Called when the Brave Rewards wallet did update.
+  // Called when the Crux Rewards wallet did update.
   virtual void OnNotifyRewardsWalletDidUpdate(
       const std::string& payment_id,
       const std::string& recovery_seed_base64) {}

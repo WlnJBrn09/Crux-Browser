@@ -29,7 +29,7 @@
   },
   "reportBrokenSite": {
     "message": "ബ്രോക്കൺ സൈറ്റ് റിപോർട്ടുചെയ്യുക",
-    "description": "Message for the button allowing users to report a broken site to Brave developers"
+    "description": "Message for the button allowing users to report a broken site to Crux developers"
   },
   "itemsBlocked": {
     "message": "ഇറ്റം അവരോധിക്കുകയായിരുന്നു",
@@ -189,7 +189,7 @@
   },
   "shieldsExplanation": {
     "message": "സൈറ്റുകൾ നിങ്ങൾ എന്ന് പ്രോഫലിംഗും ഈ പ്രവർത്തനത്തിനിടയിൽ",
-    "description": "Message in read-only view explaining what Brave Shields do"
+    "description": "Message in read-only view explaining what Crux Shields do"
   },
   "blockedResoucesExplanation": {
     "message": "ക്രോസ് സൈറ്റ് റ്റ്രാക്കെറ്സ് & കേസ് പ്രവർത്തനങ്ങൾ",
@@ -208,12 +208,12 @@
     "description": "Message inviting the user to learn more about Shields"
   },
   "addToBrave": {
-    "message": "Brave-ലേക്ക് ചേർക്കൂ",
-    "description": "Message for adding an extension to Brave"
+    "message": "Crux-ലേക്ക് ചേർക്കൂ",
+    "description": "Message for adding an extension to Crux"
   },
   "removeFromBrave": {
-    "message": "Brave-ൽ നിന്ന് നീക്കം ചെയ്യുക",
-    "description": "Message for removing an extension from Brave"
+    "message": "Crux-ൽ നിന്ന് നീക്കം ചെയ്യുക",
+    "description": "Message for removing an extension from Crux"
   },
   "addToChrome": {
     "message": "Chrome-ലേക്ക് ചേർക്കുക",

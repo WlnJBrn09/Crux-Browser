@@ -1,10 +1,10 @@
-/* A label shown above a list of icons designed by Brave */
-"altAppIcon.braveIconsHeader" = "´Icones do Brave";
+/* A label shown above a list of icons designed by Crux */
+"altAppIcon.braveIconsHeader" = "´Icones do Crux";
 
 /* The title for the screen that lets the user select a custom app icon */
 "altAppIcon.changeAppIcon" = "Alterar Ícone da App";
 
-/* A label shown next to the default Brave app icon */
+/* A label shown next to the default Crux app icon */
 "altAppIcon.defaultAppIcon" = "Predefinição";
 
 /* A title shown if some sort of error occurs while changing the app icon */
@@ -35,7 +35,7 @@
 "newTabTakeoverInfoBarLearnMoreOptOutChoices" = "Saiba mais / opções para desativar";
 
 /* The text of new tab takeover infobar message. */
-"NewTabTakeoverInfoBarMessage" = "As imagens de fundo patrocinadas apoiam a missão do Brave de construir uma Web independente e centrada no utilizador. Ao contrário das grandes empresas de tecnologia, medimos o desempenho dos anúncios de forma anónima, para preservar a sua privacidade.";
+"NewTabTakeoverInfoBarMessage" = "As imagens de fundo patrocinadas apoiam a missão do Crux de construir uma Web independente e centrada no utilizador. Ao contrário das grandes empresas de tecnologia, medimos o desempenho dos anúncios de forma anónima, para preservar a sua privacidade.";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "NewTabTitle" = "Nova guia";
@@ -58,11 +58,11 @@
 /* A subtitle shown on the checkout button that denotes that this checkout option is discounted. The first `%@` is replaced with a promo code, the second `%@` is replaced by the discount percentage */
 "paywall.braveAccountCheckoutOptionSubtitle" = "Código **%1$@** de %2$@ de desconto";
 
-/* The checkout option that lets the user use Brave's own purchase flow */
-"paywall.braveAccountCheckoutOptionTitle" = "Conta Brave";
+/* The checkout option that lets the user use Crux's own purchase flow */
+"paywall.braveAccountCheckoutOptionTitle" = "Conta Crux";
 
-/* Button action text which will bring user to Brave VPN web page for more information. */
-"paywall.braveVPNLearnMoreButtonTitle" = "Saiba mais sobre a VPN Brave";
+/* Button action text which will bring user to Crux VPN web page for more information. */
+"paywall.braveVPNLearnMoreButtonTitle" = "Saiba mais sobre a VPN Crux";
 
 /* Title label text for entering a promo code. */
 "paywall.havePromoCodeTitle" = "Tem um código promocional?";
@@ -89,7 +89,7 @@
 "searchResultAdClickedInfoBarLearnMoreOptOutChoices" = "Saiba mais / opções para desativar";
 
 /* The text label of creative search result ad infobar message. */
-"searchResultAdClickedInfoBarMessage" = "Obrigado por apoiar o Brave Search, clicando num anúncio privado. Ao contrário das grandes empresas de tecnologia, medimos o desempenho dos anúncios de forma anónima, para preservar a sua privacidade.";
+"searchResultAdClickedInfoBarMessage" = "Obrigado por apoiar o Crux Search, clicando num anúncio privado. Ao contrário das grandes empresas de tecnologia, medimos o desempenho dos anúncios de forma anónima, para preservar a sua privacidade.";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "SelectLocationBarTitle" = "Selecionar barra de local";
@@ -109,8 +109,8 @@
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "ShowPreviousTabTitle" = "Mostrar aba anterior";
 
-/* Label to display in the Discoverability overlay for keyboard shortcuts which is for Showing Brave Shields */
-"showShieldsTitle" = "Abrir Proteções do Brave";
+/* Label to display in the Discoverability overlay for keyboard shortcuts which is for Showing Crux Shields */
+"showShieldsTitle" = "Abrir Proteções do Crux";
 
 /* Hardware shortcut to open the tab tray from a tab. Shown in the Discoverability overlay when the hardware Command Key is held down. */
 "ShowTabTrayFromTabKeyCodeTitle" = "Mostrar todas as abas";
@@ -119,16 +119,16 @@
 "storekitReceiptViewer.applicationVersionTitle" = "Versão de aplicação";
 
 /* The title of the product subscription the user purchased (Monthly subscription) */
-"storekitReceiptViewer.leoMonthlySubscriptionName" = "Brave Leo Mensal";
+"storekitReceiptViewer.leoMonthlySubscriptionName" = "Crux Leo Mensal";
 
 /* The title of the product subscription the user purchased (Yearly subscription) */
-"storekitReceiptViewer.leoYearlySubscriptionName" = "Brave Leo Anual";
+"storekitReceiptViewer.leoYearlySubscriptionName" = "Crux Leo Anual";
 
 /* The error message when the App Store Receipt was not found in the Application Bundle */
 "storekitReceiptViewer.noReceiptFoundTitle" = "Lamentamos, mas não foram encontrados recibos da App Store";
 
-/* The title of the Brave Origin product */
-"storekitReceiptViewer.originPurchaseName" = "Brave Origin";
+/* The title of the Crux Origin product */
+"storekitReceiptViewer.originPurchaseName" = "Crux Origin";
 
 /* The title of the label that shows the date when the product subscription was cancelled */
 "storekitReceiptViewer.receiptCancellationDate" = "Data de cancelamento";
@@ -167,10 +167,10 @@
 "storekitReceiptViewer.shareReceiptTitle" = "Recibo de acções";
 
 /* The title of the product subscription the user purchased (Monthly subscription) */
-"storekitReceiptViewer.vpnMonthlySubscriptionName" = "Brave VPN Mensal";
+"storekitReceiptViewer.vpnMonthlySubscriptionName" = "Crux VPN Mensal";
 
 /* The title of the product subscription the user purchased (Yearly subscription) */
-"storekitReceiptViewer.vpnYearlySubscriptionName" = "Brave VPN Anual";
+"storekitReceiptViewer.vpnYearlySubscriptionName" = "Crux VPN Anual";
 
 /* Hardware shortcut for non-private tab or tab. Shown in the Discoverability overlay when the hardware Command Key is held down. */
 "SwitchToNonPBMKeyCodeTitle" = "Modo de navegação normal";

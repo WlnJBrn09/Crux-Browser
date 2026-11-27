@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -160,7 +160,7 @@ class DictValue;
 //    },
 //    {
 //      "condition": "[R<]:7",
-//      "prefPath": "p3a.logs_constellation_prep|Brave.Core.BookmarkCount|value"
+//      "prefPath": "p3a.logs_constellation_prep|Crux.Core.BookmarkCount|value"
 //    },
 //    {
 //      "condition": "de$",
@@ -202,7 +202,7 @@ class DictValue;
 //
 //  6. "[virtual]:search_engine|default_name"
 //     - Returning the default search engine chosen during browser installation,
-//       returning one of the following values: "Brave", "Google", "Yandex",
+//       returning one of the following values: "Crux", "Google", "Yandex",
 //       "Bing", "Daum", "네이버", "DuckDuckGo", "Qwant", "Startpage", or
 //       "Ecosia". For the most up-to-date list of possible default search
 //       engines, see `TemplateURLPrepopulateData::GetDefaultSearchEngine`.
@@ -214,7 +214,7 @@ class DictValue;
 //       "created_at", "expires_at", "last_paid_at", or "status" key. Status
 //       returns one of the following values: `trial`, `beta`, `paid`, or
 //       `canceled`. For example, the following condition matcher will match if
-//       the user has canceled their Brave VPN subscription:
+//       the user has canceled their Crux VPN subscription:
 //
 //        "conditionMatchers": [
 //          {

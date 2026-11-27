@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Copyright (c) 2019 The Brave Authors. All rights reserved.
+<!-- Copyright (c) 2019 The Crux Authors. All rights reserved.
      This Source Code Form is subject to the terms of the Mozilla Public
      License, v. 2.0. If a copy of the MPL was not distributed with this file,
      You can obtain one at https://mozilla.org/MPL/2.0/.
 -->
 
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Brave wallet -->
+    <!-- Crux wallet -->
     <dimen name="brave_wallet_tab_indicator_height">2dp</dimen>
 
     <!-- Onboarding dimens -->
@@ -54,7 +54,7 @@
     <dimen name="new_tab_page_incognito_icon_size">32dp</dimen>
     <dimen name="new_tab_page_incognito_icon_inner_size">20dp</dimen>
 
-    <!-- Brave News cards-->
+    <!-- Crux News cards-->
     <dimen name="brave_news_more_offers_tablet_textsize">17sp</dimen>
     <dimen name="brave_news_more_offers_phone_textsize">13sp</dimen>
     <dimen name="brave_news_deals_top_textsize">17sp</dimen>
@@ -101,17 +101,17 @@
 
     <!-- Disable the upstream 56dp wide StatusView. Upstream centers the search engine
          icon in this wider container on regular NTP and when the URL bar is focused,
-         which leaves a ~14dp gap before the leading lion icon in Brave's omnibox. -->
+         which leaves a ~14dp gap before the leading lion icon in Crux's omnibox. -->
     <dimen name="status_view_width_wide">0dp</dimen>
 
     <!-- Material's bottom sheet width cap, above which the sheet is centred rather than stretched.
-         Brave's AppModalStyle inherits from Widget.Design.BottomSheet.Modal, which predates the
+         Crux's AppModalStyle inherits from Widget.Design.BottomSheet.Modal, which predates the
          cap that Widget.MaterialComponents.BottomSheet adds, so sheets that want it set it
          explicitly on their BottomSheetBehavior. -->
     <dimen name="bottom_sheet_max_width">640dp</dimen>
 
     <!-- Upstream sizes menus to their items instead of the fixed menu_width they used to have,
-         which leaves the app menu too narrow for the five buttons of Brave's icon row footer.
+         which leaves the app menu too narrow for the five buttons of Crux's icon row footer.
          Keep the previous width as the minimum. -->
     <dimen name="menu_width_min">@dimen/menu_width</dimen>
 

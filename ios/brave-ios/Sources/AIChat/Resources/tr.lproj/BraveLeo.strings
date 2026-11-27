@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leo, doğrudan tarayıcınıza dâhil edilmiş, gücünü yapay zekâdan alan bir akıllı asistandır.";
 
-/* The subtitle for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Leo'yu başka cihazlarda kullanmaya devam etmek için App Store satın alma işleminizi Brave hesabınıza bağlayın.";
+/* The subtitle for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Leo'yu başka cihazlarda kullanmaya devam etmek için App Store satın alma işleminizi Crux hesabınıza bağlayın.";
 
-/* The title for the button which links purchase to Brave Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "Satın alımı Brave hesabınıza bağlayın";
+/* The title for the button which links purchase to Crux Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "Satın alımı Crux hesabınıza bağlayın";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "Leo'yu hızlı arama motorları çubuğundan başlatmak için bir kısayol etkinleştirir.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "Henüz bir model bağlamadınız";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "Kendi kendine barındırılan veya üçüncü taraf tarafından barındırılan LLM'nizi Leo'ya bağlayın ve bunları tarayıcı içinde kullanın. Ollama gibi OpenAI Chat Protocol uyumlu herhangi bir çerçeveyi kullanın. [Daha fazla bilgi edinin](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
+"aichat.byomSectionHeaderDescription" = "Kendi kendine barındırılan veya üçüncü taraf tarafından barındırılan LLM'nizi Leo'ya bağlayın ve bunları tarayıcı içinde kullanın. Ollama gibi OpenAI Chat Protocol uyumlu herhangi bir çerçeveyi kullanın. [Daha fazla bilgi edinin](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "Kendi Modelinizi Getirin";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "Etiket";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "Girdiğiniz adres, yönlendiriciniz veya yerel bir sunucu gibi özel bir ağdan gibi görünüyor. Brave, sizi korumak için bunları otomatik olarak engeller, ancak güvenli olduğundan eminseniz bunları etkinleştirebilirsiniz.\n\nDevam etmek için brave://flags/ adresini ziyaret edin, \"brave-ai-chat-allow-private-ips\" ifadesini arayın ve özelliği etkinleştirin. Etkinleştirildikten sonra, Leo ayarlarında özel ağ adreslerini kullanabilirsiniz.";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "Girdiğiniz adres, yönlendiriciniz veya yerel bir sunucu gibi özel bir ağdan gibi görünüyor. Crux, sizi korumak için bunları otomatik olarak engeller, ancak güvenli olduğundan eminseniz bunları etkinleştirebilirsiniz.\n\nDevam etmek için brave://flags/ adresini ziyaret edin, \"brave-ai-chat-allow-private-ips\" ifadesini arayın ve özelliği etkinleştirin. Etkinleştirildikten sonra, Leo ayarlarında özel ağ adreslerini kullanabilirsiniz.";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "Modelin hizmet çerçevesine giden istekte yazılması gereken adı, örneğin phi-3 (bu ad hizmet çerçevesinin beklediği formatla tam olarak uyuşmazsa entegrasyon çalışmayacağını unutmayın).";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "Kaydet";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "Hizmet çerçevenizin istekleri dinlediği URL. Emin değilseniz, hizmet çerçevesi belgelerini kontrol edin. Örneğin Ollama için bu her zaman `http://localhost:11434/v1/chat/completions` adresidir. Brave bu istekleri vekil olarak işlemez, lütfen seçtiğiniz sağlayıcının gizlilik koşullarını okuyun.";
+"aichat.customModelFormServerEndpointFieldFooter" = "Hizmet çerçevenizin istekleri dinlediği URL. Emin değilseniz, hizmet çerçevesi belgelerini kontrol edin. Örneğin Ollama için bu her zaman `http://localhost:11434/v1/chat/completions` adresidir. Crux bu istekleri vekil olarak işlemez, lütfen seçtiğiniz sağlayıcının gizlilik koşullarını okuyun.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "Sunucu uç noktası";

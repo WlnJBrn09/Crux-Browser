@@ -1,7 +1,7 @@
-/* The title of the screen explaining Brave Shields */
-"AboutBraveShields" = "Tietoja Brave Shieldsistä";
+/* The title of the screen explaining Crux Shields */
+"AboutBraveShields" = "Tietoja Crux Shieldsistä";
 
-/* The body of the screen explaining Brave Shields */
+/* The body of the screen explaining Crux Shields */
 "AboutBraveShieldsBody" = "Sivustoilla on usein evästeitä ja merkkijonoja, joita käytetään sinun ja laitteesi tunnistamiseen. Ne tahtovat selvittää henkilöllisyytesi sekä seurata sinua verkossa, tarkkaillen jokaisen sivuston käyttöä.\n\nBrave estää kyseiset seuraimet, joten voit rauhassa selata nettiä ilman tarkkailijoita.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "mainosta\nestetty";
 
-/* A discription of the Brave Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "**Brave-mediasoitin** takaa videokokemuksen ilman mainoksia ja keskeytyksiä.";
+/* A discription of the Crux Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "**Crux-mediasoitin** takaa videokokemuksen ilman mainoksia ja keskeytyksiä.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "Säädä suojausta";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "Tämä sivusto on alkanut estää joitain mainosten estokeinoja, mikä tarkoittaa, että kyseinen sivusto ei välttämättä toimi odotetulla tavalla.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "Tämän ongelman ratkaisemiseksi Brave voi säätää suojasi asetuksia puolestasi. Säätämisen jälkeen voit yrittää katsoa tätä sisältöä Brave-mediasoittimessa.";
+"AntiAdBlockWarningDescription2" = "Tämän ongelman ratkaisemiseksi Crux voi säätää suojasi asetuksia puolestasi. Säätämisen jälkeen voit yrittää katsoa tätä sisältöä Crux-mediasoittimessa.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "Säilytä nykyiset asetukset";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "Estää JavaScriptin (voi rikkoa sivustoja).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Brave Player";
+"BravePlayer" = "Crux Player";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "Avaa aina tämän sivuston videot Brave-mediasoittimella";
+"BravePlayerAlwaysOpenYouTubeLinks" = "Avaa aina tämän sivuston videot Crux-mediasoittimella";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "Kokeile";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "Ei nyt";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "Brave-mediasoittimella voit katsella videoita ilman keskeytyksiä.";
+"BravePlayerInfoMessage" = "Crux-mediasoittimella voit katsella videoita ilman keskeytyksiä.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "Katso sen sijaan Brave-mediasoittimessa";
+"BravePlayerInfoTitle" = "Katso sen sijaan Crux-mediasoittimessa";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "Edistyneet kontrollit";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "Kokeile käyttöä ilman Shieldsiä, jos sivusto vaikuttaa olevan rikkinäinen.";
 
-/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
-"BraveShieldsStatusTitle" = "Brave Shields";
+/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
+"BraveShieldsStatusTitle" = "Crux Shields";
 
-/* Context: The 'Down' in 'Brave Shields Down' */
+/* Context: The 'Down' in 'Crux Shields Down' */
 "BraveShieldsStatusValueDown" = "Alas";
 
-/* Context: The 'Up' in 'Brave Shields Up' */
+/* Context: The 'Up' in 'Crux Shields Up' */
 "BraveShieldsStatusValueUp" = "Ylös";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "Vaihda Brave-suojauksen asetusta kaksoisnapauttamalla";
+"BraveShieldsToggleHint" = "Vaihda Crux-suojauksen asetusta kaksoisnapauttamalla";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "Sisällön suodatus";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "Oletusarvoiset suodatinluettelot";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "Koska pyysit aggressiivisesti estämään seuraimet ja mainokset, Brave estää tämän sivuston ennen ensimmäistä verkkoyhteyttä.";
+"DomainBlockedPageDescription" = "Koska pyysit aggressiivisesti estämään seuraimet ja mainokset, Crux estää tämän sivuston ennen ensimmäistä verkkoyhteyttä.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Brave on estänyt seuraavaa sivustoa latautumasta:";
+"DomainBlockedPageMessage" = "Crux on estänyt seuraavaa sivustoa latautumasta:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "Tämä sivusto voi yrittää seurata sinua muilla sivustoilla";
@@ -272,7 +272,7 @@
 "ReportBrokenSiteBody1" = "Ilmoita Braven kehittäjille, että sivusto ei toimi odotetulla tavalla:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "Huomaa: Brave-palvelimille lähetettävä raportti sisältää sivuston osoitteen, Brave-versionumeron, Shields-asetukset, VPN-tilan ja kieliasetukset. ";
+"ReportBrokenSiteBody2" = "Huomaa: Crux-palvelimille lähetettävä raportti sisältää sivuston osoitteen, Crux-versionumeron, Shields-asetukset, VPN-tilan ja kieliasetukset. ";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "Lähetä";
@@ -338,7 +338,7 @@
 "shields.trackersAdsAndMoreBlocked" = "seurantaa, mainoksia ja muuta estetty";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Brave-suojausten yleiset oletukset";
+"ShieldsDefaults" = "Crux-suojausten yleiset oletukset";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "Nämä ovat oletusarvoiset suojausasetukset uusille sivustoille. Näiden muuttaminen ei vaikuta voimassa oleviin sivukohtaisiin asetuksiin.";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "Sovellus suljettu";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "Selaustiedot silputaan automaattisesti, kun Brave-sovellus suljetaan / käynnistetään uudelleen";
+"ShredOnAppCloseDescription" = "Selaustiedot silputaan automaattisesti, kun Crux-sovellus suljetaan / käynnistetään uudelleen";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "Sivuston välilehdet suljettu";

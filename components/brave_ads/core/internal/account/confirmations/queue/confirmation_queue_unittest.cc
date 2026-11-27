@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -113,7 +113,7 @@ TEST_F(BraveAdsConfirmationQueueTest, AddRewardConfirmation) {
 // Verifies that adding a non-Reward confirmation schedules it for delayed
 // processing, triggers the appropriate delegate callbacks, and that advancing
 // time executes the queued work until the confirmation queue is fully
-// processed/exhausted. Brave Rewards must be disabled for this test because
+// processed/exhausted. Crux Rewards must be disabled for this test because
 // processing Reward confirmation queue items rebuilds the confirmation dynamic
 // user data, causing the credential embedded in the URL to change and no longer
 // match the mocked request.
@@ -159,7 +159,7 @@ TEST_F(BraveAdsConfirmationQueueTest, ProcessNonRewardConfirmation) {
 // Verifies that multiple non-reward confirmations added at different times are
 // processed sequentially in the expected order, with each item scheduled using
 // its configured delay, and that the queue reports completion once all
-// confirmations have been processed/exhausted. Brave Rewards must be disabled
+// confirmations have been processed/exhausted. Crux Rewards must be disabled
 // for this test because processing Reward confirmation queue items rebuilds the
 // confirmation dynamic user data, causing the credential embedded in the URL to
 // change and no longer match the mocked request.

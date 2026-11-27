@@ -1,10 +1,10 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 // The macros INSTALL_FAILED, NO_STAGE, UNCOMPRESSING and the enum ArchiveType
-// below contain code that used to be upstream and had to be restored in Brave
+// below contain code that used to be upstream and had to be restored in Crux
 // to support delta updates on Windows until we are on Omaha 4. See:
 // github.com/brave/brave-core/pull/31937
 
@@ -22,7 +22,7 @@
   UNCOMPRESSING, PATCHING  // Patching chrome.7z with differential update.
 
 #define kGoogleUpdateIsMachineEnvVar                               \
-  kGoogleUpdateIsMachineEnvVar[] = "BraveSoftwareUpdateIsMachine"; \
+  kGoogleUpdateIsMachineEnvVar[] = "CruxBrowserUpdateIsMachine"; \
   inline constexpr char kGoogleUpdateIsMachineEnvVar_UnUsed
 
 #define kChromeExe             \
@@ -40,7 +40,7 @@
 namespace installer::switches {
 
 // The switches kNewSetupExe, kPreviousVersion and kUpdateSetupExe used to be
-// upstream and had to be restored in Brave to support delta updates on Windows
+// upstream and had to be restored in Crux to support delta updates on Windows
 // until we are on Omaha 4. See github.com/brave/brave-core/pull/31937.
 
 // Useful only when used with --update-setup-exe; otherwise ignored. Specifies

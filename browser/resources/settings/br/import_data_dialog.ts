@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -12,7 +12,7 @@ import type { SettingsCheckboxElement } from '../controls/settings_checkbox.js'
 import type { BrowserProfile } from '../people_page/import_data_browser_proxy.js'
 import { SettingsImportDataDialogElement } from '../people_page/import_data_dialog.js'
 
-// Brave imports extensions and payment methods on top of the upstream data
+// Crux imports extensions and payment methods on top of the upstream data
 // types. The matching browser support flags and pref keys come from
 // chromium_src/chrome/browser/ui/webui/settings/import_data_handler.cc.
 // NOTE: when adding a new import type here, also consider adding it to the
@@ -32,7 +32,7 @@ const kBraveImportTypes = [
   },
 ] as const
 
-// `selected_` is `protected`, and its Brave-only fields are added by
+// `selected_` is `protected`, and its Crux-only fields are added by
 // chromium_src, so give this file its own view of the prototype rather than
 // intersecting with SettingsImportDataDialogElement.
 interface PatchableImportDataDialog {
@@ -64,7 +64,7 @@ function syncBraveImportTypes(dialog: PatchableImportDataDialog) {
   }
 
   // Upstream keeps the checkboxes in a parent of their own, separate from the
-  // browser select, to avoid confusing screen readers. Keep Brave's there too.
+  // browser select, to avoid confusing screen readers. Keep Crux's there too.
   const container = root.getElementById('importDialogHistory')?.parentElement
   if (!container) {
     console.error('[Settings] Missing import data dialog checkbox container')

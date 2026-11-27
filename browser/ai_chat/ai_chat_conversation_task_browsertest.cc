@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -631,7 +631,7 @@ IN_PROC_BROWSER_TEST_F(AIChatConversationTaskBrowserTest, TaskUI) {
 
 // Verify that the upstream GlicAndActorButtonsContainer is not constructed in
 // either the toolbar or the tab strip of a window that is executing a task.
-// The container has been the source of crashes; Brave disables it by
+// The container has been the source of crashes; Crux disables it by
 // overriding the `kGlicActorUiTaskIcon` feature param to false (see
 // chromium_src/chrome/common/chrome_features.cc). This test guards against
 // regressions of that override.

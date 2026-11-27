@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -52,7 +52,7 @@ constexpr std::string_view kChunkedObliviousHttpRequestMimeType =
     }                                                                       \
   }
 
-// BRAVE_OBLIVIOUS_HTTP_CONTINUE_HANDLING_REQUEST applies Brave relay headers
+// BRAVE_OBLIVIOUS_HTTP_CONTINUE_HANDLING_REQUEST applies Crux relay headers
 // then, when chunking is enabled, handles the full streaming path: creates the
 // loader, attaches the encrypted upload with the chunked MIME type, sets the
 // timeout, calls DownloadAsStream, and returns early so the upstream

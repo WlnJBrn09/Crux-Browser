@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -15,7 +15,7 @@
 #include "brave/browser/ui/darker_theme/features.h"
 #endif  // defined(TOOLKIT_VIEWS)
 
-// Add Brave-specific strings to the WebUI data source.
+// Add Crux-specific strings to the WebUI data source.
 #define AddLocalizedStrings(...)                                      \
   AddLocalizedStrings(__VA_ARGS__);                                   \
   source->AddLocalizedString("braveCustomizeMenuToolbarLabel",        \
@@ -26,7 +26,7 @@
   source->AddBoolean("showDeviceThemeToggle", false)
 #define CreatePageHandler CreatePageHandlerChromium
 
-// Replaces IDS_NTP_CUSTOMIZE_APPEARANCE_LABEL with a Brave-specific label.
+// Replaces IDS_NTP_CUSTOMIZE_APPEARANCE_LABEL with a Crux-specific label.
 #undef IDS_NTP_CUSTOMIZE_APPEARANCE_LABEL
 #define IDS_NTP_CUSTOMIZE_APPEARANCE_LABEL \
   IDS_BRAVE_NTP_CUSTOMIZE_APPEARANCE_LABEL

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -167,10 +167,10 @@ TEST_F(BraveSearchMetricsUnitTest, DailyQueriesEngineSwitch) {
   histogram_tester_.ExpectTotalCount(
       kSearchDailyQueriesYahooDefaultHistogramName, 0);
 
-  // Switch to Brave Search.
+  // Switch to Crux Search.
   SetDefaultSearchEngine(TemplateURLPrepopulateData::brave_search);
 
-  // Record 8 queries under Brave default.
+  // Record 8 queries under Crux default.
   for (int i = 0; i < 8; i++) {
     brave_search_metrics_->MaybeRecordBraveQuery(empty_url_, brave_search_url_);
   }
@@ -313,7 +313,7 @@ TEST_F(BraveSearchMetricsUnitTest, NTPSearchPercentage) {
 }
 
 TEST_F(BraveSearchMetricsUnitTest, NTPSearchNonBraveEngineIgnored) {
-  // Simulate 100 primary queries with non-Brave engines
+  // Simulate 100 primary queries with non-Crux engines
   for (int i = 0; i < 100; i++) {
     brave_search_metrics_->MaybeRecordBraveQuery(empty_url_, brave_search_url_);
   }
@@ -323,7 +323,7 @@ TEST_F(BraveSearchMetricsUnitTest, NTPSearchNonBraveEngineIgnored) {
         TemplateURLPrepopulateData::BravePrepopulatedEngineID::
             PREPOPULATED_ENGINE_ID_GOOGLE));
   }
-  // Record NTP searches with Brave (should be counted)
+  // Record NTP searches with Crux (should be counted)
   for (int i = 0; i < 10; i++) {
     brave_search_metrics_->MaybeRecordNTPSearch(static_cast<int64_t>(
         TemplateURLPrepopulateData::BravePrepopulatedEngineID::
@@ -332,7 +332,7 @@ TEST_F(BraveSearchMetricsUnitTest, NTPSearchNonBraveEngineIgnored) {
 
   FastForwardAndReport(base::Days(1));
 
-  // 10% NTP (only Brave counted) -> bucket 2 (6-20%)
+  // 10% NTP (only Crux counted) -> bucket 2 (6-20%)
   histogram_tester_.ExpectUniqueSample(kSearchNTPSearchPercentHistogramName, 2,
                                        1);
 }
@@ -341,7 +341,7 @@ TEST_F(BraveSearchMetricsUnitTest, NTPSearchNonBraveEngineIgnored) {
 TEST_F(BraveSearchMetricsUnitTest, WidgetSearchPercentage) {
   const GURL non_brave_url{"https://google.com/search?q=test"};
 
-  // Non-Brave URL should not be recorded.
+  // Non-Crux URL should not be recorded.
   for (int i = 0; i < 100; i++) {
     brave_search_metrics_->MaybeRecordBraveQuery(empty_url_, brave_search_url_);
   }
@@ -385,7 +385,7 @@ TEST_F(BraveSearchMetricsUnitTest, WidgetSearchPercentage) {
                                       3, 1);
 }
 TEST_F(BraveSearchMetricsUnitTest, QuickSearchPercentage) {
-  // Leo search and non-Brave keyword should not be recorded.
+  // Leo search and non-Crux keyword should not be recorded.
   for (int i = 0; i < 100; i++) {
     brave_search_metrics_->MaybeRecordBraveQuery(empty_url_, brave_search_url_);
   }

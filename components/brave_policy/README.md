@@ -6,7 +6,7 @@ There are 2 types of policy providers.
   manages policies that are stored in profile prefs.
 
 Policies are defined in
-`components/policy/resources/templates/policy_definitions/BraveSoftware/` and
+`components/policy/resources/templates/policy_definitions/CruxBrowser/` and
 the YAML file has a `per_profile` attribute which associates it accordingly to
-the browser or profile provider. Both of these providers will be used for Brave
-Origin, but also for other work within Brave.
+the browser or profile provider. Both of these providers will be used for Crux
+Origin, but also for other work within Crux.

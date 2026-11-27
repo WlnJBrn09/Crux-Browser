@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -233,7 +233,7 @@ void BraveOriginStartupView::Init(Profile* profile) {
   params.delegate = this;
 #if BUILDFLAG(IS_LINUX)
   // Without these, the dialog's window has no WM_CLASS / app_id, so the Linux
-  // window manager can't match it to the Brave .desktop file and falls back to
+  // window manager can't match it to the Crux .desktop file and falls back to
   // a generic icon in the taskbar. Mirrors ProfilePickerWidget. Routed through
   // the delegate so this source set doesn't need to depend on //chrome/browser
   // (which would create a dependency cycle).

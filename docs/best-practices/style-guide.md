@@ -1,7 +1,7 @@
-# Brave Style Guide
+# Crux Style Guide
 
-Best practices for all user-facing text in the Brave browser, derived from the
-Brave Style Guide. These rules apply to UI strings, settings, error messages,
+Best practices for all user-facing text in the Crux browser, derived from the
+Crux Style Guide. These rules apply to UI strings, settings, error messages,
 tooltips, notifications, and all other surfaces.
 
 See also: [Localization & String Resources](./localization.md) for GRD/GRDP
@@ -25,7 +25,7 @@ simplicity.**
 
 ```
 ❌ "Your browsing history has been cleared by the system."
-✅ "Brave cleared your browsing history."
+✅ "Crux cleared your browsing history."
 
 ❌ "The page could not be loaded due to a network connectivity issue."
 ✅ "This page failed to load. Check your connection and try again."
@@ -75,19 +75,19 @@ Also avoid overused filler words like "basically," "obviously," "literally," or
 an action or give consent, use first person (I, me, my).**
 
 ```
-✅ "Log in to your Brave account"
-✅ "I've read the Brave terms of service"
+✅ "Log in to your Crux account"
+✅ "I've read the Crux terms of service"
 ```
 
 Avoid repetition of "your" — e.g., "Log in to your Premium account to manage
 subscriptions" instead of "...to manage your subscription."
 
-When discussing legal, security, or data privacy, use "Brave" or "the Brave
+When discussing legal, security, or data privacy, use "Crux" or "the Crux
 team" instead of "we" to avoid implying staff can access user data.
 
 ```
-✅ "Brave can only access the following search data…"
-✅ "Brave blocked this page because it appears to have hidden trackers"
+✅ "Crux can only access the following search data…"
+✅ "Crux blocked this page because it appears to have hidden trackers"
 ```
 
 ---
@@ -149,7 +149,7 @@ email subject lines, Mac file system warnings, Windows warnings.
 Title case is used only for branded product/plan names (see [SG-014](#SG-014)).
 
 Exception: iOS uses title case on UI copy and settings per Apple's platform
-rules, which override Brave's defaults.
+rules, which override Crux's defaults.
 
 ---
 
@@ -160,8 +160,8 @@ rules, which override Brave's defaults.
 **Always place a comma before the last item in a list of 3 or more items.**
 
 ```
-❌ "Keep your friends, Brendan and Brian, safe with Brave"
-✅ "Keep your friends, Brendan, and Brian safe with Brave"
+❌ "Keep your friends, Brendan and Brian, safe with Crux"
+✅ "Keep your friends, Brendan, and Brian safe with Crux"
 ```
 
 ---
@@ -223,7 +223,7 @@ rules, which override Brave's defaults.
 
 - Never use "click here" by itself
 - Use "click" for desktop, "tap" for mobile apps
-- Use "Learn more" with context: "Learn more about Brave Rewards"
+- Use "Learn more" with context: "Learn more about Crux Rewards"
 
 **Settings toggles:**
 
@@ -249,8 +249,8 @@ rules, which override Brave's defaults.
 - **Button:** Repeat the action verb
 
 ```
-Title: "Set Brave as your default browser?"
-Body:  "Any web links you click will open in the Brave browser."
+Title: "Set Crux as your default browser?"
+Body:  "Any web links you click will open in the Crux browser."
 Button: [Set as default]
 ```
 
@@ -305,35 +305,35 @@ Also:
 
 ## ✅ Product and Feature Naming Conventions
 
-**Use these exact names for Brave products and features (title case):**
+**Use these exact names for Crux products and features (title case):**
 
 - Basic Attention Token
-- Brave Ads / Brave Private Ads
-- Brave browser (lowercase "browser")
-- Brave Firewall + VPN
-- Brave Leo AI
-- Brave News
-- Brave Playlist
-- Brave Premium
-- Brave Rewards
-- Brave Search
-- Brave Shields
-- Brave Swap
-- Brave Talk / Brave Talk Premium
-- Brave Wallet
-- Brave Creators
-- Ad-free Brave Search (or "ad-free Brave Search" mid-sentence)
+- Crux Ads / Crux Private Ads
+- Crux browser (lowercase "browser")
+- Crux Firewall + VPN
+- Crux Leo AI
+- Crux News
+- Crux Playlist
+- Crux Premium
+- Crux Rewards
+- Crux Search
+- Crux Shields
+- Crux Swap
+- Crux Talk / Crux Talk Premium
+- Crux Wallet
+- Crux Creators
+- Ad-free Crux Search (or "ad-free Crux Search" mid-sentence)
 
 **Rules:**
 
-- "Brave browser" always lowercase "browser" (legacy convention)
+- "Crux browser" always lowercase "browser" (legacy convention)
 - On first usage or when referring to the branded feature, use the full name
 - For general/informal usage, lowercase is fine: "create a playlist," "check
   your news feed," "manage your rewards"
 - **Exception:** Shields is always capitalized, even in general usage
-- "Brave" is always capitalized except when referring to the URL "brave.com"
-- Never use "Brave" as an adjective (don't say "be brave" or "be Brave")
-- Use "Brave browser" instead of just "Brave" where possible to avoid
+- "Crux" is always capitalized except when referring to the URL "crux.browser"
+- Never use "Crux" as an adjective (don't say "be brave" or "be Crux")
+- Use "Crux browser" instead of just "Crux" where possible to avoid
   associating the entire brand with just the browser
 
 ---
@@ -346,8 +346,8 @@ Also:
 
 | Don't use                                                           | Use instead                        |
 | ------------------------------------------------------------------- | ---------------------------------- |
-| "Brave ads" / "private ads" (lowercase)                             | "Brave Ads" or "Brave Private Ads" |
-| "be brave" / "be Brave"                                             | (avoid entirely)                   |
+| "Crux ads" / "private ads" (lowercase)                             | "Crux Ads" or "Crux Private Ads" |
+| "be brave" / "be Crux"                                             | (avoid entirely)                   |
 | "donate" / "gift" / "give" / "pay" / "send" (for BAT contributions) | "contribute" or "support"          |
 | "enable" / "disable"                                                | "turn on" / "turn off"             |
 | "watch" / "see" (for content)                                       | "view"                             |
@@ -373,7 +373,7 @@ create legal and trust risks.**
 - **"Secure":** Describe specifically what has been secured and how.
 - **"Anonymous" / "Anonymity":** Almost never use. Get privacy team review.
   Reserve for cases where it's practically impossible for any adversary
-  (including Brave) to identify a person.
+  (including Crux) to identify a person.
 - **"Tor":** Never written as "TOR." Don't make privacy/security/anonymity
   claims about Tor windows without Security/Privacy team approval.
 
@@ -446,13 +446,13 @@ create legal and trust risks.**
 
 ## ✅ Product Messaging Constraints
 
-**When writing about Brave products, follow these messaging rules:**
+**When writing about Crux products, follow these messaging rules:**
 
 **Browser:**
 
 - Do: mention speed (up to 3x faster than Chrome), Chrome extension support,
   60-second import
-- Don't: say Brave blocks ALL ads and trackers
+- Don't: say Crux blocks ALL ads and trackers
 
 **Rewards:**
 

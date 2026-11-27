@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -21,7 +21,7 @@ export type ConversationData = {
 
 export interface SerializedConversation {
   /**
-   * The version of the Brave client that produced this serialized conversation.
+   * The version of the Crux client that produced this serialized conversation.
    */
   version: string
 
@@ -200,7 +200,7 @@ export function serializeConversationForSharing(
   // the parsing of the conversation data, the above algorithm of which may
   // change over time, and will be deployed with that version of the UI code.
   const payload: SerializedConversation = {
-    // The Brave client version that produced this payload, so the viewer can
+    // The Crux client version that produced this payload, so the viewer can
     // choose the correct parsing algorithm for the data below.
     version: loadTimeData.getString('braveVersion'),
     data: stringifyConversationData(data),

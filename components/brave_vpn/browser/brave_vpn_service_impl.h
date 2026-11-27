@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -46,7 +46,7 @@ namespace brave_vpn {
 
 class BraveVPNServiceDelegate;
 
-// The original Brave VPN service implementation, which is used in
+// The original Crux VPN service implementation, which is used in
 // Architecture 1.0.
 class BraveVpnServiceImpl : public BraveVpnService,
 #if !BUILDFLAG(IS_ANDROID)

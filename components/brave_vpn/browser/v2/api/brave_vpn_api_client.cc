@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -69,7 +69,7 @@ const net::NetworkTrafficAnnotationTag kTrafficAnnotation =
     )");
 
 // Builds a request with the traffic annotation and retry policy common to all
-// Brave VPN endpoints. Relies on endpoint_client's default kError redirect
+// Crux VPN endpoints. Relies on endpoint_client's default kError redirect
 // mode: following redirects could send requests carrying VPN credentials or
 // subscriber data to an unintended host. Guardian has confirmed their
 // endpoints don't use redirects.

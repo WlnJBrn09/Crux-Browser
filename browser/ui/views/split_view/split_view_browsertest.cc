@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -388,15 +388,15 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, BraveMultiContentsViewTest) {
   ASSERT_TRUE(end_contents_container_view);
 
   // The capture border has to keep the highest z-order, which
-  // ContentsContainerView::GetChildrenInZOrder() only DCHECKs. Brave inserts
+  // ContentsContainerView::GetChildrenInZOrder() only DCHECKs. Crux inserts
   // the reader mode toolbar ahead of it, so assert the invariant here too.
   EXPECT_EQ(start_contents_container_view->children().back(),
             start_contents_container_view->capture_contents_border_view());
   EXPECT_EQ(end_contents_container_view->children().back(),
             end_contents_container_view->capture_contents_border_view());
 
-  // Brave zeroes kSplitViewContentInset via chromium_src so that
-  // MultiContentsView doesn't add insets — padding is handled by Brave's
+  // Crux zeroes kSplitViewContentInset via chromium_src so that
+  // MultiContentsView doesn't add insets — padding is handled by Crux's
   // rounded corners feature instead. Content panes must fill the full height.
   EXPECT_EQ(0, MultiContentsView::kSplitViewContentInset);
   EXPECT_EQ(multi_contents_view->height(),
@@ -498,7 +498,7 @@ IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, BraveMultiContentsViewTest) {
 }
 
 // The resize area's preferred size is recomputed by upstream on every layout
-// change, so check that the divider keeps Brave's thickness across a
+// change, so check that the divider keeps Crux's thickness across a
 // side-by-side -> stacked -> side-by-side round trip.
 IN_PROC_BROWSER_TEST_F(SplitViewBrowserTest, ResizeAreaSizeAfterLayoutChange) {
   NewSplitTab();

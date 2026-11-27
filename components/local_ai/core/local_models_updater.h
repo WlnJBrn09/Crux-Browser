@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -39,7 +39,7 @@ namespace local_ai {
 
 inline constexpr char kEmbeddingGemmaModelDir[] = "embeddinggemma-300m";
 // The LiteRT model files sit in a subdir of the model dir, and stay there: the
-// component keeps shipping the files at the top level for the older Brave
+// component keeps shipping the files at the top level for the older Crux
 // versions that still read them.
 inline constexpr char kEmbeddingGemmaLitertDir[] = "litert";
 
@@ -122,7 +122,7 @@ class LocalModelsUpdaterState {
 // Registers or unregisters the local models component to match the
 // `kBraveLocalAIEnabled` master switch and
 // `kHistoryEmbeddingsEnabledProfiles`, and keeps it in sync for the rest of the
-// session. The switch is managed by Brave Origin, whose purchase check is
+// session. The switch is managed by Crux Origin, whose purchase check is
 // asynchronous, so its value can land after components are registered.
 //
 // `profile_names` holds the base names of all profiles that exist. Before the

@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -19,32 +19,32 @@ namespace brave_rewards {
 namespace p3a {
 
 inline constexpr char kEnabledSourceHistogramName[] =
-    "Brave.Rewards.EnabledSource";
+    "Crux.Rewards.EnabledSource";
 inline constexpr char kToolbarButtonTriggerHistogramName[] =
-    "Brave.Rewards.ToolbarButtonTrigger";
-inline constexpr char kTipsSentHistogramName[] = "Brave.Rewards.TipsSent.2";
+    "Crux.Rewards.ToolbarButtonTrigger";
+inline constexpr char kTipsSentHistogramName[] = "Crux.Rewards.TipsSent.2";
 inline constexpr char kRecurringTipHistogramName[] =
-    "Brave.Rewards.RecurringTip";
+    "Crux.Rewards.RecurringTip";
 inline constexpr char kAutoContributionsStateHistogramName[] =
-    "Brave.Rewards.AutoContributionsState.3";
+    "Crux.Rewards.AutoContributionsState.3";
 inline constexpr char kAdTypesEnabledHistogramName[] =
-    "Brave.Rewards.AdTypesEnabled";
+    "Crux.Rewards.AdTypesEnabled";
 inline constexpr char kAdsHistoryViewHistogramName[] =
-    "Brave.Rewards.AdsHistoryView";
+    "Crux.Rewards.AdsHistoryView";
 inline constexpr char kMobileConversionHistogramName[] =
-    "Brave.Rewards.MobileConversion";
+    "Crux.Rewards.MobileConversion";
 #if BUILDFLAG(IS_ANDROID)
 inline constexpr char kPanelCountHistogramName[] =
-    "Brave.Rewards.MobilePanelCount.2";
+    "Crux.Rewards.MobilePanelCount.2";
 #else
 inline constexpr char kPanelCountHistogramName[] =
-    "Brave.Rewards.DesktopPanelCount.2";
+    "Crux.Rewards.DesktopPanelCount.2";
 #endif
 inline constexpr char kPageViewCountHistogramName[] =
-    "Brave.Rewards.PageViewCount";
-inline constexpr char kOfferClicksHistogramName[] = "Brave.Rewards.OfferClicks";
+    "Crux.Rewards.PageViewCount";
+inline constexpr char kOfferClicksHistogramName[] = "Crux.Rewards.OfferClicks";
 inline constexpr char kOffersViewedHistogramName[] =
-    "Brave.Rewards.OffersViewed";
+    "Crux.Rewards.OffersViewed";
 
 enum class AutoContributionsState {
   kNoWallet,

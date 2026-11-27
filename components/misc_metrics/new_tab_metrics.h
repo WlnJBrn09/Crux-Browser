@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Brave Authors. All rights reserved.
+// Copyright (c) 2024 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -17,11 +17,11 @@ class PrefService;
 namespace misc_metrics {
 
 inline constexpr char kNTPSearchEngineHistogramName[] =
-    "Brave.Search.WidgetDefault";
+    "Crux.Search.WidgetDefault";
 inline constexpr char kNTPSearchUsageHistogramName[] =
-    "Brave.Search.WidgetUsage";
+    "Crux.Search.WidgetUsage";
 inline constexpr char kNTPGoogleWidgetUsageHistogramName[] =
-    "Brave.Search.GoogleWidgetUsage";
+    "Crux.Search.GoogleWidgetUsage";
 
 class NewTabMetrics : public brave_new_tab_page::mojom::NewTabMetrics {
  public:

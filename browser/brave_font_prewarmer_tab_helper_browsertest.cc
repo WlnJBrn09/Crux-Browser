@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -76,7 +76,7 @@ class BraveFontPrewarmerTabHelperBrowserTest : public InProcessBrowserTest {
   net::EmbeddedTestServer https_server_{net::EmbeddedTestServer::TYPE_HTTPS};
 };
 
-// Brave's FontPrewarmerTabHelper is a no-op (see
+// Crux's FontPrewarmerTabHelper is a no-op (see
 // chromium_src/chrome/browser/font_prewarmer_tab_helper.cc), so visiting a
 // search results page does not cache its fonts.
 IN_PROC_BROWSER_TEST_F(BraveFontPrewarmerTabHelperBrowserTest,

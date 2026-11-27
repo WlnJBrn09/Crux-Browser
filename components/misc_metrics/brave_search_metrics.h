@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -22,26 +22,26 @@ class TemplateURLService;
 namespace misc_metrics {
 
 inline constexpr char kSearchDailyQueriesBraveDefaultHistogramName[] =
-    "Brave.Search.DailyQueries.BraveDefault.2";
+    "Crux.Search.DailyQueries.BraveDefault.2";
 inline constexpr char kSearchDailyQueriesGoogleDefaultHistogramName[] =
-    "Brave.Search.DailyQueries.GoogleDefault.2";
+    "Crux.Search.DailyQueries.GoogleDefault.2";
 inline constexpr char kSearchDailyQueriesDDGDefaultHistogramName[] =
-    "Brave.Search.DailyQueries.DDGDefault.2";
+    "Crux.Search.DailyQueries.DDGDefault.2";
 inline constexpr char kSearchDailyQueriesYahooDefaultHistogramName[] =
-    "Brave.Search.DailyQueries.YahooDefault.2";
+    "Crux.Search.DailyQueries.YahooDefault.2";
 inline constexpr char kSearchDailyQueriesOtherDefaultHistogramName[] =
-    "Brave.Search.DailyQueries.OtherDefault.2";
+    "Crux.Search.DailyQueries.OtherDefault.2";
 inline constexpr char kSearchOmniboxTypedPercentHistogramName[] =
-    "Brave.Search.OmniboxTypedPercent";
+    "Crux.Search.OmniboxTypedPercent";
 inline constexpr char kSearchOmniboxSuggestionPercentHistogramName[] =
-    "Brave.Search.OmniboxSuggestionPercent";
+    "Crux.Search.OmniboxSuggestionPercent";
 inline constexpr char kSearchNTPSearchPercentHistogramName[] =
-    "Brave.Search.NTPSearchPercent";
+    "Crux.Search.NTPSearchPercent";
 #if BUILDFLAG(IS_ANDROID)
 inline constexpr char kSearchQuickSearchPercentHistogramName[] =
-    "Brave.Search.QuickSearchPercent";
+    "Crux.Search.QuickSearchPercent";
 inline constexpr char kSearchWidgetSearchPercentHistogramName[] =
-    "Brave.Search.WidgetSearchPercent";
+    "Crux.Search.WidgetSearchPercent";
 #endif  // BUILDFLAG(IS_ANDROID)
 
 class BraveSearchMetrics : public PagePercentageMetrics {
@@ -59,7 +59,7 @@ class BraveSearchMetrics : public PagePercentageMetrics {
   // Records a quick search if the keyword matches ":br" and the query is not
   // via Leo.
   void MaybeRecordQuickSearch(bool is_leo, std::string_view keyword);
-  // Records a widget search if the destination URL is a Brave Search URL.
+  // Records a widget search if the destination URL is a Crux Search URL.
   void MaybeRecordWidgetSearch(const GURL& url);
 #endif  // BUILDFLAG(IS_ANDROID)
 

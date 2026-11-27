@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Brave Authors. All rights reserved.
+// Copyright (c) 2024 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -88,7 +88,7 @@ const flags_ui::FeatureEntry::FeatureVariation
       {                                                                       \
           "brave-wallet-zcash",                                               \
           "Enable BraveWallet ZCash support by option",                       \
-          "Zcash support for Brave Wallet",                                   \
+          "Zcash support for Crux Wallet",                                   \
           flags_ui::kOsIos,                                                   \
           FEATURE_WITH_PARAMS_VALUE_TYPE(                                     \
               brave_wallet::features::kBraveWalletZCashFeature,               \
@@ -96,8 +96,8 @@ const flags_ui::FeatureEntry::FeatureVariation
       },                                                                      \
       {                                                                       \
           "brave-wallet-bitcoin",                                             \
-          "Enable Brave Wallet Bitcoin support",                              \
-          "Bitcoin support for native Brave Wallet",                          \
+          "Enable Crux Wallet Bitcoin support",                              \
+          "Bitcoin support for native Crux Wallet",                          \
           flags_ui::kOsIos,                                                   \
           FEATURE_VALUE_TYPE(                                                 \
               brave_wallet::features::kBraveWalletBitcoinFeature),            \
@@ -105,7 +105,7 @@ const flags_ui::FeatureEntry::FeatureVariation
       {                                                                       \
           "brave-wallet-enable-ankr-balances",                                \
           "Enable Ankr balances",                                             \
-          "Enable usage of Ankr Advanced API for fetching balances in Brave " \
+          "Enable usage of Ankr Advanced API for fetching balances in Crux " \
           "Wallet",                                                           \
           flags_ui::kOsIos,                                                   \
           FEATURE_VALUE_TYPE(                                                 \
@@ -115,15 +115,15 @@ const flags_ui::FeatureEntry::FeatureVariation
           "brave-wallet-enable-transaction-simulations",                      \
           "Enable transaction simulations",                                   \
           "Enable usage of Blowfish API for running transaction simulations " \
-          "in Brave Wallet",                                                  \
+          "in Crux Wallet",                                                  \
           flags_ui::kOsIos,                                                   \
           FEATURE_VALUE_TYPE(brave_wallet::features::                         \
                                  kBraveWalletTransactionSimulationsFeature),  \
       },                                                                      \
       {                                                                       \
           "brave-wallet-enable-cardano",                                      \
-          "Enable Brave Wallet(WebUI) Cardano support",                       \
-          "Cardano support for Brave Wallet(WebUI)",                          \
+          "Enable Crux Wallet(WebUI) Cardano support",                       \
+          "Cardano support for Crux Wallet(WebUI)",                          \
           flags_ui::kOsIos,                                                   \
           FEATURE_VALUE_TYPE(                                                 \
               brave_wallet::features::kBraveWalletCardanoFeature),            \
@@ -133,8 +133,8 @@ const flags_ui::FeatureEntry::FeatureVariation
   EXPAND_FEATURE_ENTRIES(                                                      \
       {                                                                        \
           "brave-shred",                                                       \
-          "Enable Brave 'Shred' Feature",                                      \
-          "Enable the Brave 'Shred' feature which will allow a user to "       \
+          "Enable Crux 'Shred' Feature",                                      \
+          "Enable the Crux 'Shred' feature which will allow a user to "       \
           "easily delete all site data on demand or automatically when "       \
           "closing a site or terminating the application.",                    \
           flags_ui::kOsIos,                                                    \
@@ -151,7 +151,7 @@ const flags_ui::FeatureEntry::FeatureVariation
       {                                                                        \
           "brave-show-updated-shields-panel",                                  \
           "Show updated shields panel",                                        \
-          "Shows an updated design for the Brave Shields panel.",              \
+          "Shows an updated design for the Crux Shields panel.",              \
           flags_ui::kOsIos,                                                    \
           FEATURE_VALUE_TYPE(                                                  \
               brave_shields::features::kShowUpdatedShieldsPanel),              \
@@ -215,7 +215,7 @@ const flags_ui::FeatureEntry::FeatureVariation
           "transition-to-upstream-https-upgrades",                             \
           "Transition to use upstream HTTPS upgrades",                         \
           "Transition to upstream HTTPS upgrade implementation instead of "    \
-          "Brave's own.",                                                      \
+          "Crux's own.",                                                      \
           flags_ui::kOsIos,                                                    \
           FEATURE_VALUE_TYPE(                                                  \
               brave_shields::features::kTransitionToUpstreamHttpsUpgrades),    \
@@ -225,14 +225,14 @@ const flags_ui::FeatureEntry::FeatureVariation
   EXPAND_FEATURE_ENTRIES(                                                   \
       {                                                                     \
           "brave-ai-chat",                                                  \
-          "Brave AI Chat",                                                  \
+          "Crux AI Chat",                                                  \
           "Summarize articles and engage in conversation with AI",          \
           flags_ui::kOsIos,                                                 \
           FEATURE_VALUE_TYPE(ai_chat::features::kAIChat),                   \
       },                                                                    \
       {                                                                     \
           "brave-ai-chat-history",                                          \
-          "Brave AI Chat History",                                          \
+          "Crux AI Chat History",                                          \
           "Enables AI Chat History persistence and management",             \
           flags_ui::kOsIos,                                                 \
           FEATURE_VALUE_TYPE(ai_chat::features::kAIChatHistory),            \
@@ -246,14 +246,14 @@ const flags_ui::FeatureEntry::FeatureVariation
       },                                                                    \
       {                                                                     \
           "brave-ai-chat-rich-search-widgets",                              \
-          "Brave AI Chat Rich Search Widgets",                              \
+          "Crux AI Chat Rich Search Widgets",                              \
           "Enables AI Chat Rich Search Widgets",                            \
           flags_ui::kOsIos,                                                 \
           FEATURE_VALUE_TYPE(ai_chat::features::kRichSearchWidgets),        \
       },                                                                    \
       {                                                                     \
           "brave-ai-chat-user-choice-tool",                                 \
-          "Brave AI Chat User Choice Tool",                                 \
+          "Crux AI Chat User Choice Tool",                                 \
           "AI can offer a multiple choice question to the user during a "   \
           "conversation.",                                                  \
           flags_ui::kOsIos,                                                 \
@@ -264,8 +264,8 @@ const flags_ui::FeatureEntry::FeatureVariation
   EXPAND_FEATURE_ENTRIES(                                                 \
       {                                                                   \
           "brave-wallet-cardano-dapp-support-ios",                        \
-          "Enable Cardano dApp Support for Brave Wallet(WebUI) iOS",      \
-          "Enables Cardano dApp Support for Brave Wallet(WebUI)",         \
+          "Enable Cardano dApp Support for Crux Wallet(WebUI) iOS",      \
+          "Enables Cardano dApp Support for Crux Wallet(WebUI)",         \
           flags_ui::kOsIos,                                               \
           FEATURE_VALUE_TYPE(                                             \
               brave_wallet::features::kBraveWalletCardanoDAppSupportIOS), \
@@ -291,8 +291,8 @@ const flags_ui::FeatureEntry::FeatureVariation
 #define BRAVE_PLAYLIST_FEATURE_ENTRIES                   \
   EXPAND_FEATURE_ENTRIES({                               \
       "brave-playlist",                                  \
-      "Enable Brave Playlist",                           \
-      "Enables the Brave Playlist feature.",             \
+      "Enable Crux Playlist",                           \
+      "Enables the Crux Playlist feature.",             \
       flags_ui::kOsIos,                                  \
       FEATURE_VALUE_TYPE(playlist::features::kPlaylist), \
   })
@@ -336,7 +336,7 @@ const flags_ui::FeatureEntry::FeatureVariation
       },                                                                       \
       {                                                                        \
           "brave-translate-enabled",                                           \
-          "Use Brave Translate",                                               \
+          "Use Crux Translate",                                               \
           "Enables page translation",                                          \
           flags_ui::kOsIos,                                                    \
           FEATURE_VALUE_TYPE(brave::features::kBraveTranslateEnabled),         \
@@ -350,8 +350,8 @@ const flags_ui::FeatureEntry::FeatureVariation
       },                                                                       \
       {                                                                        \
           "use-brave-user-agent",                                              \
-          "Use Brave user agent",                                              \
-          "Includes Brave version information in the user agent",              \
+          "Use Crux user agent",                                              \
+          "Includes Crux version information in the user agent",              \
           flags_ui::kOsIos,                                                    \
           FEATURE_WITH_PARAMS_VALUE_TYPE(                                      \
               brave_user_agent::features::kUseBraveUserAgent,                  \
@@ -370,7 +370,7 @@ const flags_ui::FeatureEntry::FeatureVariation
           "brave-use-profile-web-views-configuration",                         \
           "Use a single web view configuraton per profile",                    \
           "Replaces per-tab web view configurations with per-profile "         \
-          "configurations to match Chromium. Enabling this changes how Brave " \
+          "configurations to match Chromium. Enabling this changes how Crux " \
           "injects JavaScript into pages.",                                    \
           flags_ui::kOsIos,                                                    \
           FEATURE_VALUE_TYPE(                                                  \
@@ -393,8 +393,8 @@ const flags_ui::FeatureEntry::FeatureVariation
       },                                                                       \
       {                                                                        \
           "brave-rewards-verbose-logging",                                     \
-          "Enable Brave Rewards verbose logging",                              \
-          "Enables detailed logging of Brave Rewards system "                  \
+          "Enable Crux Rewards verbose logging",                              \
+          "Enables detailed logging of Crux Rewards system "                  \
           "events to a log "                                                   \
           "file stored on your device. Please note that this log "             \
           "file could "                                                        \
@@ -402,7 +402,7 @@ const flags_ui::FeatureEntry::FeatureVariation
           "credentials such "                                                  \
           "as passwords and access tokens depending on your "                  \
           "activity. Please "                                                  \
-          "do not share it unless asked to by Brave staff.",                   \
+          "do not share it unless asked to by Crux staff.",                   \
           flags_ui::kOsIos,                                                    \
           FEATURE_VALUE_TYPE(brave_rewards::features::kVerboseLoggingFeature), \
       },                                                                       \
@@ -436,15 +436,15 @@ const flags_ui::FeatureEntry::FeatureVariation
       },                                                                       \
       {                                                                        \
           "brave-search-engines-verticals-in-quick-search",                    \
-          "Enable 5 Brave Search Verticals in Quick Search",                   \
-          "Enable 5 Brave Search Verticals in Quick Search",                   \
+          "Enable 5 Crux Search Verticals in Quick Search",                   \
+          "Enable 5 Crux Search Verticals in Quick Search",                   \
           flags_ui::kOsIos,                                                    \
           FEATURE_VALUE_TYPE(brave::features::kBraveSearchVerticalsEnabled),   \
       },                                                                       \
       {                                                                        \
           "brave-origin",                                                      \
-          "Enable Brave Origin",                                               \
-          "Enables Brave Origin features and settings.",                       \
+          "Enable Crux Origin",                                               \
+          "Enables Crux Origin features and settings.",                       \
           flags_ui::kOsIos,                                                    \
           FEATURE_VALUE_TYPE(brave_origin::features::kBraveOrigin),            \
       })                                                                       \

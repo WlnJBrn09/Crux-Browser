@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -42,7 +42,7 @@ GURL BraveGetSyncServiceURL(const base::CommandLine& command_line,
   return GetSyncServiceURL(command_line, channel);
 }
 
-// Reporting of sync errors is disabled in Brave to prevent the profile avatar
+// Reporting of sync errors is disabled in Crux to prevent the profile avatar
 // button from providing visual feedback to the user.
 SyncService::UserActionableError SyncServiceImpl::GetUserActionableError()
     const {

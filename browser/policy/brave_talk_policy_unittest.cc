@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -10,7 +10,7 @@
 class BraveTalkPolicyTest : public testing::Test {
  public:
   BraveTalkPolicyTest() {
-    // Register the Brave Talk policy preference
+    // Register the Crux Talk policy preference
     pref_service_.registry()->RegisterBooleanPref(
         brave_talk::prefs::kDisabledByPolicy, false);
   }
@@ -30,7 +30,7 @@ TEST_F(BraveTalkPolicyTest, PolicyDisablesBraveTalk) {
   EXPECT_FALSE(
       pref_service_.IsManagedPreference(brave_talk::prefs::kDisabledByPolicy));
 
-  // Set policy to disable Brave Talk
+  // Set policy to disable Crux Talk
   SetBraveTalkDisabledByPolicy(true);
 
   // Test that the policy preference is set correctly
@@ -42,7 +42,7 @@ TEST_F(BraveTalkPolicyTest, PolicyDisablesBraveTalk) {
 }
 
 TEST_F(BraveTalkPolicyTest, PolicyEnablesBraveTalk) {
-  // Set policy to explicitly enable Brave Talk
+  // Set policy to explicitly enable Crux Talk
   SetBraveTalkDisabledByPolicy(false);
 
   // Test that the policy preference is set correctly

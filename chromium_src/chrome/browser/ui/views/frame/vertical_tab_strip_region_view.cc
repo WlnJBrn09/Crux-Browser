@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -171,7 +171,7 @@ bool VerticalTabStripRegionView::IsVerticalTabStripLeading() const {
 }
 
 // Upstream has no left/right placement of the vertical tab strip, so observe
-// Brave's kVerticalTabsOnRight pref to relayout the region when it changes.
+// Crux's kVerticalTabsOnRight pref to relayout the region when it changes.
 void VerticalTabStripRegionView::ObserveVerticalTabOnRightPref() {
   vertical_tab_on_right_pref_registrar_.Init(
       browser_view()->GetProfile()->GetPrefs());

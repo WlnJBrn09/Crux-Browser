@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -11,9 +11,9 @@
 namespace brave_ads {
 
 inline constexpr std::string_view kStagingObliviousHttpKeyConfigUrl =
-    "https://static.ads.bravesoftware.com/v1/ohttp/hpkekeyconfig";
+    "https://static.ads.crux.browser/v1/ohttp/hpkekeyconfig";
 inline constexpr std::string_view kStagingObliviousHttpRelayUrl =
-    "https://ohttp.ads.bravesoftware.com/v1/ohttp/gateway";
+    "https://ohttp.ads.crux.browser/v1/ohttp/gateway";
 
 inline constexpr std::string_view kProductionObliviousHttpKeyConfigUrl =
     "https://static.ads.brave.com/v1/ohttp/hpkekeyconfig";

@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -165,7 +165,7 @@ class BraveContentBrowserClient : public ChromeContentBrowserClient {
       cert_verifier::mojom::CertVerifierCreationParams*
           cert_verifier_creation_params) override;
 
-  // Brave-only CreateWebSocket sibling injected via chromium_src. Unlike
+  // Crux-only CreateWebSocket sibling injected via chromium_src. Unlike
   // upstream CreateWebSocket, it also receives the initiator renderer's
   // `process_id` and `initiator_origin` so frameless SharedWorker and
   // ServiceWorker handshakes (crbug.com/40195467) can still resolve the

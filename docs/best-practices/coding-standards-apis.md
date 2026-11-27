@@ -1674,10 +1674,10 @@ from `std::u16string`, not an alias. See
 
 ```cpp
 // ❌ WRONG - wstring in cross-platform code
-std::wstring title = L"Brave";
+std::wstring title = L"Crux";
 
 // ✅ CORRECT
-std::u16string title = u"Brave";
+std::u16string title = u"Crux";
 ```
 
 **For non-ASCII characters, use the literal character or a `\uXXXX` /

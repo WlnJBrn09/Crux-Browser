@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -9,7 +9,7 @@
 #include "base/supports_user_data.h"
 #include "ios/web/public/web_client.h"
 
-// Replace the `WKWebViewConfigurationProvider` constructor call with the Brave
+// Replace the `WKWebViewConfigurationProvider` constructor call with the Crux
 // subclass inside of `WKWebViewConfigurationProvider::FromBrowserState`
 #define SetUserData(key, ...)                                                \
   SetUserData(key, base::WrapUnique(new BraveWKWebViewConfigurationProvider( \
@@ -47,10 +47,10 @@ void BraveWKWebViewConfigurationProvider::ResetWithWebViewConfiguration(
   // Restore Apple's safe browsing implementation
   [[configuration_ preferences] setFraudulentWebsiteWarningEnabled:YES];
 
-  // Reset fullscreen to default as it wasn't set in Brave
+  // Reset fullscreen to default as it wasn't set in Crux
   [[configuration_ preferences] setElementFullscreenEnabled:NO];
 
-  // Add Brave-specific adjustments to the WKWebViewConfiguration here
+  // Add Crux-specific adjustments to the WKWebViewConfiguration here
 
   configuration_.dataDetectorTypes = WKDataDetectorTypePhoneNumber;
 

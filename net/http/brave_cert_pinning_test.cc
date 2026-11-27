@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -273,7 +273,7 @@ constexpr auto kSkippedHosts = std::to_array<std::string_view>({
     "mainnet-beta-solana.brave.com",
     "mainnet-polygon.brave.com",
     "search.anonymous.brave.com",
-    "search.anonymous.bravesoftware.com",
+    "search.anonymous.crux.browser",
     "sepolia-infura.brave.com",
     "translate-static.brave.com",
     "wallet.brave.com",

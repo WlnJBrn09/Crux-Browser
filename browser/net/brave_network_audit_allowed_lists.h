@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -31,7 +31,7 @@ inline constexpr auto kAllowedUrlPrefixes = std::to_array<std::string_view>({
     "https://crxdownload.brave.com/crx/blobs/",
 
     // Omaha/Sparkle
-    "https://updates.bravesoftware.com/",
+    "https://updates.crux.browser/",
 
     // stats/referrals
     "https://usage-ping.brave.com/",
@@ -43,13 +43,13 @@ inline constexpr auto kAllowedUrlPrefixes = std::to_array<std::string_view>({
     "https://chrome.cloudflare-dns.com/dns-query",
 
     // for fetching tor client updater component
-    "https://tor.bravesoftware.com/",
+    "https://tor.crux.browser/",
 
     // brave sync v2 production
     "https://sync-v2.brave.com/v2",
 
     // brave sync v2 staging
-    "https://sync-v2.bravesoftware.com/v2",
+    "https://sync-v2.crux.browser/v2",
 
     // brave sync v2 dev
     "https://sync-v2.brave.software/v2",
@@ -57,20 +57,20 @@ inline constexpr auto kAllowedUrlPrefixes = std::to_array<std::string_view>({
     // brave A/B testing
     "https://variations.brave.com/seed",
 
-    // Brave News (production)
+    // Crux News (production)
     "https://brave-today-cdn.brave.com/",
 
-    // Brave's Privacy-focused CDN
+    // Crux's Privacy-focused CDN
     "https://pcdn.brave.com/",
 
     // p3a
     "https://star-randsrv.bsg.brave.com/",
 
-    // Brave Ads OHTTP key config and gateway, production and staging.
+    // Crux Ads OHTTP key config and gateway, production and staging.
     "https://static.ads.brave.com/v1/ohttp/hpkekeyconfig",
-    "https://static.ads.bravesoftware.com/v1/ohttp/hpkekeyconfig",
+    "https://static.ads.crux.browser/v1/ohttp/hpkekeyconfig",
     "https://ohttp.ads.brave.com/v1/ohttp/gateway",
-    "https://ohttp.ads.bravesoftware.com/v1/ohttp/gateway",
+    "https://ohttp.ads.crux.browser/v1/ohttp/gateway",
 
     // Other
     "https://brave-core-ext.s3.brave.com/",

@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -76,7 +76,7 @@ OBJC_EXPORT
 - (void)suppressNewTabTakeoverInfobar;
 
 /// Used to notify the ads service that the user has opted-in/opted-out to
-/// Brave News.
+/// Crux News.
 - (void)notifyBraveNewsIsEnabledPreferenceDidChange:(BOOL)isEnabled;
 
 /// Whether or not the user should receive notification-style ads and be

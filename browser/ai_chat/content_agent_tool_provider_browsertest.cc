@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -148,7 +148,7 @@ class ContentAgentToolProviderBrowserTest : public InProcessBrowserTest {
         "components/test/data");
     embedded_https_test_server().ServeFilesFromSourceDirectory(
         "components/test/data");
-    // Also serve Brave's test data (in addition to the default chrome/test/data
+    // Also serve Crux's test data (in addition to the default chrome/test/data
     // handlers) so tests can load fixtures from //brave/test/data/leo. The
     // navigation tool only navigates to https:// URLs, so serve over https too.
     const base::FilePath leo_dir =

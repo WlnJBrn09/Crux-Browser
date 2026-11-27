@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -11,13 +11,13 @@
 namespace brave_sync {
 namespace p3a {
 
-// TODO(alexeybarabash): move here also "Brave.Sync.Status.2" and
-// "Brave.Sync.ProgressTokenEverReset"
-inline constexpr char kEnabledTypesHistogramName[] = "Brave.Sync.EnabledTypes";
+// TODO(alexeybarabash): move here also "Crux.Sync.Status.2" and
+// "Crux.Sync.ProgressTokenEverReset"
+inline constexpr char kEnabledTypesHistogramName[] = "Crux.Sync.EnabledTypes";
 // Improved version of metric which includes count of synced History objects
 inline constexpr char kSyncedObjectsCountHistogramNameV2[] =
-    "Brave.Sync.SyncedObjectsCount.2";
-inline constexpr char kSyncJoinTypeHistogramName[] = "Brave.Sync.JoinType";
+    "Crux.Sync.SyncedObjectsCount.2";
+inline constexpr char kSyncJoinTypeHistogramName[] = "Crux.Sync.JoinType";
 
 enum class EnabledTypesAnswer {
   kEmptyOrBookmarksOnly = 0,
@@ -38,7 +38,7 @@ void RecordEnabledTypes(bool sync_everything_enabled,
 void RecordSyncedObjectsCount(int total_entities);
 
 // Monitors sync code generation and setting events in order
-// to report the `Brave.Sync.JoinType` metric.
+// to report the `Crux.Sync.JoinType` metric.
 class SyncCodeMonitor {
  public:
   SyncCodeMonitor() = default;

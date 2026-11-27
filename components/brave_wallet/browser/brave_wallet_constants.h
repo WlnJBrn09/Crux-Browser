@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -34,11 +34,11 @@ inline constexpr int32_t kAutoLockMinutesMax = 10080;
 
 // P3A usage metrics histogram names, recorded on wallet unlock.
 inline constexpr char kWalletUsageDailyHistogramName[] =
-    "Brave.Wallet.UsageDaily";
+    "Crux.Wallet.UsageDaily";
 inline constexpr char kWalletUsageWeeklyHistogramName[] =
-    "Brave.Wallet.UsageWeekly";
+    "Crux.Wallet.UsageWeekly";
 inline constexpr char kWalletUsageMonthlyHistogramName[] =
-    "Brave.Wallet.UsageMonthly";
+    "Crux.Wallet.UsageMonthly";
 
 inline constexpr int32_t kAssetDiscoveryMinutesPerRequest = 1;
 inline constexpr size_t kBalanceScannerBatchSize = 4000;
@@ -110,7 +110,7 @@ inline constexpr char kMeldRpcEndpoint[] = "https://api-meld.wallet.brave.com";
 inline constexpr char kMeldRpcVersionHeader[] = "Meld-Version";
 inline constexpr char kMeldRpcVersion[] = "2026-02-03";
 
-// Meld chain codes mapped to Brave's coin and chain id.
+// Meld chain codes mapped to Crux's coin and chain id.
 inline constexpr auto kMeldSupportedChains =
     base::MakeFixedFlatMap<std::string_view,
                            std::pair<mojom::CoinType, std::string_view>>({

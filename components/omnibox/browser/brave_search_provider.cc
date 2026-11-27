@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Brave Authors. All rights reserved.
+/* Copyright (c) 2022 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -38,7 +38,7 @@ namespace {
 
 // Builds the suggestion for a calculator answer, in the shape
 // //components/omnibox renders a server-provided one, so a locally computed
-// answer is presented identically to one Brave Search returns.
+// answer is presented identically to one Crux Search returns.
 SearchSuggestionParser::SuggestResult MakeCalculatorSuggestResult(
     const std::u16string& expression,
     const std::u16string& answer,
@@ -93,7 +93,7 @@ bool IsQuerySafeToSearchSuggestions(const std::u16string& query) {
     return false;
   }
 
-  UMA_HISTOGRAM_TIMES("Brave.SearchSuggestions.QueryCheckElapsed",
+  UMA_HISTOGRAM_TIMES("Crux.SearchSuggestions.QueryCheckElapsed",
                       base::Time::Now() - start);
 
   return true;

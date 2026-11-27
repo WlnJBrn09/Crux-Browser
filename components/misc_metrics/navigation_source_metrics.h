@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -14,21 +14,21 @@ class PrefService;
 namespace misc_metrics {
 
 inline constexpr char kNavSourceCustomTopSitesSourcePercentHistogramName[] =
-    "Brave.Core.CustomTopSitesSourcePercent";
+    "Crux.Core.CustomTopSitesSourcePercent";
 inline constexpr char kNavSourceFrequentTopSitesSourcePercentHistogramName[] =
-    "Brave.Core.FrequentTopSitesSourcePercent";
+    "Crux.Core.FrequentTopSitesSourcePercent";
 inline constexpr char kNavSourceBookmarksSourcePercentHistogramName[] =
-    "Brave.Core.BookmarksSourcePercent";
+    "Crux.Core.BookmarksSourcePercent";
 inline constexpr char kNavSourceDirectURLSourcePercentHistogramName[] =
-    "Brave.Core.DirectURLSourcePercent";
+    "Crux.Core.DirectURLSourcePercent";
 inline constexpr char kNavSourceHistorySourcePercentHistogramName[] =
-    "Brave.Core.HistorySourcePercent";
+    "Crux.Core.HistorySourcePercent";
 inline constexpr char kNavSourceExternalSourcePercentHistogramName[] =
-    "Brave.Core.ExternalNavigationSourcePercent";
+    "Crux.Core.ExternalNavigationSourcePercent";
 inline constexpr char kNavSourcePWASourcePercentHistogramName[] =
-    "Brave.Core.PWASourcePercent";
+    "Crux.Core.PWASourcePercent";
 inline constexpr char kNavSourceNavigatedHistogramName[] =
-    "Brave.Core.Navigated";
+    "Crux.Core.Navigated";
 
 // Tracks the daily percentage of navigations from each source (top sites,
 // bookmarks, direct URL, history, external).

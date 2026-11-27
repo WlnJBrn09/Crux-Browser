@@ -1,4 +1,4 @@
-# Copyright (c) 2022 The Brave Authors. All rights reserved.
+# Copyright (c) 2022 The Crux Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -19,22 +19,22 @@ def GetConfigurationForBuild(original_function, defines):
 
 _BRAVE_VALUES = {
     'build': 'brave',
-    'app_name': 'Brave',
-    'doc_url': 'https://support.brave.app/hc/en-us/articles/360039248271-Group-Policy',
-    'frame_name': 'Brave Frame',
-    'webview_name': 'Brave WebView',
+    'app_name': 'Crux',
+    'doc_url': 'https://support.crux.browser/hc/en-us/articles/360039248271-Group-Policy',
+    'frame_name': 'Crux Frame',
+    'webview_name': 'Crux WebView',
     'win_config': {
         'win': {
-            'reg_mandatory_key_name': 'Software\\Policies\\BraveSoftware\\Brave',
-            'reg_recommended_key_name': 'Software\\Policies\\BraveSoftware\\Brave\\Recommended',
+            'reg_mandatory_key_name': 'Software\\Policies\\CruxBrowser\\Crux',
+            'reg_recommended_key_name': 'Software\\Policies\\CruxBrowser\\Crux\\Recommended',
             'mandatory_category_path': ['Cat_Brave', 'brave'],
             'recommended_category_path': ['Cat_Brave', 'brave_recommended'],
             'category_path_strings': {
-                'Cat_Brave': 'Brave Software',
-                'brave': 'Brave',
-                'brave_recommended': 'Brave - {doc_recommended}',
+                'Cat_Brave': 'Crux Browser Project',
+                'brave': 'Crux',
+                'brave_recommended': 'Crux - {doc_recommended}',
             },
-            'namespace': 'BraveSoftware.Policies.Brave',
+            'namespace': 'CruxBrowser.Policies.Crux',
         },
     },
     'admx_prefix': 'brave',

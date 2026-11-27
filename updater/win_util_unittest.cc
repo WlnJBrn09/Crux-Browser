@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -20,13 +20,13 @@ namespace updater {
 TEST(WinUtil, LegacyShutdownEventNameMatchesOmaha3) {
   const std::wstring guid = L"{4613C8D6-D26E-4F10-B494-72CFF6F0BF0B}";
   EXPECT_EQ(GetLegacyShutdownEventName(UpdaterScope::kSystem),
-            L"Global\\BraveSoftware" + guid);
+            L"Global\\CruxBrowser" + guid);
 
   std::wstring sid;
   ASSERT_HRESULT_SUCCEEDED(GetProcessUser(nullptr, nullptr, &sid));
   ASSERT_FALSE(sid.empty());
   EXPECT_EQ(GetLegacyShutdownEventName(UpdaterScope::kUser),
-            L"Global\\BraveSoftware" + sid + guid);
+            L"Global\\CruxBrowser" + sid + guid);
 }
 
 // Opens the event like GoopdateImpl::IsShutdownEventSet in our Omaha 3 fork.

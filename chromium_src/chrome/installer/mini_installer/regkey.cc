@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -22,7 +22,7 @@
 
 namespace mini_installer {
 
-// This function used to be upstream and had to be restored in Brave to support
+// This function used to be upstream and had to be restored in Crux to support
 // delta updates on Windows until we are on Omaha 4. See:
 // github.com/brave/brave-core/pull/31937
 LONG RegKey::WriteSZValue(const wchar_t* value_name, const wchar_t* value) {

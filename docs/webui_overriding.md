@@ -15,7 +15,7 @@ via `./<filename>-chromium.<ext>` if you need to reexport something from it.
 replacing it.
 
 Similarly to C++ `chromium_src` overrides should be as minimal as possible to
-provide the hooks Brave needs. When you need to do something more substantial
+provide the hooks Crux needs. When you need to do something more substantial
 you should [add a new target](#adding-new-files) and make most of your changes
 there. This makes code easier to follow, and means you don't have to jump back
 and forward between `chromium_src` and `brave` files. As a bonus, it means you
@@ -30,7 +30,7 @@ import { frob as frobChromium } from './file-chromium.js'
 // export everything from upstream
 export * from './file-chromium.js'
 
-// in Brave, all frobs are twice as good.
+// in Crux, all frobs are twice as good.
 export function frob() {
   return frobChromium() * 2
 }
@@ -158,7 +158,7 @@ import mangle from 'lit-mangler'
 
 mangle(
   (element) => {
-    element.textContent = element.textContent.replaceAll('Chrome', 'Brave')
+    element.textContent = element.textContent.replaceAll('Chrome', 'Crux')
   },
   (literal) => literal.text.includes("id='thing-i-want-to-edit'"),
 )
@@ -265,7 +265,7 @@ with a `chromium_src` override (for the JS file) or more easily via the
 Often, you won't only be changing upstream elements but will also need to add
 new elements to the page to get things looking right.
 
-In this scenario, its best to add a new build target to Brave and patch it into
+In this scenario, its best to add a new build target to Crux and patch it into
 the upstream build for that WebUI.
 
 See `//brave/browser/resources/settings/BUILD.gn` and

@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -297,7 +297,7 @@ void StatusTrayRunner::OnDisconnected(bool success) {
 }
 
 void StatusTrayRunner::OnStorageUpdated() {
-  // Checking if tray icon enabled from Brave-> App menu -> Brave VPN -> Show
+  // Checking if tray icon enabled from Crux-> App menu -> Crux VPN -> Show
   // VPN tray icon.
   if (!IsVPNTrayIconEnabled()) {
     SignalExit();
@@ -364,7 +364,7 @@ HRESULT StatusTrayRunner::Run() {
 
   base::SingleThreadTaskExecutor task_executor(base::MessagePumpType::UI);
   base::ThreadPoolInstance::CreateAndStartWithDefaultParams(
-      "Brave VPN Wireguard status tray process");
+      "Crux VPN Wireguard status tray process");
 
   SetupStatusIcon();
   SubscribeForStorageUpdates();

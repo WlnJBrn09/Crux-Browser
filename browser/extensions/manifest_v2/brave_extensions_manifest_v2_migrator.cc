@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -40,7 +40,7 @@ namespace {
 constexpr char kVersion[] = "version";
 
 // User-facing keys under extensions.settings.<id> that should follow the user
-// from a WebStore-hosted MV2 extension to its Brave-hosted replacement.
+// from a WebStore-hosted MV2 extension to its Crux-hosted replacement.
 constexpr std::string_view kBrowserLevelPrefKeys[] = {
     "runtime_granted_permissions", "active_permissions",
     "withholding_permissions",     "incognito",
@@ -202,7 +202,7 @@ bool MoveExtensionSettings(const extensions::ExtensionId& source_extension_id,
 // to be the only thing guaranteeing that the extension actually was MV2. A
 // known WebStore-hosted id may well refer to an up-to-date MV3 build of the
 // same extension, which is fully supported and must not be replaced with the
-// older Brave-hosted MV2 one.
+// older Crux-hosted MV2 one.
 bool IsInstalledManifestV2Extension(
     Profile* profile,
     const extensions::ExtensionId& extension_id) {
@@ -295,7 +295,7 @@ ExtensionsManifestV2Migrator::ExtensionsManifestV2Migrator(Profile* profile)
   prefs_observation_.Observe(extension_prefs);
   registry_observation_.Observe(registry);
 
-  // Since cr151 Brave re-allows MV2 extensions, Chromium no longer disables
+  // Since cr151 Crux re-allows MV2 extensions, Chromium no longer disables
   // known WebStore-hosted MV2 extensions with
   // DISABLE_UNSUPPORTED_MANIFEST_VERSION. Detect any that are already installed
   // by presence and start their migration. The manifest version is checked
@@ -352,13 +352,13 @@ void ExtensionsManifestV2Migrator::OnExtensionInstalled(
   }
 
   // A known WebStore-hosted MV2 extension was just installed by the user. Back
-  // up its settings and replace it with the Brave-hosted equivalent.
+  // up its settings and replace it with the Crux-hosted equivalent.
   if (extensions_mv2::IsKnownWebStoreHostedExtension(extension->id())) {
     MaybeBackupWebStoreExtension(extension->id());
     return;
   }
 
-  // The Brave-hosted replacement finished installing. Import the backed-up
+  // The Crux-hosted replacement finished installing. Import the backed-up
   // settings into it.
   if (!features::IsSettingsImportEnabled() ||
       !extensions_mv2::IsKnownBraveHostedExtension(extension->id())) {
@@ -389,7 +389,7 @@ void ExtensionsManifestV2Migrator::MaybeBackupWebStoreExtension(
     return;
   }
 
-  // Only MV2 builds get replaced by their Brave-hosted equivalents.
+  // Only MV2 builds get replaced by their Crux-hosted equivalents.
   if (!IsInstalledManifestV2Extension(profile_, webstore_extension_id)) {
     return;
   }
@@ -432,7 +432,7 @@ void ExtensionsManifestV2Migrator::OnBackupSettingsCompleted(
   }
   // The migration for a WebStore-hosted extension can be triggered more than
   // once (e.g. both on install and on disable), so a silent install for the
-  // Brave-hosted equivalent may already be in flight. Don't start a duplicate.
+  // Crux-hosted equivalent may already be in flight. Don't start a duplicate.
   if (std::ranges::any_of(silent_installers_, [&brave_hosted_extension_id](
                                                   const auto& installer) {
         return installer->extension_id() == *brave_hosted_extension_id;

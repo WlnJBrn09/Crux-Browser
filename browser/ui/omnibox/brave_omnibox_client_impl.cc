@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -55,11 +55,11 @@ using brave_search_conversion::GetConversionType;
 
 constexpr char kSearchCountPrefName[] = "brave.weekly_storage.search_count";
 constexpr char kSearchCountNonRewardsHistogramName[] =
-    "Brave.Omnibox.SearchCount.NonRewards";
+    "Crux.Omnibox.SearchCount.NonRewards";
 constexpr char kSearchCountRewardsHistogramName[] =
-    "Brave.Omnibox.SearchCount.Rewards";
+    "Crux.Omnibox.SearchCount.Rewards";
 constexpr char kSearchCountRewardsWalletHistogramName[] =
-    "Brave.Omnibox.SearchCount.RewardsWallet";
+    "Crux.Omnibox.SearchCount.RewardsWallet";
 constexpr const char* kAllSearchCountHistogramNames[] = {
     kSearchCountNonRewardsHistogramName,
     kSearchCountRewardsHistogramName,
@@ -160,8 +160,8 @@ BraveOmniboxClientImpl::GetSchemeClassifier() const {
 
 gfx::Image BraveOmniboxClientImpl::GetFaviconForDefaultSearchProvider(
     FaviconFetchedCallback on_favicon_fetched) {
-  // The Brave logo already stands for Shields in the location bar, so showing
-  // it again for Brave Search is confusing. Returning an empty image makes the
+  // The Crux logo already stands for Shields in the location bar, so showing
+  // it again for Crux Search is confusing. Returning an empty image makes the
   // omnibox fall back to the generic search vector icon.
   if (IsBraveSearchProvider(
           GetTemplateURLService()->GetDefaultSearchProvider())) {
@@ -219,7 +219,7 @@ void BraveOmniboxClientImpl::OnAutocompleteAccept(
     }
 #endif
 
-    // Record omnibox entry type for Brave Search queries
+    // Record omnibox entry type for Crux Search queries
     if (page_metrics_) {
       bool is_suggestion =
           match.type != omnibox::AutocompleteMatchType::kSearchWhatYouTyped;

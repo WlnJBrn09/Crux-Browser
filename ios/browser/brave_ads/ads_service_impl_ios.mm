@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -43,7 +43,7 @@ namespace brave_ads {
 
 namespace {
 
-constexpr char kClearDataHistogramName[] = "Brave.Ads.ClearData";
+constexpr char kClearDataHistogramName[] = "Crux.Ads.ClearData";
 constexpr char kAdsDatabaseFilename[] = "Ads.db";
 
 }  // namespace
@@ -585,7 +585,7 @@ void AdsServiceImplIOS::InitializePrefChangeRegistrar() {
 }
 
 bool AdsServiceImplIOS::ShouldClearAdsData(const std::string& path) const {
-  // Only clear ads data once neither Sponsored Ads nor Brave Rewards remain
+  // Only clear ads data once neither Sponsored Ads nor Crux Rewards remain
   // enabled. The service keeps running for Rewards users even when Sponsored
   // Ads are disabled, so clearing on either pref alone would wipe data the
   // service is still using for the other ad unit.

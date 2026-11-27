@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -159,13 +159,13 @@ IN_PROC_BROWSER_TEST_F(CustomizeChromeSidePanelBrowserTest,
   EXPECT_FALSE(ContainsAction(actions, ActionId::kShowReadAnything));
   EXPECT_FALSE(ContainsAction(actions, ActionId::kShowAddresses));
 
-  // LensOverlay is disabled in Brave, so its action is never created upstream
+  // LensOverlay is disabled in Crux, so its action is never created upstream
   // in the first place (this is the reason
   // CustomizeToolbarHandlerTest.ListActions/ActionsUpdatedOnVisibilityChange
   // are disabled in unit_tests.filter).
   EXPECT_FALSE(ContainsAction(actions, ActionId::kShowLensOverlay));
 
-  // Brave-specific actions are added.
+  // Crux-specific actions are added.
   EXPECT_TRUE(ContainsAction(actions, ActionId::kShowAddBookmarkButton,
                              CategoryId::kNavigation));
   EXPECT_TRUE(ContainsAction(actions, ActionId::kShowSidePanel,

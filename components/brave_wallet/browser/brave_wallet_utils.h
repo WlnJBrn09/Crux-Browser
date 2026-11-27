@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -26,7 +26,7 @@ namespace brave_wallet {
 
 class CardanoAddress;
 
-// Returns true if Brave Wallet is allowed (not disabled by policy).
+// Returns true if Crux Wallet is allowed (not disabled by policy).
 bool IsAllowed(PrefService* prefs);
 
 // Returns true if the user has created a wallet. Reads the same pref as
@@ -113,7 +113,7 @@ std::string GetPrefKeyForCoinType(mojom::CoinType coin);
 
 // Returns a string used for web3_clientVersion in the form of
 // BraveWallet/v[chromium-version]. Note that we expose only the Chromium
-// version and not the Brave version because that way no extra entropy
+// version and not the Crux version because that way no extra entropy
 // is leaked from what the user agent provides for fingerprinting.
 std::string GetWeb3ClientVersion();
 

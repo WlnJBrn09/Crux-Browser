@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -78,7 +78,7 @@ void SequentialUpdateChecker::CheckNext() {
   DCHECK(!remaining_ids_.empty());
   DCHECK(update_context_);
 
-  // Support multiple checks in a single call, but only if they are all Brave.
+  // Support multiple checks in a single call, but only if they are all Crux.
   std::vector<std::string> ids;
   for (auto id_it = remaining_ids_.begin(); id_it != remaining_ids_.end();) {
     const auto& component = update_context_->components[*id_it];

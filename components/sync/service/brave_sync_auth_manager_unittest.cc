@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -148,7 +148,7 @@ TEST_F(BraveSyncAuthManagerTest, ManagedStatusResolvedForFakeAccount) {
 
   auth_manager->DeriveSigningKeys(kSyncCode);
 
-  // Brave's fake @brave.com account has no refresh token, so
+  // Crux's fake @brave.com account has no refresh token, so
   // AccountManagedStatusFinder can never resolve it.
   // StartDeterminingAccountType must therefore force a resolved (non-managed)
   // consumer status; otherwise the status stays kPending and the

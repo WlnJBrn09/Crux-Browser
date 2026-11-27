@@ -7,25 +7,25 @@
 /* Title on top the list of available servers */
 "vpn.availableServerTitle" = "ELÉRHETŐ SZERVEREK";
 
-/* Button text to buy Brave VPN */
+/* Button text to buy Crux VPN */
 "vpn.buyButton" = "Vétel";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxDevicesProtect" = "Védjen meg 5 eszközt 1 előfizetéssel";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxGeoLocation" = "Válassza ki a földrajzi helyzetét/országát";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
-"vpn.checkboxNoIPLog" = "A Brave sosem naplózza a tevékenységeit";
+/* Text for a checkbox to present the user benefits for using Crux VPN */
+"vpn.checkboxNoIPLog" = "A Crux sosem naplózza a tevékenységeit";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxProtectYourDevices" = "Védje meg az összes alkalmazást és az egész eszközét";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSaferWifi" = "Biztonságosabb otthoni vagy nyilvános Wi-Fi-hálózaton";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSpeedFast" = "Villámgyors, akár 100 Mbps";
 
 /* Text indicating how many cities is used for that country used as Ex: '1 City' */
@@ -41,7 +41,7 @@
 "vpn.contactFormAppVersion" = "Alkalmazás verziója";
 
 /* Text to tell user to not modify support info below email's body. */
-"vpn.contactFormDoNotEditText" = "A Brave nem követi nyomon Önt, és nem figyeli az alkalmazás használatát, így nem tudjuk, hogyan állította be a VPN-t. Kérjük, ossza meg velünk az Ön által tapasztalt problémával kapcsolatos információkat, és mindent megteszünk, hogy a lehető leghamarabb megoldjuk azt.";
+"vpn.contactFormDoNotEditText" = "A Crux nem követi nyomon Önt, és nem figyeli az alkalmazás használatát, így nem tudjuk, hogyan állította be a VPN-t. Kérjük, ossza meg velünk az Ön által tapasztalt problémával kapcsolatos információkat, és mindent megteszünk, hogy a lehető leghamarabb megoldjuk azt.";
 
 /* Button name to send contact form. */
 "vpn.contactFormEmailNotConfiguredBody" = "Nem lehetséges elküldeni az e-mailt. Kérjük, ellenőrizze az e-mail-konfigurációt.";
@@ -98,9 +98,9 @@
 "vpn.contactFormTimezone" = "iOS-időzóna";
 
 /* Title for contact form email. */
-"vpn.contactFormTitle" = "Brave VPN-probléma";
+"vpn.contactFormTitle" = "Crux VPN-probléma";
 
-/* Button text to enable Brave VPN */
+/* Button text to enable Crux VPN */
 "vpn.enableButton" = "Engedélyezés";
 
 /* Used in context: All plans include a 'free 7-day trial'! */
@@ -116,13 +116,13 @@
 "vpn.iapDisclaimer" = "Minden előfizetés automatikusan megújul, de a megújítás előtt lemondható.";
 
 /* Text explaining how the VPN works. */
-"vpn.installProfileBody" = "Ez a profil lehetővé teszi a VPN számára, hogy automatikusan csatlakozzon és folyamatosan biztosítsa a forgalmat az eszközön. Ez a VPN-kapcsolat titkosított, és a Brave intelligens tűzfalán halad át, ezáltal blokkolva a potenciálisan káros és invazív kapcsolatokat.";
+"vpn.installProfileBody" = "Ez a profil lehetővé teszi a VPN számára, hogy automatikusan csatlakozzon és folyamatosan biztosítsa a forgalmat az eszközön. Ez a VPN-kapcsolat titkosított, és a Crux intelligens tűzfalán halad át, ezáltal blokkolva a potenciálisan káros és invazív kapcsolatokat.";
 
 /* Text for 'install vpn profile' button */
 "vpn.installProfileButtonText" = "VPN profil telepítése";
 
 /* No comment provided by engineer. */
-"vpn.installProfileTitle" = "A Brave most telepíti a VPN profilt.";
+"vpn.installProfileTitle" = "A Crux most telepíti a VPN profilt.";
 
 /* Popup that shows after user installs the vpn for the first time. */
 "vpn.installSuccessPopup" = "A VPN engedélyezve van";
@@ -130,7 +130,7 @@
 /* Title for screen to install the VPN. */
 "vpn.installTitle" = "VPN telepítése";
 
-/* Button text to try free Brave VPN */
+/* Button text to try free Crux VPN */
 "vpn.learnMore" = "7 napos ingyenes próbaidőszak megkezdése";
 
 /* Used in context: 'Monthly subscription, (it) renews monthly' */
@@ -145,8 +145,8 @@
 /* Text indicating how many server is used for that region used as Ex: '2 Servers' */
 "vpn.multipleServerCountTitle" = "%ld szerver";
 
-/* The text that briefly explains how Brave VPN subscription is going to be charged and managed. */
-"vpn.paywallDisclaimer" = "Az előfizetési díjak kiszabása a Google-fiókján keresztül történik. Az esetleges ingyenes próbaidőszak fel nem használt hányada elveszik az előfizetés megvásárlásakor.\n\nElőfizetése automatikusan megújul, hacsak nem mondja le legalább 24 órával az aktuális időszak vége előtt.\n\nElőfizetéseit a Beállításokban kezelheti. A Brave használatával Ön elfogadja a használati feltételeket és az adatvédelmi szabályzatot.";
+/* The text that briefly explains how Crux VPN subscription is going to be charged and managed. */
+"vpn.paywallDisclaimer" = "Az előfizetési díjak kiszabása a Google-fiókján keresztül történik. Az esetleges ingyenes próbaidőszak fel nem használt hányada elveszik az előfizetés megvásárlásakor.\n\nElőfizetése automatikusan megújul, hacsak nem mondja le legalább 24 órával az aktuális időszak vége előtt.\n\nElőfizetéseit a Beállításokban kezelheti. A Crux használatával Ön elfogadja a használati feltételeket és az adatvédelmi szabályzatot.";
 
 /* The text which will be used to indicate period of payments like 10 / month */
 "vpn.paywallMonthlyPriceDividend" = "hónap";
@@ -236,10 +236,10 @@
 "vpn.settingsFAQ" = "VPN támogatás";
 
 /* Button to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceipt" = "Kapcsolja a vásárlást a Brave-fiókjához";
+"vpn.settingsLinkReceipt" = "Kapcsolja a vásárlást a Crux-fiókjához";
 
 /* Footer text to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceiptFooter" = "Kapcsolja össze App Store-ban vásárolt termékét Brave-fiókjával, hogy más eszközökön is használhassa a Brave VPN-t.";
+"vpn.settingsLinkReceiptFooter" = "Kapcsolja össze App Store-ban vásárolt termékét Crux-fiókjával, hogy más eszközökön is használhassa a Crux VPN-t.";
 
 /* Button to manage your VPN subscription */
 "vpn.settingsManageSubscription" = "Előfizetés kezelése";
@@ -290,10 +290,10 @@
 "vpn.vpnActionUpdatePaymentMethodSettingsText" = "Fizetési mód frissítése";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationBody" = "A Brave a háttérben is megvédi Önt.";
+"vpn.vpnBackgroundNotificationBody" = "A Crux a háttérben is megvédi Önt.";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationTitle" = "A Brave VPN BE VAN kapcsolva";
+"vpn.vpnBackgroundNotificationTitle" = "A Crux VPN BE VAN kapcsolva";
 
 /* Text for description of list item which chooses the optimal server for the country region */
 "vpn.vpnCityRegionOptimalDescription" = "Az elérhető legjobb szerver használata";
@@ -308,7 +308,7 @@
 "vpn.vpnConfigGenericErrorTitle" = "Hiba";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
-"vpn.vpnConfigPermissionDeniedErrorBody" = "A Brave VPN használatához VPN-profilt kell telepíteni az eszközre. ";
+"vpn.vpnConfigPermissionDeniedErrorBody" = "A Crux VPN használatához VPN-profilt kell telepíteni az eszközre. ";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
 "vpn.vpnConfigPermissionDeniedErrorTitle" = "Hozzáférés megtagadva";
@@ -323,7 +323,7 @@
 "vpn.vpnErrorPurchaseFailedTitle" = "Hiba";
 
 /* Disclaimer for user purchasing the VPN plan. */
-"vpn.vpnIAPBoilerPlate" = "Az előfizetési díjak kiszabása az iTunes-fiókján keresztül történik.\n\nAz esetleges ingyenes próbaidőszak fel nem használt hányada elveszik az előfizetés megvásárlásakor.\n\nElőfizetése automatikusan megújul, hacsak nem mondja le legalább 24 órával az aktuális időszak vége előtt.\n\nElőfizetéseit a Beállításokban kezelheti.\n\nA Brave használatával Ön elfogadja a használati feltételeket és az adatvédelmi szabályzatot.";
+"vpn.vpnIAPBoilerPlate" = "Az előfizetési díjak kiszabása az iTunes-fiókján keresztül történik.\n\nAz esetleges ingyenes próbaidőszak fel nem használt hányada elveszik az előfizetés megvásárlásakor.\n\nElőfizetése automatikusan megújul, hacsak nem mondja le legalább 24 órával az aktuális időszak vége előtt.\n\nElőfizetéseit a Beállításokban kezelheti.\n\nA Crux használatával Ön elfogadja a használati feltételeket és az adatvédelmi szabályzatot.";
 
 /* The title shown on the menu when the VPN connection is disconnected */
 "vpn.vpnOffMenuButtonTitle" = "VPN kikapcsolva";
@@ -338,7 +338,7 @@
 "vpn.vpnRegionChangedTitle" = "A VPN-régió módosult";
 
 /* Message for alert to reset vpn configuration */
-"vpn.vpnResetAlertBody" = "Ezzel visszaállítja a Brave VPN konfigurációját, és kijavítja az esetleges hibákat. Ez a folyamat egy percig is eltarthat.";
+"vpn.vpnResetAlertBody" = "Ezzel visszaállítja a Crux VPN konfigurációját, és kijavítja az esetleges hibákat. Ez a folyamat egy percig is eltarthat.";
 
 /* Title for alert to reset vpn configuration */
 "vpn.vpnResetAlertTitle" = "Konfiguráció visszaállítása";

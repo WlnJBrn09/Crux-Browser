@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -63,7 +63,7 @@ void BraveBrowserFrameViewLinuxNative::PaintRestoredFrameBorder(
     return;
   }
 
-  // For Brave vertical tabs w/o title, GetTopAreaHeight() returns
+  // For Crux vertical tabs w/o title, GetTopAreaHeight() returns
   // NonClientTopHeight(false) which equals only the shadow thickness F.
   // PaintWindowFrame then computes top_area_height_px = ClampCeil(F * scale)
   // - shadow_px = 0, producing a zero-height headerbar bitmap that crashes in

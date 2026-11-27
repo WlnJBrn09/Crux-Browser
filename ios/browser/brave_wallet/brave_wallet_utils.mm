@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -13,7 +13,7 @@ namespace brave_wallet {
 namespace {
 
 bool IsDefaultBrave(mojom::DefaultWallet wallet) {
-  // iOS does not have a separate extension so we consider Brave the default
+  // iOS does not have a separate extension so we consider Crux the default
   // wallet for either state.
   return wallet == mojom::DefaultWallet::BraveWallet ||
          wallet == mojom::DefaultWallet::BraveWalletPreferExtension;

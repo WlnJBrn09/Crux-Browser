@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -46,7 +46,7 @@ const uint64_t kSuspendedMetricBucket = INT_MAX - 1;
 
 #if BUILDFLAG(IS_IOS)
 constexpr std::string_view kIsLikelyDefaultHistogramName =
-    "Brave.IOS.IsLikelyDefault";
+    "Crux.IOS.IsLikelyDefault";
 #endif  // BUILDFLAG(IS_IOS)
 
 bool IsSuspendedMetric(std::string_view metric_name, uint64_t value_or_bucket) {

@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -120,7 +120,7 @@ TEST_F(BraveAdsVirtualPrefProviderTest, OperatingSystemName) {
 TEST_F(BraveAdsVirtualPrefProviderTest, SearchEngineDefaultName) {
   // Arrange
   EXPECT_CALL(*delegate_, GetDefaultSearchEngineName)
-      .WillOnce(testing::Return("Brave"));
+      .WillOnce(testing::Return("Crux"));
 
   // Act
   const base::DictValue virtual_prefs = GetVirtualPrefs();
@@ -130,7 +130,7 @@ TEST_F(BraveAdsVirtualPrefProviderTest, SearchEngineDefaultName) {
       virtual_prefs.FindStringByDottedPath(
           "[virtual]:search_engine.default_name");
   ASSERT_TRUE(default_search_engine_name);
-  EXPECT_EQ(*default_search_engine_name, "Brave");
+  EXPECT_EQ(*default_search_engine_name, "Crux");
 }
 
 TEST_F(BraveAdsVirtualPrefProviderTest, SerpMetrics) {

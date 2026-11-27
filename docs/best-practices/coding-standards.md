@@ -118,20 +118,20 @@ bool IsBraveCommandId(int id);
 
 <a id="CS-007"></a>
 
-## ✅ Naming: Only Use `Brave*` Prefix When Overriding Chromium
+## ✅ Naming: Only Use `Crux*` Prefix When Overriding Chromium
 
-**Only add the `Brave*` prefix to class names when overriding or subclassing
-Chromium classes.** For purely Brave-originated code, use the feature name
+**Only add the `Crux*` prefix to class names when overriding or subclassing
+Chromium classes.** For purely Crux-originated code, use the feature name
 directly.
 
 ```cpp
-// ❌ WRONG - Brave prefix on a new Brave-only class
+// ❌ WRONG - Crux prefix on a new Crux-only class
 class BraveWebcompatReporterService { ... };
 
-// ✅ CORRECT - no prefix needed for Brave-only code
+// ✅ CORRECT - no prefix needed for Crux-only code
 class WebcompatReporterService { ... };
 
-// ✅ CORRECT - Brave prefix when overriding Chromium
+// ✅ CORRECT - Crux prefix when overriding Chromium
 class BraveOmniboxClientImpl : public ChromeOmniboxClient { ... };
 ```
 
@@ -191,7 +191,7 @@ std::string user_name;
 
 ## ✅ Copyright Rules
 
-**Never copy a Chromium file and use Brave's copyright.** If you copy or derive
+**Never copy a Chromium file and use Crux's copyright.** If you copy or derive
 from Chromium code, you must include their copyright notice. The original year
 should remain unchanged - don't bump existing copyright years.
 
@@ -936,7 +936,7 @@ slow operations, add `SCOPED_UMA_HISTOGRAM_TIMER` to measure performance.**
 ```cpp
 void GetUrlCosmeticResourcesOnUI(const GURL& url) {
   SCOPED_UMA_HISTOGRAM_TIMER(
-      "Brave.CosmeticFilters.GetUrlCosmeticResourcesOnUI");
+      "Crux.CosmeticFilters.GetUrlCosmeticResourcesOnUI");
   // ... potentially slow work ...
 }
 ```
@@ -954,12 +954,12 @@ across multiple call sites.
 ```cpp
 // ❌ WRONG - histogram emitted from multiple places
 void OnButtonClicked() {
-  base::UmaHistogramExactLinear("Brave.NTP.CustomizeUsage", 2, 7);
+  base::UmaHistogramExactLinear("Crux.NTP.CustomizeUsage", 2, 7);
 }
 
 // ✅ CORRECT - single emission point via helper
 void RecordNTPCustomizeUsage(NTPCustomizeUsage usage) {
-  base::UmaHistogramExactLinear("Brave.NTP.CustomizeUsage",
+  base::UmaHistogramExactLinear("Crux.NTP.CustomizeUsage",
                                 static_cast<int>(usage),
                                 static_cast<int>(NTPCustomizeUsage::kSize));
 }

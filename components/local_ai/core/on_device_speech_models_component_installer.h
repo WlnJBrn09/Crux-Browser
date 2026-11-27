@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -31,14 +31,14 @@ class ComponentUpdateService;
 
 namespace local_ai {
 
-// Component ids of Brave's on-device speech recognition models, each derived
+// Component ids of Crux's on-device speech recognition models, each derived
 // from the public key its component is signed with.
 inline constexpr char kOnDeviceSpeechEnglishModelComponentId[] =
     "nhkekccefdppopbldokibkoegppanbba";
 inline constexpr char kOnDeviceSpeechMultilingualModelComponentId[] =
     "gcanmpgghlnodnjdmialcjddcnloedij";
 
-// Component Updater policy for one of Brave's on-device speech recognition
+// Component Updater policy for one of Crux's on-device speech recognition
 // models. Exposed for testing - follows upstream Chromium pattern.
 class OnDeviceSpeechModelsComponentInstallerPolicy
     : public component_updater::ComponentInstallerPolicy {
@@ -87,7 +87,7 @@ class OnDeviceSpeechModelsComponentInstallerPolicy
 // also clears both enabled prefs. `kBraveOnDeviceSpeechMultilingual` off clears
 // only the multilingual pref.
 //
-// Brave Origin manages the switch and verifies the purchase asynchronously, so
+// Crux Origin manages the switch and verifies the purchase asynchronously, so
 // its value can land after components are registered, which is why the switch
 // is followed rather than read once.
 //

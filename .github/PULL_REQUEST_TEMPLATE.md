@@ -12,7 +12,7 @@
 * CI/run-upstream-tests - run Chromium unit and browser tests on Linux and Windows (otherwise only on Linux)
 * CI/skip - do not run CI builds (except noplatform)
 * CI/skip-android, CI/skip-macos-arm64, CI/skip-ios, CI/skip-windows-x64 - skip CI builds for specific platforms
-* CI/skip-origin - do not run any builds for Brave Origin
+* CI/skip-origin - do not run any builds for Crux Origin
 * CI/skip-upstream-tests - do not run Chromium unit, or browser tests (otherwise only on Linux)
 * CI/storybook-url (1) - deploy storybook and provide a unique URL for each build
 

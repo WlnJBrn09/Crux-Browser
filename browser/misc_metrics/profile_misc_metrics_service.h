@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -40,11 +40,11 @@ class LanguageMetrics;
 class PageMetrics;
 
 inline constexpr char kSearchSuggestEnabledHistogramName[] =
-    "Brave.Search.SearchSuggest";
+    "Crux.Search.SearchSuggest";
 inline constexpr char kShieldsDevModeEnabledHistogramName[] =
-    "Brave.Shields.DevModeEnabled";
+    "Crux.Shields.DevModeEnabled";
 inline constexpr char kSponsoredAdsEnabledHistogramName[] =
-    "Brave.Ads.SponsoredEnabled";
+    "Crux.Ads.SponsoredEnabled";
 
 class ProfileMiscMetricsService : public KeyedService {
  public:

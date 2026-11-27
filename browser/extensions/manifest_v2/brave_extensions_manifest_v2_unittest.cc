@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Brave Authors. All rights reserved.
+// Copyright (c) 2025 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -262,7 +262,7 @@ TEST_P(BraveExtensionsManifestV2SettingsBackupTest, BackupSettings) {
   }
 
   {
-    // Install uBlock from Brave host.
+    // Install uBlock from Crux host.
     auto extension =
         extensions::ExtensionBuilder("test")
             .SetID(extensions_mv2::kUBlockId)
@@ -331,7 +331,7 @@ TEST_P(BraveExtensionsManifestV2SettingsBackupTest, BackupSettings) {
   }
 }
 
-// Since cr151 Brave re-allows MV2 extensions, Chromium no longer disables
+// Since cr151 Crux re-allows MV2 extensions, Chromium no longer disables
 // WebStore-hosted MV2 extensions with DISABLE_UNSUPPORTED_MANIFEST_VERSION.
 // The migration must therefore be triggered by the extension being installed,
 // not by it being disabled. See OnExtensionInstalled().

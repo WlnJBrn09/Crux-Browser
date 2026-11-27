@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -44,7 +44,7 @@ void BraveSodaInstaller::InstallLanguage(std::string_view language,
 
 std::vector<std::string> BraveSodaInstaller::GetLiveCaptionEnabledLanguages()
     const {
-  // Brave's model serves English only, and only while Brave may install it.
+  // Crux's model serves English only, and only while Crux may install it.
   // `SpeechRecognition.install()` rejects anything outside this list before it
   // reaches `InstallLanguage`.
   if (!local_ai::CanOfferOnDeviceSpeech(g_browser_process->local_state())) {

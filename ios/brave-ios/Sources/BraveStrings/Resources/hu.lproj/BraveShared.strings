@@ -5,7 +5,7 @@
 "AccessPhotoDeniedAlertMessage" = "Ez lehetővé teszi a kép elmentését a kamerafotók közé.";
 
 /* See http://mzl.la/1G7uHo7 */
-"AccessPhotoDeniedAlertTitle" = "A Brave szeretne hozzáférni a fotóihoz";
+"AccessPhotoDeniedAlertTitle" = "A Crux szeretne hozzáférni a fotóihoz";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "addBookmarkTitle" = "Könyvjelző hozzáadása";
@@ -19,7 +19,7 @@
 /* Cell title for add folder action */
 "AddFolderActionCellTitle" = "Új mappa";
 
-/* Settings item that opens instructions for adding Brave to the iOS dock. */
+/* Settings item that opens instructions for adding Crux to the iOS dock. */
 "addToDockSettingsCell" = "Hozzáadás a Dockhoz";
 
 /* Add to favorites share action. */
@@ -28,8 +28,8 @@
 /* Title for the button to add a new website bookmark. */
 "AddToMenuItem" = "Könyvjelző hozzáadása";
 
-/* Text for the toggle switch to clear 'Brave Ads' data in settings */
-"ads.braveAdsDataToggleOption" = "Brave hirdetések adatai";
+/* Text for the toggle switch to clear 'Crux Ads' data in settings */
+"ads.braveAdsDataToggleOption" = "Crux hirdetések adatai";
 
 /* Setting to always request the desktop version of a website. */
 "AlwaysRequestDesktopSite" = "Mindig kérjen asztali webhelyet";
@@ -40,11 +40,11 @@
 /* Setting preference to always show the browser tabs bar. */
 "AlwaysShow" = "Be";
 
-/* Title for Ask Brave menu item. Brave is the company name and should not be translated */
-"AskBraveMenuItem" = "Kérdezz a Brave-tól";
+/* Title for Ask Crux menu item. Crux is the company name and should not be translated */
+"AskBraveMenuItem" = "Kérdezz a Crux-tól";
 
-/* Touch ID or PIN entry prompt subtitle when accessing Brave with the Browser Lock feature enabled */
-"AuthenticationLoginsTouchReason" = "Ez hitelesíti az Ön hozzáférését a Brave-hez";
+/* Touch ID or PIN entry prompt subtitle when accessing Crux with the Browser Lock feature enabled */
+"AuthenticationLoginsTouchReason" = "Ez hitelesíti az Ön hozzáférését a Crux-hez";
 
 /* Label for Cancel button */
 "AuthPromptAlertCancelButtonTitle" = "Mégse";
@@ -121,16 +121,16 @@
 /* Settings autofill section title */
 "autofill.settings.title" = "Automatikus kitöltés";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
+/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
 "backgroundDownloadingSubtitle" = "%@";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
+/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
 "backgroundDownloadingSubtitleWithExpectedSize" = "%1$@/%2$@";
 
-/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %lld is replaced with the number of active downloads */
+/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %lld is replaced with the number of active downloads */
 "backgroundDownloadingTitleMultiDownload" = "%lld fájl letöltése";
 
-/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %@ is replaced with a file name */
+/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %@ is replaced with a file name */
 "backgroundDownloadingTitleSingleDownload" = "\"%@\" letöltése";
 
 /* cookie settings option */
@@ -188,46 +188,46 @@
 "BookmarkUrlPlaceholderText" = "Cím";
 
 /* Button to show the brave panel */
-"BravePanel" = "Brave panel";
+"BravePanel" = "Crux panel";
 
 /* No comment provided by engineer. */
-"BraveRewardsAdNotificationTitle" = "Brave jutalmak";
+"BraveRewardsAdNotificationTitle" = "Crux jutalmak";
 
 /* No comment provided by engineer. */
 "BraveRewardsOpen" = "Megnyitás";
 
-/* Brave Rewards title in settings */
+/* Crux Rewards title in settings */
 "BraveRewardsSettingsTitle" = "Jutalmak";
 
-/* Brave Rewards title */
-"BraveRewardsTitle" = "Brave jutalmak";
+/* Crux Rewards title */
+"BraveRewardsTitle" = "Crux jutalmak";
 
-/* Brave Search Banner Promotion description content in Search Suggestions */
-"braveSearchPromotion.bannerDescription" = "A Brave Keresés nem készít Önről profilt.";
+/* Crux Search Banner Promotion description content in Search Suggestions */
+"braveSearchPromotion.bannerDescription" = "A Crux Keresés nem készít Önről profilt.";
 
-/* Brave Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
+/* Crux Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
 "braveSearchPromotion.bannerMaybeLaterButtonTitle" = "Talán később";
 
-/* Brave Search Banner Promotion title in Search Suggestions */
+/* Crux Search Banner Promotion title in Search Suggestions */
 "braveSearchPromotion.bannerTitle" = "Támogassa a független és fokozott adatvédelmet nyújtó keresőket";
 
-/* Brave Search Banner Promotion title for try button in Search Suggestions */
-"braveSearchPromotion.bannerTryButtonTitle" = "A Brave kereső kipróbálása";
+/* Crux Search Banner Promotion title for try button in Search Suggestions */
+"braveSearchPromotion.bannerTryButtonTitle" = "A Crux kereső kipróbálása";
 
 /* Button title for Bottom Bar Callout View for action later */
 "braveSearchPromotion.bottomBarCalloutDismissButtonTitle" = "Talán később";
 
-/* Brave Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
+/* Crux Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
 "braveSearchPromotion.braveSearchPromotionBannerDismissButtonTitle" = "Elvetés";
 
 /* No comment provided by engineer. */
-"BraveShieldsAndPrivacy" = "Brave Shields és adatvédelem";
+"BraveShieldsAndPrivacy" = "Crux Shields és adatvédelem";
 
 /* No comment provided by engineer. */
 "BraveShieldsAndPrivacyTitle" = "Shields és adatvédelem";
 
 /* The name of the feature */
-"bravetalk.braveTalkTitle" = "Brave Talk";
+"bravetalk.braveTalkTitle" = "Crux Talk";
 
 /* Title for the button that allows you go to the language selection screen, to select a language you want to translate to/from. */
 "BraveTranslate.languageSelectionButtonTitle" = "Nyelv kiválasztása";
@@ -238,14 +238,14 @@
 /* Title for the search field in the navigation bar for the translate language selection page. The user can search for a language to translate to or from. */
 "BraveTranslate.searchInputTitle" = "Keresés ";
 
-/* This text is for the settings menu for all Brave-Translate options. */
-"BraveTranslate.settingsMenuTitle" = "Brave fordítás";
+/* This text is for the settings menu for all Crux-Translate options. */
+"BraveTranslate.settingsMenuTitle" = "Crux fordítás";
 
 /* This text is for the translate settings screen. It's the title of the settings menu. */
-"BraveTranslate.settingsScreenTitle" = "Brave fordítás";
+"BraveTranslate.settingsScreenTitle" = "Crux fordítás";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
-"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Ha engedélyezi a Brave Translate-et, akkor az automatikusan felismeri az oldal aktuális nyelvét, és megjeleníti a fordítás gombot az URL sávban.";
+"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Ha engedélyezi a Crux Translate-et, akkor az automatikusan felismeri az oldal aktuális nyelvét, és megjeleníti a fordítás gombot az URL sávban.";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
 "BraveTranslate.settingsTranslateEnabledOptionTitle" = "Fordítás engedélyezve";
@@ -260,7 +260,7 @@
 "BrowserLock" = "Böngészőzár";
 
 /* Description for setting to enable the browser lock privacy feature */
-"BrowserLockDescription" = "Oldja fel a Brave feloldását Touch ID, Face ID vagy rendszerjelszó segítségével.";
+"BrowserLockDescription" = "Oldja fel a Crux feloldását Touch ID, Face ID vagy rendszerjelszó segítségével.";
 
 /* Settings item for clearing browsing history */
 "BrowsingHistory" = "Böngészési előzmények";
@@ -275,10 +275,10 @@
 "callout.bottomBarCalloutDescription" = "A címsáv, a lapok, a könyvjelzők és az egyéb eszközök áthelyezése a böngésző aljára.";
 
 /* Title for Bottom Bar Callout View */
-"callout.bottomBarCalloutTitle" = "A Brave-lapsáv testreszabása";
+"callout.bottomBarCalloutTitle" = "A Crux-lapsáv testreszabása";
 
 /* Subtitle - Description for Privacy Everywhere Full Screen Callout */
-"callout.privacyEverywhereCalloutDescription" = "Szerezze be a Brave-adatvédelmet számítógépén vagy táblagépén, és szinkronizálja a könyvjelzőket és a bővítményeket az eszközök között.";
+"callout.privacyEverywhereCalloutDescription" = "Szerezze be a Crux-adatvédelmet számítógépén vagy táblagépén, és szinkronizálja a könyvjelzőket és a bővítményeket az eszközök között.";
 
 /* Title for button in Default Browser Full Screen Callout */
 "callout.privacyEverywhereCalloutPrimaryButtonTitle" = "Szinkronizálás most";
@@ -358,7 +358,7 @@
 /* Title of the section for Department of the Company. Example: Human Resources. */
 "certificateViewer.organizationalUnitTitle" = "Szervezeti egység";
 
-/* Title of the section for Name of the Company. Example: Brave Inc. */
+/* Title of the section for Name of the Company. Example: Crux Inc. */
 "certificateViewer.organizationTitle" = "Szervezet";
 
 /* Title indicating 'Parameters' or Input passed to a function/algorithm. */
@@ -523,19 +523,19 @@
 /* A placeholder in the text filed for user to input the custom search engine name. */
 "customSearchEngine.engineTitlePlaceholder" = "Adja meg a keresőmotor nevét";
 
-/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Brave Search, Brave Search is a search engineand on a new seperate line */
+/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Crux Search, Crux Search is a search engineand on a new seperate line */
 "customSearchEngine.insecureSearchTemplateURLErrorDescription" = "Nem biztonságos egyéni keresősablon ehhez:";
 
-/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Brave Search, Brave Search is name of search engine on a new seperate line */
+/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Crux Search, Crux Search is name of search engine on a new seperate line */
 "customSearchEngine.insecureSuggestionTemplateURLErrorDescription" = "Nem biztonságos egyéni javaslatsablon ehhez:";
 
 /* Navigation Bar title */
 "customSearchEngine.navigationTitle" = "Keresőmotor hozzáadása";
 
-/* Search Template title - for instance it will be used Search Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
+/* Search Template title - for instance it will be used Search Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
 "customSearchEngine.searchTemplateTitle" = "Keresősablon:";
 
-/* Suggestion Template title - for instance it will be used Suggestion Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
+/* Suggestion Template title - for instance it will be used Suggestion Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
 "customSearchEngine.suggestionTemplateTitle" = "Javaslatsablon:";
 
 /* The message that asks the user to Add the search provider explaining where the search engine will appear */
@@ -575,25 +575,25 @@
 "defaultBrowserCallout.introOpenSettingsButtonText" = "Beállítások megnyitása";
 
 /* Primary text on default browser popup screen */
-"defaultBrowserCallout.introPrimaryText" = "Nyiss meg minden hivatkozást Brave-ben, hogy vigyázz az adataidra.";
+"defaultBrowserCallout.introPrimaryText" = "Nyiss meg minden hivatkozást Crux-ben, hogy vigyázz az adataidra.";
 
 /* Secondary text on default browser popup. */
-"defaultBrowserCallout.introSecondaryText" = "A Brave-védelem blokkolja a követőket és reklámokat, menti az adatokat, és időt takarít meg Önnek minden felkeresett oldalon";
+"defaultBrowserCallout.introSecondaryText" = "A Crux-védelem blokkolja a követőket és reklámokat, menti az adatokat, és időt takarít meg Önnek minden felkeresett oldalon";
 
 /* Tertiary text on default browser popup screen */
-"defaultBrowserCallout.introTertiaryText" = "Nyissa meg a Beállításokat, koppintson az Alapértelmezett böngészőalkalmazásra, majd válassza ki a Brave-et.";
+"defaultBrowserCallout.introTertiaryText" = "Nyissa meg a Beállításokat, koppintson az Alapértelmezett böngészőalkalmazásra, majd válassza ki a Crux-et.";
 
-/* Notification body to promote setting Brave app as default browser */
-"defaultBrowserCallout.notificationBody" = "A Brave beállítása alapértelmezett böngészőként";
+/* Notification body to promote setting Crux app as default browser */
+"defaultBrowserCallout.notificationBody" = "A Crux beállítása alapértelmezett böngészőként";
 
-/* Notification title to promote setting Brave app as default browser */
-"defaultBrowserCallout.notificationTitle" = "Használja ki a Brave által nyújtott védelmet minden hivatkozásnál";
+/* Notification title to promote setting Crux app as default browser */
+"defaultBrowserCallout.notificationTitle" = "Használja ki a Crux által nyújtott védelmet minden hivatkozásnál";
 
 /* No comment provided by engineer. */
 "defaultBrowserCalloutCloseAccesabilityLabel" = "Alapértelmezett böngésző kiemelésének bezárása";
 
-/* Name for default Brave theme. */
-"defaultThemeName" = "Brave alapértelmezett";
+/* Name for default Crux theme. */
+"defaultThemeName" = "Crux alapértelmezett";
 
 /* No comment provided by engineer. */
 "Delete" = "Törlés";
@@ -683,7 +683,7 @@
 "EditQuickSearchEnginesAccessibilityTitle" = "Gyorskeresőmotorok szerkesztése";
 
 /* The message on an alert presented to the user after the app crashes */
-"EnableCrashReporterAlertMessage" = "Ha összeomlást vagy lefagyást tapasztal, a Brave automatikusan küldhet névtelen diagnosztikai jelentéseket a probléma megoldása érdekében. Ezt bármikor kikapcsolhatja később a Beállításokban.";
+"EnableCrashReporterAlertMessage" = "Ha összeomlást vagy lefagyást tapasztal, a Crux automatikusan küldhet névtelen diagnosztikai jelentéseket a probléma megoldása érdekében. Ezt bármikor kikapcsolhatja később a Beállításokban.";
 
 /* The title on an alert presented to the user after the app crashes */
 "EnableCrashReporterAlertTitle" = "Automatikus összeomlási jelentések engedélyezése";
@@ -701,7 +701,7 @@
 "EnterFolderName" = "Adja meg a mappa nevét";
 
 /* Additional warning text when clicking the Advanced button on error pages. %@ is a placeholder, do not localize it. Do not localize <br />. */
-"ErrorPagesAdvancedErrorPinningDetails" = "A(z) %1$@ általában titkosítást használ adatai védelme érdekében. Amikor a Brave megpróbált csatlakozni a(z) %2$@ oldalhoz, az szokatlan és hibás hitelesítő adatokat küldött vissza. Ez olyankor fordulhat elő, ha egy hacker a(z) %3$@-nak adja ki magát, vagy egy wifi bejelentkezési képernyő megszakítja a kapcsolatot. Adatai továbbra is biztonságban vannak, mert a Brave leállította a kapcsolatot, mielőtt adatcsere történt volna.<br />Jelenleg nem keresheti fel a(z) %4$@ weboldalt, mert az tanúsítványrögzítést alkalmaz. A hálózati hibák és támadások általában átmenetiek, így az oldal később valószínűleg működni fog.";
+"ErrorPagesAdvancedErrorPinningDetails" = "A(z) %1$@ általában titkosítást használ adatai védelme érdekében. Amikor a Crux megpróbált csatlakozni a(z) %2$@ oldalhoz, az szokatlan és hibás hitelesítő adatokat küldött vissza. Ez olyankor fordulhat elő, ha egy hacker a(z) %3$@-nak adja ki magát, vagy egy wifi bejelentkezési képernyő megszakítja a kapcsolatot. Adatai továbbra is biztonságban vannak, mert a Crux leállította a kapcsolatot, mielőtt adatcsere történt volna.<br />Jelenleg nem keresheti fel a(z) %4$@ weboldalt, mert az tanúsítványrögzítést alkalmaz. A hálózati hibák és támadások általában átmenetiek, így az oldal később valószínűleg működni fog.";
 
 /* Additional warning text when clicking the Advanced button on error pages */
 "ErrorPagesAdvancedWarningDetails" = "A szerver nem tudta igazolni, hogy az valóban a(z) %@; biztonsági tanúsítványa nem megbízható az eszköze operációs rendszere számára. Ezt okozhatja helytelen konfiguráció, vagy az, hogy egy hacker megpróbálja lehallgatni a kapcsolatát.";
@@ -757,10 +757,10 @@
 /* Allow link to switch apps? */
 "ExternalAppURLAlertTitle" = "Engedélyezi a hivatkozást az alkalmazásváltáshoz?";
 
-/* Allow Brave to open the external app URL */
+/* Allow Crux to open the external app URL */
 "ExternalAppURLAllow" = "Engedélyezés";
 
-/* Don't allow Brave to open the external app URL */
+/* Don't allow Crux to open the external app URL */
 "ExternalAppURLDontAllow" = "Ne engedélyezze";
 
 /* Footer text when user selects to save to favorites when editing a bookmark */
@@ -821,10 +821,10 @@
 "HideLinkPreviewsActionTitle" = "Linkelőnézet elrejtése";
 
 /* Hides the rewards icon */
-"HideRewardsIcon" = "Brave Rewards ikon elrejtése";
+"HideRewardsIcon" = "Crux Rewards ikon elrejtése";
 
 /* Hide the rewards icon explination. */
-"HideRewardsIconSubtitle" = "Elrejti a Brave jutalmak ikont, ha a Brave jutalmak nincs engedélyezve";
+"HideRewardsIconSubtitle" = "Elrejti a Crux jutalmak ikont, ha a Crux jutalmak nincs engedélyezve";
 
 /* Title for history menu item */
 "HistortMenuItem" = "Előzmények";
@@ -886,10 +886,10 @@
 /* No comment provided by engineer. */
 "learnMore" = "További információ";
 
-/* Title for Brave Leo menu item. Brave Leo is the name of a product and should not be translated */
+/* Title for Crux Leo menu item. Crux Leo is the name of a product and should not be translated */
 "LeoMenuItem" = "Leo";
 
-/* Title for Brave Leo voice input menu item. Brave Leo is the name of a product and should not be translated */
+/* Title for Crux Leo voice input menu item. Crux Leo is the name of a product and should not be translated */
 "LeoVoiceInputMenuItem" = "Leo Hangbemenet";
 
 /* The message displayed in alert when a login entry deleted */
@@ -1024,14 +1024,14 @@
 /* Setting title for option to automatically redirect a url to another url */
 "nprRedirectFooter" = "Automatikusan átirányítja az NPR-hivatkozásokat a szöveges verziójukra (a text.npr.org címen).";
 
-/* Bookmark title for Brave Support */
-"ntp.braveSupportFavoriteTitle" = "Brave-támogatás";
+/* Bookmark title for Crux Support */
+"ntp.braveSupportFavoriteTitle" = "Crux-támogatás";
 
 /* No comment provided by engineer. */
 "ntp.claimRewards" = "Tokenek igénylése";
 
-/* Placeholder example: 'You earned 42 BAT by browsing with Brave.' */
-"ntp.earningsReport" = "A Brave-ben való böngészéssel a következőt szerezte: %@.";
+/* Placeholder example: 'You earned 42 BAT by browsing with Crux.' */
+"ntp.earningsReport" = "A Crux-ben való böngészéssel a következőt szerezte: %@.";
 
 /* The context is to praise the user that they did a good job, to keep it up. It is used in full sentence like: 'Way to go! You earned 40 BAT last month.' */
 "ntp.goodJob" = "Csak így tovább!";
@@ -1040,10 +1040,10 @@
 "ntp.hideSponsoredImages" = "Szponzorált képek elrejtése";
 
 /* The text description of image type which is being used NTP. The text inside the square brackets should be translated and is a link */
-"ntp.imageTypeSelectionDescription" = "A szponzorált képek egyedi hátterek, amelyek az új böngészőfülek megnyitásakor jelennek meg. Ezek engedélyezése támogatja a Brave küldetését. [További információ](#learn-more)";
+"ntp.imageTypeSelectionDescription" = "A szponzorált képek egyedi hátterek, amelyek az új böngészőfülek megnyitásakor jelennek meg. Ezek engedélyezése támogatja a Crux küldetését. [További információ](#learn-more)";
 
 /* No comment provided by engineer. */
-"ntp.learnMoreAboutRewards" = "Tudjon meg többet a Brave-jutalmakról";
+"ntp.learnMoreAboutRewards" = "Tudjon meg többet a Crux-jutalmakról";
 
 /* No comment provided by engineer. */
 "ntp.learnMoreAboutSI" = "Tudj meg többet a szponzorált képekről";
@@ -1094,10 +1094,10 @@
 "OBAdsOptInMessageJapan" = "Böngészés közben pontokat szerezhet, és jutalmazhatja az alkotókat a nagyszerű tartalmakért.";
 
 /* Title when opting into brave Ads when region becomes available */
-"OBAdsOptInTitle" = "A Brave Ads megérkezett!";
+"OBAdsOptInTitle" = "A Crux Ads megérkezett!";
 
 /* Title for ads onboarding screen */
-"OBAdsTitle" = "A Brave ennyi idő múlva fogja mutatni az első hirdetésed:";
+"OBAdsTitle" = "A Crux ennyi idő múlva fogja mutatni az első hirdetésed:";
 
 /* Title for when the user completes onboarding */
 "OBCompleteTitle" = "Most készen áll az indulásra.";
@@ -1117,14 +1117,14 @@
 /* Button to finish onboarding and start using the app. */
 "OBFinishButton" = "Böngészés elkezdése";
 
-/* Button to join Brave Rewards. */
+/* Button to join Crux Rewards. */
 "OBJoinButton" = "Csatlakozás";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentClipboardPermission" = "Engedélyezze a Brave-nek, hogy ellenőrizze a vágólapomon a megfelelő hivatkozási kódot";
+"OBPrivacyConsentClipboardPermission" = "Engedélyezze a Crux-nek, hogy ellenőrizze a vágólapomon a megfelelő hivatkozási kódot";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentDetail" = "Lehetséges, hogy letöltötte a Brave alkalmazást az ajánló támogatására. Az ajánló megtalálásához a Brave egyszeri ellenőrzést végez a vágólapon, hogy megtalálja a megfelelő ajánlókódot. Ez az ellenőrzés csak a kódra korlátozódik, és semmilyen más személyes adat nem kerül továbbításra. Ha leiratkozik, ajánlója nem kap jutalmakat a Brave-től.";
+"OBPrivacyConsentDetail" = "Lehetséges, hogy letöltötte a Crux alkalmazást az ajánló támogatására. Az ajánló megtalálásához a Crux egyszeri ellenőrzést végez a vágólapon, hogy megtalálja a megfelelő ajánlókódot. Ez az ellenőrzés csak a kódra korlátozódik, és semmilyen más személyes adat nem kerül továbbításra. Ha leiratkozik, ajánlója nem kap jutalmakat a Crux-től.";
 
 /* No comment provided by engineer. */
 "OBPrivacyConsentNoButton" = "Ne engedélyezze ezt az ellenőrzést";
@@ -1145,10 +1145,10 @@
 "OBRewardsAgreementDetailsAnd" = "és";
 
 /* Title for rewards agreement onboarding screen */
-"OBRewardsAgreementTitle" = "Brave jutalmak";
+"OBRewardsAgreementTitle" = "Crux jutalmak";
 
 /* Detail text for rewards onboarding screen */
-"OBRewardsDetail" = "A Brave privát hirdetésekre történő feliratkozással minden megtekintett hirdetéssel támogatja a kiadókat és a tartalomkészítőket.";
+"OBRewardsDetail" = "A Crux privát hirdetésekre történő feliratkozással minden megtekintett hirdetéssel támogatja a kiadókat és a tartalomkészítőket.";
 
 /* Detail text for rewards onboarding screen */
 "OBRewardsDetailInAdRegion" = "Szerezzen tokeneket, és jutalmazza az alkotókat a nagyszerű tartalmakért böngészés közben.";
@@ -1157,7 +1157,7 @@
 "OBRewardsPrivacyPolicyDetailLink" = "Adatvédelmi szabályzat";
 
 /* Title for rewards onboarding screen */
-"OBRewardsTitle" = "Brave jutalmak";
+"OBRewardsTitle" = "Crux jutalmak";
 
 /* Save button to save current selection */
 "OBSaveButton" = "Mentés";
@@ -1166,34 +1166,34 @@
 "OBSearchEngineDetail" = "Válasszon alapértelmezett keresőmotort";
 
 /* Title for search engine onboarding screen */
-"OBSearchEngineTitle" = "Üdvözöljük a Brave böngészőben";
+"OBSearchEngineTitle" = "Üdvözöljük a Crux böngészőben";
 
 /* Detail text for shields onboarding screen */
 "OBShieldsDetail" = "Blokkolja az adatvédelmet megsértő nyomkövetőket, így anélkül böngészhet, hogy követnék az interneten";
 
 /* Title for shields onboarding screen */
-"OBShieldsTitle" = "Brave védelem";
+"OBShieldsTitle" = "Crux védelem";
 
-/* Button to show the Brave Rewards Ads. */
+/* Button to show the Crux Rewards Ads. */
 "OBShowMeButton" = "Mutassa meg nekem";
 
-/* Button to show Brave Rewards. */
+/* Button to show Crux Rewards. */
 "OBTurnOnButton" = "Indítás";
 
 /* Button text to let users know they can use the vpn on all their devices */
 "onboarding.linkReceiptButton" = "Kapcsolja össze a VPN-előfizetését";
 
 /* Popup description to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptDescription" = "Brave VPN-előfizetésével akár 10 eszközre is kiterjeszthető a védelem, Androidon, iOS-en és asztali számítógépeken. Ehhez egyszerűen kapcsolja össze App Store-előfizetését Brave-fiókjával.";
+"onboarding.linkReceiptDescription" = "Crux VPN-előfizetésével akár 10 eszközre is kiterjeszthető a védelem, Androidon, iOS-en és asztali számítógépeken. Ehhez egyszerűen kapcsolja össze App Store-előfizetését Crux-fiókjával.";
 
 /* Popup title to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptTitle" = "Bővítse ki a Brave tűzfal + VPN-védelmét";
+"onboarding.linkReceiptTitle" = "Bővítse ki a Crux tűzfal + VPN-védelmét";
 
 /* Description for the NTP pop-over that describes the tracking information on NTP */
 "onboarding.ntpOnboardingPopOverTrackerDescription" = "A trackerek és hirdetések letiltásával& a webhelyek kevesebb adatot használnak fel, és sokkal gyorsabban töltődnek be.";
 
 /* Description for the Omnibox (URL Bar) pop-over that describes faster load times. */
-"onboarding.omniboxOnboardingPopOverDescription" = "A Brave-vel más:\nNincsenek hirdetések. Nincsenek nyomkövetők. Sokkal gyorsabban töltenek be az oldalak.";
+"onboarding.omniboxOnboardingPopOverDescription" = "A Crux-vel más:\nNincsenek hirdetések. Nincsenek nyomkövetők. Sokkal gyorsabban töltenek be az oldalak.";
 
 /* Title for the Omnibox (URL Bar) pop-over that describes faster load times. */
 "onboarding.omniboxOnboardingPopOverTitle" = "Adja meg a weboldal nevét vagy URL-jét";
@@ -1210,8 +1210,8 @@
 /* Context menu item for opening all folder bookmarks */
 "OpenAllBookmarks" = "Összes megnyitása (%i)";
 
-/* Button title for opening the Brave Rewards panel to settings */
-"OpenBraveRewardsSettings" = "A Brave jutalmak beállításainak megnyitása";
+/* Button title for opening the Crux Rewards panel to settings */
+"OpenBraveRewardsSettings" = "A Crux jutalmak beállításainak megnyitása";
 
 /* Error description when there is an error while navigating to Files App */
 "OpenDownloadsFolderErrorDescription" = "Ismeretlen hiba történt a Fájlok alkalmazás Letöltések mappájának megnyitásakor.";
@@ -1274,13 +1274,13 @@
 "opentabs.noSyncChainPlaceHolderViewDescription" = "A kezdéshez állítson be egy szinkronizálási láncot, és kapcsolja be a „Nyitott lapok\" lehetőséget a Szinkronizálási beállításokban.";
 
 /* The additional description of the view describing tab syncing should be enabled. */
-"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "A Beállításokban kezelheti, hogy mit szinkronizáljon a Brave.";
+"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "A Beállításokban kezelheti, hogy mit szinkronizáljon a Crux.";
 
 /* The description of the view describing no other sessions are active in sync. */
 "opentabs.noSyncSessionPlaceHolderViewDescription" = "Nincsenek megjeleníthető aktív munkamenetek a többi eszközről.";
 
 /* The title of the view showing no synced sessions */
-"opentabs.noSyncSessionPlaceHolderViewTitle" = "Ezen a területen láthatók a más eszközökön megnyitott Brave-lapok";
+"opentabs.noSyncSessionPlaceHolderViewTitle" = "Ezen a területen láthatók a más eszközökön megnyitott Crux-lapok";
 
 /* The title for the action to hide open session with all tabs */
 "opentabs.openSessionHideAllActionTitle" = "Elrejtés most";
@@ -1351,10 +1351,10 @@
 /* Button title to open a website. */
 "OpenWebsite" = "Webhely megnyitása";
 
-/* Brave News Item Menu title */
+/* Crux News Item Menu title */
 "optionsMenu.braveNewsItemTitle" = "Hírek";
 
-/* Brave News Item Menu title */
+/* Crux News Item Menu title */
 "optionsMenu.bravePlaylistItemTitle" = "Lejátszási lista";
 
 /* Section name for other privacy settings */
@@ -1366,10 +1366,10 @@
 /* A button to proceed with the rest of the user onboarding after they see the P3A introduction. It means to continue browsing or continue with the rest of the onboarding */
 "p3a.continue" = "Folytatás";
 
-/* A subtitle shown on the setting that toggles analytics on Brave. */
-"p3a.settingSubtitle" = "Ezek a privát válaszok segítenek a Brave-nek megbecsülni bizonyos funkciók használatát, valamint fejleszteni a szolgáltatást.";
+/* A subtitle shown on the setting that toggles analytics on Crux. */
+"p3a.settingSubtitle" = "Ezek a privát válaszok segítenek a Crux-nek megbecsülni bizonyos funkciók használatát, valamint fejleszteni a szolgáltatást.";
 
-/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Brave. */
+/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Crux. */
 "p3a.settingTitle" = "Az adatvédelmet megőrző termékelemzés (P3A) engedélyezése";
 
 /* No comment provided by engineer. */
@@ -1427,7 +1427,7 @@
 "PersistentPrivateBrowsing" = "Privát böngészés állandó visszaállítása";
 
 /* Persistent private browsing alert message to existing users */
-"PersistentPrivateBrowsingAlertMessage" = "Lehetővé teszi a Brave számára, hogy akkor is visszaállítsa a privát böngészést, amikor Ön bezárja/újra megnyitja az alkalmazást";
+"PersistentPrivateBrowsingAlertMessage" = "Lehetővé teszi a Crux számára, hogy akkor is visszaállítsa a privát böngészést, amikor Ön bezárja/újra megnyitja az alkalmazást";
 
 /* Persistent private browsing alert title to existing users */
 "PersistentPrivateBrowsingAlertTitle" = "Privát lapok visszaállítása";
@@ -1442,7 +1442,7 @@
 "playList.addToPlayListAlertDescription" = "Hozzáadja ezt a videót a lejátszási listájához?";
 
 /* Alert Title for adding videos to playlist */
-"playList.addToPlayListAlertTitle" = "Hozzáadás a Brave lejátszási listához";
+"playList.addToPlayListAlertTitle" = "Hozzáadás a Crux lejátszási listához";
 
 /* The title of the screen in CarPlay that contains all the audio/playback options */
 "playlist.carplayOptionsScreenTitle" = "Lejátszási lehetőségek";
@@ -1463,7 +1463,7 @@
 "playlist.carplaySettingsSectionTitle" = "Beállítások";
 
 /* The title of the playlist when in Carplay mode */
-"playlist.carplayTitle" = "Brave lejátszási lista";
+"playlist.carplayTitle" = "Crux lejátszási lista";
 
 /* Title for changing the folder of the current media playlist item */
 "playList.changeFoldersButtonTitle" = "Lejátszási lista módosítása";
@@ -1478,7 +1478,7 @@
 "playList.loadResourcesErrorAlertDescription" = "Hiba történt az erőforrás betöltésekor!";
 
 /* Detail Text when there are no items in the playlist */
-"playList.noItemLabelDetailLabel" = "A böngészőn belül hozzáadhat elemeket a Brave lejátszási listához";
+"playList.noItemLabelDetailLabel" = "A böngészőn belül hozzáadhat elemeket a Crux lejátszási listához";
 
 /* Text when there are no items in the playlist */
 "playList.noItemLabelTitle" = "Nincsenek elérhető tételek";
@@ -1583,7 +1583,7 @@
 "playList.undoRemoveButtonTitle" = "Visszavonás";
 
 /* Footer for option to disable URL-Bar button */
-"playlist.urlBarButtonOptionFooter" = "Hozzáad egy lejátszási lista gombot a Brave böngésző címsora mellé. Ez a gomb gyors hozzáférést biztosít a lejátszási lista megnyitásához, illetve a média hozzáadásához vagy eltávolításához.";
+"playlist.urlBarButtonOptionFooter" = "Hozzáad egy lejátszási lista gombot a Crux böngésző címsora mellé. Ez a gomb gyors hozzáférést biztosít a lejátszási lista megnyitásához, illetve a média hozzáadásához vagy eltávolításához.";
 
 /* Title for option to disable URL-Bar button */
 "playlist.urlBarButtonOptionTitle" = "Gyorselérési gomb engedélyezése";
@@ -1621,7 +1621,7 @@
 /* Header text, under it we show items blocked by our ad blocker. 'All  time' sentence context is like 'All time items blocked by our ad blocker. */
 "privacyHub.allTimeListsHeader" = "Mindenkori";
 
-/* Title of a section to show total count of trackers blocked by Brave */
+/* Title of a section to show total count of trackers blocked by Crux */
 "privacyHub.allTimeListsTrackersView" = "Nyomkövetők és hirdetések";
 
 /* Title of a section to show websites containing highest amount of trackers */
@@ -1645,10 +1645,10 @@
 /* Title under which we display a website on which there's the highest number of trackers or ads. */
 "privacyHub.allTimeWebsiteTitle" = "Webhely";
 
-/* Text for a button to display a list of all alerts caught by the Brave VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
+/* Text for a button to display a list of all alerts caught by the Crux VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
 "privacyHub.allVPNAlertsButtonText" = "Minden figyelmeztetés";
 
-/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Brave Shields', 'Blocked by BraveVPN */
+/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Crux Shields', 'Blocked by BraveVPN */
 "privacyHub.blockedBy" = "Letiltotta:";
 
 /* It says that a ad or tracker was blocked. Think of it in context of 'A tracker X was blocked' */
@@ -1672,8 +1672,8 @@
 /* Header text, under it we display blocked items from last week */
 "privacyHub.lastWeekHeader" = "Előző hét";
 
-/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Brave Shields on 42 sites' */
-"privacyHub.mostFrequentTrackerAndAdBody" = "A Brave-védelem **%2$lld** oldalon blokkolta a következőt: **%1$@**";
+/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Crux Shields on 42 sites' */
+"privacyHub.mostFrequentTrackerAndAdBody" = "A Crux-védelem **%2$lld** oldalon blokkolta a következőt: **%1$@**";
 
 /* Title under which we display a tracker which was most frequently detected by our ad blocking mechanism. */
 "privacyHub.mostFrequentTrackerAndAdTitle" = "Leggyakoribb tracker& hirdetés";
@@ -1691,7 +1691,7 @@
 "privacyHub.notificationCalloutButtonText" = "Értesítések bekapcsolása";
 
 /* Message of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
-"privacyHub.notificationMessage" = "Összefoglaló a Brave védelmi műveleteiről az Ön e heti online tevékenysége során.";
+"privacyHub.notificationMessage" = "Összefoglaló a Crux védelmi műveleteiről az Ön e heti online tevékenysége során.";
 
 /* Title of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
 "privacyHub.notificationTitle" = "Heti adatvédelmi jelentés";
@@ -1705,7 +1705,7 @@
 /* Text of a disclaimer that explains how the data for generating privacy reprots is stored. */
 "privacyHub.privacyReportsDisclaimer" = "Az Adatvédelmi központ adatait az alkalmazás helyben tárolja, és soha nem küldi el senkinek.";
 
-/* Title of main privacy hub screen. This screen shows various stats caught by Brave's ad blockers. */
+/* Title of main privacy hub screen. This screen shows various stats caught by Crux's ad blockers. */
 "privacyHub.privacyReportsTitle" = "Adatvédelmi központ";
 
 /* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which website had the most tracker per visit, example usage: 'example.com had an average of 10 trackers & ads blocked per visit ' */
@@ -1714,22 +1714,22 @@
 /* Title of a website that contained the most trackers per visit. */
 "privacyHub.riskiestWebsiteTitle" = "Webhely a legtöbb nyomkövetővel";
 
-/* This text explains a setting that lets Brave monitor blocked network requests */
+/* This text explains a setting that lets Crux monitor blocked network requests */
 "privacyHub.settingsEnableShieldsFooter" = "Az Adatvédelmi központ megmutatja a Védelem által blokkolt elemek számát. A beállítás nem érinti a Védelem számlálóját az Új lap oldalon. A privát ablakokban végzett tevékenység nem számít bele a védelmi adatokba.";
 
-/* Title of a setting that lets Brave monitor blocked network requests */
+/* Title of a setting that lets Crux monitor blocked network requests */
 "privacyHub.settingsEnableShieldsTitle" = "Védelmi adatok megjelenítése";
 
-/* This text explains a setting that lets Brave monitor blocked network requests captured by Brave VPN */
+/* This text explains a setting that lets Crux monitor blocked network requests captured by Crux VPN */
 "privacyHub.settingsEnableVPNAlertsFooter" = "A beállítás csak akkor érvényes, ha VPN-előfizetést vásárolt.";
 
-/* Title of a setting that lets Brave monitor blocked network requests captured by Brave VPN */
+/* Title of a setting that lets Crux monitor blocked network requests captured by Crux VPN */
 "privacyHub.settingsEnableVPNAlertsTitle" = "VPN-figyelmeztetések megjelenítése";
 
 /* This text explains what the button to clear datain the Privacy Hub is for. */
 "privacyHub.settingsSlearDataFooter" = "Visszaállítja a Védelem összes blokkolási számlálóját.";
 
-/* Button that lets user clear all blocked requests and vpn alerts data that Brave captured for them. */
+/* Button that lets user clear all blocked requests and vpn alerts data that Crux captured for them. */
 "privacyHub.settingsSlearDataTitle" = "Védelem adatainak törlése";
 
 /* This label says shields, as a source of by what a resource was blocked. Think of it in context of 'Blocked by Shields' */
@@ -1757,15 +1757,15 @@
 "privacyHub.vpnAlertRegularTrackerTypeSingular" = "Nyomkövető vagy hirdetés";
 
 /* Section title, this section displays vpn alerts: items which the vpn managed to block on users behalf. */
-"privacyHub.vpnAlertsHeader" = "Brave-tűzfal + VPN-figyelmeztetések";
+"privacyHub.vpnAlertsHeader" = "Crux-tűzfal + VPN-figyelmeztetések";
 
-/* This label says about Brave VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
+/* This label says about Crux VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
 "privacyHub.vpnLabel" = "Tűzfal + VPN";
 
 /* It shows a total count of items blocked by our VPN shields */
 "privacyHub.vpvnAlertsTotalCount" = "Teljes szám";
 
-/* Show Brave Browser Privacy Policy page from the Privacy section in the settings. */
+/* Show Crux Browser Privacy Policy page from the Privacy section in the settings. */
 "PrivacyPolicy" = "Adatvédelmi szabályzat";
 
 /* Private button title */
@@ -1781,10 +1781,10 @@
 "PrivateBrowsingOnlyWarning" = "A Csak privát böngészés mód bezárja az összes aktuális lapot, és kijelentkezteti Önt az összes webhelyről.";
 
 /* Private tab details */
-"PrivateTabBody" = "A Brave nem menti el a privát lapokat, de ezek nem teszik Önt névtelenné az interneten. A privát lapon meglátogatott webhelyek nem jelennek meg az előzményekben, és a cookie-jaik mindig eltűnnek, amikor bezárja őket – a Brave-ben nem marad nyomuk. A letöltések azonban mentésre kerülnek.\nMobilszolgáltatója (vagy annak a Wi-Fi-hálózatnak vagy VPN-nek a tulajdonosa, amelyhez csatlakozik) láthatja, hogy mely webhelyeket keresi fel, és ezek a webhelyek megtudják nyilvános IP-címét, még a Privát lapokon is.";
+"PrivateTabBody" = "A Crux nem menti el a privát lapokat, de ezek nem teszik Önt névtelenné az interneten. A privát lapon meglátogatott webhelyek nem jelennek meg az előzményekben, és a cookie-jaik mindig eltűnnek, amikor bezárja őket – a Crux-ben nem marad nyomuk. A letöltések azonban mentésre kerülnek.\nMobilszolgáltatója (vagy annak a Wi-Fi-hálózatnak vagy VPN-nek a tulajdonosa, amelyhez csatlakozik) láthatja, hogy mely webhelyeket keresi fel, és ezek a webhelyek megtudják nyilvános IP-címét, még a Privát lapokon is.";
 
 /* Private tab detail text */
-"PrivateTabDetails" = "A Privát lapok használata csak azt változtatja meg, amit a Brave az Ön eszközén végez, mások viselkedését nem.\n\nA webhelyek mindig megismerik az Ön IP-címét, amikor meglátogatja őket. Ebből gyakran kitalálják, hogy nagyjából hol van – jellemzően a várost. Néha ez a helymeghatározás sokkal pontosabb lehet. A webhelyek mindent tudnak, amit kifejezetten elmond nekik, például a keresési kifejezéseket. Ha bejelentkezik egy webhelyre, tudni fogják, hogy Ön a fiók tulajdonosa. A Privát lapok bezárásakor továbbra is ki lesz jelentkezve, mert a Brave eldobja a cookie-t, amely bejelentkezve tartja Önt.\n\nBárki, aki csatlakoztatja Önt az internethez (az Ön internetszolgáltatója), láthatja az összes hálózati tevékenységét. Ez gyakran az Ön mobilszolgáltatója. Ha Wi-Fi hálózathoz csatlakozik, akkor ez a hálózat tulajdonosa, ha pedig VPN-t használ, akkor az, aki a VPN-t futtatja. Internetszolgáltatója láthatja, hogy mely webhelyeket keresi fel, amikor felkeresi azokat. Ha ezek a webhelyek HTTPS-t használnak, akkor nem tehetnek többet, mint megtippelik, hogy mit csinál ezeken a webhelyeken. Viszont ha egy webhely csak HTTP-t használ, akkor az internetszolgáltató mindent láthat: a keresési kifejezéseket, az olvasott oldalakat és a követett linkeket.\n\nHa egy munkáltató kezeli az eszközt, akkor azt is nyomon követheti, hogy Ön mit csinál vele. A Privát lapok használata valószínűleg nem akadályozza meg őket abban, hogy tudják, mely webhelyeket kereste fel. Valaki más, aki hozzáfér az eszközéhez, szintén telepíthetett olyan szoftvert, amely figyeli az Ön tevékenységét, és a Privát lapok sem védenek meg ettől.";
+"PrivateTabDetails" = "A Privát lapok használata csak azt változtatja meg, amit a Crux az Ön eszközén végez, mások viselkedését nem.\n\nA webhelyek mindig megismerik az Ön IP-címét, amikor meglátogatja őket. Ebből gyakran kitalálják, hogy nagyjából hol van – jellemzően a várost. Néha ez a helymeghatározás sokkal pontosabb lehet. A webhelyek mindent tudnak, amit kifejezetten elmond nekik, például a keresési kifejezéseket. Ha bejelentkezik egy webhelyre, tudni fogják, hogy Ön a fiók tulajdonosa. A Privát lapok bezárásakor továbbra is ki lesz jelentkezve, mert a Crux eldobja a cookie-t, amely bejelentkezve tartja Önt.\n\nBárki, aki csatlakoztatja Önt az internethez (az Ön internetszolgáltatója), láthatja az összes hálózati tevékenységét. Ez gyakran az Ön mobilszolgáltatója. Ha Wi-Fi hálózathoz csatlakozik, akkor ez a hálózat tulajdonosa, ha pedig VPN-t használ, akkor az, aki a VPN-t futtatja. Internetszolgáltatója láthatja, hogy mely webhelyeket keresi fel, amikor felkeresi azokat. Ha ezek a webhelyek HTTPS-t használnak, akkor nem tehetnek többet, mint megtippelik, hogy mit csinál ezeken a webhelyeken. Viszont ha egy webhely csak HTTP-t használ, akkor az internetszolgáltató mindent láthat: a keresési kifejezéseket, az olvasott oldalakat és a követett linkeket.\n\nHa egy munkáltató kezeli az eszközt, akkor azt is nyomon követheti, hogy Ön mit csinál vele. A Privát lapok használata valószínűleg nem akadályozza meg őket abban, hogy tudják, mely webhelyeket kereste fel. Valaki más, aki hozzáfér az eszközéhez, szintén telepíthetett olyan szoftvert, amely figyeli az Ön tevékenységét, és a Privát lapok sem védenek meg ettől.";
 
 /* Private tab information link */
 "PrivateTabLink" = "További információ a privát lapokról.";
@@ -1834,8 +1834,8 @@
 /* Accessibility text for an icon button which will translate the current page in QuickView mode. */
 "quickview.translate.accessibility.label" = "Fordítás engedélyezése";
 
-/* Open the App Store to rate Brave. */
-"RateBrave" = "Értékeld a Brave-et";
+/* Open the App Store to rate Crux. */
+"RateBrave" = "Értékeld a Crux-et";
 
 /* Accessibility label for button increasing font size in display settings of reader mode */
 "ReaderModeBiggerFontButtonAccessibilityLabel" = "Szövegméret növelése";
@@ -1864,13 +1864,13 @@
 /* Accessibility hint for the font type buttons in reader mode display settings */
 "ReaderModeFontTypeButtonAccessibilityHint" = "Módosítja a betűtípust.";
 
-/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Brave reader mode from another app. */
+/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Crux reader mode from another app. */
 "ReaderModeLoadingContentDisplayText" = "Tartalom betöltése…";
 
-/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
+/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
 "ReaderModeLoadOriginalLinkText" = "Eredeti oldal betöltése";
 
-/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
+/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
 "ReaderModePageCantShowDisplayText" = "Az oldal nem jeleníthető meg Olvasónézetben.";
 
 /* Title of a bar that show up when you enter reader mode. */
@@ -2000,40 +2000,40 @@
 "RestoreTabNegativeButtonTitle" = "Nem";
 
 /* Restore Tabs Prompt Description */
-"RestoreTabOnCrashAlertMessage" = "A Brave sajnos összeomlott, vagy nem záródott be megfelelően.\nVisszaállítja a korábbi lapokat?";
+"RestoreTabOnCrashAlertMessage" = "A Crux sajnos összeomlott, vagy nem záródott be megfelelően.\nVisszaállítja a korábbi lapokat?";
 
 /* Restore Tabs Prompt Title */
-"RestoreTabOnCrashAlertTitle" = "A Brave váratlanul bezárult.";
+"RestoreTabOnCrashAlertTitle" = "A Crux váratlanul bezárult.";
 
-/* Displayed when Brave Rewards is disabled */
-"rewards.disabledBody" = "A bekapcsolással segíthet támogatni a Brave-et és a BAT közösséget.";
+/* Displayed when Crux Rewards is disabled */
+"rewards.disabledBody" = "A bekapcsolással segíthet támogatni a Crux-et és a BAT közösséget.";
 
 /* Displayed in the status container when rewards is disabled */
-"rewards.disabledStatusBody" = "A Brave-jutalmak használata segít támogatni a Brave-et és a BAT közösséget.";
+"rewards.disabledStatusBody" = "A Crux-jutalmak használata segít támogatni a Crux-et és a BAT közösséget.";
 
-/* Displayed when Brave Rewards is enabled */
-"rewards.enabledBody" = "Ön segít támogatni a Brave-et és a BAT-közösséget.";
+/* Displayed when Crux Rewards is enabled */
+"rewards.enabledBody" = "Ön segít támogatni a Crux-et és a BAT-közösséget.";
 
 /* Displayed in the status container when rewards is enabled but you're not currently supporting any publishers (0 AC count) */
-"rewards.enabledStatusBody" = "Köszönjük, hogy segít támogatni a Brave-et és a BAT közösséget!";
+"rewards.enabledStatusBody" = "Köszönjük, hogy segít támogatni a Crux-et és a BAT közösséget!";
 
-/* Message of a confirmation dialog shown before resetting Brave Rewards */
-"rewards.settingsResetConfirmationMessage" = "A visszaállítással a jelenlegi Brave jutalmak profilja törlődik, és a Brave jutalmak többé nem lesznek engedélyezve.";
+/* Message of a confirmation dialog shown before resetting Crux Rewards */
+"rewards.settingsResetConfirmationMessage" = "A visszaállítással a jelenlegi Crux jutalmak profilja törlődik, és a Crux jutalmak többé nem lesznek engedélyezve.";
 
-/* Title of a confirmation dialog shown before resetting Brave Rewards */
-"rewards.settingsResetConfirmationTitle" = "Brave Rewards újraállítása";
+/* Title of a confirmation dialog shown before resetting Crux Rewards */
+"rewards.settingsResetConfirmationTitle" = "Crux Rewards újraállítása";
 
-/* Title of a button that resets the user's Brave Rewards profile */
+/* Title of a button that resets the user's Crux Rewards profile */
 "rewards.settingsResetTitle" = "Alapállapot";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleMessage" = "Segítsen támogatni a Brave-et és a BAT közösséget a Brave-jutalmak engedélyezése és a Brave hirdetések megtekintése révén.";
+"rewards.settingsToggleMessage" = "Segítsen támogatni a Crux-et és a BAT közösséget a Crux-jutalmak engedélyezése és a Crux hirdetések megtekintése révén.";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleTitle" = "Brave jutalmak engedélyezése";
+"rewards.settingsToggleTitle" = "Crux jutalmak engedélyezése";
 
 /* Displayed under verified publishers */
-"rewards.supportingPublisher" = "Ez a Brave tartalomkészítők által ellenőrzött tartalomkészítő";
+"rewards.supportingPublisher" = "Ez a Crux tartalomkészítők által ellenőrzött tartalomkészítő";
 
 /* Displayed next to a number representing the total number of publishers supported */
 "rewards.totalSupportedCount" = "Azon tartalomkészítők száma, akiket Ön segít támogatni ebben a hónapban.";
@@ -2060,7 +2060,7 @@
 "RewardsInternalsContributionAmount" = "Hozzájárulás összege";
 
 /* No comment provided by engineer. */
-"RewardsInternalsContributionProcessorBraveTokens" = "Brave-tokenek";
+"RewardsInternalsContributionProcessorBraveTokens" = "Crux-tokenek";
 
 /* No comment provided by engineer. */
 "RewardsInternalsContributionProcessorNone" = "Nincs";
@@ -2182,7 +2182,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsShare" = "Megosztás";
 
-/* 'Rewards' as in 'Brave Rewards' */
+/* 'Rewards' as in 'Crux Rewards' */
 "RewardsInternalsShareInternalsTitle" = "A Jutalmak belső elemeinek megosztása";
 
 /* No comment provided by engineer. */
@@ -2200,7 +2200,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsSupported" = "Támogatott";
 
-/* 'Rewards' as in 'Brave Rewards' */
+/* 'Rewards' as in 'Crux Rewards' */
 "RewardsInternalsTitle" = "Jutalmak belső elemei";
 
 /* No comment provided by engineer. */
@@ -2321,24 +2321,24 @@
 "searchSuggestionsSubtitle" = "Szeretné engedélyezni a keresési javaslatokat?";
 
 /* Title of an action that allows user to perform a one-click web search for selected text */
-"SearchWithBrave" = "Keresés a Brave-vel";
+"SearchWithBrave" = "Keresés a Crux-vel";
 
 /* No comment provided by engineer. */
 "sendButtonTitle" = "Küldés";
 
 /* Message displayed in the crash dialog above the buttons used to select when sending reports */
-"SendCrashReportAlertMessage" = "Elküldi az összeomlási jelentést, hogy a Brave kijavíthassa a problémát?";
+"SendCrashReportAlertMessage" = "Elküldi az összeomlási jelentést, hogy a Crux kijavíthassa a problémát?";
 
 /* Title for prompt displayed to user after the app crashes */
-"SendCrashReportAlertTitle" = "Hoppá! A Brave összeomlott";
+"SendCrashReportAlertTitle" = "Hoppá! A Crux összeomlott";
 
 /* Used as a button label for crash dialog prompt */
 "SendReportButtonTitle" = "Jelentés küldése";
 
-/* A callout that explains how to set Brave as the default browser. This is a markdown string, the ** is for bold. */
-"setDefaultBrowserCalloutTitle" = "**Állítsa be a Brave-et alapértelmezett böngészőként, és blokkolja a hirdetéseket minden meglátogatott oldalon.** Koppintson ide a Beállítások megnyitásához, és állítsa be a Brave-et alapértelmezettként.";
+/* A callout that explains how to set Crux as the default browser. This is a markdown string, the ** is for bold. */
+"setDefaultBrowserCalloutTitle" = "**Állítsa be a Crux-et alapértelmezett böngészőként, és blokkolja a hirdetéseket minden meglátogatott oldalon.** Koppintson ide a Beállítások megnyitásához, és állítsa be a Crux-et alapértelmezettként.";
 
-/* Settings item to set the Brave as a default browser on the iOS device. */
+/* Settings item to set the Crux as a default browser on the iOS device. */
 "setDefaultBrowserSettingsCell" = "Beállítás alapértelmezett böngészőként";
 
 /* No comment provided by engineer. */
@@ -2360,7 +2360,7 @@
 "settings.autocloseTabsSetting" = "Lapok bezárása";
 
 /* Description of autoclose tabs feature. */
-"settings.autocloseTabsSettingFooter" = "Annak engedélyezése, hogy a Brave automatikusan bezárja a közelmúltban nem megtekintett lapokat.";
+"settings.autocloseTabsSettingFooter" = "Annak engedélyezése, hogy a Crux automatikusan bezárja a közelmúltban nem megtekintett lapokat.";
 
 /* Description beside the toggle for blocking YouTube distracting elements */
 "settings.blockYouTubeDistractingElementsDesc" = "Zavaró elemek letiltása a YouTube-on";
@@ -2392,8 +2392,8 @@
 /* Setting title for 'Media' sections. Media section offerts various options to manipulate media playback */
 "settings.media.rootSetting" = "Média";
 
-/* A toggle label which lets the user always open YouTube urls in Brave */
-"settings.openYouTubeInBrave" = "YouTube-hivatkozások megnyitása a Brave-ben";
+/* A toggle label which lets the user always open YouTube urls in Crux */
+"settings.openYouTubeInBrave" = "YouTube-hivatkozások megnyitása a Crux-ben";
 
 /* No comment provided by engineer. */
 "settings.privacy.screenTimeSetting" = "Böngészési idő engedélyezése";
@@ -2411,13 +2411,13 @@
 "settings.sendCrashReportsTitle" = "Összeomlási jelentések küldése";
 
 /* Description to explain the daily usage ping toggle */
-"settings.sendUsagePingDescription" = "Ez a privát értesítés lehetővé teszi a Brave számára, hogy megbecsülje az aktív felhasználók számát.";
+"settings.sendUsagePingDescription" = "Ez a privát értesítés lehetővé teszi a Crux számára, hogy megbecsülje az aktív felhasználók számát.";
 
 /* Title to explain the daily usage ping toggle */
-"settings.sendUsagePingTitle" = "Napi használatról szóló értesítések automatikus küldése a Brave-be";
+"settings.sendUsagePingTitle" = "Napi használatról szóló értesítések automatikus küldése a Crux-be";
 
 /* Markdown formatted description under the settings toggle that enables Sponsored Ads. %@ is replaced by a URL and should not be localized. */
-"settings.sponsoredAdsEnabledDescription" = "Támogassa a Brave küldetését, hogy egy független, felhasználó-központú webet építsen a szponzorált hirdetésekkel. A hirdetések teljesítményét privát módon mérjük, anélkül, hogy azonosítanánk Önt. [További információ](%@)";
+"settings.sponsoredAdsEnabledDescription" = "Támogassa a Crux küldetését, hogy egy független, felhasználó-központú webet építsen a szponzorált hirdetésekkel. A hirdetések teljesítményét privát módon mérjük, anélkül, hogy azonosítanánk Önt. [További információ](%@)";
 
 /* Title of the settings toggle that enables Sponsored Ads */
 "settings.sponsoredAdsEnabledTitle" = "Szponzorált hirdetések engedélyezése";
@@ -2480,7 +2480,7 @@
 "shieldEducation.shareTheNewsTitle" = "Ossza meg a hírt";
 
 /* Subtitle for Shield Education Tracker Ad Warning */
-"shieldEducation.trackerAdWarningSubTitle" = "A Brave-védelem épp segített megvédeni az Ön adatait.";
+"shieldEducation.trackerAdWarningSubTitle" = "A Crux-védelem épp segített megvédeni az Ön adatait.";
 
 /* Subtitle for Shield Education Tracker Count Share */
 "shieldEducation.trackerCountShareSubtitle" = "Gratulálunk, Ön igazán különleges!";
@@ -2494,8 +2494,8 @@
 /* Title for Shield Education Tracker Video Ad Block */
 "shieldEducation.videoAdBlockTitle" = "A reklámok blokkolva vannak, míg videót nézel ezen az oldalon.";
 
-/* Title for the Brave Wallet shortcut. Brave Wallet is the name of a product and should not be translated */
-"shortcut.braveWallet" = "Brave Wallet";
+/* Title for the Crux Wallet shortcut. Crux Wallet is the name of a product and should not be translated */
+"shortcut.braveWallet" = "Crux Wallet";
 
 /* Title for the private tab shortcut. */
 "shortcut.privateTab" = "Privát fül";
@@ -2516,7 +2516,7 @@
 "ShortcutItemTitleQRCode" = "QR-kód beolvasása";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeBraveNewsDescription" = "A Brave-hírek megnyitása és a mai nap legfontosabb híreinek megtekintése";
+"shortcuts.activityTypeBraveNewsDescription" = "A Crux-hírek megnyitása és a mai nap legfontosabb híreinek megtekintése";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeClearHistoryDescription" = "Új böngészőlap megnyitása és az összes privát böngészési előzményadat törlése";
@@ -2525,7 +2525,7 @@
 "shortcuts.activityTypeClearHistorySuggestedPhrase" = "Böngészési előzmények törlése";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeClearHistoryTitle" = "A Brave böngészési előzményeinek törlése";
+"shortcuts.activityTypeClearHistoryTitle" = "A Crux böngészési előzményeinek törlése";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeEnableVPNDescription" = "Új böngészőlap megnyitása és a VPN engedélyezése";
@@ -2534,7 +2534,7 @@
 "shortcuts.activityTypeEnableVPNSuggestedPhrase" = "VPN engedélyezése";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeEnableVPNTitle" = "A Brave böngésző megnyitása és a VPN engedélyezése";
+"shortcuts.activityTypeEnableVPNTitle" = "A Crux böngésző megnyitása és a VPN engedélyezése";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeNewPrivateTabSuggestedPhrase" = "Új privát lap megnyitása";
@@ -2555,13 +2555,13 @@
 "shortcuts.activityTypeOpenBookmarksSuggestedPhrase" = "A Könyvjelzők megnyitása";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBookmarksTitle" = "A Brave böngésző könyvjelzőinek megnyitása";
+"shortcuts.activityTypeOpenBookmarksTitle" = "A Crux böngésző könyvjelzőinek megnyitása";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveNewsTitle" = "A Brave-hírek megnyitása";
+"shortcuts.activityTypeOpenBraveNewsTitle" = "A Crux-hírek megnyitása";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "A Brave-hírek megnyitása";
+"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "A Crux-hírek megnyitása";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenHistoryListDescription" = "A Böngészési előzmények képernyő megnyitása";
@@ -2570,7 +2570,7 @@
 "shortcuts.activityTypeOpenHistoryListSuggestedPhrase" = "A Böngészési előzmények megnyitása";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenHistoryListTitle" = "A Brave böngészési előzményeinek megnyitása";
+"shortcuts.activityTypeOpenHistoryListTitle" = "A Crux böngészési előzményeinek megnyitása";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenPlaylistDescription" = "A lejátszási listán szereplő videók lejátszásának megkezdése";
@@ -2582,7 +2582,7 @@
 "shortcuts.activityTypeOpenPlaylistTitle" = "Lejátszási lista megnyitása";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenSyncedTabsDescription" = "A más eszközökön megnyitott Brave-lapok megnyitása";
+"shortcuts.activityTypeOpenSyncedTabsDescription" = "A más eszközökön megnyitott Crux-lapok megnyitása";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenSyncedTabsSuggestedPhrase" = "Más eszközökön nyitott lapok megnyitása";
@@ -2591,7 +2591,7 @@
 "shortcuts.activityTypeOpenSyncedTabsTitle" = "Más eszközökön nyitott lapok megnyitása";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeTabDescription" = "Biztonságos webes keresés megkezdése a Brave segítségével";
+"shortcuts.activityTypeTabDescription" = "Biztonságos webes keresés megkezdése a Crux segítségével";
 
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenBookmarkSuggestedPhrase" = "Könyvjelző webhelyének megnyitása";
@@ -2602,8 +2602,8 @@
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenWebsiteSuggestedPhrase" = "Webhely megnyitása";
 
-/* Description for opening Brave Settings for altering Siri shortcut. */
-"shortcuts.shortcutOpenApplicationSettingsDescription" = "Ez a lehetőség megnyitja a Brave beállításait. A Siri beállításainak módosításához válassza a „Siri& keresés” menüpontot, és szabja személyre a beállításokat.";
+/* Description for opening Crux Settings for altering Siri shortcut. */
+"shortcuts.shortcutOpenApplicationSettingsDescription" = "Ez a lehetőség megnyitja a Crux beállításait. A Siri beállításainak módosításához válassza a „Siri& keresés” menüpontot, és szabja személyre a beállításokat.";
 
 /* Button title that open application settings */
 "shortcuts.shortcutOpenApplicationSettingsTitle" = "Beállítások megnyitása";
@@ -2615,7 +2615,7 @@
 "shortcuts.shortcutSettingsClearBrowserHistoryTitle" = "Böngészési előzmények törlése";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsEnableVPNDescription" = "Parancsikonok használata a Brave-VPN engedélyezéséhez a Siri – Voice Assistant segítségével";
+"shortcuts.shortcutSettingsEnableVPNDescription" = "Parancsikonok használata a Crux-VPN engedélyezéséhez a Siri – Voice Assistant segítségével";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsEnableVPNTitle" = "VPN engedélyezése";
@@ -2626,11 +2626,11 @@
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenBookmarksTitle" = "A Könyvjelzők megnyitása";
 
-/* Description of Open Brave News Siri Shortcut in Settings Screen */
-"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Parancsikonok használata egy új lap megnyitásához& a Brave-hírfolyam megjelenítéséhez a Siri – Voice Assistant segítségével";
+/* Description of Open Crux News Siri Shortcut in Settings Screen */
+"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Parancsikonok használata egy új lap megnyitásához& a Crux-hírfolyam megjelenítéséhez a Siri – Voice Assistant segítségével";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "A Brave-hírek megnyitása";
+"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "A Crux-hírek megnyitása";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenHistoryListDescription" = "Parancsikonok használata a Böngészési előzmények képernyő megnyitásához a Siri – Voice Assistant segítségével";
@@ -2693,10 +2693,10 @@
 "SiteAndShieldsSettings" = "Webhely és pajzsok beállításai";
 
 /* Title used when in warning pop-over when domain specific data save appears */
-"socialSharing.domainSpecificDataSavedTitle" = "Minden nap spórolok az adatforgalmon, amikor a Brave-vel böngészek az interneten.";
+"socialSharing.domainSpecificDataSavedTitle" = "Minden nap spórolok az adatforgalmon, amikor a Crux-vel böngészek az interneten.";
 
-/* Text used for social sharing together with Brave Shield values */
-"socialSharing.shareDescriptionTitle" = "Minden nap spórolok az adatforgalmon, amikor a Brave-vel böngészek az interneten.";
+/* Text used for social sharing together with Crux Shield values */
+"socialSharing.shareDescriptionTitle" = "Minden nap spórolok az adatforgalmon, amikor a Crux-vel böngészek az interneten.";
 
 /* Open search section of settings */
 "StandardTabSearch" = "Szabványos fül";
@@ -2813,7 +2813,7 @@
 "sync.deleteAccount" = "Szinkronizálási fiók törlése";
 
 /* Part 1 Description for Alert used action Delete Sync Account. */
-"sync.deleteAccountAlertDescriptionPart1" = "Ha törli a fiókját, azzal eltávolítja a Brave szerverein található titkosított adatait, és letiltja a Szinkronizálást az összes csatlakoztatott eszközén.";
+"sync.deleteAccountAlertDescriptionPart1" = "Ha törli a fiókját, azzal eltávolítja a Crux szerverein található titkosított adatait, és letiltja a Szinkronizálást az összes csatlakoztatott eszközén.";
 
 /* Part 2 Description for Alert used action Delete Sync Account. */
 "sync.deleteAccountAlertDescriptionPart2" = "Az ezeken az eszközökön helyileg tárolt adatokat azonban ezúton nem törli.";
@@ -2822,13 +2822,13 @@
 "sync.deleteAccountAlertTitle" = "Szinkronizálási fiók törlése";
 
 /* Sync Error Description */
-"sync.deprecatedVersionError" = "Úgy tűnik, ezt a kódot a Brave régebbi verzióját használó eszközön hozták létre. Frissítsen a legújabb Brave-verzióra a másik eszközén, majd hozzon létre új szinkronizálási kódot.";
+"sync.deprecatedVersionError" = "Úgy tűnik, ezt a kódot a Crux régebbi verzióját használó eszközön hozták létre. Frissítsen a legújabb Crux-verzióra a másik eszközén, majd hozzon létre új szinkronizálási kódot.";
 
 /* The message displayed in alert when a there is a problem with fetching devices */
 "sync.deviceFetchErrorAlertDescription" = "Hiba történt a szinkronizálási láncban szereplő eszközök lekérése közben.";
 
 /* Message for alert when the user has restored their device from a backup */
-"sync.deviceRestoreDetectedMessage" = "Úgy tűnik, az eszközt egy biztonsági mentésből állították vissza, ami problémát okozhat a Brave Sync működésében. A szinkronizálás folytatásához állítsa vissza, majd csatlakozzon újra a szinkronlánchoz.";
+"sync.deviceRestoreDetectedMessage" = "Úgy tűnik, az eszközt egy biztonsági mentésből állították vissza, ami problémát okozhat a Crux Sync működésében. A szinkronizálás folytatásához állítsa vissza, majd csatlakozzon újra a szinkronlánchoz.";
 
 /* Title for alert when the user has restored their device from a backup */
 "sync.deviceRestoreDetectedTitle" = "Visszaállítás észlelve";
@@ -2918,7 +2918,7 @@
 "sync.removeDeviceDefaultName" = "Készülék";
 
 /* Message for removing last device from Sync */
-"sync.removeLastDeviceMessage" = "A jelenleg szinkronizált adatok megmaradnak, de a Brave szinkronizálási gyorsítótárában lévő összes adat törlődik. Az eszközadatok ismételt szinkronizálásához új szinkronizálási láncot kell indítania.";
+"sync.removeLastDeviceMessage" = "A jelenleg szinkronizált adatok megmaradnak, de a Crux szinkronizálási gyorsítótárában lévő összes adat törlődik. Az eszközadatok ismételt szinkronizálásához új szinkronizálási láncot kell indítania.";
 
 /* Button name for removing last device from Sync */
 "sync.removeLastDeviceRemoveButtonName" = "Szinkronizálási lánc törlése";
@@ -2987,7 +2987,7 @@
 "sync.toDevice" = "Szinkronizálás eszközzel";
 
 /* Sync to existing device description */
-"sync.toDeviceDescription" = "A meglévő szinkronizált eszköz használatával nyissa meg a Brave beállításait, és kattintson a Beállítások -> Szinkronizálásra. Válassza az „Eszköz hozzáadása” lehetőséget, és olvassa be a képernyőn megjelenő kódot.";
+"sync.toDeviceDescription" = "A meglévő szinkronizált eszköz használatával nyissa meg a Crux beállításait, és kattintson a Beállítások -> Szinkronizálásra. Válassza az „Eszköz hozzáadása” lehetőséget, és olvassa be a képernyőn megjelenő kódot.";
 
 /* Description on popup when setting up a sync group fails */
 "sync.unableCreateGroup" = "Nem lehet szinkronizálni ezt az eszközt";
@@ -3002,7 +3002,7 @@
 "sync.validForTooLongError" = "Ez a kód érvénytelen. Ellenőrizze, hogy az eszköze idő- és időzóna-beállításai helyesek-e.";
 
 /* Sync settings welcome */
-"sync.welcome" = "A kezdéshez telepítsd minden szinkronizálni kívánt készülékre a Brave-et. Az összeláncolásukhoz indíts egy szinkronláncot, amellyel minden készülékedet biztonságosan összeláncolhatod.";
+"sync.welcome" = "A kezdéshez telepítsd minden szinkronizálni kívánt készülékre a Crux-et. Az összeláncolásukhoz indíts egy szinkronláncot, amellyel minden készülékedet biztonságosan összeláncolhatod.";
 
 /* Word count title */
 "sync.wordCount" = "Szavak száma: %i";
@@ -3034,11 +3034,11 @@
 /* A bullet point explaining the benefits of private browsing */
 "tabGrid.privateBrowsingInfoBulletOneTitle" = "Nem hagy nyomot a készülékén";
 
-/* A bullet point explaining the benefits of Brave VPN */
-"tabGrid.privateBrowsingInfoBulletThreeBody" = "A Brave VPN titkosítja és védi az online tevékenységét a Brave böngészőn kívül is.";
+/* A bullet point explaining the benefits of Crux VPN */
+"tabGrid.privateBrowsingInfoBulletThreeBody" = "A Crux VPN titkosítja és védi az online tevékenységét a Crux böngészőn kívül is.";
 
-/* A bullet point explaining the benefits of Brave VPN */
-"tabGrid.privateBrowsingInfoBulletThreeTitle" = "Brave VPN";
+/* A bullet point explaining the benefits of Crux VPN */
+"tabGrid.privateBrowsingInfoBulletThreeTitle" = "Crux VPN";
 
 /* A bullet point explaining that your browsing data is still visible to the users ISP, network observers, or your employer */
 "tabGrid.privateBrowsingInfoBulletTwoBody" = "Felhívjuk figyelmét, hogy – még privát ablak használata esetén is – böngészési tevékenysége látható maradhat az internetszolgáltatója, a hálózati megfigyelők vagy a munkaadója számára (ha munkahelyi eszközt vagy hálózatot használ).";
@@ -3110,7 +3110,7 @@
 "tabs.settings.autoOpenKeyboardTitle" = "Billentyűzet automatikus megnyitása";
 
 /* The description of the toggle for user to turn on open link in quick view mode. */
-"tabs.settings.openLinkInQuickViewModeDescription" = "Az Ask Brave és a Brave keresés linkjeinek megnyitása előnézeti lapokon";
+"tabs.settings.openLinkInQuickViewModeDescription" = "Az Ask Crux és a Crux keresés linkjeinek megnyitása előnézeti lapokon";
 
 /* The title of the toggle for user to turn on open link in quick view mode. */
 "tabs.settings.openLinkInQuickViewModeTitle" = "Gyorsnézeti lapok engedélyezése";
@@ -3232,14 +3232,14 @@
 /* No comment provided by engineer. */
 "TermsOfService" = "Szolgáltatási feltételek";
 
-/* Show Brave Browser TOS page from the Privacy section in the settings. */
+/* Show Crux Browser TOS page from the Privacy section in the settings. */
 "TermsOfUse" = "Használati feltételek";
 
 /* Text for button to share referral's QR code. */
 "themeQRCodeShareButton" = "Megosztás...";
 
 /* Title for QR popup encouraging users to share the code with their friends. */
-"themeQRCodeShareTitle" = "Oszd meg a Brave-et barátaiddal!";
+"themeQRCodeShareTitle" = "Oszd meg a Crux-et barátaiddal!";
 
 /* Selection to automatically color/style the user interface. */
 "ThemesAutomaticOption" = "Automatikus";
@@ -3278,13 +3278,13 @@
 "today.addSourceNoFeedsFoundMessage" = "Elnézést, ez a csatornacím nem rendelkezik tartalommal.";
 
 /* The action title displayed in the iOS share menu */
-"today.addSourceShareTitle" = "Forrás hozzáadása a Brave-hírekhez";
+"today.addSourceShareTitle" = "Forrás hozzáadása a Crux-hírekhez";
 
 /* A header title shown above a button that will allow the user to fetch RSS feeds for a website they have typed in */
 "today.availableRSSFeedsHeaderTitle" = "Elérhető RSS-hírcsatornák";
 
 /* The name of the feature */
-"today.braveToday" = "Brave News";
+"today.braveToday" = "Crux News";
 
 /* The name of the feature in settings */
 "today.braveToday.title" = "Hírek";
@@ -3307,13 +3307,13 @@
 /* No comment provided by engineer. */
 "today.deals" = "Ajánlatok";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
-"today.disabledAlertBody" = "A Brave-hírekben innentől nem jelenik meg tartalom a következőtől: %@";
+/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+"today.disabledAlertBody" = "A Crux-hírekben innentől nem jelenik meg tartalom a következőtől: %@";
 
 /* No comment provided by engineer. */
 "today.disabledAlertTitle" = "Kikapcsolva";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
 "today.disablePublisherContent" = "Tartalom elrejtése innen: %@";
 
 /* No comment provided by engineer. */
@@ -3322,11 +3322,11 @@
 /* No comment provided by engineer. */
 "today.emptyFeedTitle" = "Nincs megjeleníthető cikk";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
 "today.enablePublisherContent" = "Tartalom engedélyezése innen: %@";
 
 /* No comment provided by engineer. */
-"today.errorGeneralBody" = "A Brave-hírekkel jelenleg problémák tapasztalhatók. Próbálja újra.";
+"today.errorGeneralBody" = "A Crux-hírekkel jelenleg problémák tapasztalhatók. Próbálja újra.";
 
 /* No comment provided by engineer. */
 "today.errorGeneralTitle" = "Hoppá…";
@@ -3352,20 +3352,20 @@
 /* The header above the list of insecure sources */
 "today.insecureSourcesHeader" = "Nem biztonságos források – Saját felelősségére adja hozzá";
 
-/* Shown above a button that turns on the "Brave News" product in the app. by sources & feeds they mean websites & blogs. */
-"today.introCardBody" = "Kövesse kedvenc forrásait egyetlen hírfolyamban. Csak nyisson meg egy lapot a Brave-ben, görgessen le, és… íme!\nA Brave-hírek privát, anonimizált hirdetésekkel támogatott szolgáltatás.";
+/* Shown above a button that turns on the "Crux News" product in the app. by sources & feeds they mean websites & blogs. */
+"today.introCardBody" = "Kövesse kedvenc forrásait egyetlen hírfolyamban. Csak nyisson meg egy lapot a Crux-ben, görgessen le, és… íme!\nA Crux-hírek privát, anonimizált hirdetésekkel támogatott szolgáltatás.";
 
-/* Shown above a button that turns on the "Brave News" product in the app. */
-"today.introCardTitle" = "A Brave-hírek bekapcsolásával egyetlen történetről sem marad le";
+/* Shown above a button that turns on the "Crux News" product in the app. */
+"today.introCardTitle" = "A Crux-hírek bekapcsolásával egyetlen történetről sem marad le";
 
 /* No comment provided by engineer. */
-"today.isEnabledToggleLabel" = "A Brave News mutatása";
+"today.isEnabledToggleLabel" = "A Crux News mutatása";
 
 /* No comment provided by engineer. */
 "today.learnMoreTitle" = "További tudnivalók az adatokról";
 
-/* 'Brave Offers' is a product name */
-"today.moreBraveOffers" = "További Brave ajánlatok";
+/* 'Crux Offers' is a product name */
+"today.moreBraveOffers" = "További Crux ajánlatok";
 
 /* No comment provided by engineer. */
 "today.noInternet" = "Nincs internetkapcsolat";
@@ -3389,19 +3389,19 @@
 "today.promoted" = "Promotált";
 
 /* Title for long press action sheet list which has item for rate / hide */
-"today.rateBraveCardActionSheetTitle" = "Értékelje a Brave-et az App Store-ban";
+"today.rateBraveCardActionSheetTitle" = "Értékelje a Crux-et az App Store-ban";
 
-/* Title for long press action that will hide Brave Rate Card */
+/* Title for long press action that will hide Crux Rate Card */
 "today.rateBraveCardHideActionTitle" = "Elrejtés";
 
 /* Button title / Title for long press action that will perform an action which open AppStore Rate screen */
-"today.rateBraveCardRateActionTitle" = "Értékeld a Brave-et";
+"today.rateBraveCardRateActionTitle" = "Értékeld a Crux-et";
 
-/* Subtitle shown on the Rate Brave Card */
+/* Subtitle shown on the Rate Crux Card */
 "today.rateBraveCardSubtitle" = "Mondja el, mit gondol!";
 
-/* Title shown on the Rate Brave Card */
-"today.rateBraveCardTitle" = "Tetszik a Brave?";
+/* Title shown on the Rate Crux Card */
+"today.rateBraveCardTitle" = "Tetszik a Crux?";
 
 /* No comment provided by engineer. */
 "today.refresh" = "Frissítés";
@@ -3428,7 +3428,7 @@
 "today.suggestedTitle" = "Javasolt";
 
 /* No comment provided by engineer. */
-"today.turnOnBraveToday" = "A Brave News bekapcsolása";
+"today.turnOnBraveToday" = "A Crux News bekapcsolása";
 
 /* A toggle title shown next to a source or channel that the user can unfollow. When tapped switches to 'Follow' */
 "today.unfollowToggleTitle" = "Leiratkozás";
@@ -3478,20 +3478,20 @@
 /* Title for error alert when a VCard contact file cannot be parsed or opened */
 "VCard.unableToOpenContactErrorTitle" = "Nem sikerült megnyitni a kontaktot";
 
-/* Version number of Brave shown in settings */
+/* Version number of Crux shown in settings */
 "VersionTemplate" = "%1$@. (%2$@) verzió";
 
 /* Label that says where to view an item. '%@' is a placeholder and will include things like 'Instagram', 'unsplash'. The full label will look like 'View  on Instagram'. */
 "ViewOn" = "Megtekintés itt: %@";
 
 /* Explanation for warning alert why the microphone access required. */
-"voice.search.microphone.description.required" = "A névtelen hangalapú keresés használatához engedélyezze a mikrofon-hozzáférést a Brave számára az iOS rendszerbeállításaiban.";
+"voice.search.microphone.description.required" = "A névtelen hangalapú keresés használatához engedélyezze a mikrofon-hozzáférést a Crux számára az iOS rendszerbeállításaiban.";
 
 /* Title for warning alert microphone access is required. */
 "voice.search.microphone.title.required" = "Mikrofon-hozzáférés szükséges";
 
 /* Disclaimer for screen to search using voice. */
-"voice.search.screen.disclaimer" = "A Brave nem tárolja és nem osztja meg hangalapú kereséseit.";
+"voice.search.screen.disclaimer" = "A Crux nem tárolja és nem osztja meg hangalapú kereséseit.";
 
 /* The date your wallet was created */
 "WalletCreationDate" = "Pénztárca létrehozási dátuma";

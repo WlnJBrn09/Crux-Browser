@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -39,7 +39,7 @@ const sampleTabs = [
       + 'once it runs out of room in the card',
     url: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript',
   },
-  { title: 'Brave Search', url: 'https://search.brave.com/' },
+  { title: 'Crux Search', url: 'https://search.brave.com/' },
   { title: 'GitHub – brave/brave-core', url: 'https://github.com/brave' },
 ]
 

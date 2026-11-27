@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -53,7 +53,7 @@ std::unique_ptr<KeyedService> BuildSettingsServiceOfferingToSavePasswords(
 }  // namespace
 
 // Tests that ChromePasswordManagerClient::IsFillingEnabled() and
-// IsSavingAndFillingEnabled() honor Brave's "Autofill passwords using Brave"
+// IsSavingAndFillingEnabled() honor Crux's "Autofill passwords using Crux"
 // setting (kBravePasswordManagerFillEnabled).
 // See https://github.com/brave/brave-browser/issues/19065.
 class BravePasswordManagerClientTest : public ChromeRenderViewHostTestHarness {
@@ -62,7 +62,7 @@ class BravePasswordManagerClientTest : public ChromeRenderViewHostTestHarness {
     ChromeRenderViewHostTestHarness::SetUp();
 
     // Meet all of upstream's conditions for filling and saving, so that the
-    // Brave setting is the only thing that can turn them off.
+    // Crux setting is the only thing that can turn them off.
     ProfilePasswordStoreFactory::GetInstance()->SetTestingFactory(
         GetBrowserContext(),
         base::BindRepeating(&password_manager::BuildPasswordStoreInterface<

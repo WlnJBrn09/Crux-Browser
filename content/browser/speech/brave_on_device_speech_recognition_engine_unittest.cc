@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Brave Authors. All rights reserved.
+// Copyright (c) 2026 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -203,7 +203,7 @@ TEST_F(BraveOnDeviceSpeechRecognitionEngineTest, NormalFlow) {
   session.SendResult("partial", /*is_final=*/false);
 
   // Upstream would report an empty result here, which ends recognition before
-  // the final result arrives. Brave closes the input stream instead, which is
+  // the final result arrives. Crux closes the input stream instead, which is
   // what makes the worker emit that result, and leaves the responder bound.
   base::test::TestFuture<void> stream_closed;
   session.stream_receiver().set_disconnect_handler(stream_closed.GetCallback());

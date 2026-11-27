@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,11 +15,11 @@ namespace request_otr {
 namespace p3a {
 
 inline constexpr char kSessionCountHistogramName[] =
-    "Brave.RequestOTR.SessionCount";
+    "Crux.RequestOTR.SessionCount";
 inline constexpr char kInterstitialDurationHistogramName[] =
-    "Brave.RequestOTR.InterstitialDuration";
+    "Crux.RequestOTR.InterstitialDuration";
 inline constexpr char kInterstitialShownHistogramName[] =
-    "Brave.RequestOTR.InterstitialShown";
+    "Crux.RequestOTR.InterstitialShown";
 
 void RegisterProfilePrefs(PrefRegistrySimple* registry);
 

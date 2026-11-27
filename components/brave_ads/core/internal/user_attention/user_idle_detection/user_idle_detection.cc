@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Brave Authors. All rights reserved.
+/* Copyright (c) 2023 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -25,7 +25,7 @@ UserIdleDetection::~UserIdleDetection() = default;
 void UserIdleDetection::OnNotifyUserDidBecomeActive(base::TimeDelta idle_time,
                                                     bool screen_was_locked) {
   if (!UserHasJoinedBraveRewards()) {
-    // User has not joined Brave Rewards, so we don't need to track idle time.
+    // User has not joined Crux Rewards, so we don't need to track idle time.
     return;
   }
 
@@ -39,7 +39,7 @@ void UserIdleDetection::OnNotifyUserDidBecomeActive(base::TimeDelta idle_time,
 
 void UserIdleDetection::OnNotifyUserDidBecomeIdle() {
   if (!UserHasJoinedBraveRewards()) {
-    // User has not joined Brave Rewards, so we don't need to track idle time.
+    // User has not joined Crux Rewards, so we don't need to track idle time.
     return;
   }
 

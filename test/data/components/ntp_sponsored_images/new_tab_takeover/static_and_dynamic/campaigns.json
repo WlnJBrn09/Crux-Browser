@@ -17,7 +17,7 @@
               "creativeInstanceId": "aa0b561e-9eed-4aaa-8999-5627bc6b14fd",
               "alt": "Some rich content",
               "companyName": "Rich Media NTT Creative",
-              "targetUrl": "https://brave.com",
+              "targetUrl": "https://crux.browser",
               "wallpaper": {
                 "type": "richMedia",
                 "relativeUrl": "aa0b561e-9eed-4aaa-8999-5627bc6b14fd/index.html"
@@ -27,7 +27,7 @@
               "creativeInstanceId": "3b36d1b7-5c9b-4625-9227-7c8e9fe6e0b4",
               "alt": "Some image content",
               "companyName": "Image NTT Creative",
-              "targetUrl": "https://brave.com",
+              "targetUrl": "https://crux.browser",
               "wallpaper": {
                 "type": "image",
                 "relativeUrl": "3b36d1b7-5c9b-4625-9227-7c8e9fe6e0b4/background.jpg",

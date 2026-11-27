@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,7 +21,7 @@ namespace brave_ads {
 //
 //   --enable-logging=stderr --v=1 --vmodule=foo=2,bar=3
 //
-// This runs Brave Ads with the global VLOG level set to "print everything at
+// This runs Crux Ads with the global VLOG level set to "print everything at
 // level 1 and lower", but prints levels up to 2 in foo.cc and levels up to 3
 // in bar.cc
 //

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -8,7 +8,7 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 TEST(BraveImporterTypeTest, BraveTypeUsesChromiumImporter) {
-  // TYPE_BRAVE should be handled by the Brave (Chromium-based) importer,
+  // TYPE_BRAVE should be handled by the Crux (Chromium-based) importer,
   // same as Chrome, Edge, Vivaldi, Opera, Yandex, and Whale.
   EXPECT_TRUE(ShouldUseBraveImporter(user_data_importer::TYPE_BRAVE));
 }

@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Brave Authors. All rights reserved.
+/* Copyright (c) 2019 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -86,7 +86,7 @@ namespace brave_ads {
 
 namespace {
 
-constexpr char kClearDataHistogramName[] = "Brave.Ads.ClearData";
+constexpr char kClearDataHistogramName[] = "Crux.Ads.ClearData";
 
 bool WriteOnFileTaskRunner(const base::FilePath& path,
                            const std::string& data) {
@@ -264,7 +264,7 @@ void AdsServiceImpl::RegisterResourceComponents() {
 
   if (IsNotificationAdsEnabled()) {
     // Only utilized for text classification, which requires the user to have
-    // joined Brave Rewards and notification ads to be enabled.
+    // joined Crux Rewards and notification ads to be enabled.
     RegisterLanguageResourceComponent();
   }
 }
@@ -313,11 +313,11 @@ bool AdsServiceImpl::CanStartBatAdsService() const {
   if (UserHasJoinedBraveRewards()) {
     // Always start the service to update brave://ads-internals,
     // brave://rewards, and brave://rewards-internals if the user has joined
-    // Brave Rewards, even if all ad units are disabled.
+    // Crux Rewards, even if all ad units are disabled.
     return true;
   }
 
-  // The user has not joined Brave Rewards, so we only start the service if
+  // The user has not joined Crux Rewards, so we only start the service if
   // sponsored ads are enabled.
   return IsSponsoredAdsEnabled();
 }
@@ -442,7 +442,7 @@ void AdsServiceImpl::InitializeRewardsWalletCallback(
   CHECK(bat_ads_associated_remote_.is_bound());
 
   if (!mojom_rewards_wallet && UserHasJoinedBraveRewards()) {
-    VLOG(0) << "Failed to initialize Brave Rewards wallet";
+    VLOG(0) << "Failed to initialize Crux Rewards wallet";
     return ShutdownAdsService();
   }
 
@@ -789,7 +789,7 @@ void AdsServiceImpl::InitializeSponsoredAdsPrefChangeRegistrar() {
 }
 
 bool AdsServiceImpl::ShouldClearAdsData(const std::string& path) const {
-  // Only clear ads data once neither Sponsored Ads nor Brave Rewards remain
+  // Only clear ads data once neither Sponsored Ads nor Crux Rewards remain
   // enabled, matching `CanStartBatAdsService`'s eligibility check. Clearing on
   // either pref alone would wipe data the service is still using for the
   // other ad unit.
@@ -992,7 +992,7 @@ void AdsServiceImpl::MaybeCloseAllNotificationAds() {
 void AdsServiceImpl::RegisterOrUnregisterLanguageResourceComponent() {
   if (IsNotificationAdsEnabled()) {
     // Only utilized for text classification, which requires the user to have
-    // joined Brave Rewards and notification ads to be enabled.
+    // joined Crux Rewards and notification ads to be enabled.
     RegisterLanguageResourceComponent();
   } else {
     UnregisterLanguageResourceComponent();

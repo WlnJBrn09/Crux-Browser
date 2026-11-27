@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Brave Authors. All rights reserved.
+/* Copyright (c) 2020 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -94,7 +94,7 @@ void MaybeAddHistoryEmbeddingsProvider(
 #endif  // BUILDFLAG(ENABLE_LOCAL_AI)
 }
 
-// Runs Brave's semantic history search only in the @history scope. Returns
+// Runs Crux's semantic history search only in the @history scope. Returns
 // nullopt for every other provider, which leaves the decision to upstream.
 std::optional<bool> BraveShouldRunProvider(
     const AutocompleteProvider* provider,
@@ -138,7 +138,7 @@ void MaybeShowLeoMatch(AutocompleteResult* result) {
   DCHECK(result);
 
   // If we're not in AI first mode, regardless of the relevance score, we want
-  // to show the Leo match at the bottom. But could be followed by Brave Search
+  // to show the Leo match at the bottom. But could be followed by Crux Search
   // promotion.
   if (!ai_chat::features::IsAIChatFirstEnabled()) {
     result->MoveMatchToBeLast(&LeoProvider::IsMatchFromLeoProvider);

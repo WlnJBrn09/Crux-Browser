@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 The Brave Authors. All rights reserved.
+# Copyright (c) 2026 The Crux Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 """
-This script tests Brave's customizations to
+This script tests Crux's customizations to
 chrome/installer/mac/keystone_install.sh. You can run it with
 `python3 keystone_install_sh_mac_test.py`.
 """
@@ -57,7 +57,7 @@ fi
 exit "$exit_code"
 """
 
-PRODUCT_NAME = "Brave Browser"
+PRODUCT_NAME = "Crux Browser"
 CURRENT_VERSION = "1.0.0.0"
 UPDATE_VERSION = "2.0.0.0"
 
@@ -72,7 +72,7 @@ class KeystoneInstallShPatchTest(unittest.TestCase):
         self.install_sh, self.bin_dir = self._prepare_install_sh()
 
     def test_nonstandard_app_dir_name(self):
-        app_dir = join(self.temp_dir, "User Renamed Brave.app")
+        app_dir = join(self.temp_dir, "User Renamed Crux.app")
         self._make_app(app_dir, CURRENT_VERSION)
         self._run_install_sh(app_dir)
         self._check_app(app_dir, UPDATE_VERSION)

@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -25,7 +25,7 @@ namespace views {
 class WebView;
 }
 
-// A view that displays Brave Shields settings within the page info bubble.
+// A view that displays Crux Shields settings within the page info bubble.
 class BraveShieldsPageInfoView : public views::View {
   METADATA_HEADER(BraveShieldsPageInfoView, views::View)
 

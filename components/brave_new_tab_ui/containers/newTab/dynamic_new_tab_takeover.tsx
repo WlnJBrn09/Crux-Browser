@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Brave Authors. All rights reserved.
+/* Copyright (c) 2025 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -38,7 +38,7 @@ interface Props extends StatusProps {
   // Reports an ad event and, for a click, also navigates to the ad's
   // destination URL. Only appropriate for the generic `richMediaEvent`
   // message; other messages that separately trigger their own navigation
-  // (e.g. opening Brave Search) must report through `onAdEventReported`
+  // (e.g. opening Crux Search) must report through `onAdEventReported`
   // instead, to avoid navigating twice.
   onEventReported: (name: BraveAds.NewTabPageAdEventType) => void
   // Reports an ad event without any navigation side effect.
@@ -81,7 +81,7 @@ const DynamicNewTabTakeoverIframe =
   border: none;
   z-index: 0;
 
-  /* Blur out the content when Brave News is interacted
+  /* Blur out the content when Crux News is interacted
      with. We need the opacity to fade out our background image.
    */
   filter: blur(calc(var(--ntp-extra-content-effect-multiplier, 0) * 38px));

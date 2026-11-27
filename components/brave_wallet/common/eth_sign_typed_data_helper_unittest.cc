@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Brave Authors. All rights reserved.
+/* Copyright (c) 2021 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -292,7 +292,7 @@ TEST(EthSignedTypedDataHelperUnitTest, EncodedData) {
   EXPECT_EQ(encoded_person_v4->first, encoded_person_v3->first);
 
   // Invalid primary type name
-  EXPECT_FALSE(helper->EncodeData("Brave", data_dict));
+  EXPECT_FALSE(helper->EncodeData("Crux", data_dict));
 
   // Extra fields in data should be ignored
   data_dict.Set("extra", base::Value("extra"));

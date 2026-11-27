@@ -7,25 +7,25 @@
 /* Title on top the list of available servers */
 "vpn.availableServerTitle" = "उपलब्ध सर्वर";
 
-/* Button text to buy Brave VPN */
+/* Button text to buy Crux VPN */
 "vpn.buyButton" = "खरीदें";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxDevicesProtect" = "1 सदस्यता पर 5 डिवाइस सुरक्षित रखें";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxGeoLocation" = "Chooअपना भौगोलिक/देश का स्थान चुनें";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
-"vpn.checkboxNoIPLog" = "Brave कभी भी आपकी गतिविधि को लॉग नहीं करता है";
+/* Text for a checkbox to present the user benefits for using Crux VPN */
+"vpn.checkboxNoIPLog" = "Crux कभी भी आपकी गतिविधि को लॉग नहीं करता है";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxProtectYourDevices" = "हर ऐप और अपने पूरे डिवाइस को सुरक्षित रखें";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSaferWifi" = "घर या सार्वजनिक Wi-Fi के लिए अधिक सुरक्षित";
 
-/* Text for a checkbox to present the user benefits for using Brave VPN */
+/* Text for a checkbox to present the user benefits for using Crux VPN */
 "vpn.checkboxSpeedFast" = "बिजली की तेजी से, 100 Mbps तक";
 
 /* Text indicating how many cities is used for that country used as Ex: '1 City' */
@@ -41,7 +41,7 @@
 "vpn.contactFormAppVersion" = "ऐप वर्शन";
 
 /* Text to tell user to not modify support info below email's body. */
-"vpn.contactFormDoNotEditText" = "Brave आपको ट्रैक नहीं करता है या न ही यह जानता है कि आप हमारे ऐप का इस्तेमाल कैसे करते हैं, इसलिए हम नहीं जानते कि आपने VPN कैसे सेट अप किया है। जिस समस्या का आप सामना कर रहे हैं उसके बारे में जानकारी दें और हम जल्द से जल्द उसे हल करने की पूरी कोशिश करेंगे।";
+"vpn.contactFormDoNotEditText" = "Crux आपको ट्रैक नहीं करता है या न ही यह जानता है कि आप हमारे ऐप का इस्तेमाल कैसे करते हैं, इसलिए हम नहीं जानते कि आपने VPN कैसे सेट अप किया है। जिस समस्या का आप सामना कर रहे हैं उसके बारे में जानकारी दें और हम जल्द से जल्द उसे हल करने की पूरी कोशिश करेंगे।";
 
 /* Button name to send contact form. */
 "vpn.contactFormEmailNotConfiguredBody" = "ईमेल नहीं भेज सकते। कृपया अपनी ईमेल कॉन्फ़िगरेशन देखें।";
@@ -98,9 +98,9 @@
 "vpn.contactFormTimezone" = "iOS टाइमज़ोन";
 
 /* Title for contact form email. */
-"vpn.contactFormTitle" = "Brave VPN समस्या";
+"vpn.contactFormTitle" = "Crux VPN समस्या";
 
-/* Button text to enable Brave VPN */
+/* Button text to enable Crux VPN */
 "vpn.enableButton" = "सक्षम करें";
 
 /* Used in context: All plans include a 'free 7-day trial'! */
@@ -116,13 +116,13 @@
 "vpn.iapDisclaimer" = "सभी सब्सक्रिप्शन ऑटो-रिन्यू हो जाते हैं, लेकिन उन्हें रिन्यूअल से पहले कैंसल किया जा सकता है।";
 
 /* Text explaining how the VPN works. */
-"vpn.installProfileBody" = "यह प्रोफ़ाइल VPN को आपके डिवाइस पर हर समय ट्रैफ़िक को अपने-आप कनेक्ट और सुरक्षित करने की अनुमति देती है। यह VPN कनेक्शन एन्क्रिप्ट किया जाएगा और संभावित रूप से नुकसान पहुँचाने वाले और हमला करने वाले कनेक्शंस को ब्लॉक करने के लिए Brave के इंटेलिजेंट फ़ायरवॉल के ज़रिए रूट किया जाएगा।";
+"vpn.installProfileBody" = "यह प्रोफ़ाइल VPN को आपके डिवाइस पर हर समय ट्रैफ़िक को अपने-आप कनेक्ट और सुरक्षित करने की अनुमति देती है। यह VPN कनेक्शन एन्क्रिप्ट किया जाएगा और संभावित रूप से नुकसान पहुँचाने वाले और हमला करने वाले कनेक्शंस को ब्लॉक करने के लिए Crux के इंटेलिजेंट फ़ायरवॉल के ज़रिए रूट किया जाएगा।";
 
 /* Text for 'install vpn profile' button */
 "vpn.installProfileButtonText" = "VPN प्रोफ़ाइल इंस्टॉल करें";
 
 /* No comment provided by engineer. */
-"vpn.installProfileTitle" = "Brave अब VPN प्रोफ़ाइल इंस्टॉल करेगा.";
+"vpn.installProfileTitle" = "Crux अब VPN प्रोफ़ाइल इंस्टॉल करेगा.";
 
 /* Popup that shows after user installs the vpn for the first time. */
 "vpn.installSuccessPopup" = "VPN अब चालू है";
@@ -130,7 +130,7 @@
 /* Title for screen to install the VPN. */
 "vpn.installTitle" = "VPN इंस्टॉल करें";
 
-/* Button text to try free Brave VPN */
+/* Button text to try free Crux VPN */
 "vpn.learnMore" = "7 दिनों का मुफ़्त ट्रायल शुरू करें";
 
 /* Used in context: 'Monthly subscription, (it) renews monthly' */
@@ -145,7 +145,7 @@
 /* Text indicating how many server is used for that region used as Ex: '2 Servers' */
 "vpn.multipleServerCountTitle" = "%ld सर्वर";
 
-/* The text that briefly explains how Brave VPN subscription is going to be charged and managed. */
+/* The text that briefly explains how Crux VPN subscription is going to be charged and managed. */
 "vpn.paywallDisclaimer" = "सब्सक्रिप्शन की राशि आपके Apple अकाउंट के ज़रिए लिया जाएगा। जब आप सब्सक्रिप्शन खरीदते हैं, तो मुफ़्त ट्रायल का बचा हुआ कोई भी हिस्सा, अगर ऑफ़र किया गया हो, तो खत्म हो जाता है।\n\nसब्सक्रिप्शन की मौजूदा अवधि खत्म होने के कम से कम 24 घंटे पहले अगर उसे रद्द नहीं किया जाता, तो वह अपने आप रिन्यू हो जाता है।\n\nआप अपने सब्सक्रिप्शन को सेटिंग में जाकर मैनेज कर सकते हैं।\n\nBrave का इस्तेमाल करके, आप इस्तेमाल की शर्तों और प्राइवेसी पॉलिसी से सहमत होते हैं।";
 
 /* The text which will be used to indicate period of payments like 10 / month */
@@ -236,10 +236,10 @@
 "vpn.settingsFAQ" = "VPN सपोर्ट";
 
 /* Button to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceipt" = "खरीदारी को अपने Brave अकाउंट से लिंक करें";
+"vpn.settingsLinkReceipt" = "खरीदारी को अपने Crux अकाउंट से लिंक करें";
 
 /* Footer text to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceiptFooter" = "दूसरे डिवाइसों पर Brave VPN का इस्तेमाल करने के लिए अपने App Store की खरीदारी को अपने Brave अकाउंट से लिंक करें।";
+"vpn.settingsLinkReceiptFooter" = "दूसरे डिवाइसों पर Crux VPN का इस्तेमाल करने के लिए अपने App Store की खरीदारी को अपने Crux अकाउंट से लिंक करें।";
 
 /* Button to manage your VPN subscription */
 "vpn.settingsManageSubscription" = "सब्सक्रिप्शन मैनेज करें";
@@ -290,10 +290,10 @@
 "vpn.vpnActionUpdatePaymentMethodSettingsText" = "पेमेंट का तरीका अपडेट करें";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationBody" = "बैकग्राउंड में भी, Brave आपकी सुरक्षा करता रहेगा।";
+"vpn.vpnBackgroundNotificationBody" = "बैकग्राउंड में भी, Crux आपकी सुरक्षा करता रहेगा।";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationTitle" = "Brave VPN चालू है";
+"vpn.vpnBackgroundNotificationTitle" = "Crux VPN चालू है";
 
 /* Text for description of list item which chooses the optimal server for the country region */
 "vpn.vpnCityRegionOptimalDescription" = "जो सबसे अच्छा सर्वर मौजूद हो, वह इस्तेमाल करें";
@@ -308,7 +308,7 @@
 "vpn.vpnConfigGenericErrorTitle" = "गड़बड़ी";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
-"vpn.vpnConfigPermissionDeniedErrorBody" = "आपका डिवाइस काम कर पाए, इसके लिए Brave VPN पर VPN प्रोफ़ाइल इंस्टॉल करना ज़रूरी होता है। ";
+"vpn.vpnConfigPermissionDeniedErrorBody" = "आपका डिवाइस काम कर पाए, इसके लिए Crux VPN पर VPN प्रोफ़ाइल इंस्टॉल करना ज़रूरी होता है। ";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
 "vpn.vpnConfigPermissionDeniedErrorTitle" = "अनुमति नहीं दी गई";
@@ -338,7 +338,7 @@
 "vpn.vpnRegionChangedTitle" = "VPN क्षेत्र बदल गया";
 
 /* Message for alert to reset vpn configuration */
-"vpn.vpnResetAlertBody" = "इससे आपका Brave VPN कॉन्फ़िगरेशन रीसेट हो जाएगा और सभी गड़बड़ियाँ ठीक हो जाएँगी। इस प्रोसेस में एक मिनट लग सकता है।";
+"vpn.vpnResetAlertBody" = "इससे आपका Crux VPN कॉन्फ़िगरेशन रीसेट हो जाएगा और सभी गड़बड़ियाँ ठीक हो जाएँगी। इस प्रोसेस में एक मिनट लग सकता है।";
 
 /* Title for alert to reset vpn configuration */
 "vpn.vpnResetAlertTitle" = "कॉन्फ़िगरेशन रीसेट करें";

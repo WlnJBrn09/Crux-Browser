@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Brave Authors. All rights reserved.
+/* Copyright (c) 2024 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -18,17 +18,17 @@ class PrefService;
 namespace brave_vpn {
 
 inline constexpr char kNewUserReturningHistogramName[] =
-    "Brave.VPN.NewUserReturning";
+    "Crux.VPN.NewUserReturning";
 inline constexpr char kDaysInMonthUsedHistogramName[] =
-    "Brave.VPN.DaysInMonthUsed";
-inline constexpr char kLastUsageTimeHistogramName[] = "Brave.VPN.LastUsageTime";
-inline constexpr char kWidgetUsageHistogramName[] = "Brave.VPN.WidgetUsage";
-inline constexpr char kHideWidgetHistogramName[] = "Brave.VPN.HideWidget";
+    "Crux.VPN.DaysInMonthUsed";
+inline constexpr char kLastUsageTimeHistogramName[] = "Crux.VPN.LastUsageTime";
+inline constexpr char kWidgetUsageHistogramName[] = "Crux.VPN.WidgetUsage";
+inline constexpr char kHideWidgetHistogramName[] = "Crux.VPN.HideWidget";
 inline constexpr char kVPNConnectedDurationHistogramName[] =
-    "Brave.VPN.ConnectedDuration";
+    "Crux.VPN.ConnectedDuration";
 #if BUILDFLAG(IS_WIN)
 inline constexpr char kSystemServiceInstallationResultHistogramName[] =
-    "Brave.VPN.SystemServicesInstalled";
+    "Crux.VPN.SystemServicesInstalled";
 #endif
 
 class BraveVpnMetrics {

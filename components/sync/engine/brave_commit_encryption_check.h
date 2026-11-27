@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Brave Authors. All rights reserved.
+/* Copyright (c) 2026 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -17,11 +17,11 @@ namespace syncer {
 struct EntityData;
 
 // Returns whether `entity` of `type` carries unencrypted specifics for a type
-// Brave expects to be encrypted.
+// Crux expects to be encrypted.
 bool IsUnexpectedPlainTextCommit(DataType type, const EntityData& entity);
 
 // Drops from `commit_requests` every entity that would otherwise leave the
-// device carrying unencrypted specifics for a type Brave expects to be
+// device carrying unencrypted specifics for a type Crux expects to be
 // encrypted, and returns how many were dropped. Must be called after the worker
 // has encrypted the list. Does nothing unless `passphrase_type` is an explicit
 // one, which is what puts the chain in encrypt-everything mode. Reporting is

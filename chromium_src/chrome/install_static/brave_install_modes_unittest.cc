@@ -1,4 +1,4 @@
-/* Copyright (c) 2016 The Brave Authors. All rights reserved.
+/* Copyright (c) 2016 The Crux Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -114,7 +114,7 @@ TEST(InstallModes, GetClientsKeyPath) {
 
 #if defined(OFFICIAL_BUILD)
     ASSERT_THAT(GetClientsKeyPath(kAppGuid),
-                StrEq(L"Software\\BraveSoftware\\Update\\Clients\\test"));
+                StrEq(L"Software\\CruxBrowser\\Update\\Clients\\test"));
 #else
     ASSERT_THAT(GetClientsKeyPath(kAppGuid),
                 StrEq(std::wstring(L"Software\\").append(kProductPathName)));
@@ -126,7 +126,7 @@ TEST(InstallModes, GetClientStateKeyPath) {
 
 #if defined(OFFICIAL_BUILD)
     ASSERT_THAT(GetClientStateKeyPath(kAppGuid),
-                StrEq(L"Software\\BraveSoftware\\Update\\ClientState\\test"));
+                StrEq(L"Software\\CruxBrowser\\Update\\ClientState\\test"));
 #else
     ASSERT_THAT(GetClientStateKeyPath(kAppGuid),
                 StrEq(std::wstring(L"Software\\").append(kProductPathName)));
@@ -139,7 +139,7 @@ TEST(InstallModes, GetClientStateMediumKeyPath) {
 #if defined(OFFICIAL_BUILD)
     ASSERT_THAT(
         GetClientStateMediumKeyPath(kAppGuid),
-        StrEq(L"Software\\BraveSoftware\\Update\\ClientStateMedium\\test"));
+        StrEq(L"Software\\CruxBrowser\\Update\\ClientStateMedium\\test"));
 #else
     ASSERT_THAT(GetClientStateMediumKeyPath(kAppGuid),
                 StrEq(std::wstring(L"Software\\").append(kProductPathName)));

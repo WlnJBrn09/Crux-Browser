@@ -1,4 +1,4 @@
-// Copyright (c) 2019 The Brave Authors. All rights reserved.
+// Copyright (c) 2019 The Crux Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -176,7 +176,7 @@ BraveNewTabUI::BraveNewTabUI(
 
   source->AddLocalizedStrings(webui::kBraveNewsStrings);
 
-  // Add a SanitizedImageSource to allow fetching images for Brave News.
+  // Add a SanitizedImageSource to allow fetching images for Crux News.
   content::URLDataSource::Add(profile,
                               std::make_unique<BraveSanitizedImageSource>(
                                   profile, /*serve_untrusted=*/false));
