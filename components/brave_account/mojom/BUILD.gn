@@ -6,7 +6,6 @@
 import("//mojo/public/tools/bindings/mojom.gni")
 
 if (is_ios) {
-  import("//brave/build/ios/mojom/mojom_wrappers.gni")
 }
 
 mojom("mojom") {

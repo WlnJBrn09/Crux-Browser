@@ -38,7 +38,6 @@ if (is_mac) {
 }
 
 if (is_win) {
-  import("//brave/build/win/sign.gni")
 }
 
 if (is_linux) {
@@ -511,10 +510,10 @@ group("create_dist") {
     deps += [ "//brave/build/mac:create_dist_mac" ]
   }
   if (is_linux) {
+    # Crux ships as an Arch package (packaging/arch), not deb/rpm.
     deps += [
       ":theme_files",
       "//brave/app/linux:dist_resources",
-      "//chrome/installer/linux:$linux_channel",
     ]
   }
 }

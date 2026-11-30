@@ -336,6 +336,44 @@ class DebloatDefaultsTest(unittest.TestCase):
             cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
+    def test_tree_is_pruned_to_linux(self):
+        # Crux is Arch-only. After an upstream merge, re-run
+        # script/crux_prune_platforms.py; anything left must be in the
+        # allowlist below (files the Linux build itself loads or compiles).
+        import os
+        import subprocess
+        import sys
+        sys.path.insert(0, str(ROOT / "script"))
+        import crux_prune_platforms as prune  # pylint: disable=import-error
+
+        allowed_dirs = ("build/mac/", "chromium_src/chrome/installer/util/",
+                        "chromium_src/chrome/updater/", "installer/util/",
+                        "updater/", "android/BUILD.gn",
+                        "android/android_browser_tests.gni",
+                        "android/brave_java_resources.gni",
+                        "android/brave_java_sources.gni",
+                        "browser/widevine/widevine_permission_android_unittest.cc")
+        tracked = subprocess.run(["git", "ls-files"], cwd=ROOT, check=True,
+                                 capture_output=True, text=True).stdout
+        leftovers = [p for p in tracked.splitlines()
+                     if prune.is_candidate(p) and (ROOT / p).exists()
+                     and not p.startswith(allowed_dirs)]
+        self.assertEqual(leftovers, [], "run script/crux_prune_platforms.py")
+
+        allowed_patches = {
+            "base-i18n-win-embedded_i18n-create_string_rc.py.patch",
+            "base-i18n-win-embedded_i18n-generate_embedded_i18n.gni.patch",
+            "chrome-installer-util-BUILD.gn.patch",
+            "chrome-updater-branding.gni.patch",
+            "chrome-updater-test-test_installer-BUILD.gn.patch",
+            "build-config-android-config.gni.patch",
+        }
+        patches = [n for n in sorted(os.listdir(ROOT / "patches"))
+                   if n.endswith(".patch") and n not in allowed_patches
+                   and prune.is_candidate(
+                       prune.patch_target(str(ROOT / "patches" / n)) or "")]
+        self.assertEqual(patches, [], "run script/crux_prune_platforms.py")
+
     def test_generated_build_artifacts_if_present(self):
         out_dir = SRC_ROOT / "out/Component"
         if not (out_dir / "args.gn").exists():
