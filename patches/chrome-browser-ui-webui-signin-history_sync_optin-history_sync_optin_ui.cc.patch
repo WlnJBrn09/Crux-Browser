@@ -1,0 +1,16 @@
+diff --git a/chrome/browser/ui/webui/signin/history_sync_optin/history_sync_optin_ui.cc b/chrome/browser/ui/webui/signin/history_sync_optin/history_sync_optin_ui.cc
+index 05a6d3d9a98acc3d7203db93787c9f81ebea4b36..2fbf2acbd3d91e529e114cc35446c7e5def110ad 100644
+--- a/chrome/browser/ui/webui/signin/history_sync_optin/history_sync_optin_ui.cc
++++ b/chrome/browser/ui/webui/signin/history_sync_optin/history_sync_optin_ui.cc
+@@ -160,7 +160,10 @@ void HistorySyncOptinUI::CreateHistorySyncOptinHandler(
+     mojo::PendingReceiver<history_sync_optin::mojom::PageHandler> receiver) {
+   CHECK(page);
+   CHECK(receiver);
+-  CHECK(initialize_handler_callback_);
++  if (!initialize_handler_callback_) {
++    // Page was opened directly in a tab instead of by the sign-in flow.
++    return;
++  }
+   std::move(initialize_handler_callback_)
+       .Run(std::move(page), std::move(receiver));
+ }
