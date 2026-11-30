@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Crux Authors. All rights reserved.
+// Copyright (c) 2023 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -31,7 +31,7 @@ const gfx::VectorIcon& AutocompleteMatch::GetVectorIcon(
 #define GetVectorIcon GetVectorIcon_Chromium
 #endif
 
-// Add case statements to set omnibox placeholder message IDs for Crux-defined
+// Add case statements to set omnibox placeholder message IDs for Brave-defined
 // starter packs.
 #define kAiMode                                                     \
   kAskBraveSearch:                                                  \
@@ -39,7 +39,7 @@ const gfx::VectorIcon& AutocompleteMatch::GetVectorIcon(
   break;                                                            \
   case template_url_starter_pack_data::StarterPackId::kAiMode
 
-// Handle Crux-specific OPEN_HERE action ID to prevent unhandled enum value
+// Handle Brave-specific OPEN_HERE action ID to prevent unhandled enum value
 // error in upstream switch statement.
 #define STARTER_PACK_AI_MODE \
   OPEN_HERE:                 \

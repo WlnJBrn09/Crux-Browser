@@ -1,4 +1,4 @@
-# Copyright (c) 2025 The Crux Authors. All rights reserved.
+# Copyright (c) 2025 The Brave Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -44,7 +44,7 @@ def _load_branding_and_version(
     return data
 
 
-# This override stages Crux resources
+# This override stages Brave resources
 @override_utils.override_method(InstallerConfig)
 def get_resource_artifacts(self, original_method) -> list[Artifact]:
     artifacts = original_method(self)
@@ -80,7 +80,7 @@ def get_resource_artifacts(self, original_method) -> list[Artifact]:
             StandardPermissions.REGULAR,
         )
     )
-    # localization files for Crux extension
+    # localization files for Brave extension
     locales_dir = self.output_dir / pathlib.Path(
         "resources/brave_extension/_locales"
     )

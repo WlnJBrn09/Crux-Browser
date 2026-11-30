@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -30,66 +30,66 @@ class PrefService;
 
 namespace ai_chat {
 
-inline constexpr char kChatCountHistogramName[] = "Crux.AIChat.ChatCount";
+inline constexpr char kChatCountHistogramName[] = "Brave.AIChat.ChatCount";
 inline constexpr char kAvgPromptCountHistogramName[] =
-    "Crux.AIChat.AvgPromptCount";
-inline constexpr char kEnabledHistogramName[] = "Crux.AIChat.Enabled.2";
-inline constexpr char kUsageDailyHistogramName[] = "Crux.AIChat.UsageDaily.2";
+    "Brave.AIChat.AvgPromptCount";
+inline constexpr char kEnabledHistogramName[] = "Brave.AIChat.Enabled.2";
+inline constexpr char kUsageDailyHistogramName[] = "Brave.AIChat.UsageDaily.2";
 inline constexpr char kUsageMonthlyHistogramName[] =
-    "Crux.AIChat.UsageMonthly";
-inline constexpr char kUsageWeeklyHistogramName[] = "Crux.AIChat.UsageWeekly";
+    "Brave.AIChat.UsageMonthly";
+inline constexpr char kUsageWeeklyHistogramName[] = "Brave.AIChat.UsageWeekly";
 inline constexpr char kOmniboxWeekCompareHistogramName[] =
-    "Crux.AIChat.OmniboxWeekCompare";
+    "Brave.AIChat.OmniboxWeekCompare";
 inline constexpr char kOmniboxOpensHistogramName[] =
-    "Crux.AIChat.OmniboxOpens";
+    "Brave.AIChat.OmniboxOpens";
 inline constexpr char kAcquisitionSourceHistogramName[] =
-    "Crux.AIChat.AcquisitionSource";
+    "Brave.AIChat.AcquisitionSource";
 inline constexpr char kNewUserReturningHistogramName[] =
-    "Crux.AIChat.NewUserReturning";
+    "Brave.AIChat.NewUserReturning";
 inline constexpr char kLastUsageTimeHistogramName[] =
-    "Crux.AIChat.LastUsageTime";
+    "Brave.AIChat.LastUsageTime";
 inline constexpr char kContextMenuLastUsageTimeHistogramName[] =
-    "Crux.AIChat.ContextMenu.LastUsageTime";
+    "Brave.AIChat.ContextMenu.LastUsageTime";
 inline constexpr char kMostUsedContextMenuActionHistogramName[] =
-    "Crux.AIChat.ContextMenu.MostUsedAction";
+    "Brave.AIChat.ContextMenu.MostUsedAction";
 inline constexpr char kContextMenuFreeUsageCountHistogramName[] =
-    "Crux.AIChat.ContextMenu.FreeUsages";
+    "Brave.AIChat.ContextMenu.FreeUsages";
 inline constexpr char kContextMenuPremiumUsageCountHistogramName[] =
-    "Crux.AIChat.ContextMenu.PremiumUsages";
+    "Brave.AIChat.ContextMenu.PremiumUsages";
 inline constexpr char kEnabledSidebarEnabledAHistogramName[] =
-    "Crux.AIChat.Enabled.SidebarEnabledA";
+    "Brave.AIChat.Enabled.SidebarEnabledA";
 inline constexpr char kEnabledSidebarEnabledBHistogramName[] =
-    "Crux.AIChat.Enabled.SidebarEnabledB";
+    "Brave.AIChat.Enabled.SidebarEnabledB";
 inline constexpr char kUsageDailySidebarEnabledAHistogramName[] =
-    "Crux.AIChat.UsageDaily.SidebarEnabledA";
+    "Brave.AIChat.UsageDaily.SidebarEnabledA";
 inline constexpr char kUsageDailySidebarEnabledBHistogramName[] =
-    "Crux.AIChat.UsageDaily.SidebarEnabledB";
+    "Brave.AIChat.UsageDaily.SidebarEnabledB";
 inline constexpr char kUsageWeeklySidebarEnabledAHistogramName[] =
-    "Crux.AIChat.UsageWeekly.SidebarEnabledA";
+    "Brave.AIChat.UsageWeekly.SidebarEnabledA";
 inline constexpr char kUsageWeeklySidebarEnabledBHistogramName[] =
-    "Crux.AIChat.UsageWeekly.SidebarEnabledB";
+    "Brave.AIChat.UsageWeekly.SidebarEnabledB";
 inline constexpr char kChatCountNebulaHistogramName[] =
-    "Crux.AIChat.ChatCount.Nebula";
+    "Brave.AIChat.ChatCount.Nebula";
 inline constexpr char kMostUsedEntryPointHistogramName[] =
-    "Crux.AIChat.MostUsedEntryPoint";
+    "Brave.AIChat.MostUsedEntryPoint";
 inline constexpr char kFirstChatPromptsHistogramName[] =
-    "Crux.AIChat.FirstChatPrompts";
+    "Brave.AIChat.FirstChatPrompts";
 inline constexpr char kChatHistoryUsageHistogramName[] =
-    "Crux.AIChat.ChatHistoryUsage";
+    "Brave.AIChat.ChatHistoryUsage";
 inline constexpr char kMaxChatDurationHistogramName[] =
-    "Crux.AIChat.MaxChatDuration";
+    "Brave.AIChat.MaxChatDuration";
 inline constexpr char kMostUsedContextSourceHistogramName[] =
-    "Crux.AIChat.MostUsedContextSource";
+    "Brave.AIChat.MostUsedContextSource";
 inline constexpr char kUsedConversationStarterHistogramName[] =
-    "Crux.AIChat.UsedConversationStarter";
+    "Brave.AIChat.UsedConversationStarter";
 inline constexpr char kFullPageSwitchesHistogramName[] =
-    "Crux.AIChat.FullPageSwitches";
+    "Brave.AIChat.FullPageSwitches";
 inline constexpr char kRateLimitStopsHistogramName[] =
-    "Crux.AIChat.RateLimitStops";
+    "Brave.AIChat.RateLimitStops";
 inline constexpr char kContextLimitsHistogramName[] =
-    "Crux.AIChat.ContextLimits";
+    "Brave.AIChat.ContextLimits";
 inline constexpr char kConversationCountHistogramName[] =
-    "Crux.AIChat.ConversationCount";
+    "Brave.AIChat.ConversationCount";
 
 enum class EntryPoint {
   kOmniboxItem = 0,

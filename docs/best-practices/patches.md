@@ -111,7 +111,7 @@ line.** This makes the patch an addition rather than a modification.
 ## ✅ Use `deps +=` with a Variable for Extensible GN Patches
 
 **When a patch adds dependencies to a Chromium BUILD.gn target, define a
-variable in Crux code and patch only the variable reference.** This allows
+variable in Brave code and patch only the variable reference.** This allows
 adding/removing deps without modifying the patch.
 
 ```gn

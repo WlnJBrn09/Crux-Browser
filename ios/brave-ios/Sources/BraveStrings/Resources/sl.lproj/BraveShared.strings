@@ -5,7 +5,7 @@
 "AccessPhotoDeniedAlertMessage" = "To vam omogoči, da sliko shranite v svojo fotografijo.";
 
 /* See http://mzl.la/1G7uHo7 */
-"AccessPhotoDeniedAlertTitle" = "Crux bi rad dostopal do vaših fotografij";
+"AccessPhotoDeniedAlertTitle" = "Brave bi rad dostopal do vaših fotografij";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "addBookmarkTitle" = "Dodaj zaznamek";
@@ -19,7 +19,7 @@
 /* Cell title for add folder action */
 "AddFolderActionCellTitle" = "Nova mapa";
 
-/* Settings item that opens instructions for adding Crux to the iOS dock. */
+/* Settings item that opens instructions for adding Brave to the iOS dock. */
 "addToDockSettingsCell" = "Dodaj v Dock";
 
 /* Add to favorites share action. */
@@ -28,8 +28,8 @@
 /* Title for the button to add a new website bookmark. */
 "AddToMenuItem" = "Dodaj zaznamek";
 
-/* Text for the toggle switch to clear 'Crux Ads' data in settings */
-"ads.braveAdsDataToggleOption" = "Podatki Crux Oglasov";
+/* Text for the toggle switch to clear 'Brave Ads' data in settings */
+"ads.braveAdsDataToggleOption" = "Podatki Brave Oglasov";
 
 /* Setting to always request the desktop version of a website. */
 "AlwaysRequestDesktopSite" = "Vedno zahtevaj namizno spletno mesto";
@@ -40,11 +40,11 @@
 /* Setting preference to always show the browser tabs bar. */
 "AlwaysShow" = "Vklopljeno";
 
-/* Title for Ask Crux menu item. Crux is the company name and should not be translated */
-"AskBraveMenuItem" = "Vprašaj Crux";
+/* Title for Ask Brave menu item. Brave is the company name and should not be translated */
+"AskBraveMenuItem" = "Vprašaj Brave";
 
-/* Touch ID or PIN entry prompt subtitle when accessing Crux with the Browser Lock feature enabled */
-"AuthenticationLoginsTouchReason" = "To avtentificira vaš dostop do Crux";
+/* Touch ID or PIN entry prompt subtitle when accessing Brave with the Browser Lock feature enabled */
+"AuthenticationLoginsTouchReason" = "To avtentificira vaš dostop do Brave";
 
 /* Label for Cancel button */
 "AuthPromptAlertCancelButtonTitle" = "Prekliči";
@@ -121,16 +121,16 @@
 /* Settings autofill section title */
 "autofill.settings.title" = "Samodejno izpolnjevanje";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
+/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
 "backgroundDownloadingSubtitle" = "%@";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
+/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
 "backgroundDownloadingSubtitleWithExpectedSize" = "%1$@ od %2$@";
 
-/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %lld is replaced with the number of active downloads */
+/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %lld is replaced with the number of active downloads */
 "backgroundDownloadingTitleMultiDownload" = "Prenašanje %lld datotek";
 
-/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %@ is replaced with a file name */
+/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %@ is replaced with a file name */
 "backgroundDownloadingTitleSingleDownload" = "Prenašanje »%@«";
 
 /* cookie settings option */
@@ -188,46 +188,46 @@
 "BookmarkUrlPlaceholderText" = "Naslov";
 
 /* Button to show the brave panel */
-"BravePanel" = "Plošča Crux";
+"BravePanel" = "Plošča Brave";
 
 /* No comment provided by engineer. */
-"BraveRewardsAdNotificationTitle" = "Storitev Crux Rewards";
+"BraveRewardsAdNotificationTitle" = "Storitev Brave Rewards";
 
 /* No comment provided by engineer. */
 "BraveRewardsOpen" = "Odpri";
 
-/* Crux Rewards title in settings */
+/* Brave Rewards title in settings */
 "BraveRewardsSettingsTitle" = "Nagrade";
 
-/* Crux Rewards title */
-"BraveRewardsTitle" = "Storitev Crux Rewards";
+/* Brave Rewards title */
+"BraveRewardsTitle" = "Storitev Brave Rewards";
 
-/* Crux Search Banner Promotion description content in Search Suggestions */
-"braveSearchPromotion.bannerDescription" = "Iskanje Crux vas ne spremlja.";
+/* Brave Search Banner Promotion description content in Search Suggestions */
+"braveSearchPromotion.bannerDescription" = "Iskanje Brave vas ne spremlja.";
 
-/* Crux Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
+/* Brave Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
 "braveSearchPromotion.bannerMaybeLaterButtonTitle" = "Morda pozneje";
 
-/* Crux Search Banner Promotion title in Search Suggestions */
+/* Brave Search Banner Promotion title in Search Suggestions */
 "braveSearchPromotion.bannerTitle" = "Podprite neodvisno iskanje z boljšo zasebnostjo";
 
-/* Crux Search Banner Promotion title for try button in Search Suggestions */
-"braveSearchPromotion.bannerTryButtonTitle" = "Preizkusite iskanje Crux";
+/* Brave Search Banner Promotion title for try button in Search Suggestions */
+"braveSearchPromotion.bannerTryButtonTitle" = "Preizkusite iskanje Brave";
 
 /* Button title for Bottom Bar Callout View for action later */
 "braveSearchPromotion.bottomBarCalloutDismissButtonTitle" = "Morda pozneje";
 
-/* Crux Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
+/* Brave Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
 "braveSearchPromotion.braveSearchPromotionBannerDismissButtonTitle" = "Opusti";
 
 /* No comment provided by engineer. */
-"BraveShieldsAndPrivacy" = "Crux zaščita & zasebnost";
+"BraveShieldsAndPrivacy" = "Brave zaščita & zasebnost";
 
 /* No comment provided by engineer. */
 "BraveShieldsAndPrivacyTitle" = "Ščiti & zasebnost";
 
 /* The name of the feature */
-"bravetalk.braveTalkTitle" = "Crux Talk";
+"bravetalk.braveTalkTitle" = "Brave Talk";
 
 /* Title for the button that allows you go to the language selection screen, to select a language you want to translate to/from. */
 "BraveTranslate.languageSelectionButtonTitle" = "Izbira jezika";
@@ -238,14 +238,14 @@
 /* Title for the search field in the navigation bar for the translate language selection page. The user can search for a language to translate to or from. */
 "BraveTranslate.searchInputTitle" = "Išči";
 
-/* This text is for the settings menu for all Crux-Translate options. */
-"BraveTranslate.settingsMenuTitle" = "Crux Prevajalnik";
+/* This text is for the settings menu for all Brave-Translate options. */
+"BraveTranslate.settingsMenuTitle" = "Brave Prevajalnik";
 
 /* This text is for the translate settings screen. It's the title of the settings menu. */
-"BraveTranslate.settingsScreenTitle" = "Crux Prevajalnik";
+"BraveTranslate.settingsScreenTitle" = "Brave Prevajalnik";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
-"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Če je omogočeno, bo Crux Prevajalnik samodejno zaznal trenutni jezik vaše strani in prikazal gumb za prevajanje v naslovno vrstico.";
+"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Če je omogočeno, bo Brave Prevajalnik samodejno zaznal trenutni jezik vaše strani in prikazal gumb za prevajanje v naslovno vrstico.";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
 "BraveTranslate.settingsTranslateEnabledOptionTitle" = "Prevajanje omogočeno";
@@ -260,7 +260,7 @@
 "BrowserLock" = "Zaklep brskalnika";
 
 /* Description for setting to enable the browser lock privacy feature */
-"BrowserLockDescription" = "Odklenite Crux s Touch ID, Face ID ali sistemskim kodom dostopa.";
+"BrowserLockDescription" = "Odklenite Brave s Touch ID, Face ID ali sistemskim kodom dostopa.";
 
 /* Settings item for clearing browsing history */
 "BrowsingHistory" = "Zgodovina iskanja";
@@ -275,10 +275,10 @@
 "callout.bottomBarCalloutDescription" = "Naslov vrstice, zavihke, zaznamke in druga orodja premaknite na dno brskalnika.";
 
 /* Title for Bottom Bar Callout View */
-"callout.bottomBarCalloutTitle" = "Prilagodi Crux vrstico zavihkov";
+"callout.bottomBarCalloutTitle" = "Prilagodi Brave vrstico zavihkov";
 
 /* Subtitle - Description for Privacy Everywhere Full Screen Callout */
-"callout.privacyEverywhereCalloutDescription" = "Pridobite Crux zasebnost na svojem računalniku ali tablici ter sinhroniziraje zaznamke in razširitve med napravami.";
+"callout.privacyEverywhereCalloutDescription" = "Pridobite Brave zasebnost na svojem računalniku ali tablici ter sinhroniziraje zaznamke in razširitve med napravami.";
 
 /* Title for button in Default Browser Full Screen Callout */
 "callout.privacyEverywhereCalloutPrimaryButtonTitle" = "Sinhroniziraj zdaj";
@@ -358,7 +358,7 @@
 /* Title of the section for Department of the Company. Example: Human Resources. */
 "certificateViewer.organizationalUnitTitle" = "Organizacijska enota";
 
-/* Title of the section for Name of the Company. Example: Crux Inc. */
+/* Title of the section for Name of the Company. Example: Brave Inc. */
 "certificateViewer.organizationTitle" = "Organizacija";
 
 /* Title indicating 'Parameters' or Input passed to a function/algorithm. */
@@ -523,19 +523,19 @@
 /* A placeholder in the text filed for user to input the custom search engine name. */
 "customSearchEngine.engineTitlePlaceholder" = "Vnesite ime iskalnika";
 
-/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Crux Search, Crux Search is a search engineand on a new seperate line */
+/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Brave Search, Brave Search is a search engineand on a new seperate line */
 "customSearchEngine.insecureSearchTemplateURLErrorDescription" = "Nezaščitena predloga iskalnika za";
 
-/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Crux Search, Crux Search is name of search engine on a new seperate line */
+/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Brave Search, Brave Search is name of search engine on a new seperate line */
 "customSearchEngine.insecureSuggestionTemplateURLErrorDescription" = "Nezaščitena predloga predlogov za";
 
 /* Navigation Bar title */
 "customSearchEngine.navigationTitle" = "Dodaj iskalnik";
 
-/* Search Template title - for instance it will be used Search Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
+/* Search Template title - for instance it will be used Search Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
 "customSearchEngine.searchTemplateTitle" = "Predloga iskanja:";
 
-/* Suggestion Template title - for instance it will be used Suggestion Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
+/* Suggestion Template title - for instance it will be used Suggestion Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
 "customSearchEngine.suggestionTemplateTitle" = "Predloga predlogov:";
 
 /* The message that asks the user to Add the search provider explaining where the search engine will appear */
@@ -575,25 +575,25 @@
 "defaultBrowserCallout.introOpenSettingsButtonText" = "Odpri nastavitve";
 
 /* Primary text on default browser popup screen */
-"defaultBrowserCallout.introPrimaryText" = "Odpri vse povezave z brskalnik Crux in zaščiti zasebnost";
+"defaultBrowserCallout.introPrimaryText" = "Odpri vse povezave z brskalnik Brave in zaščiti zasebnost";
 
 /* Secondary text on default browser popup. */
-"defaultBrowserCallout.introSecondaryText" = "Crux Ščiti blokira sledilnike in oglase, prihrani podatke in ti prihrani čas na vsaki spletni strani, ki jo obiskaš";
+"defaultBrowserCallout.introSecondaryText" = "Brave Ščiti blokira sledilnike in oglase, prihrani podatke in ti prihrani čas na vsaki spletni strani, ki jo obiskaš";
 
 /* Tertiary text on default browser popup screen */
-"defaultBrowserCallout.introTertiaryText" = "Odpri Nastavitve, se dotakni Privzeti brskalnik in izberi Crux.";
+"defaultBrowserCallout.introTertiaryText" = "Odpri Nastavitve, se dotakni Privzeti brskalnik in izberi Brave.";
 
-/* Notification body to promote setting Crux app as default browser */
-"defaultBrowserCallout.notificationBody" = "Nastavi Crux kot privzeti brskalnik";
+/* Notification body to promote setting Brave app as default browser */
+"defaultBrowserCallout.notificationBody" = "Nastavi Brave kot privzeti brskalnik";
 
-/* Notification title to promote setting Crux app as default browser */
-"defaultBrowserCallout.notificationTitle" = "Zaščita Crux na vsaki povezavi";
+/* Notification title to promote setting Brave app as default browser */
+"defaultBrowserCallout.notificationTitle" = "Zaščita Brave na vsaki povezavi";
 
 /* No comment provided by engineer. */
 "defaultBrowserCalloutCloseAccesabilityLabel" = "Zapri opomnik privzetega brskalnika";
 
-/* Name for default Crux theme. */
-"defaultThemeName" = "Privzeto za Crux";
+/* Name for default Brave theme. */
+"defaultThemeName" = "Privzeto za Brave";
 
 /* No comment provided by engineer. */
 "Delete" = "Izbriši";
@@ -683,7 +683,7 @@
 "EditQuickSearchEnginesAccessibilityTitle" = "Uredi iskalnike za hitro iskanje";
 
 /* The message on an alert presented to the user after the app crashes */
-"EnableCrashReporterAlertMessage" = "Če pride do sesutja ali zamrznitve, lahko Crux samodejno pošlje anonimna diagnostična poročila za odpravo težave. To lahko kadar koli izklopite pozneje v nastavitvah.";
+"EnableCrashReporterAlertMessage" = "Če pride do sesutja ali zamrznitve, lahko Brave samodejno pošlje anonimna diagnostična poročila za odpravo težave. To lahko kadar koli izklopite pozneje v nastavitvah.";
 
 /* The title on an alert presented to the user after the app crashes */
 "EnableCrashReporterAlertTitle" = "Omogoči samodejna poročila o sesutju";
@@ -701,7 +701,7 @@
 "EnterFolderName" = "Vnesite ime mape";
 
 /* Additional warning text when clicking the Advanced button on error pages. %@ is a placeholder, do not localize it. Do not localize <br />. */
-"ErrorPagesAdvancedErrorPinningDetails" = "%1$@ običajno uporablja šifriranje za zaščito vaših informacij. Ko je Crux poskusil povezati se s %2$@, je spletno mesto poslalo nenavadne in nepravilne poverilnice. To se lahko zgodi, ko se napadalec poskuša predstavljati kot %3$@, ali ko zaslonska plošča za prijavo Wi-Fi prekine povezavo. Vaši podatki so še vedno varni, ker je Crux prekinil povezavo, preden so bili izmenjani kakršni koli podatki.<br />Vendar ne morete obiskati %4$@ ravno zdaj, ker spletno mesto uporablja fiksiranje potrdila. Napake v omrežju in napadi so ponavadi začasni, zato bo ta stran verjetno delala pozneje.";
+"ErrorPagesAdvancedErrorPinningDetails" = "%1$@ običajno uporablja šifriranje za zaščito vaših informacij. Ko je Brave poskusil povezati se s %2$@, je spletno mesto poslalo nenavadne in nepravilne poverilnice. To se lahko zgodi, ko se napadalec poskuša predstavljati kot %3$@, ali ko zaslonska plošča za prijavo Wi-Fi prekine povezavo. Vaši podatki so še vedno varni, ker je Brave prekinil povezavo, preden so bili izmenjani kakršni koli podatki.<br />Vendar ne morete obiskati %4$@ ravno zdaj, ker spletno mesto uporablja fiksiranje potrdila. Napake v omrežju in napadi so ponavadi začasni, zato bo ta stran verjetno delala pozneje.";
 
 /* Additional warning text when clicking the Advanced button on error pages */
 "ErrorPagesAdvancedWarningDetails" = "Ta strežnik ni mogel dokazati, da je %@; njegov varnostni certifikat ni pričakovan od operacijskega sistema vaše naprave. To lahko povzroči napačna konfiguracija ali napadalec, ki poskuša prestrezati vašo povezavo.";
@@ -757,10 +757,10 @@
 /* Allow link to switch apps? */
 "ExternalAppURLAlertTitle" = "Dovolite povezavi, da zamenja aplikacije?";
 
-/* Allow Crux to open the external app URL */
+/* Allow Brave to open the external app URL */
 "ExternalAppURLAllow" = "Dovoli";
 
-/* Don't allow Crux to open the external app URL */
+/* Don't allow Brave to open the external app URL */
 "ExternalAppURLDontAllow" = "Ne dovolim";
 
 /* Footer text when user selects to save to favorites when editing a bookmark */
@@ -821,10 +821,10 @@
 "HideLinkPreviewsActionTitle" = "Skrij predoglede povezav";
 
 /* Hides the rewards icon */
-"HideRewardsIcon" = "Skrij ikono storitve Crux Rewards";
+"HideRewardsIcon" = "Skrij ikono storitve Brave Rewards";
 
 /* Hide the rewards icon explination. */
-"HideRewardsIconSubtitle" = "Skriva ikono Crux Rewards, kadar Crux Rewards ni omogočen";
+"HideRewardsIconSubtitle" = "Skriva ikono Brave Rewards, kadar Brave Rewards ni omogočen";
 
 /* Title for history menu item */
 "HistortMenuItem" = "Zgodovina";
@@ -886,10 +886,10 @@
 /* No comment provided by engineer. */
 "learnMore" = "Več informacij";
 
-/* Title for Crux Leo menu item. Crux Leo is the name of a product and should not be translated */
+/* Title for Brave Leo menu item. Brave Leo is the name of a product and should not be translated */
 "LeoMenuItem" = "Leo";
 
-/* Title for Crux Leo voice input menu item. Crux Leo is the name of a product and should not be translated */
+/* Title for Brave Leo voice input menu item. Brave Leo is the name of a product and should not be translated */
 "LeoVoiceInputMenuItem" = "Glasovni vnos Leo";
 
 /* The message displayed in alert when a login entry deleted */
@@ -1024,14 +1024,14 @@
 /* Setting title for option to automatically redirect a url to another url */
 "nprRedirectFooter" = "Samodejno preusmeri povezave NPR na njihovo besedilno različico (pri text.npr.org).";
 
-/* Bookmark title for Crux Support */
-"ntp.braveSupportFavoriteTitle" = "Podpora Crux";
+/* Bookmark title for Brave Support */
+"ntp.braveSupportFavoriteTitle" = "Podpora Brave";
 
 /* No comment provided by engineer. */
 "ntp.claimRewards" = "Zahtevaj žetone";
 
-/* Placeholder example: 'You earned 42 BAT by browsing with Crux.' */
-"ntp.earningsReport" = "Zaslužil si %@ z brskanjem z brskalnikom Crux.";
+/* Placeholder example: 'You earned 42 BAT by browsing with Brave.' */
+"ntp.earningsReport" = "Zaslužil si %@ z brskanjem z brskalnikom Brave.";
 
 /* The context is to praise the user that they did a good job, to keep it up. It is used in full sentence like: 'Way to go! You earned 40 BAT last month.' */
 "ntp.goodJob" = "Odlično se ti piše!";
@@ -1040,10 +1040,10 @@
 "ntp.hideSponsoredImages" = "Skrij sponzorirane slike";
 
 /* The text description of image type which is being used NTP. The text inside the square brackets should be translated and is a link */
-"ntp.imageTypeSelectionDescription" = "Sponzorirane slike so blagovne znamke ozadja, ki se prikažejo v novo odprtih zavihkih v brskalniku. Omogočanje teh sponzoriranih slik podpira poslanstvo Crux. [Več informacij](#learn-more)";
+"ntp.imageTypeSelectionDescription" = "Sponzorirane slike so blagovne znamke ozadja, ki se prikažejo v novo odprtih zavihkih v brskalniku. Omogočanje teh sponzoriranih slik podpira poslanstvo Brave. [Več informacij](#learn-more)";
 
 /* No comment provided by engineer. */
-"ntp.learnMoreAboutRewards" = "Preberite več o Crux nagradah";
+"ntp.learnMoreAboutRewards" = "Preberite več o Brave nagradah";
 
 /* No comment provided by engineer. */
 "ntp.learnMoreAboutSI" = "Preberite več o sponzoriranih slikah";
@@ -1094,10 +1094,10 @@
 "OBAdsOptInMessageJapan" = "Zaslužite točke in nagradite ustvarjalce za odlično vsebino med brskanjem.";
 
 /* Title when opting into brave Ads when region becomes available */
-"OBAdsOptInTitle" = "Crux Oglasi so tukaj!";
+"OBAdsOptInTitle" = "Brave Oglasi so tukaj!";
 
 /* Title for ads onboarding screen */
-"OBAdsTitle" = "Brskalnik Crux vam bo pokazal prvi oglas v";
+"OBAdsTitle" = "Brskalnik Brave vam bo pokazal prvi oglas v";
 
 /* Title for when the user completes onboarding */
 "OBCompleteTitle" = "Zdaj ste pripravljeni za pot.";
@@ -1117,14 +1117,14 @@
 /* Button to finish onboarding and start using the app. */
 "OBFinishButton" = "Začnite z brskanjem";
 
-/* Button to join Crux Rewards. */
+/* Button to join Brave Rewards. */
 "OBJoinButton" = "Pridruži se";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentClipboardPermission" = "Dovolite Crux, da preverka moj odložišče za ujemajoči se kodo priporočila";
+"OBPrivacyConsentClipboardPermission" = "Dovolite Brave, da preverka moj odložišče za ujemajoči se kodo priporočila";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentDetail" = "Morda ste prenasili Crux v podporo svojemu priporočitelju. Če želite odkriti svojega priporočitelja, Crux opravi enkratno preverjanje vašega odložišča za ujemajoči se kodo priporočila. To preverjanje je omejeno samo na kodo, nobeni drugi osebni podatki ne bodo poslani. Če se odjava, vaš priporočitelj ne bo prejel nagrad od Crux.";
+"OBPrivacyConsentDetail" = "Morda ste prenasili Brave v podporo svojemu priporočitelju. Če želite odkriti svojega priporočitelja, Brave opravi enkratno preverjanje vašega odložišča za ujemajoči se kodo priporočila. To preverjanje je omejeno samo na kodo, nobeni drugi osebni podatki ne bodo poslani. Če se odjava, vaš priporočitelj ne bo prejel nagrad od Brave.";
 
 /* No comment provided by engineer. */
 "OBPrivacyConsentNoButton" = "Ne dovolite tega preverjanja";
@@ -1145,10 +1145,10 @@
 "OBRewardsAgreementDetailsAnd" = "in";
 
 /* Title for rewards agreement onboarding screen */
-"OBRewardsAgreementTitle" = "Storitev Crux Rewards";
+"OBRewardsAgreementTitle" = "Storitev Brave Rewards";
 
 /* Detail text for rewards onboarding screen */
-"OBRewardsDetail" = "Prijava v Crux zasebne oglase podpira izdajatelje in ustvarjalce vsebine z vsakim oglasom, ki ga vidite.";
+"OBRewardsDetail" = "Prijava v Brave zasebne oglase podpira izdajatelje in ustvarjalce vsebine z vsakim oglasom, ki ga vidite.";
 
 /* Detail text for rewards onboarding screen */
 "OBRewardsDetailInAdRegion" = "Zaslužite žetone in nagradite ustvarjalce za odličnde vsebine, medtem ko brskate.";
@@ -1157,7 +1157,7 @@
 "OBRewardsPrivacyPolicyDetailLink" = "Zasebnost";
 
 /* Title for rewards onboarding screen */
-"OBRewardsTitle" = "Storitev Crux Rewards";
+"OBRewardsTitle" = "Storitev Brave Rewards";
 
 /* Save button to save current selection */
 "OBSaveButton" = "Shrani";
@@ -1166,34 +1166,34 @@
 "OBSearchEngineDetail" = "Izberite privzeti iskalnik";
 
 /* Title for search engine onboarding screen */
-"OBSearchEngineTitle" = "Dobrodošli v Crux brskalnik";
+"OBSearchEngineTitle" = "Dobrodošli v Brave brskalnik";
 
 /* Detail text for shields onboarding screen */
 "OBShieldsDetail" = "Blokirajte zasebnostne sledilce, ki jih profilirajo, da lahko brskate brez sledenja po spletu";
 
 /* Title for shields onboarding screen */
-"OBShieldsTitle" = "Ščiti Crux";
+"OBShieldsTitle" = "Ščiti Brave";
 
-/* Button to show the Crux Rewards Ads. */
+/* Button to show the Brave Rewards Ads. */
 "OBShowMeButton" = "Pokaži mi";
 
-/* Button to show Crux Rewards. */
+/* Button to show Brave Rewards. */
 "OBTurnOnButton" = "Začni";
 
 /* Button text to let users know they can use the vpn on all their devices */
 "onboarding.linkReceiptButton" = "Povežite svojo naročnino VPN";
 
 /* Popup description to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptDescription" = "Vaša naročnina na Crux VPN lahko zaščiti do 10 naprav v sistemu Android, iOS in na namizju. Preprosto povežite svojo naročnino App Store s svojim računom Crux.";
+"onboarding.linkReceiptDescription" = "Vaša naročnina na Brave VPN lahko zaščiti do 10 naprav v sistemu Android, iOS in na namizju. Preprosto povežite svojo naročnino App Store s svojim računom Brave.";
 
 /* Popup title to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptTitle" = "Razširite zaščito požarnega zidu Crux + VPN";
+"onboarding.linkReceiptTitle" = "Razširite zaščito požarnega zidu Brave + VPN";
 
 /* Description for the NTP pop-over that describes the tracking information on NTP */
 "onboarding.ntpOnboardingPopOverTrackerDescription" = "Z blokiranjem sledilnikov in oglasov spletna mesta porabijo manj podatkov in se naložijo veliko hitreje.";
 
 /* Description for the Omnibox (URL Bar) pop-over that describes faster load times. */
-"onboarding.omniboxOnboardingPopOverDescription" = "Oglejte si razliko Crux:\nBrez oglasov. Brez sledilnikov. Veliko hitrejše nalaganje strani.";
+"onboarding.omniboxOnboardingPopOverDescription" = "Oglejte si razliko Brave:\nBrez oglasov. Brez sledilnikov. Veliko hitrejše nalaganje strani.";
 
 /* Title for the Omnibox (URL Bar) pop-over that describes faster load times. */
 "onboarding.omniboxOnboardingPopOverTitle" = "Vnesite ime spletnega mesta ali URL";
@@ -1210,8 +1210,8 @@
 /* Context menu item for opening all folder bookmarks */
 "OpenAllBookmarks" = "Odpri vse (%i)";
 
-/* Button title for opening the Crux Rewards panel to settings */
-"OpenBraveRewardsSettings" = "Odpri nastavitve Crux Nagrade";
+/* Button title for opening the Brave Rewards panel to settings */
+"OpenBraveRewardsSettings" = "Odpri nastavitve Brave Nagrade";
 
 /* Error description when there is an error while navigating to Files App */
 "OpenDownloadsFolderErrorDescription" = "Pri odpiranju mape Prenosi v aplikaciji Datoteke je prišlo do neznane napake.";
@@ -1274,13 +1274,13 @@
 "opentabs.noSyncChainPlaceHolderViewDescription" = "Če želiš začeti, nastavi sinhronizacijsko verigo in v Nastavitvah sinhronizacije vključi »Odprti zavihki«.";
 
 /* The additional description of the view describing tab syncing should be enabled. */
-"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "Upravljaj, kaj Crux sinhronizira, v Nastavitvah.";
+"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "Upravljaj, kaj Brave sinhronizira, v Nastavitvah.";
 
 /* The description of the view describing no other sessions are active in sync. */
 "opentabs.noSyncSessionPlaceHolderViewDescription" = "Nič aktivnih sej za prikaz s tvojih drugih naprav.";
 
 /* The title of the view showing no synced sessions */
-"opentabs.noSyncSessionPlaceHolderViewTitle" = "Ta prostor prikazuje Crux zavihke, odprte na drugih napravah";
+"opentabs.noSyncSessionPlaceHolderViewTitle" = "Ta prostor prikazuje Brave zavihke, odprte na drugih napravah";
 
 /* The title for the action to hide open session with all tabs */
 "opentabs.openSessionHideAllActionTitle" = "Skrij zaenkrat";
@@ -1351,10 +1351,10 @@
 /* Button title to open a website. */
 "OpenWebsite" = "Odpri spletno mesto";
 
-/* Crux News Item Menu title */
+/* Brave News Item Menu title */
 "optionsMenu.braveNewsItemTitle" = "Novice";
 
-/* Crux News Item Menu title */
+/* Brave News Item Menu title */
 "optionsMenu.bravePlaylistItemTitle" = "Seznam predvajanja";
 
 /* Section name for other privacy settings */
@@ -1366,10 +1366,10 @@
 /* A button to proceed with the rest of the user onboarding after they see the P3A introduction. It means to continue browsing or continue with the rest of the onboarding */
 "p3a.continue" = "Naprej";
 
-/* A subtitle shown on the setting that toggles analytics on Crux. */
-"p3a.settingSubtitle" = "Ti zasebni odgovori pomagajo družbi Crux oceniti splošno uporabo določenih funkcij in jih izboljšati za vas.";
+/* A subtitle shown on the setting that toggles analytics on Brave. */
+"p3a.settingSubtitle" = "Ti zasebni odgovori pomagajo družbi Brave oceniti splošno uporabo določenih funkcij in jih izboljšati za vas.";
 
-/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Crux. */
+/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Brave. */
 "p3a.settingTitle" = "Dovoli analitiko izdelkov, ki varuje zasebnost (P3A)";
 
 /* No comment provided by engineer. */
@@ -1427,7 +1427,7 @@
 "PersistentPrivateBrowsing" = "Trajno zasebno brskanje";
 
 /* Persistent private browsing alert message to existing users */
-"PersistentPrivateBrowsingAlertMessage" = "Dovolite Crux, da obnovi zavihke zasebnega brskanja, tudi če zaprete / ponovno odprete aplikacijo";
+"PersistentPrivateBrowsingAlertMessage" = "Dovolite Brave, da obnovi zavihke zasebnega brskanja, tudi če zaprete / ponovno odprete aplikacijo";
 
 /* Persistent private browsing alert title to existing users */
 "PersistentPrivateBrowsingAlertTitle" = "Obnovi zasebne zavihke";
@@ -1442,7 +1442,7 @@
 "playList.addToPlayListAlertDescription" = "Ali želiš dodati ta video na svoj seznam predvajanja?";
 
 /* Alert Title for adding videos to playlist */
-"playList.addToPlayListAlertTitle" = "Dodaj na seznam predvajanja Crux";
+"playList.addToPlayListAlertTitle" = "Dodaj na seznam predvajanja Brave";
 
 /* The title of the screen in CarPlay that contains all the audio/playback options */
 "playlist.carplayOptionsScreenTitle" = "Možnosti predvajanja";
@@ -1463,7 +1463,7 @@
 "playlist.carplaySettingsSectionTitle" = "Nastavitve";
 
 /* The title of the playlist when in Carplay mode */
-"playlist.carplayTitle" = "Seznam predvajanja Crux";
+"playlist.carplayTitle" = "Seznam predvajanja Brave";
 
 /* Title for changing the folder of the current media playlist item */
 "playList.changeFoldersButtonTitle" = "Spremeni seznam predvajanja";
@@ -1478,7 +1478,7 @@
 "playList.loadResourcesErrorAlertDescription" = "Pri nalaganju vira je prišlo do težave!";
 
 /* Detail Text when there are no items in the playlist */
-"playList.noItemLabelDetailLabel" = "Elemente lahko dodasš v svoj seznam predvajanja Crux v brskalnika";
+"playList.noItemLabelDetailLabel" = "Elemente lahko dodasš v svoj seznam predvajanja Brave v brskalnika";
 
 /* Text when there are no items in the playlist */
 "playList.noItemLabelTitle" = "Nobenih elementov na voljo";
@@ -1583,7 +1583,7 @@
 "playList.undoRemoveButtonTitle" = "Razveljavi";
 
 /* Footer for option to disable URL-Bar button */
-"playlist.urlBarButtonOptionFooter" = "Doda gumb za seznam predvajanja ob naslovni vrstici v brskalniu Crux. Ta gumb ti daje hiter dostop do odpiranja seznama predvajanja ali dodajanja ali odstranjevanja medijev.";
+"playlist.urlBarButtonOptionFooter" = "Doda gumb za seznam predvajanja ob naslovni vrstici v brskalniu Brave. Ta gumb ti daje hiter dostop do odpiranja seznama predvajanja ali dodajanja ali odstranjevanja medijev.";
 
 /* Title for option to disable URL-Bar button */
 "playlist.urlBarButtonOptionTitle" = "Omogoči gumb za hiter dostop";
@@ -1621,7 +1621,7 @@
 /* Header text, under it we show items blocked by our ad blocker. 'All  time' sentence context is like 'All time items blocked by our ad blocker. */
 "privacyHub.allTimeListsHeader" = "Od začetka";
 
-/* Title of a section to show total count of trackers blocked by Crux */
+/* Title of a section to show total count of trackers blocked by Brave */
 "privacyHub.allTimeListsTrackersView" = "Sledilniki& oglasi";
 
 /* Title of a section to show websites containing highest amount of trackers */
@@ -1645,10 +1645,10 @@
 /* Title under which we display a website on which there's the highest number of trackers or ads. */
 "privacyHub.allTimeWebsiteTitle" = "Spletno mesto";
 
-/* Text for a button to display a list of all alerts caught by the Crux VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
+/* Text for a button to display a list of all alerts caught by the Brave VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
 "privacyHub.allVPNAlertsButtonText" = "Vsa opozorila";
 
-/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Crux Shields', 'Blocked by BraveVPN */
+/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Brave Shields', 'Blocked by BraveVPN */
 "privacyHub.blockedBy" = "Blokirano s strani";
 
 /* It says that a ad or tracker was blocked. Think of it in context of 'A tracker X was blocked' */
@@ -1672,8 +1672,8 @@
 /* Header text, under it we display blocked items from last week */
 "privacyHub.lastWeekHeader" = "Prejšnji teden";
 
-/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Crux Shields on 42 sites' */
-"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** je bil blokiran s strani Crux Ščiti na **%2$lld** spletnih mestih";
+/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Brave Shields on 42 sites' */
+"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** je bil blokiran s strani Brave Ščiti na **%2$lld** spletnih mestih";
 
 /* Title under which we display a tracker which was most frequently detected by our ad blocking mechanism. */
 "privacyHub.mostFrequentTrackerAndAdTitle" = "Najpogostejši sledilnik in oglas";
@@ -1691,7 +1691,7 @@
 "privacyHub.notificationCalloutButtonText" = "Vklopite obvestila";
 
 /* Message of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
-"privacyHub.notificationMessage" = "Povzetek, kako te je Crux zaščitil na spletu to sredo.";
+"privacyHub.notificationMessage" = "Povzetek, kako te je Brave zaščitil na spletu to sredo.";
 
 /* Title of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
 "privacyHub.notificationTitle" = "Tedensko poročilo o zasebnosti";
@@ -1705,7 +1705,7 @@
 /* Text of a disclaimer that explains how the data for generating privacy reprots is stored. */
 "privacyHub.privacyReportsDisclaimer" = "Podatki Unikuma za zasebnost se shranjujejo lokalno in se nikoli ne pošljejo nikamor.";
 
-/* Title of main privacy hub screen. This screen shows various stats caught by Crux's ad blockers. */
+/* Title of main privacy hub screen. This screen shows various stats caught by Brave's ad blockers. */
 "privacyHub.privacyReportsTitle" = "Unikum za zasebnost";
 
 /* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which website had the most tracker per visit, example usage: 'example.com had an average of 10 trackers & ads blocked per visit ' */
@@ -1714,22 +1714,22 @@
 /* Title of a website that contained the most trackers per visit. */
 "privacyHub.riskiestWebsiteTitle" = "Spletno mesto z največ sledilniki";
 
-/* This text explains a setting that lets Crux monitor blocked network requests */
+/* This text explains a setting that lets Brave monitor blocked network requests */
 "privacyHub.settingsEnableShieldsFooter" = "Unikum za zasebnost prikazuje štetje tega, kar je Ščiti blokirala. Nastavitev ne bo vplivala na števec Ščiti na novi strani zavihka. Podatki Ščiti se ne štejejo v zasebnih oknih.";
 
-/* Title of a setting that lets Crux monitor blocked network requests */
+/* Title of a setting that lets Brave monitor blocked network requests */
 "privacyHub.settingsEnableShieldsTitle" = "Pokaži podatke Ščiti";
 
-/* This text explains a setting that lets Crux monitor blocked network requests captured by Crux VPN */
+/* This text explains a setting that lets Brave monitor blocked network requests captured by Brave VPN */
 "privacyHub.settingsEnableVPNAlertsFooter" = "Nastavitev se uporablja samo, če ste kupili naročnino VPN.";
 
-/* Title of a setting that lets Crux monitor blocked network requests captured by Crux VPN */
+/* Title of a setting that lets Brave monitor blocked network requests captured by Brave VPN */
 "privacyHub.settingsEnableVPNAlertsTitle" = "Pokaži opozorila VPN";
 
 /* This text explains what the button to clear datain the Privacy Hub is for. */
 "privacyHub.settingsSlearDataFooter" = "Ponastavi štetje vsega, kar je Ščiti blokirala.";
 
-/* Button that lets user clear all blocked requests and vpn alerts data that Crux captured for them. */
+/* Button that lets user clear all blocked requests and vpn alerts data that Brave captured for them. */
 "privacyHub.settingsSlearDataTitle" = "Počisti podatke Ščiti";
 
 /* This label says shields, as a source of by what a resource was blocked. Think of it in context of 'Blocked by Shields' */
@@ -1757,15 +1757,15 @@
 "privacyHub.vpnAlertRegularTrackerTypeSingular" = "Sledilnik ali oglas";
 
 /* Section title, this section displays vpn alerts: items which the vpn managed to block on users behalf. */
-"privacyHub.vpnAlertsHeader" = "Opozorila Crux požarnega zida + VPN";
+"privacyHub.vpnAlertsHeader" = "Opozorila Brave požarnega zida + VPN";
 
-/* This label says about Crux VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
+/* This label says about Brave VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
 "privacyHub.vpnLabel" = "Požarni zid + VPN";
 
 /* It shows a total count of items blocked by our VPN shields */
 "privacyHub.vpvnAlertsTotalCount" = "Skupno število";
 
-/* Show Crux Browser Privacy Policy page from the Privacy section in the settings. */
+/* Show Brave Browser Privacy Policy page from the Privacy section in the settings. */
 "PrivacyPolicy" = "Zasebnost";
 
 /* Private button title */
@@ -1784,7 +1784,7 @@
 "PrivateTabBody" = "Zasebni zavihki niso shranjeni v Bravu, vendar vas ne naredijo anonimne na spletu. Spletna mesta, ki jih obiščete v zasebnem zavihku, se ne bodo pojavila v vaši zgodovini in njihovi piškotki se vedno izginejo, ko jih zaprete – v Bravu ne bo nobene sledi. Prenos datotek pa bo shranjen.\nVaš mobilni operater (ali lastnik brezžične mreže ali VPN, na katerega ste povezani) lahko vidi, katera spletna mesta obiskujete in ta spletna mesta bodo izvedela vaš javni naslov IP, tudi v zasebnih zavihkih.";
 
 /* Private tab detail text */
-"PrivateTabDetails" = "Uporaba samo zasebnih zavihkov spremeni le, kaj počne Crux na vaši napravi, ne spremeni pa vedenja druge osebe.\n\nSpletna mesta vedno izvedejo vaš naslov IP, ko jih obiščete. Na podlagi tega pogosto lahko ugibajo, kje se nahajate – običajno vaš kraj. Včasih je lahko ta ugibanje lokacije veliko bolj specifično. Spletna mesta tudi vedo vse, kar jim posebej poveste, kot so iskalni izrazi. Če se prijavite na spletno mesto, bodo vedeli, da ste lastnik tega računa. Še vedno boste odjavljeni, ko zaprete zasebne zavihke, ker bo Crux vrzel piškotka, ki vas drži prijavljenega.\n\nTok, ki vas povezuje s svetom (vaš ponudnik storitev interneta), lahko vidi vso vašo dejavnost omrežja. Pogosto je to vaš mobilni operater. Če ste povezani z brezžično mrežo, je to lastnik te mreže, in če uporabljate VPN, je to tisti, ki upravlja ta VPN. Vaš ponudnik storitev interneta lahko vidi, katera spletna mesta obiskujete, ko jih obiskujete. Če ta spletna mesta uporabljajo HTTPS, ne morejo narediti nič drugega kot izobrazovano ugibanje o tem, kaj počnete na teh spletnih mestih. Če pa spletno mesto uporablja samo HTTP, lahko vaš ponudnik storitev interneta vidi vse: vaše iskalne izraze, katere strani ste brali in katere povezave ste sledili.\n\nČe vaša delodajalec upravlja vašo napravo, lahko spremlja tudi, kaj počnete z njo. Uporaba zasebnih zavihkov verjetno ne bo preprečila, da bi vedeli, katera spletna mesta ste obiskali. Druga oseba z dostopom do vaše naprave bi lahko namestila tudi programsko opremo, ki spremlja vašo dejavnost, in zasebni zavihki vas ne bodo zaščitili niti pred tem.";
+"PrivateTabDetails" = "Uporaba samo zasebnih zavihkov spremeni le, kaj počne Brave na vaši napravi, ne spremeni pa vedenja druge osebe.\n\nSpletna mesta vedno izvedejo vaš naslov IP, ko jih obiščete. Na podlagi tega pogosto lahko ugibajo, kje se nahajate – običajno vaš kraj. Včasih je lahko ta ugibanje lokacije veliko bolj specifično. Spletna mesta tudi vedo vse, kar jim posebej poveste, kot so iskalni izrazi. Če se prijavite na spletno mesto, bodo vedeli, da ste lastnik tega računa. Še vedno boste odjavljeni, ko zaprete zasebne zavihke, ker bo Brave vrzel piškotka, ki vas drži prijavljenega.\n\nTok, ki vas povezuje s svetom (vaš ponudnik storitev interneta), lahko vidi vso vašo dejavnost omrežja. Pogosto je to vaš mobilni operater. Če ste povezani z brezžično mrežo, je to lastnik te mreže, in če uporabljate VPN, je to tisti, ki upravlja ta VPN. Vaš ponudnik storitev interneta lahko vidi, katera spletna mesta obiskujete, ko jih obiskujete. Če ta spletna mesta uporabljajo HTTPS, ne morejo narediti nič drugega kot izobrazovano ugibanje o tem, kaj počnete na teh spletnih mestih. Če pa spletno mesto uporablja samo HTTP, lahko vaš ponudnik storitev interneta vidi vse: vaše iskalne izraze, katere strani ste brali in katere povezave ste sledili.\n\nČe vaša delodajalec upravlja vašo napravo, lahko spremlja tudi, kaj počnete z njo. Uporaba zasebnih zavihkov verjetno ne bo preprečila, da bi vedeli, katera spletna mesta ste obiskali. Druga oseba z dostopom do vaše naprave bi lahko namestila tudi programsko opremo, ki spremlja vašo dejavnost, in zasebni zavihki vas ne bodo zaščitili niti pred tem.";
 
 /* Private tab information link */
 "PrivateTabLink" = "Izvedite več o zasebnih zavihkih.";
@@ -1834,8 +1834,8 @@
 /* Accessibility text for an icon button which will translate the current page in QuickView mode. */
 "quickview.translate.accessibility.label" = "Omogoči prevajanje";
 
-/* Open the App Store to rate Crux. */
-"RateBrave" = "Ocenite brskalnik Crux";
+/* Open the App Store to rate Brave. */
+"RateBrave" = "Ocenite brskalnik Brave";
 
 /* Accessibility label for button increasing font size in display settings of reader mode */
 "ReaderModeBiggerFontButtonAccessibilityLabel" = "Povečaj velikost pisave";
@@ -1864,13 +1864,13 @@
 /* Accessibility hint for the font type buttons in reader mode display settings */
 "ReaderModeFontTypeButtonAccessibilityHint" = "Spremeni vrsto pisave.";
 
-/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Crux reader mode from another app. */
+/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModeLoadingContentDisplayText" = "Nalaganje vsebine…";
 
-/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
+/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModeLoadOriginalLinkText" = "Naloži izvirno stran";
 
-/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
+/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModePageCantShowDisplayText" = "Strani ni bilo mogoče prikazati v ogledovalcu za branje.";
 
 /* Title of a bar that show up when you enter reader mode. */
@@ -2000,40 +2000,40 @@
 "RestoreTabNegativeButtonTitle" = "Ne";
 
 /* Restore Tabs Prompt Description */
-"RestoreTabOnCrashAlertMessage" = "Žal se je Crux zrušil ali se ni pravilno zaprl.\nOpostavite zavihke?";
+"RestoreTabOnCrashAlertMessage" = "Žal se je Brave zrušil ali se ni pravilno zaprl.\nOpostavite zavihke?";
 
 /* Restore Tabs Prompt Title */
-"RestoreTabOnCrashAlertTitle" = "Crux se je nepričakovano zaprl.";
+"RestoreTabOnCrashAlertTitle" = "Brave se je nepričakovano zaprl.";
 
-/* Displayed when Crux Rewards is disabled */
-"rewards.disabledBody" = "Vklopite, da pomagate podpirati Crux in skupnost BAT.";
+/* Displayed when Brave Rewards is disabled */
+"rewards.disabledBody" = "Vklopite, da pomagate podpirati Brave in skupnost BAT.";
 
 /* Displayed in the status container when rewards is disabled */
-"rewards.disabledStatusBody" = "Uporaba Crux Nagrad pomaga podpirati Crux in skupnost BAT.";
+"rewards.disabledStatusBody" = "Uporaba Brave Nagrad pomaga podpirati Brave in skupnost BAT.";
 
-/* Displayed when Crux Rewards is enabled */
-"rewards.enabledBody" = "Pomagate nam podpirati Crux in skupnost BAT.";
+/* Displayed when Brave Rewards is enabled */
+"rewards.enabledBody" = "Pomagate nam podpirati Brave in skupnost BAT.";
 
 /* Displayed in the status container when rewards is enabled but you're not currently supporting any publishers (0 AC count) */
-"rewards.enabledStatusBody" = "Hvala, ker ste nam pomagali podpirati Crux in skupnost BAT!";
+"rewards.enabledStatusBody" = "Hvala, ker ste nam pomagali podpirati Brave in skupnost BAT!";
 
-/* Message of a confirmation dialog shown before resetting Crux Rewards */
-"rewards.settingsResetConfirmationMessage" = "Ob ponastavitvi bo vaš trenutni profil Crux Nagrad izbrisan in Crux Nagrade ne bodo več omogočene.";
+/* Message of a confirmation dialog shown before resetting Brave Rewards */
+"rewards.settingsResetConfirmationMessage" = "Ob ponastavitvi bo vaš trenutni profil Brave Nagrad izbrisan in Brave Nagrade ne bodo več omogočene.";
 
-/* Title of a confirmation dialog shown before resetting Crux Rewards */
-"rewards.settingsResetConfirmationTitle" = "Ponastavi storitev Crux Rewards";
+/* Title of a confirmation dialog shown before resetting Brave Rewards */
+"rewards.settingsResetConfirmationTitle" = "Ponastavi storitev Brave Rewards";
 
-/* Title of a button that resets the user's Crux Rewards profile */
+/* Title of a button that resets the user's Brave Rewards profile */
 "rewards.settingsResetTitle" = "Ponastavi";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleMessage" = "Pomagajte podpirati Crux in skupnost BAT z omogočanjem Crux Nagrad in ogledavanjem Crux Oglasov.";
+"rewards.settingsToggleMessage" = "Pomagajte podpirati Brave in skupnost BAT z omogočanjem Brave Nagrad in ogledavanjem Brave Oglasov.";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleTitle" = "Omogoči storitev Crux Rewards";
+"rewards.settingsToggleTitle" = "Omogoči storitev Brave Rewards";
 
 /* Displayed under verified publishers */
-"rewards.supportingPublisher" = "Ta ustvarjalec vsebine je preverjen z Crux Ustvarjalci";
+"rewards.supportingPublisher" = "Ta ustvarjalec vsebine je preverjen z Brave Ustvarjalci";
 
 /* Displayed next to a number representing the total number of publishers supported */
 "rewards.totalSupportedCount" = "Število ustvarjalcev vsebine, katerim pomagate pri podpori v tem mesecu.";
@@ -2182,7 +2182,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsShare" = "Skupna raba";
 
-/* 'Rewards' as in 'Crux Rewards' */
+/* 'Rewards' as in 'Brave Rewards' */
 "RewardsInternalsShareInternalsTitle" = "Delite notranje nagrade";
 
 /* No comment provided by engineer. */
@@ -2200,7 +2200,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsSupported" = "Podprto";
 
-/* 'Rewards' as in 'Crux Rewards' */
+/* 'Rewards' as in 'Brave Rewards' */
 "RewardsInternalsTitle" = "Notranje nagrade";
 
 /* No comment provided by engineer. */
@@ -2321,24 +2321,24 @@
 "searchSuggestionsSubtitle" = "Ali želite omogočiti predlog iskanja?";
 
 /* Title of an action that allows user to perform a one-click web search for selected text */
-"SearchWithBrave" = "Iščite z Crux";
+"SearchWithBrave" = "Iščite z Brave";
 
 /* No comment provided by engineer. */
 "sendButtonTitle" = "Pošlji";
 
 /* Message displayed in the crash dialog above the buttons used to select when sending reports */
-"SendCrashReportAlertMessage" = "Pošlji poročilo o zrušitvi, da lahko Crux odpravi težavo?";
+"SendCrashReportAlertMessage" = "Pošlji poročilo o zrušitvi, da lahko Brave odpravi težavo?";
 
 /* Title for prompt displayed to user after the app crashes */
-"SendCrashReportAlertTitle" = "Ups! Crux se je zrušil";
+"SendCrashReportAlertTitle" = "Ups! Brave se je zrušil";
 
 /* Used as a button label for crash dialog prompt */
 "SendReportButtonTitle" = "Pošlji poročilo";
 
-/* A callout that explains how to set Crux as the default browser. This is a markdown string, the ** is for bold. */
-"setDefaultBrowserCalloutTitle" = "**Nastavite Crux kot privzeti brskalnik in blokirajte oglase na vsakem spletnem mestu, ki ga obiščete.** Tapnite tukaj, da odprete nastavitve in nastavite Crux kot privzeti.";
+/* A callout that explains how to set Brave as the default browser. This is a markdown string, the ** is for bold. */
+"setDefaultBrowserCalloutTitle" = "**Nastavite Brave kot privzeti brskalnik in blokirajte oglase na vsakem spletnem mestu, ki ga obiščete.** Tapnite tukaj, da odprete nastavitve in nastavite Brave kot privzeti.";
 
-/* Settings item to set the Crux as a default browser on the iOS device. */
+/* Settings item to set the Brave as a default browser on the iOS device. */
 "setDefaultBrowserSettingsCell" = "Nastavi kot privzeti brskalnik";
 
 /* No comment provided by engineer. */
@@ -2360,7 +2360,7 @@
 "settings.autocloseTabsSetting" = "Zapri zavihke";
 
 /* Description of autoclose tabs feature. */
-"settings.autocloseTabsSettingFooter" = "Dovolite Crux-u, da samodejno zapre zavihke, ki jih v zadnjem času niste ogledali.";
+"settings.autocloseTabsSettingFooter" = "Dovolite Brave-u, da samodejno zapre zavihke, ki jih v zadnjem času niste ogledali.";
 
 /* Description beside the toggle for blocking YouTube distracting elements */
 "settings.blockYouTubeDistractingElementsDesc" = "Blokiraj moteče elemente YouTuba";
@@ -2392,8 +2392,8 @@
 /* Setting title for 'Media' sections. Media section offerts various options to manipulate media playback */
 "settings.media.rootSetting" = "Predstavnost";
 
-/* A toggle label which lets the user always open YouTube urls in Crux */
-"settings.openYouTubeInBrave" = "Odprite povezave do YouTuba v aplikaciji Crux";
+/* A toggle label which lets the user always open YouTube urls in Brave */
+"settings.openYouTubeInBrave" = "Odprite povezave do YouTuba v aplikaciji Brave";
 
 /* No comment provided by engineer. */
 "settings.privacy.screenTimeSetting" = "Omogoči čas zaslona";
@@ -2411,13 +2411,13 @@
 "settings.sendCrashReportsTitle" = "Pošljite poročila o zrušitvah";
 
 /* Description to explain the daily usage ping toggle */
-"settings.sendUsagePingDescription" = "S tem zasebnim pingom lahko Crux oceni aktivne uporabnike.";
+"settings.sendUsagePingDescription" = "S tem zasebnim pingom lahko Brave oceni aktivne uporabnike.";
 
 /* Title to explain the daily usage ping toggle */
 "settings.sendUsagePingTitle" = "Samodejno pošlji ping o dnevni uporabi Braveu";
 
 /* Markdown formatted description under the settings toggle that enables Sponsored Ads. %@ is replaced by a URL and should not be localized. */
-"settings.sponsoredAdsEnabledDescription" = "Pomagajte podpreti poslanstvo Crux pri gradnji neodvisnega spleta, ki daje prednost uporabnikom, s sponzoriranimi oglasi. Uspešnost oglasov merimo zasebno, ne da bi vas identificirali. [Izvedite več](%@)";
+"settings.sponsoredAdsEnabledDescription" = "Pomagajte podpreti poslanstvo Brave pri gradnji neodvisnega spleta, ki daje prednost uporabnikom, s sponzoriranimi oglasi. Uspešnost oglasov merimo zasebno, ne da bi vas identificirali. [Izvedite več](%@)";
 
 /* Title of the settings toggle that enables Sponsored Ads */
 "settings.sponsoredAdsEnabledTitle" = "Omogoči sponzorirane oglase";
@@ -2480,7 +2480,7 @@
 "shieldEducation.shareTheNewsTitle" = "Delite novice";
 
 /* Subtitle for Shield Education Tracker Ad Warning */
-"shieldEducation.trackerAdWarningSubTitle" = "Crux Ščiti je pravkar zaščitila vašo spletno zasebnost.";
+"shieldEducation.trackerAdWarningSubTitle" = "Brave Ščiti je pravkar zaščitila vašo spletno zasebnost.";
 
 /* Subtitle for Shield Education Tracker Count Share */
 "shieldEducation.trackerCountShareSubtitle" = "Čestitke. Ste kar posebni.";
@@ -2494,8 +2494,8 @@
 /* Title for Shield Education Tracker Video Ad Block */
 "shieldEducation.videoAdBlockTitle" = "Oglasi so blokirani med ogledovanjem videoposnetkov na tem spletnem mestu.";
 
-/* Title for the Crux Wallet shortcut. Crux Wallet is the name of a product and should not be translated */
-"shortcut.braveWallet" = "Denarnica Crux";
+/* Title for the Brave Wallet shortcut. Brave Wallet is the name of a product and should not be translated */
+"shortcut.braveWallet" = "Denarnica Brave";
 
 /* Title for the private tab shortcut. */
 "shortcut.privateTab" = "Zavihek brez beleženja zgodovine";
@@ -2516,7 +2516,7 @@
 "ShortcutItemTitleQRCode" = "Skeniraj QR kodo";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeBraveNewsDescription" = "Odpri Crux Novice in preveri današnje vrhunske zgodbe";
+"shortcuts.activityTypeBraveNewsDescription" = "Odpri Brave Novice in preveri današnje vrhunske zgodbe";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeClearHistoryDescription" = "Odpri Brskalnik v novem zavihku in izbriši vse podatke zgodovine zasebnega brskalnika";
@@ -2525,7 +2525,7 @@
 "shortcuts.activityTypeClearHistorySuggestedPhrase" = "Počisti zgodovino brskalnika";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeClearHistoryTitle" = "Počisti Crux zgodovino brskanja";
+"shortcuts.activityTypeClearHistoryTitle" = "Počisti Brave zgodovino brskanja";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeEnableVPNDescription" = "Odpri Brskalnik v novem zavihku in omogoči VPN";
@@ -2534,7 +2534,7 @@
 "shortcuts.activityTypeEnableVPNSuggestedPhrase" = "Omogoči VPN";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeEnableVPNTitle" = "Odpri Crux Brskalnik in omogoči VPN";
+"shortcuts.activityTypeEnableVPNTitle" = "Odpri Brave Brskalnik in omogoči VPN";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeNewPrivateTabSuggestedPhrase" = "Odpri novi zasebni zavihek";
@@ -2555,13 +2555,13 @@
 "shortcuts.activityTypeOpenBookmarksSuggestedPhrase" = "Odpri zaznamke";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBookmarksTitle" = "Odpri zaznamke Crux brskalnika";
+"shortcuts.activityTypeOpenBookmarksTitle" = "Odpri zaznamke Brave brskalnika";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveNewsTitle" = "Odpri Crux Novice";
+"shortcuts.activityTypeOpenBraveNewsTitle" = "Odpri Brave Novice";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "Odpri Crux Novice";
+"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "Odpri Brave Novice";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenHistoryListDescription" = "Odpri zaslon zgodovine brskalnika";
@@ -2570,7 +2570,7 @@
 "shortcuts.activityTypeOpenHistoryListSuggestedPhrase" = "Odpri zgodovino brskalnika";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenHistoryListTitle" = "Odpri Crux zgodovino brskalnika";
+"shortcuts.activityTypeOpenHistoryListTitle" = "Odpri Brave zgodovino brskalnika";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenPlaylistDescription" = "Začni predvajati videoposnetke na seznamu predvajanja";
@@ -2582,7 +2582,7 @@
 "shortcuts.activityTypeOpenPlaylistTitle" = "Odpri seznam predvajanja";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenSyncedTabsDescription" = "Odpri Crux zavihke odprte v drugih napravah";
+"shortcuts.activityTypeOpenSyncedTabsDescription" = "Odpri Brave zavihke odprte v drugih napravah";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenSyncedTabsSuggestedPhrase" = "Odpri zavihke iz drugih naprav";
@@ -2591,7 +2591,7 @@
 "shortcuts.activityTypeOpenSyncedTabsTitle" = "Odpri zavihke iz drugih naprav";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeTabDescription" = "Začni iskati po spletu varno z Crux";
+"shortcuts.activityTypeTabDescription" = "Začni iskati po spletu varno z Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenBookmarkSuggestedPhrase" = "Odpri zaznamljeno spletno mesto";
@@ -2602,8 +2602,8 @@
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenWebsiteSuggestedPhrase" = "Odpri spletno mesto";
 
-/* Description for opening Crux Settings for altering Siri shortcut. */
-"shortcuts.shortcutOpenApplicationSettingsDescription" = "Ta možnost bo odprla Crux nastavitve. Če želite spremeniti različne možnosti za Siri, izberite element menija \"Siri in Iskanje\" in prilagodite svoje izbire.";
+/* Description for opening Brave Settings for altering Siri shortcut. */
+"shortcuts.shortcutOpenApplicationSettingsDescription" = "Ta možnost bo odprla Brave nastavitve. Če želite spremeniti različne možnosti za Siri, izberite element menija \"Siri in Iskanje\" in prilagodite svoje izbire.";
 
 /* Button title that open application settings */
 "shortcuts.shortcutOpenApplicationSettingsTitle" = "Odpri nastavitve";
@@ -2615,7 +2615,7 @@
 "shortcuts.shortcutSettingsClearBrowserHistoryTitle" = "Počisti zgodovino brskalnika";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsEnableVPNDescription" = "Uporabite bližnjice za omogočanje Crux VPN prek Siri - glasovnega pomočnika";
+"shortcuts.shortcutSettingsEnableVPNDescription" = "Uporabite bližnjice za omogočanje Brave VPN prek Siri - glasovnega pomočnika";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsEnableVPNTitle" = "Omogoči VPN";
@@ -2626,11 +2626,11 @@
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenBookmarksTitle" = "Odpri zaznamke";
 
-/* Description of Open Crux News Siri Shortcut in Settings Screen */
-"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Uporabite bližnjice za odpiranje novega zavihka in prikaz toka Crux Novice prek Siri - glasovnega pomočnika";
+/* Description of Open Brave News Siri Shortcut in Settings Screen */
+"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Uporabite bližnjice za odpiranje novega zavihka in prikaz toka Brave Novice prek Siri - glasovnega pomočnika";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "Odpri Crux Novice";
+"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "Odpri Brave Novice";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenHistoryListDescription" = "Uporabite bližnjice za odpiranje zaslona zgodovine brskalnika prek Siri - glasovnega pomočnika";
@@ -2693,10 +2693,10 @@
 "SiteAndShieldsSettings" = "Nastavitve spletne strani in ščita";
 
 /* Title used when in warning pop-over when domain specific data save appears */
-"socialSharing.domainSpecificDataSavedTitle" = "Vsak dan shranjujem podatke z brskanjem po spletu z Crux.";
+"socialSharing.domainSpecificDataSavedTitle" = "Vsak dan shranjujem podatke z brskanjem po spletu z Brave.";
 
-/* Text used for social sharing together with Crux Shield values */
-"socialSharing.shareDescriptionTitle" = "Vsak dan shranjujem podatke z brskanjem po spletu z Crux.";
+/* Text used for social sharing together with Brave Shield values */
+"socialSharing.shareDescriptionTitle" = "Vsak dan shranjujem podatke z brskanjem po spletu z Brave.";
 
 /* Open search section of settings */
 "StandardTabSearch" = "Standardni zavihek";
@@ -2813,7 +2813,7 @@
 "sync.deleteAccount" = "Izbriši sinhronizacijski račun";
 
 /* Part 1 Description for Alert used action Delete Sync Account. */
-"sync.deleteAccountAlertDescriptionPart1" = "Če izbrišete svoj račun, boste s strežnikov Crux odstranili svoje šifrirane podatke in onemogočili sinhronizacijo v vseh povezanih napravah.";
+"sync.deleteAccountAlertDescriptionPart1" = "Če izbrišete svoj račun, boste s strežnikov Brave odstranili svoje šifrirane podatke in onemogočili sinhronizacijo v vseh povezanih napravah.";
 
 /* Part 2 Description for Alert used action Delete Sync Account. */
 "sync.deleteAccountAlertDescriptionPart2" = "Ne boste pa izbrisali podatkov, ki so lokalno shranjeni v teh napravah.";
@@ -2822,13 +2822,13 @@
 "sync.deleteAccountAlertTitle" = "Izbriši sinhronizacijski račun";
 
 /* Sync Error Description */
-"sync.deprecatedVersionError" = "Izgleda, da je bila ta koda ustvarjena na napravi s starejšo različico Crux. Prosimo, posodobite na najnovejšo različico Crux na drugi napravi in nato ustvarite novo kodo sinhronizacije.";
+"sync.deprecatedVersionError" = "Izgleda, da je bila ta koda ustvarjena na napravi s starejšo različico Brave. Prosimo, posodobite na najnovejšo različico Brave na drugi napravi in nato ustvarite novo kodo sinhronizacije.";
 
 /* The message displayed in alert when a there is a problem with fetching devices */
 "sync.deviceFetchErrorAlertDescription" = "Pri pridobivanju naprav v sinhronizacijski verigi je prišlo do napake.";
 
 /* Message for alert when the user has restored their device from a backup */
-"sync.deviceRestoreDetectedMessage" = "Izgleda, da je bila vaša naprava obnovljena iz varnostne kopije, kar lahko vpliva na Crux sinhronizacijo. Če želite nadaljevati z uporabo Crux sinhronizacije, morate ponastaviti in se ponovno pridružiti sinhronizacijski verigi.";
+"sync.deviceRestoreDetectedMessage" = "Izgleda, da je bila vaša naprava obnovljena iz varnostne kopije, kar lahko vpliva na Brave sinhronizacijo. Če želite nadaljevati z uporabo Brave sinhronizacije, morate ponastaviti in se ponovno pridružiti sinhronizacijski verigi.";
 
 /* Title for alert when the user has restored their device from a backup */
 "sync.deviceRestoreDetectedTitle" = "Obnovitev zaznana";
@@ -2918,7 +2918,7 @@
 "sync.removeDeviceDefaultName" = "Naprava";
 
 /* Message for removing last device from Sync */
-"sync.removeLastDeviceMessage" = "Trenutno sinhronizirani podatki bodo obdržani, vendar bodo vsi podatki v Crux predpomnilniku sinhronizacije izbrisani. Če želite znova sinhronizirati podatke naprave, boste morali začeti novo sinhronizacijsko verigo.";
+"sync.removeLastDeviceMessage" = "Trenutno sinhronizirani podatki bodo obdržani, vendar bodo vsi podatki v Brave predpomnilniku sinhronizacije izbrisani. Če želite znova sinhronizirati podatke naprave, boste morali začeti novo sinhronizacijsko verigo.";
 
 /* Button name for removing last device from Sync */
 "sync.removeLastDeviceRemoveButtonName" = "Izbriši sinhronizacijsko verigo";
@@ -2987,7 +2987,7 @@
 "sync.toDevice" = "Sinhroniziraj na napravo";
 
 /* Sync to existing device description */
-"sync.toDeviceDescription" = "Z obstoječo sinhronizirano napravo odprite Crux nastavitve in se pomaknite do Nastavitve -> Sinhroniziraj. Izberite \"Dodaj napravo\" in skenirajte kodo, prikazano na zaslonu.";
+"sync.toDeviceDescription" = "Z obstoječo sinhronizirano napravo odprite Brave nastavitve in se pomaknite do Nastavitve -> Sinhroniziraj. Izberite \"Dodaj napravo\" in skenirajte kodo, prikazano na zaslonu.";
 
 /* Description on popup when setting up a sync group fails */
 "sync.unableCreateGroup" = "Te naprave ni mogoče sinhronizirati";
@@ -3002,7 +3002,7 @@
 "sync.validForTooLongError" = "Ta koda ni veljavna. Preverite, ali sta ura in časovni pas na vaši napravi pravilno nastavljena.";
 
 /* Sync settings welcome */
-"sync.welcome" = "Za začetek morate v vseh napravah, ki jih nameravate sinhronizirati, namestiti Crux. Za povezavo v verigo začnite verigo sinhronizacije, ki jo boste uporabili za varno povezavo vseh vaših naprav.";
+"sync.welcome" = "Za začetek morate v vseh napravah, ki jih nameravate sinhronizirati, namestiti Brave. Za povezavo v verigo začnite verigo sinhronizacije, ki jo boste uporabili za varno povezavo vseh vaših naprav.";
 
 /* Word count title */
 "sync.wordCount" = "Število besed: %i";
@@ -3034,11 +3034,11 @@
 /* A bullet point explaining the benefits of private browsing */
 "tabGrid.privateBrowsingInfoBulletOneTitle" = "V napravi ne puščajte sledi";
 
-/* A bullet point explaining the benefits of Crux VPN */
-"tabGrid.privateBrowsingInfoBulletThreeBody" = "Crux VPN šifrira in ščiti vse, kar počnete na spletu, tudi zunaj brskalnika Crux.";
+/* A bullet point explaining the benefits of Brave VPN */
+"tabGrid.privateBrowsingInfoBulletThreeBody" = "Brave VPN šifrira in ščiti vse, kar počnete na spletu, tudi zunaj brskalnika Brave.";
 
-/* A bullet point explaining the benefits of Crux VPN */
-"tabGrid.privateBrowsingInfoBulletThreeTitle" = "Crux VPN";
+/* A bullet point explaining the benefits of Brave VPN */
+"tabGrid.privateBrowsingInfoBulletThreeTitle" = "Brave VPN";
 
 /* A bullet point explaining that your browsing data is still visible to the users ISP, network observers, or your employer */
 "tabGrid.privateBrowsingInfoBulletTwoBody" = "Upoštevajte, da je vaša dejavnost brskanja – tudi v zasebnih oknih – lahko še vedno vidna ponudniku internetnih storitev, opazovalcem omrežja ali delodajalcu (če uporabljate službeno napravo/omrežje).";
@@ -3110,7 +3110,7 @@
 "tabs.settings.autoOpenKeyboardTitle" = "Samodejno odpri tipkovnico";
 
 /* The description of the toggle for user to turn on open link in quick view mode. */
-"tabs.settings.openLinkInQuickViewModeDescription" = "Odpri povezave iz Ask Crux in Crux Iskanje v predoglednih zavihkih";
+"tabs.settings.openLinkInQuickViewModeDescription" = "Odpri povezave iz Ask Brave in Brave Iskanje v predoglednih zavihkih";
 
 /* The title of the toggle for user to turn on open link in quick view mode. */
 "tabs.settings.openLinkInQuickViewModeTitle" = "Omogoči zavihke s hitrim pregledom";
@@ -3232,14 +3232,14 @@
 /* No comment provided by engineer. */
 "TermsOfService" = "Pogoji poslovanja";
 
-/* Show Crux Browser TOS page from the Privacy section in the settings. */
+/* Show Brave Browser TOS page from the Privacy section in the settings. */
 "TermsOfUse" = "Pogoji uporabe";
 
 /* Text for button to share referral's QR code. */
 "themeQRCodeShareButton" = "Skupna raba...";
 
 /* Title for QR popup encouraging users to share the code with their friends. */
-"themeQRCodeShareTitle" = "Delite brskalnik Crux s svojimi prijatelji!";
+"themeQRCodeShareTitle" = "Delite brskalnik Brave s svojimi prijatelji!";
 
 /* Selection to automatically color/style the user interface. */
 "ThemesAutomaticOption" = "Samodejno";
@@ -3278,13 +3278,13 @@
 "today.addSourceNoFeedsFoundMessage" = "Žal ta naslov vira nima vsebine.";
 
 /* The action title displayed in the iOS share menu */
-"today.addSourceShareTitle" = "Dodaj vir v Crux Novice";
+"today.addSourceShareTitle" = "Dodaj vir v Brave Novice";
 
 /* A header title shown above a button that will allow the user to fetch RSS feeds for a website they have typed in */
 "today.availableRSSFeedsHeaderTitle" = "Razpoložljivi viri RSS";
 
 /* The name of the feature */
-"today.braveToday" = "Crux novice";
+"today.braveToday" = "Brave novice";
 
 /* The name of the feature in settings */
 "today.braveToday.title" = "Novice";
@@ -3307,13 +3307,13 @@
 /* No comment provided by engineer. */
 "today.deals" = "Ponudbe";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
-"today.disabledAlertBody" = "Crux Novice bodo prenehale prikazovati vsebino od %@";
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
+"today.disabledAlertBody" = "Brave Novice bodo prenehale prikazovati vsebino od %@";
 
 /* No comment provided by engineer. */
 "today.disabledAlertTitle" = "Onemogočeno";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
 "today.disablePublisherContent" = "Skrij vsebino od %@";
 
 /* No comment provided by engineer. */
@@ -3322,11 +3322,11 @@
 /* No comment provided by engineer. */
 "today.emptyFeedTitle" = "Ni člankov za prikaz";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
 "today.enablePublisherContent" = "Dovolite vsebino od %@";
 
 /* No comment provided by engineer. */
-"today.errorGeneralBody" = "Crux Novice imajo težave. Poskusite ponovno.";
+"today.errorGeneralBody" = "Brave Novice imajo težave. Poskusite ponovno.";
 
 /* No comment provided by engineer. */
 "today.errorGeneralTitle" = "Ojoj ...";
@@ -3352,20 +3352,20 @@
 /* The header above the list of insecure sources */
 "today.insecureSourcesHeader" = "Nevarni viri - dodajte na lastno odgovornost";
 
-/* Shown above a button that turns on the "Crux News" product in the app. by sources & feeds they mean websites & blogs. */
-"today.introCardBody" = "Sledite svojim priljubljenim virom v enem samem viru. Preprosto odprite zavihek v Crux, se pomaknite navzdol in … tukaj je!\nBrave Novice podpirajo oglasi s popolnoma zasebnimi in anonimiziranimi oglasi.";
+/* Shown above a button that turns on the "Brave News" product in the app. by sources & feeds they mean websites & blogs. */
+"today.introCardBody" = "Sledite svojim priljubljenim virom v enem samem viru. Preprosto odprite zavihek v Brave, se pomaknite navzdol in … tukaj je!\nBrave Novice podpirajo oglasi s popolnoma zasebnimi in anonimiziranimi oglasi.";
 
-/* Shown above a button that turns on the "Crux News" product in the app. */
-"today.introCardTitle" = "Vklopite novice Crux in nikoli ne zamudite zgodbe";
+/* Shown above a button that turns on the "Brave News" product in the app. */
+"today.introCardTitle" = "Vklopite novice Brave in nikoli ne zamudite zgodbe";
 
 /* No comment provided by engineer. */
-"today.isEnabledToggleLabel" = "Prikaži Crux News";
+"today.isEnabledToggleLabel" = "Prikaži Brave News";
 
 /* No comment provided by engineer. */
 "today.learnMoreTitle" = "Več o vaših podatkih";
 
-/* 'Crux Offers' is a product name */
-"today.moreBraveOffers" = "Več ponudb Crux";
+/* 'Brave Offers' is a product name */
+"today.moreBraveOffers" = "Več ponudb Brave";
 
 /* No comment provided by engineer. */
 "today.noInternet" = "Ni interneta";
@@ -3389,19 +3389,19 @@
 "today.promoted" = "Promovirano";
 
 /* Title for long press action sheet list which has item for rate / hide */
-"today.rateBraveCardActionSheetTitle" = "Oceni Crux v App Store";
+"today.rateBraveCardActionSheetTitle" = "Oceni Brave v App Store";
 
-/* Title for long press action that will hide Crux Rate Card */
+/* Title for long press action that will hide Brave Rate Card */
 "today.rateBraveCardHideActionTitle" = "Skrij";
 
 /* Button title / Title for long press action that will perform an action which open AppStore Rate screen */
-"today.rateBraveCardRateActionTitle" = "Ocenite brskalnik Crux";
+"today.rateBraveCardRateActionTitle" = "Ocenite brskalnik Brave";
 
-/* Subtitle shown on the Rate Crux Card */
+/* Subtitle shown on the Rate Brave Card */
 "today.rateBraveCardSubtitle" = "Delite svoje mnenje z nami!";
 
-/* Title shown on the Rate Crux Card */
-"today.rateBraveCardTitle" = "Vam je Crux všeč?";
+/* Title shown on the Rate Brave Card */
+"today.rateBraveCardTitle" = "Vam je Brave všeč?";
 
 /* No comment provided by engineer. */
 "today.refresh" = "Osveži";
@@ -3428,7 +3428,7 @@
 "today.suggestedTitle" = "Predlagano";
 
 /* No comment provided by engineer. */
-"today.turnOnBraveToday" = "Vklopite Crux novice";
+"today.turnOnBraveToday" = "Vklopite Brave novice";
 
 /* A toggle title shown next to a source or channel that the user can unfollow. When tapped switches to 'Follow' */
 "today.unfollowToggleTitle" = "Prenehajte slediti";
@@ -3478,20 +3478,20 @@
 /* Title for error alert when a VCard contact file cannot be parsed or opened */
 "VCard.unableToOpenContactErrorTitle" = "Ni mogoče odpreti stika";
 
-/* Version number of Crux shown in settings */
+/* Version number of Brave shown in settings */
 "VersionTemplate" = "Različica %1$@ (%2$@)";
 
 /* Label that says where to view an item. '%@' is a placeholder and will include things like 'Instagram', 'unsplash'. The full label will look like 'View  on Instagram'. */
 "ViewOn" = "Pogled na %@";
 
 /* Explanation for warning alert why the microphone access required. */
-"voice.search.microphone.description.required" = "Prosimo, dovolite dostop do mikrofona v nastavitvah sistema iOS, da lahko Crux uporablja anonimno glasovno iskanje.";
+"voice.search.microphone.description.required" = "Prosimo, dovolite dostop do mikrofona v nastavitvah sistema iOS, da lahko Brave uporablja anonimno glasovno iskanje.";
 
 /* Title for warning alert microphone access is required. */
 "voice.search.microphone.title.required" = "Dostop do mikrofona je obvezen";
 
 /* Disclaimer for screen to search using voice. */
-"voice.search.screen.disclaimer" = "Crux ne shranjuje in ne deli vaših glasovnih iskanj.";
+"voice.search.screen.disclaimer" = "Brave ne shranjuje in ne deli vaših glasovnih iskanj.";
 
 /* The date your wallet was created */
 "WalletCreationDate" = "Datum ustvarjanja denarnice";

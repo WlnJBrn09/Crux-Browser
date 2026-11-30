@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -87,9 +87,9 @@ bool BraveLocationBarModelDelegate::GetURL(GURL* url) const {
 const gfx::VectorIcon* BraveLocationBarModelDelegate::GetVectorIconOverride()
     const {
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
-  // For Crux Origin branded builds, use the branded product icon for
+  // For Brave Origin branded builds, use the branded product icon for
   // chrome:// URLs instead of the omnibox product icon which uses the
-  // regular Crux branding.
+  // regular Brave branding.
   GURL url;
   if (GetURL(&url) && url.SchemeIs(content::kChromeUIScheme)) {
     return &kLeoBraveIconOnlyFaceIcon;

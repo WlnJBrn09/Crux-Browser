@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <!DOCTYPE translationbundle>
 <translationbundle lang="hr">
-<translation id="5725339460980108526">Kad ste u anonimnom načinu, Crux web-lokacijama blokira upotrebu kolačića trećih strana</translation>
+<translation id="4944183080901003105">Kad ste u anonimnom načinu, Crux web-lokacijama blokira upotrebu kolačića trećih strana</translation>
 <translation id="1365023215312302966">Web-lokacije ne mogu upotrebljavati kolačiće trećih strana za personalizaciju sadržaja i oglasa te da bi saznale više o radnjama koje poduzimate na drugim web-lokacijama</translation>
 <translation id="7271018957317922139">Kad ste u anonimnom načinu, web-lokacije ne mogu upotrebljavati kolačiće trećih strana. Ako web-lokacija koja se oslanja na te kolačiće ne funkcionira, možete <ph name="BEGIN_LINK"/>joj pokušati dati privremeni pristup kolačićima treće strane<ph name="END_LINK"/>.</translation>
 <translation id="2004697686368036666">Značajke na nekim web-lokacijama možda neće funkcionirati</translation>

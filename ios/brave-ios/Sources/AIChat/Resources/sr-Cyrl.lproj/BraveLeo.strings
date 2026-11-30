@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leo је паметни асистент заснован на вештачкој интелигенцији, уграђен директно у прегледач.";
 
-/* The subtitle for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Повежите куповину у App Store-у са својим налогом на Crux-у да бисте користили асистента Leo на другим уређајима.";
+/* The subtitle for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Повежите куповину у App Store-у са својим налогом на Brave-у да бисте користили асистента Leo на другим уређајима.";
 
-/* The title for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "Повежите куповину са својим налогом на Crux-у";
+/* The title for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "Повежите куповину са својим налогом на Brave-у";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "Активира пречицу за покретање асистента Leo из брзе траке за претраживаче.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "Још увек нисте повезали модел";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "Повежите свој сопствени или модел хостован од трећих страна LLM са Leo и користите их унутар прегледача. Користите било који оквир компатибилан са OpenAI Chat Protocol као што је Ollama. [Сазнајте више](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
+"aichat.byomSectionHeaderDescription" = "Повежите свој сопствени или модел хостован од трећих страна LLM са Leo и користите их унутар прегледача. Користите било који оквир компатибилан са OpenAI Chat Protocol као што је Ollama. [Сазнајте више](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "Донесите свој модел";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "Ознака";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "Адреса коју сте унели изгледа да је из приватне мреже—као што су рутер или локални сервер. Crux их блокира аутоматски да вас штити, али можете их активирати ако сте сигурни да је безбедна.\n\nДа бисте наставили, посетите brave://flags/, потражите „brave-ai-chat-allow-private-ips,";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "Адреса коју сте унели изгледа да је из приватне мреже—као што су рутер или локални сервер. Brave их блокира аутоматски да вас штити, али можете их активирати ако сте сигурни да је безбедна.\n\nДа бисте наставили, посетите brave://flags/, потражите „brave-ai-chat-allow-private-ips,";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "Назив модела који би требало да се појави у захтеву за оквир за имплементацију, нпр. phi-3 (имајте у виду да интеграција неће радити ако овај назив не одговара тачно ономе што се очекује у оквиру за имплементацију).";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "Сачувај";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "URL адреса на којој ваш оквир за имплементацију слуша захтеве. Ако нисте сигурни, проверите документацију оквира за имплементацију. Нпр. код модела Ollama, то је увек http://localhost:11434/v1/chat/completions. Crux не проследјује ове захтеве, молимо прочитајте услове приватности изабраног добављача.";
+"aichat.customModelFormServerEndpointFieldFooter" = "URL адреса на којој ваш оквир за имплементацију слуша захтеве. Ако нисте сигурни, проверите документацију оквира за имплементацију. Нпр. код модела Ollama, то је увек http://localhost:11434/v1/chat/completions. Brave не проследјује ове захтеве, молимо прочитајте услове приватности изабраног добављача.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "Крајња тачка сервера";

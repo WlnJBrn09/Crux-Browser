@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -42,7 +42,7 @@
 
 namespace customize_chrome {
 
-// This struct holds information about each Crux specific action that will be
+// This struct holds information about each Brave specific action that will be
 // added to the toolbar customization list. Not only it contains the UI data,
 // but also the pref name that controls the visibility of the action.
 struct BraveAction {

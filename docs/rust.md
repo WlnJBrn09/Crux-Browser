@@ -13,12 +13,12 @@ When integrating Rust code into brave-core, keep the following points in mind:
   whenever possible. We are trying to avoid having multiple copies of the same
   third party libs
 - https://cxx.rs/ is recommended to understand the underlying concepts around
-  the Rust <-- FFI --> C++ FFI layer. At Crux, we use FFI to integrate our
+  the Rust <-- FFI --> C++ FFI layer. At Brave, we use FFI to integrate our
   [adblock engine](https://sourcegraph.com/r/github.com/brave/brave-core/-/tree/components/brave_shields/core/common/adblock/rs)
   which is written in Rust with our native C++ code. It's also recommended to
   look at
   https://github.com/brave/brave-core/blob/master/docs/best-practices/coding-standards-apis.md#-string-usage-in-rustc-ffi
-  which captures the coding standard when working with Rust in Crux.
+  which captures the coding standard when working with Rust in Brave.
 
 ### Updating vendored tool crates
 
@@ -59,7 +59,7 @@ For general instructions on how this works in upstream Chromium, check
 ### Testing an unreleased version of a dependency
 
 `gnrt` generally only allows you to use published releases from
-https://crates.io for dependencies. For dependencies maintained by Crux, it may
+https://crates.io for dependencies. For dependencies maintained by Brave, it may
 be desired to test releases on a local build before publishing an "official"
 release.
 

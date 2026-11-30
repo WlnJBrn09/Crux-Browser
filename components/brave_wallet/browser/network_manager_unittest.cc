@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -433,7 +433,7 @@ TEST_F(NetworkManagerUnitTest, GetNetworkURLTest) {
 
   for (const auto& chain :
        NetworkManager::GetAllKnownChains(mojom::CoinType::ETH)) {
-    // Crux proxies should have infura key added to path.
+    // Brave proxies should have infura key added to path.
     GURL rpc_url(chain->rpc_endpoints.front());
 
     EXPECT_EQ(rpc_url, network_manager()->GetNetworkURL(chain->chain_id,

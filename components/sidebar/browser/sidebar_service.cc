@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -162,7 +162,7 @@ SidebarService::SidebarService(
   pref_change_registrar_.Add(playlist::kPlaylistEnabledPref, cb);
 #endif
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-  // Show/hide the Crux News item as the user opts in or out.
+  // Show/hide the Brave News item as the user opts in or out.
   pref_change_registrar_.Add(brave_news::prefs::kBraveNewsOptedIn, cb);
 #endif
 }
@@ -753,8 +753,8 @@ SidebarItem SidebarService::GetBuiltInItemForType(
 #endif  // BUILDFLAG(ENABLE_AI_CHAT)
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
     case SidebarItem::BuiltInItemType::kBraveNews: {
-      // Only offer the Crux News item once the user has opted in, mirroring
-      // the toolbar Crux News button which is also gated on this pref.
+      // Only offer the Brave News item once the user has opted in, mirroring
+      // the toolbar Brave News button which is also gated on this pref.
       if (base::FeatureList::IsEnabled(
               brave_news::features::kBraveNewsSidebar) &&
           prefs_->GetBoolean(brave_news::prefs::kBraveNewsOptedIn)) {

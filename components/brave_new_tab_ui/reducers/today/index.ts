@@ -1,4 +1,4 @@
-// Copyright (c) 2020 The Crux Authors. All rights reserved.
+// Copyright (c) 2020 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -57,7 +57,7 @@ if (history.state && history.state.todayArticle) {
 }
 
 // TODO(petemill): Make sure we don't keep scrolling to the scrolled-to article
-// if it gets removed and rendered again (e.g. if Crux News is toggled off and on).
+// if it gets removed and rendered again (e.g. if Brave News is toggled off and on).
 // Reset to defaultState when Today is turned off or refreshed.
 
 const reducer = createReducer<BraveNewsState>({}, defaultState)
@@ -155,7 +155,7 @@ reducer.on(Actions.setPublisherPref, (state, payload) => {
 reducer.on(Actions.removeDirectFeed, (state, { directFeed }) => {
   const hasMatch = !!state.publishers?.[directFeed.publisherId]
   if (!hasMatch) {
-    console.warn('Crux News: asked to remove direct feed which did not exist', directFeed)
+    console.warn('Brave News: asked to remove direct feed which did not exist', directFeed)
     return state
   }
   // Predict what backend will return when date is refreshed

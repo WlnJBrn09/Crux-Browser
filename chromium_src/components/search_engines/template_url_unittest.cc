@@ -1,14 +1,14 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include <components/search_engines/template_url_unittest.cc>
 
-// Crux replaces the upstream URLRefTestSearchSource test, which expects
+// Brave replaces the upstream URLRefTestSearchSource test, which expects
 // {google:searchSource} to expand to source=chrome.ob / source=chrome.rb. Our
 // chromium_src override of template_url.cc suppresses that expansion because
-// the param is Chrome-specific attribution that Crux does not want to send to
+// the param is Chrome-specific attribution that Brave does not want to send to
 // Google.
 
 TEST_F(TemplateURLTest, NoSourceParamFromOmnibox) {
@@ -49,7 +49,7 @@ TEST_F(TemplateURLTest, NoSourceParamFromOtherClassification) {
   EXPECT_EQ("http://foo/?q=X&", result.spec());
 }
 
-// Sanity check: Crux Search's URL template hard-codes &source=desktop or
+// Sanity check: Brave Search's URL template hard-codes &source=desktop or
 // &source=android and does not use {google:searchSource}, so the param it
 // embeds must survive ReplaceSearchTerms intact.
 TEST_F(TemplateURLTest, BraveSearchSourceParamPreserved) {

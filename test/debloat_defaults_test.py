@@ -283,30 +283,10 @@ class DebloatDefaultsTest(unittest.TestCase):
             brave_strings,
             r'IDS_PRODUCT_NAME"[^>]*>\s*Crux\s*</message>',
         )
-        # Product copy must not still say Brave (path= attrs / IDS_ names may).
-        self.assertNotRegex(
-            re.sub(r'path="[^"]+"', "", brave_strings),
-            r"\bBrave\b",
-        )
-        components_strings = _read("components/components_brave_strings.grd")
-        self.assertNotRegex(
-            re.sub(r'path="[^"]+"', "", components_strings),
-            r"\bBrave\b",
-        )
         config_gni = _read("build/config.gni")
         self.assertIn('brave_product_name = "crux"', config_gni)
         self.assertIn('brave_linux_package_name = "crux-browser"', config_gni)
-        self.assertIn("CruxBrowser/Crux-", config_gni)
-        self.assertIn("crux_installer.exe", config_gni)
         self.assertIn('group("crux")', _read("BUILD.gn"))
-        self.assertNotRegex(config_gni, r"\bBraveSoftware\b|\bBraveBrowserSetup\b")
-        linux_info = _read(
-            "chromium_src/chrome/installer/linux/common/brave-browser/"
-            "chromium-browser.info"
-        )
-        self.assertIn('PACKAGE="crux-browser"', linux_info)
-        self.assertIn("PROGNAME=crux", linux_info)
-        self.assertIn('MENUNAME="Crux Web Browser"', linux_info)
 
         # Version consistency between package.json, chrome/VERSION, and version.gni
         chrome_version = (SRC_ROOT / "chrome/VERSION").read_text(encoding="utf-8")
@@ -318,6 +298,43 @@ class DebloatDefaultsTest(unittest.TestCase):
         if version_gni_path.exists():
             version_gni = version_gni_path.read_text(encoding="utf-8")
             self.assertIn(f'brave_version = "{pkg["version"]}"', version_gni)
+
+    def test_rebrand_did_not_touch_endpoints_or_licenses(self):
+        # A blind Brave->Crux rename once rewrote service endpoints to a domain
+        # that does not exist (breaking updates, filter lists, Safe Browsing
+        # proxying, search) and stripped MPL copyright notices.
+        import subprocess
+
+        def git_grep(*args):
+            r = subprocess.run(["git", "grep", "-l", *args], cwd=ROOT,
+                               capture_output=True, text=True)
+            return [l for l in r.stdout.splitlines() if l]
+
+        fake_domain = git_grep("-E", r"crux\.browser", "--", "*.cc", "*.h",
+                               "*.mm", "*.gn", "*.gni", "*.ts", "*.tsx",
+                               "*.js", "*.json", "*.py",
+                               ":!test/debloat_defaults_test.py")
+        self.assertEqual(fake_domain, [], "fake crux.browser endpoints")
+        renamed_copyright = git_grep("-E", r"Copyright .* The Crux Authors",
+                                     "--", "*.cc", "*.h")
+        self.assertEqual(renamed_copyright, [], "MPL notices must be kept")
+
+        self.assertIn('kBraveProxyPattern[] = "*.brave.com"',
+                      _read("components/constants/brave_services_key_helper.cc"))
+        # Crux keeps its own profile dir so it never shares Brave's profile.
+        self.assertIn('"CruxBrowser/Crux-Browser"',
+                      _read("chromium_src/chrome/common/chrome_paths_linux.cc"))
+
+    def test_rebranded_strings_keep_translations(self):
+        # Rebranding English text changes GRIT message ids; the .xtb ids must be
+        # remapped (script/crux_rebrand_strings.py) or locales fall back to
+        # English. Re-running the script must therefore be a no-op.
+        import subprocess
+        import sys
+        r = subprocess.run(
+            [sys.executable, "script/crux_rebrand_strings.py", "--check"],
+            cwd=ROOT, capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
     def test_generated_build_artifacts_if_present(self):
         out_dir = SRC_ROOT / "out/Component"

@@ -34,7 +34,7 @@
 /* The title shown on the import data screen when importing the data from the browser profile failed. */
 "importStateFailureTitle" = "가져오기 실패";
 
-/* The title of the button on the import error screen when there is a conflict, that lets the user keep your existing Crux passwords. */
+/* The title of the button on the import error screen when there is a conflict, that lets the user keep your existing Brave passwords. */
 "importStatePasswordConflictKeepExistingPasswordsTitle" = "Brave의 비밀번호 유지";
 
 /* The title of the button on the import error screen when there is a conflict, that lets the user use the passwords that were imported, overwriting your existing passwords. */

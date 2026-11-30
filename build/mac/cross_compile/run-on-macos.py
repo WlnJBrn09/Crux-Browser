@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-# Copyright (c) 2024 The Crux Authors. All rights reserved.
+# Copyright (c) 2024 The Brave Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -14,9 +14,9 @@ PATH. You also have a remote macOS machine that you can SSH into via the command
 `ssh ventura`. On that remote machine, your Chromium src/ directory is mounted
 at /MyMount.
 
-When you now execute `codesign --sign out/Crux.app`, then this script runs and
-executes, essentially, `ssh ventura "codesign --sign /MyMount/out/Crux.app"`.
-The net effect is that src/out/Crux.app on your local machine gets codesigned.
+When you now execute `codesign --sign out/Brave.app`, then this script runs and
+executes, essentially, `ssh ventura "codesign --sign /MyMount/out/Brave.app"`.
+The net effect is that src/out/Brave.app on your local machine gets codesigned.
 """
 
 from os.path import basename, exists, dirname, relpath, join

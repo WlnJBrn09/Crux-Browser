@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -43,7 +43,7 @@ TEST_F(BraveAdsRedeemPaymentTokensUrlRequestBuilderTest, BuildUrl) {
   const mojom::UrlRequestInfoPtr expected_mojom_url_request =
       mojom::UrlRequestInfo::New();
   expected_mojom_url_request->url = GURL(
-      R"(https://mywallet.ads.crux.browser/v3/confirmation/payment/27a39b2f-9b2e-4eb0-bbb2-2f84447496e7)");
+      R"(https://mywallet.ads.bravesoftware.com/v3/confirmation/payment/27a39b2f-9b2e-4eb0-bbb2-2f84447496e7)");
   expected_mojom_url_request->headers = {"accept: application/json"};
   expected_mojom_url_request->content = kExpectedUrlRequestContent;
   expected_mojom_url_request->content_type = "application/json";

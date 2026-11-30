@@ -13,7 +13,7 @@ description:
 # create-contributor-prs
 
 External contributors fork brave/brave-core and open PRs from their fork. Most
-of Crux's CI doesn't run on fork PRs for security reasons. The
+of Brave's CI doesn't run on fork PRs for security reasons. The
 `sync-and-rebase-pr-from-fork.yml` workflow exists to create an in-org mirror
 branch (`contributor-<owner>-<headRefName>`) and a draft PR in brave/brave-core
 that re-triggers full CI on the rebased commit.

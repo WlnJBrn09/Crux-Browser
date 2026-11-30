@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -69,7 +69,7 @@ void BraveExternalProcessImporterHost::NotifyImportEnded() {
 
 bool BraveExternalProcessImporterHost::NeedToImportPasswords() const {
 #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-  // Only Crux-to-Crux imports share the OS keychain entry needed to decrypt
+  // Only Brave-to-Brave imports share the OS keychain entry needed to decrypt
   // the source's `Login Data`.
   return !cancelled_ &&
          (items_ & user_data_importer::PASSWORDS) ==
@@ -93,7 +93,7 @@ void BraveExternalProcessImporterHost::OnPasswordsImported(
   } else {
     // Failures are logged so they are not lost, since the import UI has no
     // per-item failure state.
-    LOG(ERROR) << "Crux password import failed, result="
+    LOG(ERROR) << "Brave password import failed, result="
                << static_cast<int>(result);
   }
 

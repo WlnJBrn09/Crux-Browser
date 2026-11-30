@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -154,7 +154,7 @@ constexpr uint32_t Ipv4Netmask(uint8_t prefix_length) {
 }
 
 // The provider owns everything we install and exists so that a `netsh wfp show
-// filters` dump can be attributed to Crux at a glance; the sublayer holds the
+// filters` dump can be attributed to Brave at a glance; the sublayer holds the
 // filters themselves.
 struct BaseObjects {
   GUID provider;
@@ -274,7 +274,7 @@ DWORD AddPermitTunnelService(HANDLE engine, const BaseObjects& base_objects) {
                              {FWP_BYTE_BLOB_TYPE, {.byteBlob = app_id}}}};
   return AddFilterToLayers(engine, base_objects, GetAllLayers(),
                            FWP_ACTION_PERMIT, kWeightPermitInfrastructure,
-                           conditions, L"Permit Crux VPN service");
+                           conditions, L"Permit Brave VPN service");
 }
 
 // DHCP has to keep working while the tunnel is up, or the machine silently
@@ -530,7 +530,7 @@ DWORD AddPermitLocalNetwork(HANDLE engine, const BaseObjects& base_objects) {
 
 // Leaves `serviceName` null on purpose: that field is how BFE knows to start
 // the owning service on demand, which makes no sense for a transient provider.
-// The provider is what attributes the whole set to Crux in a `netsh wfp show
+// The provider is what attributes the whole set to Brave in a `netsh wfp show
 // filters` dump, since the keys themselves are transient. The filters it owns
 // are named for what they do rather than repeating the product name.
 DWORD AddProvider(HANDLE engine, const BaseObjects& base_objects) {
@@ -627,7 +627,7 @@ bool AddTunnelFilters(HANDLE engine,
 
 // Logs every WFP sublayer that is not ours, to help diagnose a tunnel that
 // connects but carries no traffic because another product's kill-switch --
-// another Crux channel, another VPN -- is blocking it despite our own
+// another Brave channel, another VPN -- is blocking it despite our own
 // filters permitting it. WFP arbitrates sublayers independently and then ANDs
 // the verdicts, so any one of them voting to block wins regardless of its
 // weight; that is why this logs the whole inventory rather than filtering by

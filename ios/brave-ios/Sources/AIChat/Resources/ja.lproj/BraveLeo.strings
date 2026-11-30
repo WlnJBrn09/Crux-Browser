@@ -4,10 +4,10 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leoはブラウザに組み込まれたAI搭載のスマートアシスタントです。";
 
-/* The subtitle for the button which links purchase to Crux Account */
+/* The subtitle for the button which links purchase to Brave Account */
 "aichat.advancedSettingsLinkPurchaseActionSubTitle" = "App Storeで購入した商品をBraveアカウントにリンクさせると、他のデバイスでLeoを利用できます。";
 
-/* The title for the button which links purchase to Crux Account */
+/* The title for the button which links purchase to Brave Account */
 "aichat.advancedSettingsLinkPurchaseActionTitle" = "Braveアカウントに購入情報をリンク";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "まだモデルが接続されていません";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "自己ホストまたはサードパーティホストのLLMをLeoに接続し、ブラウザ内で使用します。OllamaなどのOpenAI Chat Protocolに対応したフレームワークを使用してください。[詳細を確認](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
+"aichat.byomSectionHeaderDescription" = "自己ホストまたはサードパーティホストのLLMをLeoに接続し、ブラウザ内で使用します。OllamaなどのOpenAI Chat Protocolに対応したフレームワークを使用してください。[詳細を確認](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "モデルを自由にカスタマイズ";

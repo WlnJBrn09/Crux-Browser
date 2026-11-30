@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -133,8 +133,8 @@ gfx::ImageSkia BraveShieldsActionController::GetIconImage(
     bool is_enabled) const {
   const int icon_size = IconDimensionForLayout();
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
-  // In the Crux Origin standalone build the Shields icon is replaced with the
-  // Crux Origin face icon, tinted to match the other location bar icons.
+  // In the Brave Origin standalone build the Shields icon is replaced with the
+  // Brave Origin face icon, tinted to match the other location bar icons.
   const ui::ColorProvider* color_provider =
       GetColorProviderForWebContents(tab_strip_model_->GetActiveWebContents());
   return gfx::CreateVectorIcon(

@@ -2,7 +2,7 @@
 
 Technical conventions for GRD/GRDP string resources, placeholders, and i18n
 patterns. For voice, capitalization, punctuation, product naming, and general
-writing style, see the [Crux Style Guide](./style-guide.md).
+writing style, see the [Brave Style Guide](./style-guide.md).
 
 <a id="L10N-001"></a>
 
@@ -76,11 +76,11 @@ the next rebase.
 
 To customize an upstream string:
 
-1. Add a new string in the corresponding Crux GRD/GRDP file (e.g.,
+1. Add a new string in the corresponding Brave GRD/GRDP file (e.g.,
    `app/brave_generated_resources.grd`, `app/brave_settings_strings.grdp`,
    `browser/ui/android/strings/android_brave_strings.grd`).
 2. Create a `chromium_src` override that `#undef`s the upstream `IDS_` constant
-   and `#define`s it to your Crux-specific `IDS_` constant.
+   and `#define`s it to your Brave-specific `IDS_` constant.
 
 ```cpp
 // chromium_src/chrome/browser/ui/webui/password_manager/password_manager_ui.cc
@@ -115,7 +115,7 @@ constants for the right bundle.
 ```xml
 <!-- ✅ CORRECT - matches the AI Chat WebUI component -->
 <message name="IDS_CHAT_UI_WELCOME" desc="Welcome message" formatter_data="webui=AiChat">
-  Welcome to Crux AI
+  Welcome to Brave AI
 </message>
 
 <!-- ❌ WRONG - typo or mismatch means string won't be available in the component -->
@@ -158,7 +158,7 @@ value will appear at runtime.
 
 **All strings within a single feature or UI surface must use a consistent
 capitalization style.** Do not mix title case ("Background Image") and sentence
-case ("Crux backgrounds") within the same group of UI controls at the same
+case ("Brave backgrounds") within the same group of UI controls at the same
 hierarchy level.
 
 - **Title case** for: page titles, section headers, button labels, menu items
@@ -172,7 +172,7 @@ hierarchy level.
 
 **Follow these conventions for user-facing string text:**
 
-- **Use "Crux's" instead of "our"** — e.g., "access Crux's premium products"
+- **Use "Brave's" instead of "our"** — e.g., "access Brave's premium products"
   not "access our premium products"
 - **Use "and more" instead of "etc."** — e.g., "bookmarks, passwords, and more"
   not "bookmarks, passwords, etc."
@@ -183,7 +183,7 @@ hierarchy level.
   example value and reading the sentence aloud
 - **Avoid possessive constructions** — prefer "the content of this page" over
   "this page's contents" for better translatability
-- **Be explicit about data-sharing actions** — "send your tabs to Crux AI" not
+- **Be explicit about data-sharing actions** — "send your tabs to Brave AI" not
   just "send your tabs" (where?)
 
 ---
@@ -202,14 +202,14 @@ verify the `IDS_` constant is actually used in the code.
 
 <a id="L10N-012"></a>
 
-## ✅ Replace Upstream Product Names with Crux Equivalents During Rebases
+## ✅ Replace Upstream Product Names with Brave Equivalents During Rebases
 
 **During Chromium rebases, review all new strings in upstream GRD/GRDP files for
 Google product references** (Gemini, Google Pay, Chrome, etc.) that need to be
-replaced with Crux equivalents. New user-facing strings introduced by rebases
-should be reviewed to ensure they show correct Crux branding.
+replaced with Brave equivalents. New user-facing strings introduced by rebases
+should be reviewed to ensure they show correct Brave branding.
 
-Also verify correct product name usage: "Crux Wallet" refers specifically to
+Also verify correct product name usage: "Brave Wallet" refers specifically to
 the cryptocurrency wallet, not general autofill/payment card features.
 
 ---
@@ -299,5 +299,5 @@ should show the actual rendered UI, not just the GRD/GRDP diff.
 Do not add screenshots as inline code comments. Add them to the PR description
 body.
 
-See also: [Crux Style Guide](./style-guide.md) for voice, capitalization,
+See also: [Brave Style Guide](./style-guide.md) for voice, capitalization,
 punctuation, and product naming rules that apply to all user-facing strings.

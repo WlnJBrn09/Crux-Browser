@@ -1,14 +1,14 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 // This file contains code that used to be upstream and had to be restored in
-// Crux to support delta updates on Windows until we are on Omaha 4. See:
+// Brave to support delta updates on Windows until we are on Omaha 4. See:
 // github.com/brave/brave-core/pull/31937
 
 #ifdef UNSAFE_BUFFERS_BUILD
-// TODO(https://github.com/brave/crux-browser/issues/50977): Remove this and
+// TODO(https://github.com/brave/brave-browser/issues/50977): Remove this and
 // convert code to safer constructs.
 #pragma allow_unsafe_buffers
 #endif

@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,9 +15,9 @@
 #include "ui/gfx/geometry/rect.h"
 #include "ui/gfx/geometry/rounded_corners_f.h"
 
-// Provides a specialized layout implementation for Crux tabbed browsers
+// Provides a specialized layout implementation for Brave tabbed browsers
 // using the new layout architecture (BrowserViewTabbedLayoutImpl).
-// This class extends BrowserViewTabbedLayoutImpl with Crux-specific features
+// This class extends BrowserViewTabbedLayoutImpl with Brave-specific features
 // such as vertical tabs, sidebar, and custom content margins.
 class BraveBrowserViewTabbedLayoutImpl : public BrowserViewTabbedLayoutImpl {
  public:
@@ -152,7 +152,7 @@ class BraveBrowserViewTabbedLayoutImpl : public BrowserViewTabbedLayoutImpl {
   bool IsVerticalTabStripAtContentsEdge() const;
 
   // Returns the width reserved for upstream's vertical tab strip, or 0 when it
-  // isn't laid out beside the contents (e.g. Crux's own vertical tabs are in
+  // isn't laid out beside the contents (e.g. Brave's own vertical tabs are in
   // use, or the strip is hidden). The strip's side is
   // `IsVerticalTabStripLeading()`.
   int GetUpstreamVerticalTabStripWidth() const;

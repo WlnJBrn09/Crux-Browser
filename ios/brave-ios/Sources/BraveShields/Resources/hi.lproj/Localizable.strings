@@ -1,7 +1,7 @@
-/* The title of the screen explaining Crux Shields */
-"AboutBraveShields" = "Crux शील्ड के बारे में";
+/* The title of the screen explaining Brave Shields */
+"AboutBraveShields" = "Brave शील्ड के बारे में";
 
-/* The body of the screen explaining Crux Shields */
+/* The body of the screen explaining Brave Shields */
 "AboutBraveShieldsBody" = "साइटों में अक्सर कुकीज़ और स्क्रिप्ट्स शामिल होती हैं, जो आपको और आपके डिवाइस को पहचानने की कोशिश करती हैं। वे जानना चाहती हैं कि आप कौन हैं और पूरे वेब पर आपको फ़ॉलो करती हैं — हर साइट पर आप क्या करते हैं, इस पर नज़र रखती हैं।\n\nBrave इन चीज़ों को ब्लॉक करता है, ताकि आपको कोई फ़ॉलो न करे और आप आराम से ब्राउज़ कर सकें।";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "ऐड्स \nब्लॉक किए गए";
 
-/* A discription of the Crux Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "**Crux Player** ऐड फ़्री और बिना रुकावट वाले वीडियो अनुभव के लिए आपका टिकट है।";
+/* A discription of the Brave Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "**Brave Player** ऐड फ़्री और बिना रुकावट वाले वीडियो अनुभव के लिए आपका टिकट है।";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "मेरे लिए Shields एडजस्ट करें";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "इस साइट ने कुछ ऐड ब्लॉकर्स को ब्लॉक करना शुरू कर दिया है, जिसका मतलब है कि शायद उनकी साइट उम्मीद के मुताबिक काम न करे।";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "इस समस्या को सुलझाने के लिए, Crux आपके लिए Shields सेटिंग एडजस्ट कर सकता है। एडजस्ट होने के बाद, आप इस सामग्री को इसके बजाय Crux Player में चलाकर देख सकते हैं।";
+"AntiAdBlockWarningDescription2" = "इस समस्या को सुलझाने के लिए, Brave आपके लिए Shields सेटिंग एडजस्ट कर सकता है। एडजस्ट होने के बाद, आप इस सामग्री को इसके बजाय Brave Player में चलाकर देख सकते हैं।";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "मौजूदा सेटिंग रखें";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "JavaScript (साइटें खराब हो सकती हैं) ब्लॉक करता है।";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Crux प्लेयर";
+"BravePlayer" = "Brave प्लेयर";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "इस साइट के वीडियो हमेशा Crux Player में खोलें";
+"BravePlayerAlwaysOpenYouTubeLinks" = "इस साइट के वीडियो हमेशा Brave Player में खोलें";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "इसे आज़माएँ";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "अभी नहीं";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "Crux Player आपको बिना रुकावट के वीडियो देखने देता है।";
+"BravePlayerInfoMessage" = "Brave Player आपको बिना रुकावट के वीडियो देखने देता है।";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "इसके बजाय Crux Player में देखें";
+"BravePlayerInfoTitle" = "इसके बजाय Brave Player में देखें";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "उन्नत कंट्रोल";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "अगर यह साइट खराब लगती है, तो Shields को बंद करने की कोशिश करें";
 
-/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
-"BraveShieldsStatusTitle" = "Crux शील्ड्स";
+/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
+"BraveShieldsStatusTitle" = "Brave शील्ड्स";
 
-/* Context: The 'Down' in 'Crux Shields Down' */
+/* Context: The 'Down' in 'Brave Shields Down' */
 "BraveShieldsStatusValueDown" = "नीचे ";
 
-/* Context: The 'Up' in 'Crux Shields Up' */
+/* Context: The 'Up' in 'Brave Shields Up' */
 "BraveShieldsStatusValueUp" = "ऊपर";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "Crux Shields को टॉगल करने के लिए डबल टैप करें";
+"BraveShieldsToggleHint" = "Brave Shields को टॉगल करने के लिए डबल टैप करें";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "कंटेंट फ़िल्टर करना";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "डिफ़ॉल्ट फ़िल्टर सूचियाँ";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "क्योंकि आपने ट्रैकर्स और विज्ञापनों को बहुत ज़्यादा ब्लॉक करने का अनुरोध किया था, Crux पहले नेटवर्क कनेक्शन से पहले इस साइट को ब्लॉक कर रहा है.";
+"DomainBlockedPageDescription" = "क्योंकि आपने ट्रैकर्स और विज्ञापनों को बहुत ज़्यादा ब्लॉक करने का अनुरोध किया था, Brave पहले नेटवर्क कनेक्शन से पहले इस साइट को ब्लॉक कर रहा है.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Crux ने निम्नलिखित साइट को लोड होने से रोका है:";
+"DomainBlockedPageMessage" = "Brave ने निम्नलिखित साइट को लोड होने से रोका है:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "यह साइट आपको दूसरी साइटों पर ट्रैक करने की कोशिश कर सकती है";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "एक विकल्प चुनें";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "Crux डेवलपर्स को बताएँ कि यह साइट उम्मीद के मुताबिक काम नहीं कर रही है:";
+"ReportBrokenSiteBody1" = "Brave डेवलपर्स को बताएँ कि यह साइट उम्मीद के मुताबिक काम नहीं कर रही है:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "ध्यान दें : Crux सर्वर को भेजी जाने वाली रिपोर्ट में वेबसाइट का एड्रेस, Crux का वर्ज़न नंबर, शील्ड की सेटिंग्स, VPN स्टेटस और भाषा की सेटिंग्स की जानकारी होंगी.";
+"ReportBrokenSiteBody2" = "ध्यान दें : Brave सर्वर को भेजी जाने वाली रिपोर्ट में वेबसाइट का एड्रेस, Brave का वर्ज़न नंबर, शील्ड की सेटिंग्स, VPN स्टेटस और भाषा की सेटिंग्स की जानकारी होंगी.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "सबमिट करें";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "क्या यह साइट Shields चालू रखने पर ठीक से काम नहीं कर रही थी?";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "अगर यह साइट खराब लगती है, तो Shields बंद करने की कोशिश करें। इससे Crux की प्राइवेसी सुरक्षा कम हो सकती है। [अधिक जानें](%@)";
+"shields.siteSeemsBroken" = "अगर यह साइट खराब लगती है, तो Shields बंद करने की कोशिश करें। इससे Brave की प्राइवेसी सुरक्षा कम हो सकती है। [अधिक जानें](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "सोर्स का URL";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "trackers, ऐड, और बहुत कुछ अवरुद्ध किया गया है";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Crux Shields ग्लोबल डिफ़ॉल्ट्स";
+"ShieldsDefaults" = "Brave Shields ग्लोबल डिफ़ॉल्ट्स";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "ये नई साइटों के लिए डिफ़ॉल्ट शील्ड सेटिंग्स हैं. इन्हें बदलने से आपकी मौजूदा प्रति-साइट सेटिंग्स पर कोई फ़र्क नहीं पड़ेगा.";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "आप Crux की गोपनीयता सुरक्षा के बिना इस साइट को ब्राउज़ कर रहे हैं। क्या यह शील्ड के साथ सही तरीके से काम नहीं करता है?";
+"ShieldsDownDisclaimer" = "आप Brave की गोपनीयता सुरक्षा के बिना इस साइट को ब्राउज़ कर रहे हैं। क्या यह शील्ड के साथ सही तरीके से काम नहीं करता है?";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "दि.";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "ऐप बंद होने पर";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "जब Crux ऐप बंद / पुनरारंभ किया जाता है तो ब्राउज़िंग डेटा स्वचालित रूप से श्रेड कर दिया जाता है";
+"ShredOnAppCloseDescription" = "जब Brave ऐप बंद / पुनरारंभ किया जाता है तो ब्राउज़िंग डेटा स्वचालित रूप से श्रेड कर दिया जाता है";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "साइट के टैब बंद होने पर";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "साइट सुरक्षित नहीं है";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "इस साइट की समस्या के बारे में Crux के डेवलपर्स को बताने के लिए धन्यवाद। हम इसे ठीक करने की पूरी कोशिश करेंगे!";
+"SiteReportedBody" = "इस साइट की समस्या के बारे में Brave के डेवलपर्स को बताने के लिए धन्यवाद। हम इसे ठीक करने की पूरी कोशिश करेंगे!";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "शुक्रिया";

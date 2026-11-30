@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -149,7 +149,7 @@ bool CanImportPasswordsForType(user_data_importer::ImporterType type) {
   }
 #endif
 
-  // Crux-to-Crux password import relies on both installations sharing the
+  // Brave-to-Brave password import relies on both installations sharing the
   // same OS keychain entry, which only holds on macOS and Linux. On Windows
   // each installation instead stores its own random key in its own Local
   // State, encrypted with DPAPI (so DPAPI is still in use, just not the way

@@ -1,8 +1,8 @@
-/* The title of the screen explaining Crux Shields */
-"AboutBraveShields" = "Bővebben a Crux Shieldsről";
+/* The title of the screen explaining Brave Shields */
+"AboutBraveShields" = "Bővebben a Brave Shieldsről";
 
-/* The body of the screen explaining Crux Shields */
-"AboutBraveShieldsBody" = "A webhelyek gyakran tartalmaznak cookie-kat és szkripteket, amelyek megpróbálják azonosítani Önt és eszközét. Ki akarják deríteni, hogy Ön kicsoda, és követni akarják Önt az interneten – minden webhelyen nyomon követik, mit csinál.\n\nA Crux letiltja ezeket a dolgokat, így anélkül böngészhet, hogy követnék.";
+/* The body of the screen explaining Brave Shields */
+"AboutBraveShieldsBody" = "A webhelyek gyakran tartalmaznak cookie-kat és szkripteket, amelyek megpróbálják azonosítani Önt és eszközét. Ki akarják deríteni, hogy Ön kicsoda, és követni akarják Önt az interneten – minden webhelyen nyomon követik, mit csinál.\n\nA Brave letiltja ezeket a dolgokat, így anélkül böngészhet, hogy követnék.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
 "AddCustomFilterListDescription" = "Adjon hozzá további listákat, melyeket olyan közösség készített és kezel, akikben megbízik.";
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "Blokkolt\nhirdetések";
 
-/* A discription of the Crux Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "A **Crux lejátszó** a belépő a hirdetésmentes és megszakítás nélküli videóélményhez.";
+/* A discription of the Brave Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "A **Brave lejátszó** a belépő a hirdetésmentes és megszakítás nélküli videóélményhez.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "Pajzsok igazítása számomra";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "Ez a webhely elkezdett blokkolni néhány hirdetésblokkolót, ami azt eredményezheti, hogy webhelyük nem a várt módon fog működni.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "A probléma megoldása érdekében a Crux módosíthatja a pajzsok beállításait. A beállítás után megpróbálhatja megnézni ezt a tartalmat a Crux lejátszóban.";
+"AntiAdBlockWarningDescription2" = "A probléma megoldása érdekében a Brave módosíthatja a pajzsok beállításait. A beállítás után megpróbálhatja megnézni ezt a tartalmat a Brave lejátszóban.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "Aktuális beállítások megtartása";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "Blokkolja a JavaScriptet (megtörheti a webhelyeket).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Crux lejátszó";
+"BravePlayer" = "Brave lejátszó";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "A webhelyről származó videókat mindig a Crux lejátszóval nyissa meg";
+"BravePlayerAlwaysOpenYouTubeLinks" = "A webhelyről származó videókat mindig a Brave lejátszóval nyissa meg";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "Próbálja ki";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "Ne most";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "A Crux lejátszó segítségével megszakítás nélkül nézhet videókat.";
+"BravePlayerInfoMessage" = "A Brave lejátszó segítségével megszakítás nélkül nézhet videókat.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "Megtekintés inkább a Crux lejátszóban";
+"BravePlayerInfoTitle" = "Megtekintés inkább a Brave lejátszóban";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "Speciális vezérlők";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "Ha ez a webhely hibásnak tűnik, próbálja ki a Pajzsok funkciót";
 
-/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
-"BraveShieldsStatusTitle" = "Crux védelem";
+/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
+"BraveShieldsStatusTitle" = "Brave védelem";
 
-/* Context: The 'Down' in 'Crux Shields Down' */
+/* Context: The 'Down' in 'Brave Shields Down' */
 "BraveShieldsStatusValueDown" = "Lefelé";
 
-/* Context: The 'Up' in 'Crux Shields Up' */
+/* Context: The 'Up' in 'Brave Shields Up' */
 "BraveShieldsStatusValueUp" = "Fel";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "Koppintson duplán a Crux pajzsok átkapcsolásához";
+"BraveShieldsToggleHint" = "Koppintson duplán a Brave pajzsok átkapcsolásához";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "Tartalomszűrés";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "Alapértelmezett szűrőlisták";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "Mivel a követők és a hirdetés agresszív tiltását kérte, a Crux még az első hálózati csatlakozás előtt tiltja az oldalt.";
+"DomainBlockedPageDescription" = "Mivel a követők és a hirdetés agresszív tiltását kérte, a Brave még az első hálózati csatlakozás előtt tiltja az oldalt.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "A Crux megakadályozta a következő oldal betöltését:";
+"DomainBlockedPageMessage" = "A Brave megakadályozta a következő oldal betöltését:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "Ez a webhely megkísérelheti nyomon követni Önt más webhelyeken";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "Válasszon ki egy lehetőséget";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "Jelezze a Crux fejlesztőinek, ha ez a webhely nem működik megfelelően:";
+"ReportBrokenSiteBody1" = "Jelezze a Brave fejlesztőinek, ha ez a webhely nem működik megfelelően:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "Megjegyzés: A Crux szerverekre küldött jelentés tartalmazza a webhely címét, a Crux verziószámát, a Shields beállításokat, a VPN állapotát és a nyelvi beállításokat.";
+"ReportBrokenSiteBody2" = "Megjegyzés: A Brave szerverekre küldött jelentés tartalmazza a webhely címét, a Brave verziószámát, a Shields beállításokat, a VPN állapotát és a nyelvi beállításokat.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "Elküldés";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "A webhely nem működik megfelelően engedélyezett pajzsokkal?";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "Ha az oldal nem működik megfelelően, próbálja meg kikapcsolni a Shields funkciót. Ezzel csökkenhet a Crux adatvédelme. [További információ](%@)";
+"shields.siteSeemsBroken" = "Ha az oldal nem működik megfelelően, próbálja meg kikapcsolni a Shields funkciót. Ezzel csökkenhet a Brave adatvédelme. [További információ](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "Eredeti URL";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "nyomkövetők, hirdetések és még több blokkolva";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Crux pajzsok globális alapbeállításai";
+"ShieldsDefaults" = "Brave pajzsok globális alapbeállításai";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "Ezek az alapértelmezett Shields beállítások új oldalak esetén. Ezek módosítása nem lesz hatással a meglévő oldalankénti beállításokra.";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "A Crux adatvédelmi rendszere nélkül böngészel. Nem működik megfelelően ha be van kapcsolva Shields?";
+"ShieldsDownDisclaimer" = "A Brave adatvédelmi rendszere nélkül böngészel. Nem működik megfelelően ha be van kapcsolva Shields?";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "n";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "Alkalmazás bezárásakor";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "A böngészési adatok automatikusan törlődnek, amikor a Crux alkalmazás bezárul / újraindul";
+"ShredOnAppCloseDescription" = "A böngészési adatok automatikusan törlődnek, amikor a Brave alkalmazás bezárul / újraindul";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "Webhelylapok bezárásakor";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "A webhely nem biztonságos";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "Köszönjük, hogy értesítette a Crux fejlesztőit arról, hogy valami hiba van az oldalon. Mindent megteszünk, hogy kijavítsuk!";
+"SiteReportedBody" = "Köszönjük, hogy értesítette a Brave fejlesztőit arról, hogy valami hiba van az oldalon. Mindent megteszünk, hogy kijavítsuk!";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "Köszönjük";

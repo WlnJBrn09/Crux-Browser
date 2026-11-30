@@ -1,6 +1,6 @@
 # Production-bug verification brief
 
-Agents auditing Crux's tests noticed suspected **production bugs**. Several may
+Agents auditing Brave's tests noticed suspected **production bugs**. Several may
 be wrong or overstated. Decide for each whether it's a real bug. READ-ONLY:
 don't modify any repo file, build, run tests, use `gh`, or post anywhere. Run
 any Python with `-I`, and put scratch files only under `{DIR}/bugs/scratch/`.

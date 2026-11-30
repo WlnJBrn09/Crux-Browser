@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -24,7 +24,7 @@ class CatalogUrlRequest;
 class DatabaseManager;
 struct CatalogInfo;
 
-// Manages periodic fetching, storage, and distribution of the Crux Ads
+// Manages periodic fetching, storage, and distribution of the Brave Ads
 // catalog component.
 class CatalogResource final : public AdsClientNotifierObserver,
                               public CatalogUrlRequestDelegate,

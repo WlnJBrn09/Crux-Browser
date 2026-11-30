@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -65,14 +65,14 @@ void BraveUserAgentExceptions::OnComponentReady(const base::FilePath& path) {
 bool BraveUserAgentExceptions::CanShowBrave(const GURL& url) {
   if (!is_ready_) {
     // We don't have the exceptions list loaded yet. To avoid breakage,
-    // show Crux for any website.
+    // show Brave for any website.
     return true;
   }
 
   std::string domain = net::registry_controlled_domains::GetDomainAndRegistry(
       url, net::registry_controlled_domains::INCLUDE_PRIVATE_REGISTRIES);
 
-  // Show Crux only if the domain is not on the exceptions list.
+  // Show Brave only if the domain is not on the exceptions list.
   return !excepted_domains_.contains(domain);
 }
 

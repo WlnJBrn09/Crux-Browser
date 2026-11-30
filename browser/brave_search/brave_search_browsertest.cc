@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -75,7 +75,7 @@ constexpr char kScriptDefaultAPIGetValue[] = R"(
 )";
 
 #if BUILDFLAG(ENABLE_BRAVE_ADS)
-constexpr char kSearchAdsHeader[] = "Crux-Search-Ads";
+constexpr char kSearchAdsHeader[] = "Brave-Search-Ads";
 constexpr char kSearchAdsDisabledValue[] = "?0";
 #endif  // BUILDFLAG(ENABLE_BRAVE_ADS)
 
@@ -125,7 +125,7 @@ class BraveSearchTest : public InProcessBrowserTest {
     brave_search::BraveSearchFallbackHost::SetBackupProviderForTest(url);
 
     // Force default search engine to Google.
-    // Some tests will fail if Crux is default.
+    // Some tests will fail if Brave is default.
     // Wait for the service to load first to ensure keyword lookup succeeds.
     auto* template_url_service =
         TemplateURLServiceFactory::GetForProfile(browser()->GetProfile());

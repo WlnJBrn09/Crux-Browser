@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -290,7 +290,7 @@ describe('AssistantTask', () => {
 
   test('should pass inline search events to AssistantResponse in Progress panel', async () => {
     const searchQuery = 'brave browser'
-    const searchResultTitle = 'Crux Browser Result'
+    const searchResultTitle = 'Brave Browser Result'
     const searchResults = [
       {
         type: 'search_result',

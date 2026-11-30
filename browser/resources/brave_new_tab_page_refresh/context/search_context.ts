@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,7 +21,7 @@ export function useSearchActions() {
 // is returned. Use this hook rather than accessing `searchMatches` directly.
 //
 // This hook (and the `activeSearchInputKey` state) was added to support rich
-// NTT backgrounds that display a functional Crux Search search box for
+// NTT backgrounds that display a functional Brave Search search box for
 // promotional purposes. Since the autocomplete interface only supports one
 // search input on the page, the `activeSearchInputKey` provides a way for
 // multiple search "boxes" to coexist on the page without using each other's

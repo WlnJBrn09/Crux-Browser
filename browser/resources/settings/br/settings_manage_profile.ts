@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -18,7 +18,7 @@ import { CustomProfileImageStrings } from '../brave_generated_resources_webui_st
 import { loadTimeData } from '../i18n_setup.js'
 // </if>
 
-// Crux avatar assets are organized in 7-color groups per style under
+// Brave avatar assets are organized in 7-color groups per style under
 // `app/theme/default_100_percent/common/avatars`. Chromium's default 6-column
 // picker splits each group across multiple rows. Force the use of 7 columns to
 // keep variants visually aligned.

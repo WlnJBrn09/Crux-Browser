@@ -1,4 +1,4 @@
-// Copyright (c) 2020 The Crux Authors. All rights reserved.
+// Copyright (c) 2020 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -42,12 +42,12 @@ export default function BraveNewsContent(props: Props) {
       rootMargin: '0px 0px 900px 0px'
     }
     const endOfCurrentArticlesListObserver = new IntersectionObserver((entries) => {
-      console.debug('Crux News content Intersection Observer triggered', entries)
+      console.debug('Brave News content Intersection Observer triggered', entries)
       const hasReachedPaginationPoint = entries.some(
         entry => entry.intersectionRatio > 0 ||
           entry.boundingClientRect.top < 0)
       if (hasReachedPaginationPoint) {
-        console.debug('Crux News content Intersection Observer determined need new page.')
+        console.debug('Brave News content Intersection Observer determined need new page.')
         if (!pageRequestPending) {
           pageRequestPending = true
           window.requestIdleCallback(() => {
@@ -71,7 +71,7 @@ export default function BraveNewsContent(props: Props) {
         entry => entry.isIntersecting ||
           entry.boundingClientRect.top < 0
       )
-      console.debug('Crux News: Intersection Observer trigger show options, changing', isInteracting)
+      console.debug('Brave News: Intersection Observer trigger show options, changing', isInteracting)
       setShowOptions(isInteracting)
       // When in "prompting" mode, scrolling past the first card
       // is indication that the user is interacting with the feature.
@@ -138,7 +138,7 @@ export default function BraveNewsContent(props: Props) {
     if (latestCardDepth.current >= count) {
       return
     }
-    console.debug(`Crux News: viewed ${count} cards.`)
+    console.debug(`Brave News: viewed ${count} cards.`)
     props.onFeedItemViewedCountChanged(count)
   }))
   const registerCardCountTriggerElement = React.useCallback((trigger: HTMLElement | null) => {
@@ -165,7 +165,7 @@ export default function BraveNewsContent(props: Props) {
 
   // satisfy typescript sanity, should not get here
   if (!feed || !publishers) {
-    console.error('Crux News: should have shown error or loading state, but ran in to an unintended code path.')
+    console.error('Brave News: should have shown error or loading state, but ran in to an unintended code path.')
     return null
   }
 

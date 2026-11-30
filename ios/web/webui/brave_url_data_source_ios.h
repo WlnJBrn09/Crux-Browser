@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -23,7 +23,7 @@ class BraveURLDataSourceIOS : public web::URLDataSourceIOS {
   std::string GetContentSecurityPolicyObjectSrc() const override;
   std::string GetContentSecurityPolicyFrameSrc() const override;
 
-  // Crux CSP's & Security variables:
+  // Brave CSP's & Security variables:
   base::flat_map<network::mojom::CSPDirectiveName, std::string> csp_overrides_;
 };
 

@@ -26,10 +26,10 @@
 <translation id="985862351129593673">Anpassa översikten</translation>
 <translation id="7180865173735832675">Anpassa</translation>
 <translation id="8522669544471808198">Visa bakgrundsbilder</translation>
-<translation id="5801450813341024983">Crux-bakgrunder</translation>
+<translation id="4855950053557865866">Crux-bakgrunder</translation>
 <translation id="1416884769823233410">Använd din egen</translation>
 <translation id="6246790815526961700">Ladda upp från enhet</translation>
-<translation id="7275773481201277457">Visa Crux-statistik</translation>
+<translation id="3367962392568737420">Visa Crux-statistik</translation>
 <translation id="6836061097810262923">Visa klockan</translation>
 <translation id="5912396950572065471">Format</translation>
 <translation id="604124094241169006">Automatisk</translation>
@@ -64,10 +64,10 @@
 <translation id="780301667611848630">Nej tack</translation>
 <translation id="1230746063445072175">Vill du ha ännu bättre sekretess?</translation>
 <translation id="6699628638740071563">Dags att sluta använda Google.</translation>
-<translation id="5588534392045217394">Crux Sök varken snedvrider eller censurerar sökresultaten och profilerar dig inte.</translation>
-<translation id="6811221529729056895">Prova Crux Search nu</translation>
+<translation id="5588534392045217394">Brave Sök varken snedvrider eller censurerar sökresultaten och profilerar dig inte.</translation>
+<translation id="6811221529729056895">Prova Brave Search nu</translation>
 <translation id="5525668735313040116">Sök privat på webben</translation>
-<translation id="3446024864193919737">Visa Crux Rewards</translation>
+<translation id="3446024864193919737">Visa Brave Rewards</translation>
 <translation id="5585019845078534178">Kort</translation>
 <translation id="3870475560794762985">Visa sponsrade bilder</translation>
 <translation id="5684562942023496754">Du kan tjäna genom att titta på sponsrade bilder.</translation>
@@ -75,15 +75,15 @@
 <translation id="6165508094623778733">Lär dig mer</translation>
 <translation id="2414654907269324670">Du tjänar BAT för sponsrade bilder.</translation>
 <translation id="4942016616604700968">Aktivera belöningar</translation>
-<translation id="8934374643857605034">Som Crux Rewards-användare kan du tjäna BAT när du tittar på sponsrade bilder.</translation>
-<translation id="1570714748649804013">Som en Crux Rewards-användare tjänar du BAT för sponsrade bilder du tittar på. Om du inaktiverar sponsrade bilder tjänar du mindre.</translation>
-<translation id="8998727244653964783">Efter att du anslutit ett depåkonto till Crux Rewards kan du tjäna BAT när du tittar på sponsrade bilder. Fram till dess hjälper du till att stödja kreatörer när du tittar på sponsrade bilder.</translation>
-<translation id="5512383650263136662">Du kan tjäna BAT när du tittar på sponsrade bilder med Crux Rewards. Är du inte Rewards-användare ännu? Om du aktiverar sponsrade bilder stöttar du fortfarande Braves uppdrag.</translation>
+<translation id="8934374643857605034">Som Brave Rewards-användare kan du tjäna BAT när du tittar på sponsrade bilder.</translation>
+<translation id="1570714748649804013">Som en Brave Rewards-användare tjänar du BAT för sponsrade bilder du tittar på. Om du inaktiverar sponsrade bilder tjänar du mindre.</translation>
+<translation id="8998727244653964783">Efter att du anslutit ett depåkonto till Brave Rewards kan du tjäna BAT när du tittar på sponsrade bilder. Fram till dess hjälper du till att stödja kreatörer när du tittar på sponsrade bilder.</translation>
+<translation id="7508601756509474786">Du kan tjäna BAT när du tittar på sponsrade bilder med Brave Rewards. Är du inte Rewards-användare ännu? Om du aktiverar sponsrade bilder stöttar du fortfarande Cruxs uppdrag.</translation>
 <translation id="2875302873837723333">toppsajter</translation>
-<translation id="8173998484743827990">Crux-statistik</translation>
+<translation id="4330605812917587572">Crux-statistik</translation>
 <translation id="383680190590774040">klocka</translation>
 <translation id="1383876407941801731">Sök</translation>
-<translation id="3333887201479867589">Crux Rewards</translation>
+<translation id="3333887201479867589">Brave Rewards</translation>
 <translation id="3159285901314605198">Bakgrundsbild</translation>
 <translation id="385051799172605136">Bakåt</translation>
 <translation id="4225429340218993596">Enfärgade färger</translation>
@@ -95,13 +95,13 @@
 <translation id="4108314971463891922">Följ</translation>
 <translation id="3861486700625780712">Sluta följa</translation>
 <translation id="8909741410750517071">Följ den här källan med ett klick.</translation>
-<translation id="1982678174789043774">Få senaste nytt i Crux News.</translation>
+<translation id="1982678174789043774">Få senaste nytt i Brave News.</translation>
 <translation id="7894417427965898400">Hantera flöden</translation>
 <translation id="9164544612367905452">Hämtar</translation>
 <translation id="1276592121036104130">Ladda nytt innehåll</translation>
-<translation id="2875288128871360696">Bläddra för Crux News</translation>
-<translation id="8510120023634509743">Återställ Crux News-källor</translation>
-<translation id="75825199302994272">Återställ alla dina Crux News-utgivarval till standard?</translation>
+<translation id="2875288128871360696">Bläddra för Brave News</translation>
+<translation id="8510120023634509743">Återställ Brave News-källor</translation>
+<translation id="75825199302994272">Återställ alla dina Brave News-utgivarval till standard?</translation>
 <translation id="954001034349395856">Alla källor</translation>
 <translation id="8890516388109605451">Källor</translation>
 <translation id="5158129253322921540">Inaktivera innehåll från <ph name="PUBLISHER_NAME"/></translation>
@@ -110,12 +110,12 @@
 <translation id="7791543448312431591">Lägg till</translation>
 <translation id="6216996674668969227">Tjäna tokens för att visa annonser som respekterar sekretess.</translation>
 <translation id="7191394989411626168">Genom att stänga av kort, döljs alla kort som för närvarande syns. Du kan dock fortfarande meddelas om nya kort.</translation>
-<translation id="6820526586005233839">Crux Ads har pausats</translation>
-<translation id="5190407395832551012">För att hålla Crux Rewards säkert från missbruk ber vi slumpmässigt användare att lösa en captcha. Klicka på “Lös” om du vill återuppta annonser.</translation>
+<translation id="6820526586005233839">Brave Ads har pausats</translation>
+<translation id="5190407395832551012">För att hålla Brave Rewards säkert från missbruk ber vi slumpmässigt användare att lösa en captcha. Klicka på “Lös” om du vill återuppta annonser.</translation>
 <translation id="1693773514029371138">Lös</translation>
 <translation id="6991128190741664836">Senare</translation>
-<translation id="8112367589167674370">Crux Talk</translation>
-<translation id="8488282162676695335">Crux Wallet</translation>
+<translation id="8112367589167674370">Brave Talk</translation>
+<translation id="8488282162676695335">Brave Wallet</translation>
 <translation id="8820817407110198400">Bokmärken</translation>
 <translation id="1644574205037202324">Historik</translation>
 <translation id="2702801445560668637">Läslista</translation>
@@ -124,23 +124,23 @@
 <translation id="8730621377337864115">Klart</translation>
 <translation id="730042046912793465">Detta är ett</translation>
 <translation id="2055363275850890030">Privat fönster</translation>
-<translation id="9133213713928851646">Crux minns inte vad du gör i ett privat fönster. Webbplatser som du besöker syns inte i din historik och kakor försvinner när du är klar. Privata fönster gör dig emellertid inte helt anonym online.</translation>
-<translation id="5280085559200511517">Crux kommer aldrig ihåg vad du gör i ett privat fönster. Webbplatser du besöker kommer inte att visas i din historik. Cookies, formulärdata och webbplatsdata försvinner när du stänger alla öppna privata fönster. Observera att din aktivitet fortfarande kan vara synlig för din internetleverantör, passiva nätverksobservatörer eller din arbetsgivare (om du använder en arbetsmaskin eller ett nätverk).</translation>
+<translation id="9133213713928851646">Brave minns inte vad du gör i ett privat fönster. Webbplatser som du besöker syns inte i din historik och kakor försvinner när du är klar. Privata fönster gör dig emellertid inte helt anonym online.</translation>
+<translation id="5280085559200511517">Brave kommer aldrig ihåg vad du gör i ett privat fönster. Webbplatser du besöker kommer inte att visas i din historik. Cookies, formulärdata och webbplatsdata försvinner när du stänger alla öppna privata fönster. Observera att din aktivitet fortfarande kan vara synlig för din internetleverantör, passiva nätverksobservatörer eller din arbetsgivare (om du använder en arbetsmaskin eller ett nätverk).</translation>
 <translation id="2517912602053665378">Om du vill ha mer integritet kan du öppna ett privat fönster med Tor.</translation>
 <translation id="8759753423332885148">Lär dig mer.</translation>
 <translation id="8611976753572844841">Privat fönster med Tor-anslutning</translation>
-<translation id="1645589858096839236">Crux lagrar inte surfaktivitet från privata fönster. Med Tor-anslutning blir det svårare för webbplatser att se din riktiga IP-adress och för nätverksobservatörer att se vilka webbplatser du besöker. Men om din personliga säkerhet är beroende av att du är anonym bör du använda Tor Browser istället.</translation>
+<translation id="1645589858096839236">Brave lagrar inte surfaktivitet från privata fönster. Med Tor-anslutning blir det svårare för webbplatser att se din riktiga IP-adress och för nätverksobservatörer att se vilka webbplatser du besöker. Men om din personliga säkerhet är beroende av att du är anonym bör du använda Tor Browser istället.</translation>
 <translation id="7919374705736538787">Sök anonymt med</translation>
 <translation id="3135655280958284640">DuckDuckGo</translation>
-<translation id="218839872518145456">Med privat sökning använder Crux DuckDuckGo som sökmotor i privata flikar. DuckDuckGo lagrar inte din sökhistorik och spårar dig inte, så du kan söka anonymt.</translation>
+<translation id="218839872518145456">Med privat sökning använder Brave DuckDuckGo som sökmotor i privata flikar. DuckDuckGo lagrar inte din sökhistorik och spårar dig inte, så du kan söka anonymt.</translation>
 <translation id="1925197199485958903">I privata flikar med Tor används sökmotorn DuckDuckGo som standard. Vissa andra sökmotorer är svårare att använda med Tor. DuckDuckGo lagrar inte din sökhistorik och med Tor kan de inte ens se din IP-adress.</translation>
 <translation id="4371533307685765155">Sök med DuckDuckGo</translation>
 <translation id="548478195417408221">Gör Privata fönster mer privata</translation>
 <translation id="3294503279952534143">Detta Privata fönster är mer privat</translation>
 <translation id="6126226144537295436">med Tor-anslutning</translation>
 <translation id="8541421872680304667">Tor döljer din IP-adress från de webbplatser du besöker genom att dirigera din surfning genom flera Tor-servrar innan den når din destination. Tor kan göra surfningen långsammare och vissa webbplatser kanske inte fungerar alls.</translation>
-<translation id="8897548669448660973">Användning av inkognitofönster ändrar bara vad Crux gör på din enhet — det ändrar inte någon annans beteende. Tor döljer din IP-adress från de webbplatser du besöker och gör det något svårare, men inte omöjligt, för din internetleverantör eller arbetsgivare att se vilka webbplatser du besöker. Öppna ett privat fönster med Tor från menyn eller med [[ key ]].</translation>
-<translation id="6975708438781948564">Läs mer om Tor i Crux</translation>
+<translation id="8897548669448660973">Användning av inkognitofönster ändrar bara vad Brave gör på din enhet — det ändrar inte någon annans beteende. Tor döljer din IP-adress från de webbplatser du besöker och gör det något svårare, men inte omöjligt, för din internetleverantör eller arbetsgivare att se vilka webbplatser du besöker. Öppna ett privat fönster med Tor från menyn eller med [[ key ]].</translation>
+<translation id="6975708438781948564">Läs mer om Tor i Brave</translation>
 <translation id="4712050378540986986">Tor-status</translation>
 <translation id="1939334281379458295">Tor har anslutit</translation>
 <translation id="8030169304546394654">Frånkopplad</translation>
@@ -149,7 +149,7 @@
 <translation id="2795840524629682765">Tor-anslutningen misslyckades</translation>
 <translation id="9102894004288640876">Tor ansluter ... <ph name="PERCENTAGE"/>%</translation>
 <translation id="3651192084771403430">Har du problem med att ansluta? Prova att <ph name="BEGIN_LINK"/>inaktivera<ph name="END_LINK"/> Privat fönster med Tor och aktivera det igen i inställningarna.</translation>
-<translation id="8834376622642889380">Öppna <ph name="BEGIN_LINK"/>Crux Settings<ph name="END_LINK"/>, inaktivera Privat fönster med Tor och aktivera sedan igen.</translation>
+<translation id="708832152393955660">Öppna <ph name="BEGIN_LINK"/>Crux Settings<ph name="END_LINK"/>, inaktivera Privat fönster med Tor och aktivera sedan igen.</translation>
 <translation id="1576202729986800142"><ph name="BEGIN_BOLD"/>Har du fortfarande problem?<ph name="END_BOLD"/> Testa att använda <ph name="BEGIN_BRIDGES_LINK"/>broar<ph name="END_BRIDGES_LINK"/> eller <ph name="BEGIN_SUPPORT_LINK"/>kontakta support<ph name="END_SUPPORT_LINK"/>.</translation>
 <translation id="8388043004918289671">Kontakta support.</translation>
 <translation id="4272382368346338917">Ytterligare filter</translation>
@@ -169,12 +169,12 @@
 <translation id="5334844597069022743">Visa källa</translation>
 <translation id="4720556299488643018">Avsluta prenumeration</translation>
 <translation id="1209739344687072997">Rapportera en trasig webbplats</translation>
-<translation id="2961941250324390287">Låt Braves utvecklare veta att denna webbplats inte fungerar som förväntat:</translation>
+<translation id="7293061327513941159">Låt Cruxs utvecklare veta att denna webbplats inte fungerar som förväntat:</translation>
 <translation id="3110968385867124099">Denna sida kan inte anmälas eftersom den inte levererades via HTTP/HTTPS.</translation>
 <translation id="7907023135990310743">Denna sida är en lokal webbsida och kan inte anmälas.</translation>
 <translation id="8740275226259417070">Detta är en felsida. Den kan inte rapporteras som en ej fungerande webbplats.</translation>
 <translation id="6367576083705149078">Om du uppger kontaktinformation kommer den att lagras för framtida rapporter.</translation>
-<translation id="6806248680442980382">Tack för att du hjälper till att göra Crux bättre för alla. Denna rapport kommer endast att innehålla information som är nödvändig för att vi ska kunna åtgärda webbplatsen.</translation>
+<translation id="9003124357686267072">Tack för att du hjälper till att göra Crux bättre för alla. Denna rapport kommer endast att innehålla information som är nödvändig för att vi ska kunna åtgärda webbplatsen.</translation>
 <translation id="8731661215617360873">Välj ett alternativ</translation>
 <translation id="2805770823691782631">Ytterligare uppgifter</translation>
 <translation id="8447940165862889275">(valfritt)</translation>
@@ -183,7 +183,7 @@
 <translation id="721949491455392748">Inkludera skärmdump av den aktuella sidan</translation>
 <translation id="8459191579769999214">Visa skärmdump</translation>
 <translation id="5299848999918506028">Tack!</translation>
-<translation id="76550953340008122">Tack för att du lät Braves utvecklare veta att något är fel på denna webbplats. Vi ska göra vårt bästa för att fixa det!</translation>
+<translation id="7118276740312031795">Tack för att du lät Cruxs utvecklare veta att något är fel på denna webbplats. Vi ska göra vårt bästa för att fixa det!</translation>
 <translation id="3037432377946455872">Vad ser du som det huvudsakliga problemet?</translation>
 <translation id="9133645617402992550">Annonser syns fortfarande</translation>
 <translation id="4784626332068555349">Tom sida eller innehåll som saknas</translation>
@@ -197,24 +197,24 @@
 <translation id="6657720240983439091">Chatt-widget</translation>
 <translation id="3597441883564676263">Webbläsaren stöds inte</translation>
 <translation id="7138678301420049075">Övrigt</translation>
-<translation id="4046860372562593546">Hantera Crux Ads</translation>
-<translation id="5136973036012418831">Styr vilka typer av Crux-annonser du ser och hur ofta.</translation>
+<translation id="4046860372562593546">Hantera Brave Ads</translation>
+<translation id="5136973036012418831">Styr vilka typer av Brave-annonser du ser och hur ofta.</translation>
 <translation id="4759608598194750161">Ju fler du ser, desto mer kan du tjäna.</translation>
 <translation id="7526443283522395161">Nya annonser på fliksidor</translation>
 <translation id="7968650944098083708">Aviseringsannonser</translation>
 <translation id="8289546216379862569">Sök-annonser</translation>
-<translation id="4758111936363146244">Crux Sök-annonser visas i <ph name="BEGIN_LINK"/>Crux Sök<ph name="END_LINK"/>.</translation>
-<translation id="7596536223419118193">Du kan inte tjäna BAT från Crux Sök-annonser ännu, men du hjälper till att stödja Crux genom att ha dem aktiverade.</translation>
-<translation id="6390952132783970876">Crux News-annonser</translation>
-<translation id="7516281787184495886">Crux News innehåller annonser som inte kan inaktiveras oberoende av varandra.</translation>
-<translation id="8008378848677625233">Crux News är inaktiverat för närvarande.</translation>
+<translation id="4758111936363146244">Brave Sök-annonser visas i <ph name="BEGIN_LINK"/>Brave Sök<ph name="END_LINK"/>.</translation>
+<translation id="4184821737823360361">Du kan inte tjäna BAT från Crux Sök-annonser ännu, men du hjälper till att stödja Crux genom att ha dem aktiverade.</translation>
+<translation id="6390952132783970876">Brave News-annonser</translation>
+<translation id="7516281787184495886">Brave News innehåller annonser som inte kan inaktiveras oberoende av varandra.</translation>
+<translation id="8008378848677625233">Brave News är inaktiverat för närvarande.</translation>
 <translation id="6112368337882254910">Bidra automatiskt</translation>
 <translation id="557705068184766514">Ett automatiskt sätt att stödja webbplatser och innehållskreatörer. Ställ in ett månatligt bidragsbelopp och surfa normalt. <ph name="BEGIN_LINK"/>Verifierade webbplatser och kreatörer<ph name="END_LINK"/> som du besöker kommer att få bidrag från dig varje månad baserat på hur mycket tid du spenderar på deras innehåll.</translation>
 <translation id="6688567880783357035">Intäkter hittills denna månad</translation>
 <translation id="949044897316791211">Nästa utbetalningsdatum för intäkter</translation>
 <translation id="2211646556917925490">Totalt antal mottagna annonser den här månaden</translation>
 <translation id="4229016885653790965">Beklagar! Annonser kan ännu inte väljas i din region.</translation>
-<translation id="2539279826042558064">Crux belöningar och annonser är inte tillgängliga på din enhet för närvarande.</translation>
+<translation id="2539279826042558064">Brave belöningar och annonser är inte tillgängliga på din enhet för närvarande.</translation>
 <translation id="5736977383725358876">Annonsfrekvens</translation>
 <translation id="7701040980221191251">Inget</translation>
 <translation id="480668534656787076">Max 1 per timme</translation>
@@ -224,7 +224,7 @@
 <translation id="7136536490586989815">Max 5 per timme</translation>
 <translation id="5751102711563374080">Max 10 per timme</translation>
 <translation id="2356652719351432565">Regional annonsrelevans</translation>
-<translation id="3216275550298493597">Detta gör det möjligt för Crux att visa dig annonser som är specifikt avsedda för din region.</translation>
+<translation id="6388384577049721339">Detta gör det möjligt för Crux att visa dig annonser som är specifikt avsedda för din region.</translation>
 <translation id="8446884382197647889">Läs mer</translation>
 <translation id="3783399046165388366">Automatiskt upptäckt som <ph name="SUBDIVISION"/></translation>
 <translation id="8010081455002666927">Hitta automatiskt</translation>
@@ -260,7 +260,7 @@
 <translation id="6805660603861526473">Sett</translation>
 <translation id="8167256685618982116">Genom att aktivera <ph name="TITLE"/> godkänner du <ph name="BEGIN_LINK1"/>Användarvillkoren<ph name="END_LINK1"/> och <ph name="BEGIN_LINK2"/>Integritetspolicyn<ph name="END_LINK2"/>.</translation>
 <translation id="1892970806832316900">Väntande tills <ph name="DATE"/></translation>
-<translation id="7849926087559412554">Hoppsan! Din webbläsare kan inte ta emot privata annonser från Crux.</translation>
+<translation id="7849926087559412554">Hoppsan! Din webbläsare kan inte ta emot privata annonser från Brave.</translation>
 <translation id="5177429570315095022">För att fortsätta visa annonser behöver din webbläsare uppdateras.</translation>
 <translation id="752216563428219524">Annonser har inte initierats, uppdatera sidan.</translation>
 <translation id="7422678632904904341">Belopp:</translation>
@@ -324,8 +324,8 @@
 <translation id="3368922792935385530">Ansluten</translation>
 <translation id="5058161306698404465">Skapandemiljö:</translation>
 <translation id="5856438412804207598">Nuvarande miljö:</translation>
-<translation id="5916290544882167205">Crux Browser Project. Crux är ett registrerat varumärke tillhörande Crux Browser Project. Namn på sajter kan vara skyddade namn eller registrerade varumärken tillhörande respektive sajts ägare.</translation>
-<translation id="9026369588205476247">För att skydda din integritet kommer detta kontoutdrag för Crux Rewards inte att sparas, spelas in eller loggas någon annanstans än på din enhet (den här datorn). Det kan inte hämtas från Crux i händelse av att din enhet förlorar data.</translation>
+<translation id="1135116584925797603">Brave Software. Crux är ett registrerat varumärke tillhörande Brave Software. Namn på sajter kan vara skyddade namn eller registrerade varumärken tillhörande respektive sajts ägare.</translation>
+<translation id="3076704922199834820">För att skydda din integritet kommer detta kontoutdrag för Brave Rewards inte att sparas, spelas in eller loggas någon annanstans än på din enhet (den här datorn). Det kan inte hämtas från Crux i händelse av att din enhet förlorar data.</translation>
 <translation id="1919345977826869612">Ads</translation>
 <translation id="3587482841069643663">Alla</translation>
 <translation id="4241224519481557898">Kategori</translation>
@@ -335,7 +335,7 @@
 <translation id="8863685593846905344">Annonshistorik</translation>
 <translation id="5212777575344695266">Markera som olämpligt</translation>
 <translation id="2111256234277361810">Markera som olämpligt ✓</translation>
-<translation id="8988332871810963281">Det finns för närvarande ingen Crux Ads-historik</translation>
+<translation id="8988332871810963281">Det finns för närvarande ingen Brave Ads-historik</translation>
 <translation id="5345727496083327478">Du kommer inte längre att få annonser från denna kategori</translation>
 <translation id="2631006050119455616">Sparat</translation>
 <translation id="3671566813999349838">Belopp</translation>
@@ -349,7 +349,7 @@
 <translation id="4932733599132424254">Datum</translation>
 <translation id="3552003743293281224">Depositioner</translation>
 <translation id="3866249974567520381">Beskrivning</translation>
-<translation id="8605272644314973683">Crux Rewards är</translation>
+<translation id="8605272644314973683">Brave Rewards är</translation>
 <translation id="298067735430872465">Förtjänst från annonser</translation>
 <translation id="1418534671788496616">Se insättningshistorik</translation>
 <translation id="3412655388715513818">Exkludera denna sida</translation>
@@ -394,13 +394,13 @@
 <translation id="1634828734222219955">Total</translation>
 <translation id="3535654229833214438">Transaktioner</translation>
 <translation id="2448312741937722512">Typ</translation>
-<translation id="8772672608371898774">Braveverifierad utgivare</translation>
+<translation id="4105964828863285003">Cruxverifierad utgivare</translation>
 <translation id="5050370287908180130">Se månadssammanställningen för detaljer</translation>
 <translation id="7853202427316060426">Aktivitet</translation>
 <translation id="7232682712743566408">Rewards-saldo</translation>
-<translation id="4258022280942725182">Din Crux Rewards</translation>
+<translation id="4258022280942725182">Din Brave Rewards</translation>
 <translation id="6727483290601442544">Se uppgifter</translation>
-<translation id="4206899127409458763">Skapa din Crux Rewards-profil</translation>
+<translation id="4206899127409458763">Skapa din Brave Rewards-profil</translation>
 <translation id="8706157865312453070">Exkluderade webbplatser</translation>
 <translation id="2501059654604370822">Ta bort från exkluderade</translation>
 <translation id="9075700728717335924">Du har exkluderat</translation>
@@ -409,60 +409,60 @@
 <translation id="5113531205597573951">Besökta webbplatser</translation>
 <translation id="4450893287417543264">Visa inte igen.</translation>
 <translation id="7642372245223412840">Anslut till bitFlyer</translation>
-<translation id="6143701117592994599">Genom att ansluta Crux Rewards till ett bitFlyer-konto kan du tjäna BAT och ta ut dina BAT-intäkter från Crux Rewards.</translation>
-<translation id="4354564238172327160">Bli Crux-kreatör!</translation>
-<translation id="4639659520811817892">Besök creators.crux.browser för att registrera dig idag och börja tjäna BAT från dina fans och följare.</translation>
-<translation id="4816455138209470435">Crux stöder YouTube, Twitch, Vimeo med flera!</translation>
+<translation id="6143701117592994599">Genom att ansluta Brave Rewards till ett bitFlyer-konto kan du tjäna BAT och ta ut dina BAT-intäkter från Brave Rewards.</translation>
+<translation id="6618428964948838234">Bli Crux-kreatör!</translation>
+<translation id="4639659520811817892">Besök creators.brave.com för att registrera dig idag och börja tjäna BAT från dina fans och följare.</translation>
+<translation id="2475906605370272419">Crux stöder YouTube, Twitch, Vimeo med flera!</translation>
 <translation id="7404779623219601861">Lös in BAT mot presentkort</translation>
 <translation id="6215565499749144110">Med TAP Network kan du lösa in din BAT och få presentkort på populära märken.</translation>
 <translation id="6074001074364432111">* Kräver ett Uphold-konto.</translation>
 <translation id="7703007724342399482">Få 2 % cryptoback med Uphold-kortet</translation>
 <translation id="1109729143147368573">Spendera din krypto och andra tillgångar hos nästan 50 miljoner handlare och bankomater över hela världen. Spendera krypto för att få krypto!</translation>
 <translation id="3787061634640932557">Redigera kort</translation>
-<translation id="2070991379950719711">Börja använda Crux Rewards</translation>
+<translation id="2070991379950719711">Börja använda Brave Rewards</translation>
 <translation id="6297791103122079275">Samtal</translation>
 <translation id="5977237145327845546">Påbörja ett privat videosamtal med dina vänner och kollegor.</translation>
 <translation id="8863928195533744356">Starta samtal</translation>
 <translation id="3651550649176056334">Om dina data</translation>
 <translation id="1544192797660353713">Plånbok</translation>
-<translation id="616639131065447379">Välkommen till Crux Crypto Wallets</translation>
-<translation id="1740464057879304704">Plånböcker för kryptovaluta låter dig arbeta med kryptovalutor och relaterade tillgångar i Crux. Plånböcker för kryptovaluta stöder Ethereum-tokens som ETH och BAT, samt collectibles, och låter dig arbeta med Ðapps och andra smarta kontrakt. Allt detta är avsett för dem som är bekanta med Ethereum och andra blockchain-system – eller ser fram emot att lära sig.</translation>
-<translation id="4855440621031541830">Använd bara Crypto Wallets om du går med på att du ensam tar på dig all risk som är förknippad med användningen, och att Crux Browser Project inte tar något ansvar för förluster, inbegripande tillfälliga förluster eller följdförluster som användningen medför.</translation>
+<translation id="3097014895505532502">Välkommen till Crux Crypto Wallets</translation>
+<translation id="7755111903009592062">Plånböcker för kryptovaluta låter dig arbeta med kryptovalutor och relaterade tillgångar i Crux. Plånböcker för kryptovaluta stöder Ethereum-tokens som ETH och BAT, samt collectibles, och låter dig arbeta med Ðapps och andra smarta kontrakt. Allt detta är avsett för dem som är bekanta med Ethereum och andra blockchain-system – eller ser fram emot att lära sig.</translation>
+<translation id="4855440621031541830">Använd bara Crypto Wallets om du går med på att du ensam tar på dig all risk som är förknippad med användningen, och att Brave Software inte tar något ansvar för förluster, inbegripande tillfälliga förluster eller följdförluster som användningen medför.</translation>
 <translation id="3187473319809074178">Allt detta är helt skilt från</translation>
 <translation id="8327818101454798856">Så om du tänkte stödja dina favoritsajter går du dit istället.</translation>
 <translation id="412480955826088549">Laddar ned komponent ...</translation>
 <translation id="4894106830958548828">Jag förstår</translation>
 <translation id="2729085694451916573">Teststräng för <ph name="PART_ONE"/>platshållare<ph name="PART_ONE_END"/>. <ph name="PART_TWO"/>Läs mer<ph name="PART_TWO_END"/></translation>
 <translation id="7534079972563542000">Ostoppbara domäner</translation>
-<translation id="4492298165410552103">Aktivera stöd för ostoppbara domäner i Crux?</translation>
-<translation id="5015092481905019948">Crux kommer att använda <ph name="PROVIDER_NAME"/> för att matcha <ph name="DOMAIN_LIST"/>-domännamn som finns på <ph name="DOMAIN_PROVIDER_NAME"/>. Crux döljer din IP-adress. Om du aktiverar detta kommer <ph name="PROVIDER_NAME"/> att se att någon försöker besöka dessa domäner men inget annat. Se <ph name="PROVIDER_NAME"/>s <ph name="BEGIN_PROVIDER_TOU_LINK"/>användarvillkor<ph name="END_PROVIDER_TOU_LINK"/> och <ph name="BEGIN_PROVIDER_PRIVACY_LINK"/>sekretesspolicy<ph name="END_PROVIDER_PRIVACY_LINK"/>.</translation>
+<translation id="4428748713363772654">Aktivera stöd för ostoppbara domäner i Crux?</translation>
+<translation id="182295669970494014">Crux kommer att använda <ph name="PROVIDER_NAME"/> för att matcha <ph name="DOMAIN_LIST"/>-domännamn som finns på <ph name="DOMAIN_PROVIDER_NAME"/>. Crux döljer din IP-adress. Om du aktiverar detta kommer <ph name="PROVIDER_NAME"/> att se att någon försöker besöka dessa domäner men inget annat. Se <ph name="PROVIDER_NAME"/>s <ph name="BEGIN_PROVIDER_TOU_LINK"/>användarvillkor<ph name="END_PROVIDER_TOU_LINK"/> och <ph name="BEGIN_PROVIDER_PRIVACY_LINK"/>sekretesspolicy<ph name="END_PROVIDER_PRIVACY_LINK"/>.</translation>
 <translation id="6513892817556267573">Ethereum Name Service</translation>
 <translation id="2789190492285945209">Ethereum Name Service (ENS)</translation>
-<translation id="4335039108389860301">Aktivera stöd för Ethereum Name Service (ENS) i Crux?</translation>
+<translation id="4036042773367171164">Aktivera stöd för Ethereum Name Service (ENS) i Crux?</translation>
 <translation id="807404806385418949">Ethereum Name Service-sökning utanför kedja</translation>
-<translation id="4049590838234508776">Aktivera stöd för Ethereum Name Service (ENS) sökning utanför kedja i Crux?</translation>
+<translation id="5341076542635962495">Aktivera stöd för Ethereum Name Service (ENS) sökning utanför kedja i Crux?</translation>
 <translation id="5944991147217767764">Detta .eth-domännamn lagras utanför kedjan och namnuppslaget görs av en tredjepartsgateway. Om du aktiverar ENS offchain-sökning kommer tredjepartsgatewayen att se att du försöker besöka .eth-domänen.<ph name="BEGIN_BRAVE_LEARN_MORE_LINK"/>Läs mer<ph name="END_BRAVE_LEARN_MORE_LINK"/>.</translation>
 <translation id="4047002754575891955">Fortsätt med sökning utanför kedja</translation>
 <translation id="531747189990625622">Solana Name Service</translation>
-<translation id="1090584614351290462">Aktivera stöd för Solana Name Service (SNS) i Crux?</translation>
-<translation id="7769345036263036863">Crux kommer att använda en tredje part för att matcha <ph name="DOMAIN_LIST"/>-domännamn. Crux döljer din IP-adress. Om du aktiverar detta kommer den tredje parten att se att någon försöker besöka dessa <ph name="DOMAIN_LIST"/>-domäner men inget annat. För mer information om vilka tredje parter vi använder och deras sekretesspolicyer, se vår <ph name="BEGIN_SNS_WIKI_LINK"/>hjälpsida<ph name="END_SNS_WIKI_LINK"/>.</translation>
+<translation id="6149456210913833617">Aktivera stöd för Solana Name Service (SNS) i Crux?</translation>
+<translation id="8687424635946444141">Crux kommer att använda en tredje part för att matcha <ph name="DOMAIN_LIST"/>-domännamn. Crux döljer din IP-adress. Om du aktiverar detta kommer den tredje parten att se att någon försöker besöka dessa <ph name="DOMAIN_LIST"/>-domäner men inget annat. För mer information om vilka tredje parter vi använder och deras sekretesspolicyer, se vår <ph name="BEGIN_SNS_WIKI_LINK"/>hjälpsida<ph name="END_SNS_WIKI_LINK"/>.</translation>
 <translation id="884864496166128252">Fortsätt med <ph name="PROVIDER_NAME"/>-server</translation>
 <translation id="4388873516324656141">Fortsätt med en SNS-server</translation>
 <translation id="2356070529366658676">Fråga</translation>
 <translation id="59174027418879706">Aktiverat</translation>
 <translation id="2468755552460246661">Blockerad domän</translation>
 <translation id="6393849031898466746">Den här webbplatsen kan försöka spåra dig på andra webbplatser</translation>
-<translation id="983774928604730749">Crux har förhindrat följande webbplats från att laddas:</translation>
-<translation id="8629537573456243518">Eftersom du begärde att aggressivt blockera spårare och annonser blockerar Crux den här webbplatsen före den första nätverksanslutningen.</translation>
+<translation id="3860146302346200927">Crux har förhindrat följande webbplats från att laddas:</translation>
+<translation id="7937957729971521078">Eftersom du begärde att aggressivt blockera spårare och annonser blockerar Crux den här webbplatsen före den första nätverksanslutningen.</translation>
 <translation id="2459038234784107183">Varna mig inte om den här webbplatsen igen</translation>
 <translation id="8242426110754782860">Fortsätt</translation>
 <translation id="2501278716633472235">Föregående</translation>
 <translation id="8377779554871767775">Känslig webbplats</translation>
 <translation id="5396996252458181259">Den här webbplatsen innehåller känsligt innehåll.</translation>
 <translation id="8415427685483394219">Vill du besöka den här webbplatsen i Off-The-Record-läget?</translation>
-<translation id="5754874269349119401">Crux vill skydda dig när du besöker känsliga webbplatser. Webbplatser som du besöker i Off-The-Record-läget visas inte i webbhistoriken och cookies sparas inte.</translation>
+<translation id="7200202165597843118">Crux vill skydda dig när du besöker känsliga webbplatser. Webbplatser som du besöker i Off-The-Record-läget visas inte i webbhistoriken och cookies sparas inte.</translation>
 <translation id="1307431692088049276">Fråga mig inte igen</translation>
-<translation id="6329829767845427007">Du kan ändra det här senare i Crux-inställningarna i avsnittet Sekretess och säkerhet</translation>
+<translation id="6349206733329290359">Du kan ändra det här senare i Crux-inställningarna i avsnittet Sekretess och säkerhet</translation>
 <translation id="951201617124425694">Fortsätt Off-The-Record</translation>
 <translation id="4087894168792701548">Fortsätt normalt</translation>
 <translation id="5874287397425241890">Du surfar på den här webbplatsen i Off-The-Record-läge.</translation>
@@ -474,29 +474,29 @@
 <translation id="6318437367327684789">för alltid</translation>
 <translation id="8797999629784150206">Du kan ändra dina <ph name="SITE_PERMISSIONS"/> när som helst. <ph name="LEARN_MORE"/></translation>
 <translation id="581582843259146919">webbplatsbehörighet</translation>
-<translation id="7222371875290545057">Tillåter du att öppna Leo AI-konversationer i Crux?</translation>
-<translation id="1518915449477235311">Tillåter du <ph name="URL"/> att öppna Leo AI-konversationer i Crux?</translation>
+<translation id="2114055099079177113">Tillåter du att öppna Leo AI-konversationer i Crux?</translation>
+<translation id="6374093364512075191">Tillåter du <ph name="URL"/> att öppna Leo AI-konversationer i Crux?</translation>
 <translation id="4355784577209159847">Tillåt användning av cookies från tredje part för äldre Google-inloggning</translation>
 <translation id="5770656036486891920"><ph name="URL"/> vill använda cookies från tredje part för äldre Google-inloggning</translation>
 <translation id="5582087890067572966">🎉 Du tjänar nu!</translation>
 <translation id="4364336119478610380">Du får belöningar när en avisering som den här visas på skärmen. Du behöver inte klicka för att få belöningar.</translation>
-<translation id="5893017172751072752">Du tjänar när en Crux Ads-avisering visas</translation>
+<translation id="5893017172751072752">Du tjänar när en Brave Ads-avisering visas</translation>
 <translation id="3447730462826640312">Du behöver inte klicka för att tjäna, men klicka om du är intresserad!</translation>
 <translation id="2104347391516032700">Bat-belöningstjänst</translation>
 <translation id="5939518447894949180">Återställ</translation>
-<translation id="3349204812119681938">Återställ Crux Rewards</translation>
-<translation id="4915997950539925115">Genom att återställa raderas din nuvarande Crux Rewards-profil och Crux Rewards kommer inte längre att vara aktiverat. Om du aktiverar Crux Rewards igen senare kommer du att börja med en ny profil. Läs vår supportartikel på <ph name="LINK_BEGIN"/>om återställning<ph name="LINK_END"/> för mer information.</translation>
-<translation id="4806029412510565611">Jag förstår att min nuvarande profil för Belöningar i Crux och mina data i Belöningar för Crux kommer att tas bort från min enhet, och jag har läst<ph name="LINK_BEGIN"/>supportartikeln om återställning<ph name="LINK_END"/>.</translation>
+<translation id="3349204812119681938">Återställ Brave Rewards</translation>
+<translation id="4915997950539925115">Genom att återställa raderas din nuvarande Brave Rewards-profil och Brave Rewards kommer inte längre att vara aktiverat. Om du aktiverar Brave Rewards igen senare kommer du att börja med en ny profil. Läs vår supportartikel på <ph name="LINK_BEGIN"/>om återställning<ph name="LINK_END"/> för mer information.</translation>
+<translation id="4806029412510565611">Jag förstår att min nuvarande profil för Belöningar i Brave och mina data i Belöningar för Brave kommer att tas bort från min enhet, och jag har läst<ph name="LINK_BEGIN"/>supportartikeln om återställning<ph name="LINK_END"/>.</translation>
 <translation id="8835777704176513489">Inaktivera och återställ belöningar</translation>
 <translation id="1570055891464728855">Återställ nu</translation>
 <translation id="6431824580671230473">Oroa dig inte: All Grundläggande uppmärksamhetsgåva som redan finns i ditt <ph name="PROVIDER"/>-konto påverkas inte av återställningen.</translation>
-<translation id="2881473942058010900">Du tjänar inte för annonser medan du är ansluten till <ph name="PROVIDER"/>. Återställ Crux Belöningar och anslut ett annat utbetalningskonto för att fortsätta tjäna. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
+<translation id="2881473942058010900">Du tjänar inte för annonser medan du är ansluten till <ph name="PROVIDER"/>. Återställ Brave Belöningar och anslut ett annat utbetalningskonto för att fortsätta tjäna. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
 <translation id="5803444802570526678"><ph name="PROVIDER"/>-konto stöds inte längre.</translation>
 <translation id="3794463124070392793">Bekräfta din region</translation>
 <translation id="4620879582500359234">All Grundläggande uppmärksamhetsgåva i ditt <ph name="PROVIDER"/>-konto kommer att finnas kvar där.</translation>
-<translation id="935303782545595866">Din 30-dagars annons-historik och andra Crux Belöningar-inställningar kommer att återställas.</translation>
+<translation id="935303782545595866">Din 30-dagars annons-historik och andra Brave Belöningar-inställningar kommer att återställas.</translation>
 <translation id="6279637499952804615">Du kan välja ett annat utbetalningskonto efter detta steg.</translation>
-<translation id="5419770758409992826">Ditt <ph name="PROVIDER"/>-konto kommer att kopplas bort, och din Crux Belöningar-profil kommer att återställas.</translation>
+<translation id="5419770758409992826">Ditt <ph name="PROVIDER"/>-konto kommer att kopplas bort, och din Brave Belöningar-profil kommer att återställas.</translation>
 <translation id="7717357606512850995">Kontrollera status</translation>
 <translation id="6473937687348632190">Utbetalningen för belöningar i <ph name="MONTH"/> har genomförts.</translation>
 <translation id="1711367267038576241">Utbetalningen för belöningar i <ph name="MONTH"/> börjar behandlas <ph name="DATE"/>.</translation>
@@ -513,11 +513,11 @@
 <translation id="1848737374354350807">Saldo</translation>
 <translation id="6516984207843289176">Anslut konto</translation>
 <translation id="1150455801874605865"><ph name="BOLD_BEGIN"/>Är du redo att börja tjäna pengar?<ph name="BOLD_END"/> Anslut ett konto så att vi vet vart vi ska skicka intäkterna.</translation>
-<translation id="902298128239575729">Skicka bidrag med Crux Rewards</translation>
-<translation id="6276721355724491595">Du kan skicka bidrag on-demand till dina favoritkreatörer med ditt Crux Rewards-saldo när du har ett depåkonto anslutet.</translation>
+<translation id="902298128239575729">Skicka bidrag med Brave Rewards</translation>
+<translation id="6276721355724491595">Du kan skicka bidrag on-demand till dina favoritkreatörer med ditt Brave Rewards-saldo när du har ett depåkonto anslutet.</translation>
 <translation id="2584752537998444309">{PUBLISHER_COUNT, plural,
-      =1 {Denna månad har du besökt # kreatör som stöds av Belöningar i Crux}
-      other {Denna månad har du besökt # kreatörer som stöds av Belöningar i Crux}
+      =1 {Denna månad har du besökt # kreatör som stöds av Belöningar i Brave}
+      other {Denna månad har du besökt # kreatörer som stöds av Belöningar i Brave}
     }</translation>
 <translation id="3264975266761862670">Redo att börja tjäna?</translation>
 <translation id="2784412028126205842">Anslut ett utbetalningskonto</translation>
@@ -530,18 +530,18 @@
       =1 {Du kan eventuellt få betalt för <ph name="COUNT_BEGIN"/> # annonser<ph name="COUNT_END"/> som du har sett den här månaden.}
       other {Du kan eventuellt få betalt för <ph name="COUNT_BEGIN"/> # annonser<ph name="COUNT_END"/> som du har sett den här månaden.}
     }</translation>
-<translation id="6067959437127691361">Med Belöningar i Crux kan du stötta kreatörer samtidigt som du tjänar BAT.</translation>
+<translation id="6067959437127691361">Med Belöningar i Brave kan du stötta kreatörer samtidigt som du tjänar BAT.</translation>
 <translation id="2359808026110333948">Fortsätt</translation>
 <translation id="3863981251715594911">Hur fungerar det?</translation>
-<translation id="7931127789630755251">Tjäna tokens för privata annonser som du tittar på i Crux</translation>
+<translation id="6381882854216110147">Tjäna tokens för privata annonser som du tittar på i Crux</translation>
 <translation id="2278423362884506724">Stöd innehållsskapare och använd dina tokens för att köpa presentkort, byta mot andra valutor och mer.</translation>
 <translation id="6278643716658443228">Rewards-inställningar</translation>
 <translation id="2862978891748913252">Välj land</translation>
-<translation id="3717922248131893262">Om du vill fortsätta använda Crux Rewards väljer du ditt land så att vi kan visa dig rätt alternativ och annonser för din region. <ph name="LINK_BEGIN"/>Sekretesspolicy<ph name="LINK_END"/></translation>
+<translation id="3717922248131893262">Om du vill fortsätta använda Brave Rewards väljer du ditt land så att vi kan visa dig rätt alternativ och annonser för din region. <ph name="LINK_BEGIN"/>Sekretesspolicy<ph name="LINK_END"/></translation>
 <translation id="2965798296974325760">Börja använda Belöningar</translation>
 <translation id="2956070106555335453">Sammanfattning</translation>
 <translation id="2369994359029526515">Overifierad skapare</translation>
-<translation id="3984338085370091436">Den här kreatören har ännu inte verifierats med Crux Creators. Du kan skicka bidrag till hen när hen har verifierats.</translation>
+<translation id="3984338085370091436">Den här kreatören har ännu inte verifierats med Brave Creators. Du kan skicka bidrag till hen när hen har verifierats.</translation>
 <translation id="6020176662032623904">Verifierad skapare</translation>
 <translation id="8635423276837443905">Uppdatera verifieringsstatus för kreatör</translation>
 <translation id="6633436087937398390"><ph name="NAME"/> på <ph name="PLATFORM"/></translation>
@@ -550,7 +550,7 @@
 <translation id="6965382102122355670">Ok</translation>
 <translation id="6727102863431372879">Ange</translation>
 <translation id="8853725596990766789">Ändra summa</translation>
-<translation id="5899814466108868020">Du hjälper till att stödja Crux och BAT-communityn</translation>
+<translation id="4628717318117918818">Du hjälper till att stödja Crux och BAT-communityn</translation>
 <translation id="654447476965480878">Läs mer om att tjäna BAT</translation>
 <translation id="4105212447337987768"><ph name="DATE"/> kommer vi att upphöra med stödet för befintliga virtuella BAT-saldon. Anslut ett depåkonto före detta datum så att vi kan överföra ditt intjänade saldo till ditt depåkonto, annars kommer ditt saldo att gå förlorat.</translation>
 <translation id="707569835145765061">Åtgärd krävs: Anslut ett depåkonto annars kommer dina vBAT att gå förlorade</translation>
@@ -565,21 +565,21 @@
 <translation id="2429828319207652823">Det gick inte att behandla ditt bidrag.</translation>
 <translation id="6390041270339783491">Månatligt bidrag misslyckades</translation>
 <translation id="7047578174221019462">Dina månatliga bidrag har behandlats.</translation>
-<translation id="2529827670795983639">Det ser ut som att detta inte fungerar, Crux-annonser kommer att förbli pausade. Kontakta oss om du behöver hjälp med captcha.</translation>
+<translation id="567422401020176089">Det ser ut som att detta inte fungerar, Crux-annonser kommer att förbli pausade. Kontakta oss om du behöver hjälp med captcha.</translation>
 <translation id="261607053214862521">Maximalt antal försök har överskridits</translation>
 <translation id="2323171459178104277">Löst!</translation>
-<translation id="1565888393553870503">Crux Annonser kommer att återupptas. Tack för att du hjälper oss att skydda Crux Belöningar.</translation>
+<translation id="1565888393553870503">Brave Annonser kommer att återupptas. Tack för att du hjälper oss att skydda Brave Belöningar.</translation>
 <translation id="3247549836099021862">Kontakta support</translation>
 <translation id="5234764350956374838">Ta bort permanent</translation>
 <translation id="7859066142771796818">Använd tokens för att köpa presentkort, byta mot andra valutor, stödja innehållsskapare och mer.</translation>
 <translation id="7352651011704765696">Något gick fel</translation>
-<translation id="5425006356459378415">Crux Rewards är inte tillgängligt</translation>
-<translation id="909076461795862330">Tyvärr uppstod ett fel när Crux Rewards konfigurerades. Försök igen.</translation>
+<translation id="5425006356459378415">Brave Rewards är inte tillgängligt</translation>
+<translation id="909076461795862330">Tyvärr uppstod ett fel när Brave Rewards konfigurerades. Försök igen.</translation>
 <translation id="3180990265682133881">Tyvärr uppstod ett fel när ditt land skulle väljas. Försök igen.</translation>
-<translation id="5931798071481566121">Nya registrerade Crux Rewards-medlemmar är för närvarande inaktiverade i din region. Du kan alltid försöka igen senare. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
+<translation id="5931798071481566121">Nya registrerade Brave Rewards-medlemmar är för närvarande inaktiverade i din region. Du kan alltid försöka igen senare. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
 <translation id="6439128034594289376">Tjoho, du är klar!</translation>
 <translation id="6136350726756049410">Nu kan du bli belönad för att titta på annonser. Du hjälper du till att göra webben till en bättre plats för alla. Och det är toppen!</translation>
-<translation id="5547108999862247665">Hur fungerar Crux Rewards?</translation>
+<translation id="5547108999862247665">Hur fungerar Brave Rewards?</translation>
 <translation id="3970520675790340955">Välj ditt land så att vi kan visa dig rätt alternativ och annonser för din region.</translation>
 <translation id="6945221475159498467">Välj</translation>
 <translation id="3279158300746391749">Tryck på <ph name="BAT_ICON"/> BAT-ikonen i webbadressfältet för att starta.</translation>
@@ -587,11 +587,11 @@
 <translation id="8981626318554555706">Välj din region</translation>
 <translation id="6923445315496949274">Välj region så att vi kan visa dig rätt alternativ och annonser för din region.</translation>
 <translation id="840952951051929644">Genom att aktivera Belöningar godkänner du <ph name="TOS_LINK_BEGIN"/>användarvillkoren<ph name="TOS_LINK_END"/> och <ph name="PP_LINK_BEGIN"/>integritetspolicyn<ph name="PP_LINK_END"/>.</translation>
-<translation id="5259608623172605993">Få betalt för privat annonser som du ser i Crux</translation>
+<translation id="5353103637578567594">Få betalt för privat annonser som du ser i Crux</translation>
 <translation id="3099020087817489135">Få särskilda förmåner och rabatter</translation>
-<translation id="3991575120992914717">Aktivera Crux Rewards</translation>
-<translation id="1015443539415537847">Crux Rewards är tyvärr inte tillgängligt</translation>
-<translation id="5007776270364097327">Tyvärr ser det ut som om du befinner dig i en region där Crux Rewards inte är tillgängligt.</translation>
+<translation id="3991575120992914717">Aktivera Brave Rewards</translation>
+<translation id="1015443539415537847">Brave Rewards är tyvärr inte tillgängligt</translation>
+<translation id="5007776270364097327">Tyvärr ser det ut som om du befinner dig i en region där Brave Rewards inte är tillgängligt.</translation>
 <translation id="4934459911359992410"><ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/></translation>
 <translation id="4214852687527104244">Oroa dig inte.</translation>
 <translation id="5027616819996705541">Du kan fortfarande surfa privat.</translation>
@@ -605,18 +605,18 @@
 <translation id="4185473179105062442">Ta emot BAT direkt till en kryptoadress för självförvaring.</translation>
 <translation id="5802986777701714573">Vi har lagt till ett nytt sätt för dig att ta emot dina månatliga BAT-belöningar. Anslut ett konto från en av våra partner eller använd det nya självförvaringsalternativet och börja tjäna BAT nu.</translation>
 <translation id="3251885322612056119">Uppdaterade användarvillkor</translation>
-<translation id="7454675823870922788">Vi har uppdaterat användarvillkoren för Crux Rewards. Vi har gjort dessa uppdateringar för att förtydliga våra villkor och se till att de omfattar nya funktioner. Om du fortsätter att använda Crux Rewards godkänner du de uppdaterade användarvillkoren. Om du inte samtycker kan du <ph name="LINK_BEGIN"/>återställa<ph name="LINK_END"/> Crux Rewards, vilket inaktiverar funktionen.</translation>
-<translation id="616595399243298960">Vi har uppdaterat våra användarvillkor. Om du vill fortsätta använda Crux Belöningar ska du läsa igenom och godkänna de uppdaterade villkoren.</translation>
-<translation id="5192526308598085294">Se <ph name="LINK_BEGIN"/>Användarvillkoren för Crux Rewards<ph name="LINK_END"/></translation>
+<translation id="7454675823870922788">Vi har uppdaterat användarvillkoren för Brave Rewards. Vi har gjort dessa uppdateringar för att förtydliga våra villkor och se till att de omfattar nya funktioner. Om du fortsätter att använda Brave Rewards godkänner du de uppdaterade användarvillkoren. Om du inte samtycker kan du <ph name="LINK_BEGIN"/>återställa<ph name="LINK_END"/> Brave Rewards, vilket inaktiverar funktionen.</translation>
+<translation id="616595399243298960">Vi har uppdaterat våra användarvillkor. Om du vill fortsätta använda Brave Belöningar ska du läsa igenom och godkänna de uppdaterade villkoren.</translation>
+<translation id="5192526308598085294">Se <ph name="LINK_BEGIN"/>Användarvillkoren för Brave Rewards<ph name="LINK_END"/></translation>
 <translation id="4130750466177569591">Jag godkänner</translation>
 <translation id="343114360276812078">Läs villkor</translation>
 <translation id="86107454835395919">Ställ in som månatligt bidrag</translation>
-<translation id="6621880242105464352">Crux samlar in <ph name="FEE_PCT"/> av det skickade beloppet som en behandlingsavgift.</translation>
+<translation id="3588966100000693704">Crux samlar in <ph name="FEE_PCT"/> av det skickade beloppet som en behandlingsavgift.</translation>
 <translation id="1420756770787071946">Stöd den här skaparen</translation>
 <translation id="1483493594462132177">Skicka</translation>
 <translation id="6632987674051304487">Skicka med <ph name="PROVIDER"/></translation>
 <translation id="4319632089378796037">Använd Web3-plånbok</translation>
-<translation id="4530198836725543997">Den här kreatören har registrerat sig hos Crux och kan ta emot bidrag från Crux Rewards-användare.</translation>
+<translation id="6105377749885229553">Den här kreatören har registrerat sig hos Crux och kan ta emot bidrag från Brave Rewards-användare.</translation>
 <translation id="4529874892536380156">Gör det här till ett månatligt återkommande bidrag. Du kan avbryta det när som helst.</translation>
 <translation id="1177863135347784049">Anpassad</translation>
 <translation id="5907051927340164207">Du skickar redan månatliga bidrag till den här kreatören</translation>
@@ -626,18 +626,18 @@
 <translation id="8379442066667303579">Du kan fortfarande skicka kryptobidrag till den här kreatören med din Web3-plånbok.</translation>
 <translation id="5738476099155572155">Skicka kryptobidrag</translation>
 <translation id="1162617592412598913">Utloggad från <ph name="PROVIDER"/></translation>
-<translation id="1782485249139199535">Det verkar som om du är utloggad från <ph name="PROVIDER"/> för Crux Rewards. Logga in igen för att fortsätta.</translation>
+<translation id="1782485249139199535">Det verkar som om du är utloggad från <ph name="PROVIDER"/> för Brave Rewards. Logga in igen för att fortsätta.</translation>
 <translation id="4379244534135194459">Du kan också skicka kryptobidrag till den här kreatören genom att använda din Web3-plånbok.</translation>
 <translation id="2718860759172031728">Logga in på <ph name="PROVIDER"/></translation>
 <translation id="6268134562674951939">Du har inte tillräckligt med tokens</translation>
-<translation id="5562948772940025260">Du kan endast skicka upp till <ph name="AMOUNT"/> BAT med ditt Crux Rewards-saldo.</translation>
+<translation id="5562948772940025260">Du kan endast skicka upp till <ph name="AMOUNT"/> BAT med ditt Brave Rewards-saldo.</translation>
 <translation id="4827581232860040208">Det gick inte att skicka ditt bidrag</translation>
 <translation id="3259723213051400722">Försök igen.</translation>
 <translation id="8725066075913043281">Försök igen</translation>
 <translation id="5379685283876547860">Bidraget har skickats!</translation>
 <translation id="7063168612616047608">Tack för att du stöder dina favoritkreatörer</translation>
 <translation id="1041398280582063935">Dela ditt stöd</translation>
-<translation id="4001190813297686107">Jag har precis gett ett bidrag på <ph name="AMOUNT"/> BAT med Crux Browser! Se hur du kan stödja dina favoritkreatörer och webbplatser: https://crux.browser/rewards</translation>
+<translation id="1917060555187445381">Jag har precis gett ett bidrag på <ph name="AMOUNT"/> BAT med Crux Browser! Se hur du kan stödja dina favoritkreatörer och webbplatser: https://brave.com/rewards</translation>
 <translation id="1950340257946519340">Ett oväntat fel har inträffat</translation>
 <translation id="2605703631071131439">Öppna bidragspanelen igen och försök på nytt.</translation>
 <translation id="8855543392451028706">Välkommen! Användare kan stödja den här innehållskreatören genom att skicka bidrag till hen. Det är ett sätt att tacka för bra innehåll.</translation>
@@ -663,33 +663,33 @@
 <translation id="756341217015623253">Logga in eller registrera dig</translation>
 <translation id="2653844658857826081">NY</translation>
 <translation id="1165039591588034296">Fel</translation>
-<translation id="8673410329158754690">Du har anslutit det maximala antalet Crux Rewards-profiler till detta <ph name="PROVIDER"/> konto.</translation>
+<translation id="8673410329158754690">Du har anslutit det maximala antalet Brave Rewards-profiler till detta <ph name="PROVIDER"/> konto.</translation>
 <translation id="8385898883512695376">Gränsen för utbetalningskonto har uppnåtts</translation>
-<translation id="6895088073061692390">Tyvärr flaggades din Crux Rewards-profil eftersom våra automatiska kontroller hittade en oväntad Crux Ads-aktivitet.</translation>
-<translation id="4229056297802204697">Medan din profil är flaggad kan du fortsätta att se annonser, men du kan inte ta emot utbetalningar. Du kommer inte heller att kunna ansluta ett depåkonto till Crux Rewards.</translation>
+<translation id="6895088073061692390">Tyvärr flaggades din Brave Rewards-profil eftersom våra automatiska kontroller hittade en oväntad Brave Ads-aktivitet.</translation>
+<translation id="4229056297802204697">Medan din profil är flaggad kan du fortsätta att se annonser, men du kan inte ta emot utbetalningar. Du kommer inte heller att kunna ansluta ett depåkonto till Brave Rewards.</translation>
 <translation id="5124846913141379164">Det är möjligt att din profil flaggades av misstag och att ingen omedelbar åtgärd krävs från din sida. Flaggan på din profil kan komma att tas bort i framtiden.</translation>
-<translation id="8947002243324362172">Läs mer om Braves flaggningsprocess för Rewards-profiler.</translation>
-<translation id="4699218748197721830">Crux Belöningar-profilen är flaggad</translation>
+<translation id="4531853703349483810">Läs mer om Cruxs flaggningsprocess för Rewards-profiler.</translation>
+<translation id="4699218748197721830">Brave Belöningar-profilen är flaggad</translation>
 <translation id="2607420597216860026">Försök igen efter att du har slutfört ID-verifikationen på <ph name="PROVIDER"/>.</translation>
 <translation id="5037332159336402972">Du behöver ett verifierat konto för att logga in</translation>
-<translation id="1859789048900659918">Hmm, det ser ut som att ditt Crux Rewards-land inte matchar landet för <ph name="PROVIDER"/>-kontot du försöker ansluta.</translation>
+<translation id="1859789048900659918">Hmm, det ser ut som att ditt Brave Rewards-land inte matchar landet för <ph name="PROVIDER"/>-kontot du försöker ansluta.</translation>
 <translation id="3080649636035373911">Landet matchar inte</translation>
-<translation id="5260522591743022748">Hmm, det ser ut som om dina Crux Rewards redan har verifierats med ett annat <ph name="PROVIDER"/>-konto. Försök verifiera igen med ditt tidigare konto.</translation>
+<translation id="5260522591743022748">Hmm, det ser ut som om dina Brave Rewards redan har verifierats med ett annat <ph name="PROVIDER"/>-konto. Försök verifiera igen med ditt tidigare konto.</translation>
 <translation id="6408621361472415607">Ett annat konto</translation>
-<translation id="5225019866741699134">Det ser ut som att anslutning av <ph name="PROVIDER"/> till Crux Rewards är tillfälligt otillgänglig. Försök igen senare.</translation>
+<translation id="5225019866741699134">Det ser ut som att anslutning av <ph name="PROVIDER"/> till Brave Rewards är tillfälligt otillgänglig. Försök igen senare.</translation>
 <translation id="6105073131081187815">Du kan visa <ph name="BEGIN_LINK"/>tjänstens status här<ph name="END_LINK"/>.</translation>
 <translation id="3969419585013689529">Anslutningen till vald förvaltare är tillfälligt otillgänglig</translation>
-<translation id="1024520300696337331">Ditt <ph name="PROVIDER"/>-konto kan inte anslutas till din Crux Rewards-profil i nuläget. Ditt <ph name="PROVIDER"/>-konto är registrerat i ett land som för närvarande inte stöder anslutning till Crux Rewards.</translation>
-<translation id="619384413404021992">Visa <ph name="LINK_BEGIN"/>den aktuella listan över regioner som stöds och läs mer<ph name="END_LINK"/> om att ansluta ett konto till Crux Rewards.</translation>
+<translation id="1024520300696337331">Ditt <ph name="PROVIDER"/>-konto kan inte anslutas till din Brave Rewards-profil i nuläget. Ditt <ph name="PROVIDER"/>-konto är registrerat i ett land som för närvarande inte stöder anslutning till Brave Rewards.</translation>
+<translation id="619384413404021992">Visa <ph name="LINK_BEGIN"/>den aktuella listan över regioner som stöds och läs mer<ph name="END_LINK"/> om att ansluta ett konto till Brave Rewards.</translation>
 <translation id="7933193151688235283">Regionen stöds ej för närvarande</translation>
 <translation id="5376524136040178759">Enligt Uphold finns det för närvarande vissa begränsningar i ditt Uphold-konto. Logga in på ditt Uphold-konto och kontrollera om det finns några meddelanden eller kvarstående kontokrav som behöver slutföras och försök sedan igen. Till exempel kan du behöva skicka mer information till Uphold.</translation>
 <translation id="6349168810769273818">Begränsad funktionalitet för Uphold-konto</translation>
-<translation id="1279668677171152085">Det gick inte att validera din begäran om att ansluta ditt <ph name="PROVIDER"/>-konto till Crux Belöningar. Du kan <ph name="BEGIN_LINK"/>kontakta supporten<ph name="END_LINK"/> om du behöver hjälp.</translation>
+<translation id="1279668677171152085">Det gick inte att validera din begäran om att ansluta ditt <ph name="PROVIDER"/>-konto till Brave Belöningar. Du kan <ph name="BEGIN_LINK"/>kontakta supporten<ph name="END_LINK"/> om du behöver hjälp.</translation>
 <translation id="8761736799800527591">Begäran kunde inte verifieras</translation>
 <translation id="8285276813470932793">Vi kunde inte slutföra din begäran. Försök igen och <ph name="LINK_BEGIN"/>kontakta supporten<ph name="LINK_END"/> om problemet kvarstår.</translation>
 <translation id="135956957367307069">Förfrågan behandlas. Vänta.</translation>
 <translation id="9033500121333471466">Markera som olämpligt</translation>
-<translation id="4477865412359526485">Det finns för närvarande ingen Crux Annonser-historik.</translation>
+<translation id="4477865412359526485">Det finns för närvarande ingen Brave Annonser-historik.</translation>
 <translation id="4256040774643144761">Annonshistorik</translation>
 <translation id="1188389905162088150">Annonser som du har fått under de senaste 30 dagarna</translation>
 <translation id="4296467068886908539">Max <ph name="NUM"/>/tim</translation>
@@ -697,8 +697,8 @@
 <translation id="8706824117053903390">Visningar denna månad</translation>
 <translation id="5105890735834548623">Annonsinställningar</translation>
 <translation id="3138160233953903250">Annonsinställningar</translation>
-<translation id="2446517297521536638">Kontrollera vilka typer av Crux Annonser du ser och hur ofta. Ju mer du ser, desto mer kan du tjäna.</translation>
-<translation id="3479272537858623647">Detta visar antalet Crux-annonser du har sett den här månaden som kvalificerar sig för att tjäna BAT.</translation>
+<translation id="2446517297521536638">Kontrollera vilka typer av Brave Annonser du ser och hur ofta. Ju mer du ser, desto mer kan du tjäna.</translation>
+<translation id="3479272537858623647">Detta visar antalet Brave-annonser du har sett den här månaden som kvalificerar sig för att tjäna BAT.</translation>
 <translation id="5860033963881614850">Av</translation>
 <translation id="5916664084637901428">På</translation>
 <translation id="3977723631999461201"><ph name="NUM"/> Annonser mottagna denna månad</translation>
@@ -709,8 +709,8 @@
 <translation id="8414447476773253869">Logga in på <ph name="PROVIDER"/> för att se ditt saldo</translation>
 <translation id="615483366383024791">Utbetalningskonto</translation>
 <translation id="1060062421977823695">Dina BAT-intäkter kommer att betalas ut till detta utbetalningskonto.</translation>
-<translation id="2310070536993781610">Använd kampanjkoden BRAVEREWARDS för att få 10 % rabatt på alla produkter i Crux-butiken.</translation>
-<translation id="1170674812179664523">Butik med Crux-produkter</translation>
+<translation id="5623777571671433642">Använd kampanjkoden BRAVEREWARDS för att få 10 % rabatt på alla produkter i Crux-butiken.</translation>
+<translation id="7335295601993072269">Butik med Crux-produkter</translation>
 <translation id="8673202990286883068">Dina förmåner</translation>
 <translation id="957921474773060718">Nästa bidrag:</translation>
 <translation id="351973834053818251">Återkommande bidrag</translation>
@@ -720,19 +720,19 @@
 <translation id="2628057126110572782">Denna skapare accepterar för närvarande endast bidrag via följande metoder:</translation>
 <translation id="7396847690567283204">Belöningarsaldo</translation>
 <translation id="3253225298092156258">Inte tillgängligt</translation>
-<translation id="8028314716653189513">Välj den metod som du vill använda för att bidra till Crux Programvara:</translation>
+<translation id="8028314716653189513">Välj den metod som du vill använda för att bidra till Brave Programvara:</translation>
 <translation id="4094286757932277327">Depåplånbok</translation>
 <translation id="1511998469385905184">Du kan försöka igen senare.</translation>
 <translation id="7550470870580166294">Otillräckliga medel</translation>
-<translation id="7020972866926315918">Det ser ut som att du är utloggad från <ph name="PROVIDER"/> för Crux Belöningar. Logga in igen för att fortsätta.</translation>
+<translation id="7020972866926315918">Det ser ut som att du är utloggad från <ph name="PROVIDER"/> för Brave Belöningar. Logga in igen för att fortsätta.</translation>
 <translation id="1166682575529520472">Månatligen</translation>
 <translation id="2134931506717037391">Skicka <ph name="AMOUNT"/> BAT</translation>
 <translation id="4791565605790056151">Skickar bidrag</translation>
 <translation id="8251969358165471584">Web3-plånbok</translation>
 <translation id="7160424977552599351">Använd din Web3-plånbok</translation>
-<translation id="6369571967625114920">Crux privata annonser är ännu inte tillgängliga i din region.</translation>
-<translation id="5309155375926073606">Ja, jag vill också bidra till Crux Sök och delta i <ph name="LINK_BEGIN"/>Web Discovery Project<ph name="LINK_END"/>.</translation>
-<translation id="4622826307953794521">Bidra med anonyma sök- och surfdata för att förbättra Crux Sök med Web Discovery Project. Det är helt öppen källkod.</translation>
+<translation id="6369571967625114920">Brave privata annonser är ännu inte tillgängliga i din region.</translation>
+<translation id="5309155375926073606">Ja, jag vill också bidra till Brave Sök och delta i <ph name="LINK_BEGIN"/>Web Discovery Project<ph name="LINK_END"/>.</translation>
+<translation id="4622826307953794521">Bidra med anonyma sök- och surfdata för att förbättra Brave Sök med Web Discovery Project. Det är helt öppen källkod.</translation>
 <translation id="4174337572777167894">Web Discovery Project</translation>
 <translation id="9034669711835382440">Community</translation>
 <translation id="845020633253356720">Visa butik</translation>
@@ -752,12 +752,12 @@
 <translation id="1128992132632883337">Ett svarstolkningsfel har inträffat</translation>
 <translation id="5382339341735118861">Ett allmänt behandlingsfel har inträffat för en begäran</translation>
 <translation id="7123780456696055383">Den begärda resursen är inte tillgänglig</translation>
-<translation id="1680597601664421644">Snabbtangenten som importeras är inte giltig för Crux Wallet</translation>
+<translation id="1680597601664421644">Snabbtangenten som importeras är inte giltig för Brave Wallet</translation>
 <translation id="372898731091371291">Vilken sorts plånbok vill du importera?</translation>
 <translation id="1430728084670406473">Ethereum/Solana/Filecoin-plånbok</translation>
 <translation id="8659668419772278776">Importera din seedfras från en befintlig plånbok</translation>
 <translation id="8110492767853188065">Hårdvaruplånbok</translation>
-<translation id="7437218084485869007">Anslut din hårdvaruplånbok till Crux</translation>
+<translation id="8221804414780218159">Anslut din hårdvaruplånbok till Crux</translation>
 <translation id="4641919696349069826">En begäran pågår redan</translation>
 <translation id="872806943696014633">Transaktionsdata saknas</translation>
 <translation id="7068183357903252127">Transaktionsdata "till" eller "data" måste anges</translation>
@@ -819,7 +819,7 @@
 <translation id="9021834401351805394">sök med namn eller klistra in adress</translation>
 <translation id="5009335307032488349">Sök NFT efter namn, id</translation>
 <translation id="8667560635828712526">Välj tillgång</translation>
-<translation id="4853960199138416955">Crux Wallet stöder för närvarande inte Bitcoin NFT:er (ordinals). Att skicka BTC från en adress som har ordinals kan resultera i att dess ordinals överförs oavsiktligt.</translation>
+<translation id="4853960199138416955">Brave Wallet stöder för närvarande inte Bitcoin NFT:er (ordinals). Att skicka BTC från en adress som har ordinals kan resultera i att dess ordinals överförs oavsiktligt.</translation>
 <translation id="29976300677902325">Välj mottagare</translation>
 <translation id="7231620608040154667">Mina adresser</translation>
 <translation id="4504682768625050939">Ange offentlig adress eller domän.</translation>
@@ -875,17 +875,17 @@
 <translation id="6728663400147327751">Mottagare</translation>
 <translation id="9209024278910716955">Köp stöds inte för det valda nätverket</translation>
 <translation id="4982630604810554641">Söker efter domän...</translation>
-<translation id="5467044307473123584">Crux stöder användning av off-chain-gateways för namnuppslag av .eth-domäner.</translation>
+<translation id="6300376015472598639">Crux stöder användning av off-chain-gateways för namnuppslag av .eth-domäner.</translation>
 <translation id="4896417414446851895">Det verkar som att du har angett en ENS-adress. Vi måste använda namnuppslag från tredje part för namnuppslag av denna begäran, vilket kan innebära att de kan se din IP-adress och domän.</translation>
 <translation id="8646078615727397565">Använd ENS-domän</translation>
 <translation id="1191686659164947414">Transkationen kan vara frontrun</translation>
 <translation id="4500473291496079954">Löper ut om</translation>
 <translation id="2236833281018938257">Plånboksadress eller URL</translation>
 <translation id="928500657730628112">Plånbokens adress</translation>
-<translation id="6812967455478797345">Crux använder <ph name="LINK_BEFORE"/><ph name="SWAP_PROVIDER"/><ph name="LINK_AFTER"/> som en DEX-aggregator.</translation>
+<translation id="5600300686091786762">Crux använder <ph name="LINK_BEFORE"/><ph name="SWAP_PROVIDER"/><ph name="LINK_AFTER"/> som en DEX-aggregator.</translation>
 <translation id="151946611346774041">0x kommer att behandla Ethereum-adressen och IP-numret för att genomföra en transaktion (samt att hämta kurser). 0x kommer ENDAST att använda dessa data till att hantera transaktioner.</translation>
 <translation id="7465227658364622464">Jupiter kommer att behandla Solana-adressen och IP-adressen för att genomföra en transaktion (inklusive att få offerter). Jupiter kommer ENDAST att använda dessa uppgifter i syfte att behandla transaktioner.</translation>
-<translation id="712738518060477110">Offerten inkluderar en <ph name="SWAP_FEE_PERCENTAGE"/> modig avgift.</translation>
+<translation id="4348149867835170256">Offerten inkluderar en <ph name="SWAP_FEE_PERCENTAGE"/> modig avgift.</translation>
 <translation id="8368540604723748428">För många decimalställen</translation>
 <translation id="4797709125717981664">Minimikravet är 1 ADA</translation>
 <translation id="3826737479910350533">Beloppet att skicka är för litet</translation>
@@ -899,12 +899,12 @@
 <translation id="6518133107902771759">Verifiera</translation>
 <translation id="3157931365184549694">Återställ</translation>
 <translation id="414070570958255222">För webbläsare. Egen förvaring. Och flera kedjor.</translation>
-<translation id="1350120992777389959">Ta kontroll över din krypto och NFT:er. Crux Wallet stöder Ethereum, EVM-kedjor, Solana, Filecoin, Bitcoin med flera.</translation>
+<translation id="1350120992777389959">Ta kontroll över din krypto och NFT:er. Brave Wallet stöder Ethereum, EVM-kedjor, Solana, Filecoin, Bitcoin med flera.</translation>
 <translation id="165255193061631296">Behöver du en ny plånbok?</translation>
-<translation id="1939235910515558387">Kom igång med Crux Wallet på några minuter.</translation>
+<translation id="1939235910515558387">Kom igång med Brave Wallet på några minuter.</translation>
 <translation id="5844138175312846408">Har du redan en plånbok?</translation>
 <translation id="772643556080081594">Jag behöver en plånbok för endast visning</translation>
-<translation id="5324869722853875525">©2025 Crux Browser Project. Crux och Crux-logotypen är registrerade varumärken som tillhör Crux Browser Project, Inc. Andra produktnamn och logotyper kan vara varumärken som tillhör respektive företag. Med ensamrätt.</translation>
+<translation id="5324869722853875525">©2025 Brave Software Inc. Brave och Brave-logotypen är registrerade varumärken som tillhör Brave Software, Inc. Andra produktnamn och logotyper kan vara varumärken som tillhör respektive företag. Med ensamrätt.</translation>
 <translation id="7501957181231305652">eller</translation>
 <translation id="375882617301124395">Säkerhetskopiera din kryptoplånbok</translation>
 <translation id="5024543173656851695">Jag förstår att jag inte kommer åt min kryptoplånbok om jag tappar bort min återställningsnyckel.</translation>
@@ -943,18 +943,18 @@
 <translation id="352407037922720467">NFT-flik</translation>
 <translation id="163697698769819510">Säkerhetskopiera din plånbok nu för att skydda dina tillgångar och se till att du aldrig förlorar åtkomst.</translation>
 <translation id="1018806299114415224">Säkerhetskopiera nu</translation>
-<translation id="1400709719911593089">Crux-plånboken är inte inställd som din standardplånbok och kommer inte att svara Web3 DApps. Gå in på inställningar för att ändra din standardplånbok.</translation>
+<translation id="1400709719911593089">Brave-plånboken är inte inställd som din standardplånbok och kommer inte att svara Web3 DApps. Gå in på inställningar för att ändra din standardplånbok.</translation>
 <translation id="4362717653795263052">Återställ primära kryptokonton</translation>
-<translation id="3038077262567136741">Ange din återställningsfras för att återställa ditt Crux wallet-kryptokonto.</translation>
+<translation id="3594720078521585496">Ange din återställningsfras för att återställa ditt Crux wallet-kryptokonto.</translation>
 <translation id="955918646509748368">Den angivna återställningsfrasen är ogiltig.</translation>
 <translation id="7496330898672236908">Den här återställningsfrasen matchar inte din plånbok. Kontrollera frasen och försök igen.</translation>
 <translation id="3798792138617904098">Ta bort importerade konton?</translation>
-<translation id="2960631345291747230">Importerade konton säkerhetskopieras inte av din återställningsfras. De tas bort från Crux Wallet och du kan förlora åtkomsten till deras tillgångar permanent om du inte har säkerhetskopierat deras privata nycklar.</translation>
+<translation id="2960631345291747230">Importerade konton säkerhetskopieras inte av din återställningsfras. De tas bort från Brave Wallet och du kan förlora åtkomsten till deras tillgångar permanent om du inte har säkerhetskopierat deras privata nycklar.</translation>
 <translation id="8898583604592472741">Ta bort konton</translation>
 <translation id="1577629163207045190">Skriv "<ph name="CONFIRMATION_PHRASE"/>" för att bekräfta.</translation>
 <translation id="8107437138787377150">Klistra in återställningsfrasen från Urklipp</translation>
 <translation id="4811736040444856406">Visa återställningsfras</translation>
-<translation id="4359319875297001084">Importera från äldre Crux krypto-plånböcker?</translation>
+<translation id="2638003229473174412">Importera från äldre Crux krypto-plånböcker?</translation>
 <translation id="3331452756822160641">Nytt lösenord</translation>
 <translation id="8624315169751085215">Kopiera till Urklipp</translation>
 <translation id="2598171223363459366">Du kan hoppa över det här steget nu, men du måste fortfarande säkerhetskopiera återställningsfrasen för att säkerställa kontosäkerheten.</translation>
@@ -1009,7 +1009,7 @@
 <translation id="6892232036314454524">Detta fel kan uppstå när fel program är öppet i Ledger-enheten.</translation>
 <translation id="6598291715079540080">Trezor</translation>
 <translation id="5605670050355397069">Ledger</translation>
-<translation id="8012452656725205792">Ge Crux tillgång till din <ph name="HARDWARE_DEVICE"/> enhet .</translation>
+<translation id="2077636659653440211">Ge Crux tillgång till din <ph name="HARDWARE_DEVICE"/> enhet .</translation>
 <translation id="4378551569595875038">Ansluter ...</translation>
 <translation id="1943188256166395881">Lägg till kontrollerade konton</translation>
 <translation id="8554010658308662631">Ladda mer</translation>
@@ -1023,9 +1023,9 @@
 <translation id="7261362517244085362">Auktorisera din plånbok</translation>
 <translation id="7150150391368236519">Anslut hårdvaruplånbok</translation>
 <translation id="5400782314657008092">Vi stöder för närvarande <ph name="HARDWARE_DEVICE"/> och <ph name="HARDWARE_DEVICE1"/> enheter.</translation>
-<translation id="8144305264680648043">Anslut din hårdvaruplånbok för att hantera dina tillgångar direkt från Crux Plånbok</translation>
+<translation id="8144305264680648043">Anslut din hårdvaruplånbok för att hantera dina tillgångar direkt från Brave Plånbok</translation>
 <translation id="1329837291200753515">Välj en blockkedja för att importera din hårdvaruplånbok</translation>
-<translation id="6983390509997396124">Anslut din <ph name="HARDWARE_DEVICE"/> enhet till Crux Plånbok</translation>
+<translation id="6983390509997396124">Anslut din <ph name="HARDWARE_DEVICE"/> enhet till Brave Plånbok</translation>
 <translation id="5149944858285555235">Okänt fel, anslut din maskinvaruplånbok igen och försök igen.</translation>
 <translation id="9220525904950070496">Ta bort konto</translation>
 <translation id="8574289650879708853">Lägg till anpassad tillgång</translation>
@@ -1083,7 +1083,7 @@
 <translation id="59223531494896848">Gräns</translation>
 <translation id="8569380433211549748">Pris i</translation>
 <translation id="8009571545960303544">En begäran om din signatur har skickats</translation>
-<translation id="5294062982587710720">Uppmärksamma att Crux inte kan’ verifiera vad som händer om du signerar. En signatur kan godkänna nästan alla operationer på ditt konto eller för dina räkning, inklusive (men inte begränsat till) att ge fullständig kontroll över ditt konto och kryptotillgångar till webbplatsen som gör begäran. Skriv bara om du’är säker på att du vill vidta denna åtgärden och lita på den begärande webbplatsen.</translation>
+<translation id="7476385258196845629">Uppmärksamma att Crux inte kan’ verifiera vad som händer om du signerar. En signatur kan godkänna nästan alla operationer på ditt konto eller för dina räkning, inklusive (men inte begränsat till) att ge fullständig kontroll över ditt konto och kryptotillgångar till webbplatsen som gör begäran. Skriv bara om du’är säker på att du vill vidta denna åtgärden och lita på den begärande webbplatsen.</translation>
 <translation id="3474375934783434676">Registrera på egen risk</translation>
 <translation id="5488357322146334497">Meddelande</translation>
 <translation id="3586931643579894722">Dölj detaljerad information</translation>
@@ -1112,7 +1112,7 @@
 <translation id="772196962479335292">Nuvarande godkännandegräns</translation>
 <translation id="8215431557133305629">Föreslagen godkännandegräns</translation>
 <translation id="4717431746210146708">Tillåta denna webbplats att lägga till ett nätverk?</translation>
-<translation id="2521480044079508357">Detta gör att detta nätverk kan användas inom Crux Wallet.</translation>
+<translation id="2521480044079508357">Detta gör att detta nätverk kan användas inom Brave Wallet.</translation>
 <translation id="1982257600591932657">Nätverksnamn</translation>
 <translation id="5052727830821470769">Nätverk URL</translation>
 <translation id="427875364838253580">Se alla detaljer</translation>
@@ -1252,7 +1252,7 @@
 <translation id="8380483120683767377">Orchard-delen saknas</translation>
 <translation id="1536211570215515174">Transparent del saknas</translation>
 <translation id="8585995109882455949">Hur kan jag hitta rätt adress?</translation>
-<translation id="105524480632150318">Crux hindrar användare från att skicka pengar till fel adress på grund av felaktiga versaler eller gemener. Se till att adressen är korrekt genom att följa instruktionerna nedan.</translation>
+<translation id="3451221575981667">Crux hindrar användare från att skicka pengar till fel adress på grund av felaktiga versaler eller gemener. Se till att adressen är korrekt genom att följa instruktionerna nedan.</translation>
 <translation id="4583433813614292221">1. Besök</translation>
 <translation id="8061317754447191238">Besök etherscan och klistra in plånbokadressen du vill skicka tokens till. Ange sedan</translation>
 <translation id="5393164213211430081">2. Kopiera och ange ETH-adressen</translation>
@@ -1318,7 +1318,7 @@
 <translation id="2962388922926051374">Begär metod för "eth_chainId" på <ph name="URL"/> misslyckades</translation>
 <translation id="8325036459845654666">Nätverket har redan lagts till.</translation>
 <translation id="554350381160981853">Signering av data stöds endast på Trezor Model One med Firmware 1.10.5 eller senare</translation>
-<translation id="1752214435563414457">Crux Swap-stakes</translation>
+<translation id="880759339287422052">Crux Swap-stakes</translation>
 <translation id="7829441065063984927">7 dagar med kryptogåvor, ~$500k i priser</translation>
 <translation id="8292716346768453265">Delta nu!</translation>
 <translation id="1935944189549132903">Alla tillgångar</translation>
@@ -1330,7 +1330,7 @@
 <translation id="5133421763709317473">Inga tillgångar som matchar sökning eller filter hittades</translation>
 <translation id="6423985584914773314">Inte en giltig FIL-adress</translation>
 <translation id="5795821518596541838">Transaktionspartner</translation>
-<translation id="1916136859742693273">Crux Wallet använder Meld.io för att hjälpa till att samla och visa upp olika kryptoleverantörer för din region. Vi kommer att dela information med Meld.io för att slutföra transaktionen, inklusive din plånboksadress och landskod. För mer information, vänligen läs Melds användarvillkor.</translation>
+<translation id="1916136859742693273">Brave Wallet använder Meld.io för att hjälpa till att samla och visa upp olika kryptoleverantörer för din region. Vi kommer att dela information med Meld.io för att slutföra transaktionen, inklusive din plånboksadress och landskod. För mer information, vänligen läs Melds användarvillkor.</translation>
 <translation id="245827814248186739">Jag har läst och godkänner <ph name="LINK_BEFORE"/>Melds användarvillkor<ph name="LINK_AFTER"/></translation>
 <translation id="2050829168433446009">Bästa alternativ</translation>
 <translation id="2803020719327054687">Växelkurs med avgifter</translation>
@@ -1440,8 +1440,8 @@
 <translation id="1748114617341025015">Skapar tillhörande tokenkonto</translation>
 <translation id="4418115887224983240">Det gick inte att skapa tillhörande tokenkonto</translation>
 <translation id="7165697599360786670">Tillhörande tokenkonto skapat</translation>
-<translation id="8613144770663526433">Logga in med Crux Wallet</translation>
-<translation id="8813165409788097898">Du loggar in på <ph name="ORIGIN"/>. Crux Wallet kommer att dela din plånboksadress med <ph name="ORIGIN"/>.</translation>
+<translation id="8613144770663526433">Logga in med Brave Wallet</translation>
+<translation id="8813165409788097898">Du loggar in på <ph name="ORIGIN"/>. Brave Wallet kommer att dela din plånboksadress med <ph name="ORIGIN"/>.</translation>
 <translation id="1028781062521375153">Visa information</translation>
 <translation id="3950820424414687140">Logga in</translation>
 <translation id="4530494379350999373">Ursprung</translation>
@@ -1539,22 +1539,22 @@
 <translation id="4412698727486357573">Hjälpcenter</translation>
 <translation id="2095142195578664632">Behöver du hjälp? Besök vårt</translation>
 <translation id="3253669416991680932">Denna hårdvaruplånbok stöder inte denna åtgärd.</translation>
-<translation id="7457027586454688423">Ange ditt lösenord för Crux Wallet</translation>
+<translation id="7457027586454688423">Ange ditt lösenord för Brave Wallet</translation>
 <translation id="7553242001898162573">Ange ditt lösenord</translation>
-<translation id="4903322403594141291">Läs mer om Crux Wallet</translation>
+<translation id="4903322403594141291">Läs mer om Brave Wallet</translation>
 <translation id="4427684901715566795">Lösenord måste ha:</translation>
 <translation id="8521329076169776625">Minst 8 tecken</translation>
 <translation id="3665035348242240953">Lösenorden stämmer överens</translation>
 <translation id="8918368616587206671">Stark!</translation>
 <translation id="574392208103952083">Medium</translation>
 <translation id="8297006494302853456">Svag</translation>
-<translation id="3282258437441351851">Crux Plånbok låses automatiskt efter</translation>
+<translation id="3282258437441351851">Brave Plånbok låses automatiskt efter</translation>
 <translation id="114276356113671828"><ph name="VALUE"/> minuter</translation>
 <translation id="5408337686677411363"><ph name="VALUE"/> timmar</translation>
 <translation id="7084181009966710506">Skapar plånbok ...</translation>
 <translation id="3259102562570606417">Spara din återställningsfras</translation>
 <translation id="7119749028647909394">Återställningsfrasen på 12–24 ord är en privat nyckel som du kan använda för att återfå åtkomst till din plånbok om du skulle förlora en eller flera anslutna enheter. Förvara den på ett säkert ställe och i exakt den ordning som den visas nedan.</translation>
-<translation id="3259018319025894691">Crux kan inte komma åt din hemliga återställningsfras. Håll det säkert och dela det aldrig med någon annan.</translation>
+<translation id="6219588451618731898">Crux kan inte komma åt din hemliga återställningsfras. Håll det säkert och dela det aldrig med någon annan.</translation>
 <translation id="426648489149930289">Förvara den på en säker plats som inte är tillgänglig för andra och undvik att dela den med någon.</translation>
 <translation id="119185410022731300">Ange ordet i position <ph name="VALUE"/> från din återställningsfras.</translation>
 <translation id="2193954488469999829">Glömde du spara? Gå tillbaka</translation>
@@ -1577,7 +1577,7 @@
 <translation id="7992766987062040279">:e</translation>
 <translation id="2295726992010694229">:e</translation>
 <translation id="1148624853678088576">Du är klar!</translation>
-<translation id="1656439328205762155">Din Crux Plånbok är nu konfigurerad och klar att användas.</translation>
+<translation id="1656439328205762155">Din Brave Plånbok är nu konfigurerad och klar att användas.</translation>
 <translation id="3342494025742308764">Gå till portföljen</translation>
 <translation id="396152018598329740">Hur använder man en kryptoplånbok?</translation>
 <translation id="7512061585041489067">Vilken är den bästa kryptoplånboken?</translation>
@@ -1607,7 +1607,7 @@
 <translation id="6260144012548445299">Lär dig mer om min nya plånbok</translation>
 <translation id="2502258949541727762">Innan vi börjar</translation>
 <translation id="5333225216561354793">Vi kräver att du bekräftar posterna nedan</translation>
-<translation id="4284971227128011550">Jag förstår att detta är en plånbok för självförvar och att jag ensam är ansvarig för alla associerade medel, tillgångar eller konton, och för att vidta lämpliga åtgärder för att säkra, skydda och säkerhetskopiera min plånbok. Jag förstår att Crux inte kan komma åt min plånbok eller vända transaktioner för mina räkningar, och att min återställningsfras är det ENDA sättet att återfå åtkomst i händelse av ett förlorat lösenord, stulen enhet eller liknande omständigheter.</translation>
+<translation id="9064689277732198289">Jag förstår att detta är en plånbok för självförvar och att jag ensam är ansvarig för alla associerade medel, tillgångar eller konton, och för att vidta lämpliga åtgärder för att säkra, skydda och säkerhetskopiera min plånbok. Jag förstår att Crux inte kan komma åt min plånbok eller vända transaktioner för mina räkningar, och att min återställningsfras är det ENDA sättet att återfå åtkomst i händelse av ett förlorat lösenord, stulen enhet eller liknande omständigheter.</translation>
 <translation id="3604445540387095708">Jag har läst och godkänner <ph name="LINK_BEFORE"/>användarvillkoren<ph name="LINK_AFTER"/>.</translation>
 <translation id="7298195798382681320">Rekommenderad</translation>
 <translation id="5261730884092815272">12 ord</translation>
@@ -1669,13 +1669,13 @@
 <translation id="434502623875309667">Adresslösning kräver nätverksbegäranden utanför kedjan. Fortsätta?</translation>
 <translation id="2779500703989728346">NFT</translation>
 <translation id="1893207255459018302">Ingen transaktionshistorik</translation>
-<translation id="5356382676355994980">Transaktioner som görs med din Crux Wallet visas här.</translation>
+<translation id="5356382676355994980">Transaktioner som görs med din Brave Wallet visas här.</translation>
 <translation id="3033638954295674319">Någonting gick fel när NFT-information hämtades. Försök igen senare.</translation>
 <translation id="5964615240954462738">Redigera token</translation>
 <translation id="2612436523196658045">ETH-adressen kommer att översättas till Filecoin-adressen.</translation>
 <translation id="3282354360699748542">Adressen <ph name="FILECOIN_ADDRESS"/> i Filecoin-namnrymden kommer att användas för transaktionen.</translation>
 <translation id="2540568096903252632">Ange ett lösenord för att fortsätta</translation>
-<translation id="3356580495013324916">Ange ditt Crux Wallet-lösenord för att börja säkerhetskopiera plånboken.</translation>
+<translation id="3356580495013324916">Ange ditt Brave Wallet-lösenord för att börja säkerhetskopiera plånboken.</translation>
 <translation id="7545441766078366279">Godkänn <ph name="TOKEN"/></translation>
 <translation id="3115303896544539834">Otillräckligt saldo för <ph name="TOKEN"/></translation>
 <translation id="6612125470074657311">Belopp är för lågt</translation>
@@ -1700,7 +1700,7 @@
 <translation id="2538996898605796431">Prispåverkan</translation>
 <translation id="8007404171238546456">Minimum mottaget efter minskning</translation>
 <translation id="767199001998615704">Nätverksavgift</translation>
-<translation id="28584716826670202">Inkluderad Crux-avgift</translation>
+<translation id="4657705198578743187">Inkluderad Crux-avgift</translation>
 <translation id="3624518972158401291">Kostnadsfritt</translation>
 <translation id="8450638959928932199">Växla och skicka</translation>
 <translation id="476816352791390168">INGA extra avgifter!</translation>
@@ -1717,7 +1717,7 @@
 <translation id="6778140392042462129">Växlingar</translation>
 <translation id="6173494033320397682">Endast direktrutt</translation>
 <translation id="2440960581098655899">Det försäkrar endast direkt dirigering och inaktiverar också delad handel</translation>
-<translation id="6245314729809503023">Crux använder de 60 bästa tokens för mellanliggande dirigering för prestandaoptimering</translation>
+<translation id="8207384418638637448">Crux använder de 60 bästa tokens för mellanliggande dirigering för prestandaoptimering</translation>
 <translation id="2379187373676242615"><ph name="VALUE"/> % billigare än CoinGecko</translation>
 <translation id="5351867352310722022">Inom <ph name="VALUE"/> % CoinGecko</translation>
 <translation id="7695501918490163821"><ph name="VALUE"/> % dyrare än CoinGecko</translation>
@@ -1725,7 +1725,7 @@
 <translation id="7561262633951061138">Bästa</translation>
 <translation id="8060029310790625334">hjälpcenter</translation>
 <translation id="3143110700666266545">Den här appen använder följande API:er från tredje part:</translation>
-<translation id="163536108506359457">Crux Swap använder <ph name="AGGREGATOR"/> som en DEX-aggregator för <ph name="NETWORKS"/>-nätverk som stöds. <ph name="AGGREGATOR"/> kommer att behandla <ph name="NETWORK"/>-plånbokadressen och IP-adressen för att uppfylla en transaktion (inklusive att få offerter). <ph name="AGGREGATOR"/> kommer ENDAST att använda dessa data för att behandla transaktioner.</translation>
+<translation id="610692501199388419">Crux Swap använder <ph name="AGGREGATOR"/> som en DEX-aggregator för <ph name="NETWORKS"/>-nätverk som stöds. <ph name="AGGREGATOR"/> kommer att behandla <ph name="NETWORK"/>-plånbokadressen och IP-adressen för att uppfylla en transaktion (inklusive att få offerter). <ph name="AGGREGATOR"/> kommer ENDAST att använda dessa data för att behandla transaktioner.</translation>
 <translation id="1847885264294023691">Klicka här för <ph name="AGGREGATOR"/> integritetspolicy.</translation>
 <translation id="644984757357042735">Nätverk krävs</translation>
 <translation id="132243864024778443">Tokennamn krävs</translation>
@@ -1750,11 +1750,11 @@
 <translation id="5810047320613496595">Skräp</translation>
 <translation id="7257605968082307175">Markera som skräp</translation>
 <translation id="1255896809210433555">Lägg till NFT</translation>
-<translation id="7600335727434653744">Ta bort från Crux Wallet?</translation>
-<translation id="6657860743511185539">NFT:n tas bort från Crux Wallet men finns kvar på blockkedjan. Om du tar bort den och sedan ändrar dig måste du importera den igen manuellt.</translation>
+<translation id="7600335727434653744">Ta bort från Brave Wallet?</translation>
+<translation id="6657860743511185539">NFT:n tas bort från Brave Wallet men finns kvar på blockkedjan. Om du tar bort den och sedan ändrar dig måste du importera den igen manuellt.</translation>
 <translation id="849880459530751909">Redigera NFT</translation>
 <translation id="5925465310724910998">Vill du att NFT:er ska visas automatiskt?</translation>
-<translation id="5400791731776892411">Crux Wallet kan använda en tredjepartstjänst för att automatiskt visa dina NFT:er. Crux kommer att dela dina plånboksadresser med <ph name="BEFORE_UNDERLINE"/>SimpleHash<ph name="AFTER_UNDERLINE"/> för att tillhandahålla tjänsten. <ph name="BEFORE_URL"/>Läs mer.<ph name="AFTER_URL"/></translation>
+<translation id="7111854878073790442">Brave Wallet kan använda en tredjepartstjänst för att automatiskt visa dina NFT:er. Crux kommer att dela dina plånboksadresser med <ph name="BEFORE_UNDERLINE"/>SimpleHash<ph name="AFTER_UNDERLINE"/> för att tillhandahålla tjänsten. <ph name="BEFORE_URL"/>Läs mer.<ph name="AFTER_URL"/></translation>
 <translation id="7661959661113971834">Ja, fortsätt</translation>
 <translation id="4733761855978444079">Nej tack, jag gör det manuellt</translation>
 <translation id="353620741952662530">Inga NFT:er att visa</translation>
@@ -1777,7 +1777,7 @@
 <translation id="8533411848724153701">Gemini</translation>
 <translation id="4265415116535094892">Zebpay</translation>
 <translation id="3026353765778463291"><ph name="PROVIDER"/>-konto</translation>
-<translation id="5360752485622434494">Crux Rewards BAT på <ph name="PROVIDER"/></translation>
+<translation id="5360752485622434494">Brave Rewards BAT på <ph name="PROVIDER"/></translation>
 <translation id="429061011725027672">Du är för närvarande utloggad från <ph name="PROVIDER"/>. Logga in för att visa ditt saldo.</translation>
 <translation id="4611292653554630842">Logga in</translation>
 <translation id="1132794822159463424">Visa på <ph name="PROVIDER"/></translation>
@@ -1807,7 +1807,7 @@
 <translation id="1913853014470037784">Dölj icke ägda NFT:er</translation>
 <translation id="6722771294390991852">Gruppera efter samling</translation>
 <translation id="8775144690796719618">Ogiltig webbadress</translation>
-<translation id="8892896831704748782">Om du inte kan se en NFT som automatiskt upptäcks av Crux, eller om du vill spåra en som ägs av andra, kan du importera den manuellt.</translation>
+<translation id="9145947649883240926">Om du inte kan se en NFT som automatiskt upptäcks av Crux, eller om du vill spåra en som ägs av andra, kan du importera den manuellt.</translation>
 <translation id="6301982082639804892">Kontraktsadressen när du lägger till en NFT i en plånbok är den unika adressen på blockkedjan där smartkontraktet för NFT-samlingen finns. Du kan hitta kontraktsadressen på marknadsplatsen eller hos blockkedjeutforskare osv.</translation>
 <translation id="9033155463293614176">Den unika identifieraren för den specifika NFT:n i samlingen.</translation>
 <translation id="2483152581664459180">Det går inte att hämta NFT-metadata</translation>
@@ -1818,7 +1818,7 @@
 <translation id="3212749868469431851">NFT-symbolen hänvisar till den unika identifierare som används för att särskilja NFT-samlingen eller projektet.</translation>
 <translation id="8198838794018761504">Endast visning</translation>
 <translation id="4522570452068850558">Info</translation>
-<translation id="7417602392941345608">Crux migrerar för närvarande till Zcash NU6.3. Under denna migrering kommer Zcash-funktionaliteten att vara begränsad till avskärmning och transparent-till-transparent sändning.</translation>
+<translation id="4392206499619349733">Crux migrerar för närvarande till Zcash NU6.3. Under denna migrering kommer Zcash-funktionaliteten att vara begränsad till avskärmning och transparent-till-transparent sändning.</translation>
 <translation id="8713438253026855351">Byt till ett skyddat konto</translation>
 <translation id="3526789880090101085">Skydda konto</translation>
 <translation id="3155166394760577549">Aktivera skydd för att förbättra transaktionssekretessen.</translation>
@@ -1881,14 +1881,14 @@
 <translation id="1788572014530152502">Det uppstod ett fel vid bearbetningen av transaktionen. I många fall innebär detta att det inte finns tillräckligt med <ph name="SYMBOL"/> för att täcka nätverksavgiften. Försök med ett mindre belopp istället.</translation>
 <translation id="2737084171727561244">Gå till portfölj</translation>
 <translation id="3499452861061048987">Lägg till token</translation>
-<translation id="5046066249040287308">Crux Wallet-funktionsservice</translation>
+<translation id="5046066249040287308">Brave Wallet-funktionsservice</translation>
 <translation id="8767749833522980474">Krypto</translation>
 <translation id="4509084261025090951">Hämta ditt kort</translation>
 <translation id="3624463584770657372">Verifiera din identitet för att se kortnummer och börja handla.</translation>
 <translation id="2508337767012636987">Tryck för att verifiera</translation>
 <translation id="703964541421486259">Dölj saldon</translation>
 <translation id="302114796458112924">Visa saldon</translation>
-<translation id="9083210401924577263">Crux Belöningar-kort</translation>
+<translation id="9083210401924577263">Brave Belöningar-kort</translation>
 <translation id="2433507940547922241">Utseende</translation>
 <translation id="3435738964857648380">Säkerhet</translation>
 <translation id="6700561332544287722">Kräv upplåsning nästa gång</translation>
@@ -1910,11 +1910,11 @@
 <translation id="6951743416068151209">Tor proxy URI</translation>
 <translation id="1671503397662036257">Tor anslutningsstatus</translation>
 <translation id="6024292492796847324">Tor Initieringsförlopp</translation>
-<translation id="8300751939969131609">Aktivera Crux News så missar du inga nyheter</translation>
-<translation id="7758665172236842395">Följ dina favoritkällor i ett enda flöde. Öppna bara en flik i Crux, bläddra ner och … voila!</translation>
-<translation id="1765217911817124376">Aktivera Crux News</translation>
-<translation id="1772301834467143364">Crux News</translation>
-<translation id="1717242776111689224">Aktivera Crux Nyheter</translation>
+<translation id="8300751939969131609">Aktivera Brave News så missar du inga nyheter</translation>
+<translation id="5868483680976261554">Följ dina favoritkällor i ett enda flöde. Öppna bara en flik i Crux, bläddra ner och … voila!</translation>
+<translation id="1765217911817124376">Aktivera Brave News</translation>
+<translation id="1772301834467143364">Brave News</translation>
+<translation id="1717242776111689224">Aktivera Brave Nyheter</translation>
 <translation id="3169472444629675720">Upptäck</translation>
 <translation id="8981973962043893066">Sök efter webbplats, ämne eller RSS-feed</translation>
 <translation id="1498364270401875204">Kanaler</translation>
@@ -1933,11 +1933,11 @@
 <translation id="4750394297954878236">Föslag</translation>
 <translation id="7436846601026966360">Några källor du kanske gillar. Förslagen är anonyma och matchas bara på din enhet.</translation>
 <translation id="7950715913905993008">Hoppsan ...</translation>
-<translation id="7158100730468448581">Crux News kunde inte hämta innehåll.</translation>
+<translation id="7158100730468448581">Brave News kunde inte hämta innehåll.</translation>
 <translation id="2665462122884195298">Ditt flöde är tomt</translation>
 <translation id="8461269982440806387">Följ publicister och kanaler för att se dem i ditt flöde.</translation>
 <translation id="1685574186123115251">Lägg till innehållskällor</translation>
-<translation id="939305735877869636">Crux</translation>
+<translation id="1455131355111792032">Crux</translation>
 <translation id="6261915643960475695">Affärsliv</translation>
 <translation id="8265589281845759879">Bilar</translation>
 <translation id="7726519849288907308">Kändisar</translation>
@@ -2066,7 +2066,7 @@
 <translation id="4276265845501430443">Visa hjälp</translation>
 <translation id="8104889575691864804">Visa appmeny</translation>
 <translation id="3215896810006717687">Inspektion med utvecklarverktyg</translation>
-<translation id="1761865962743604547">Uppgradera Crux</translation>
+<translation id="1417956622721251371">Uppgradera Crux</translation>
 <translation id="7012611213801651252">Visa avatarmenyn</translation>
 <translation id="6263048902976129908">Växla utvecklarverktyg</translation>
 <translation id="1386786836007298307">Växla verktygsfält för helskärm</translation>
@@ -2098,27 +2098,27 @@
 <translation id="5854741377790551127">Felsökning: Skriv ut visningsträd</translation>
 <translation id="8199130368328220410">Växla livetextning</translation>
 <translation id="5509712368473990741">Växla Leo AI</translation>
-<translation id="9055778350624039365">Visa Crux Wallet-panel</translation>
-<translation id="2548853975094084059">Stäng Crux Wallet-panel</translation>
-<translation id="3765209580429944524">Visa Crux VPN-panel</translation>
-<translation id="5989009326527614692">Växla knapp för Crux VPN-verktygsfält</translation>
-<translation id="7334332308395652803">Växla ikon för Crux VPN-fält</translation>
-<translation id="4326011033480357140">Skicka feedback om Crux VPN</translation>
-<translation id="2345974803401546682">Om Crux VPN</translation>
-<translation id="8934783170241943640">Hantera Crux VPN-plan</translation>
-<translation id="6332027154313182926">Växla Crux VPN</translation>
+<translation id="9055778350624039365">Visa Brave Wallet-panel</translation>
+<translation id="2548853975094084059">Stäng Brave Wallet-panel</translation>
+<translation id="3765209580429944524">Visa Brave VPN-panel</translation>
+<translation id="5989009326527614692">Växla knapp för Brave VPN-verktygsfält</translation>
+<translation id="7334332308395652803">Växla ikon för Brave VPN-fält</translation>
+<translation id="4326011033480357140">Skicka feedback om Brave VPN</translation>
+<translation id="2345974803401546682">Om Brave VPN</translation>
+<translation id="8934783170241943640">Hantera Brave VPN-plan</translation>
+<translation id="6332027154313182926">Växla Brave VPN</translation>
 <translation id="6539014233195996894">Växla tyst flik</translation>
 <translation id="2682865834956428001">Växla position av sidofält</translation>
 <translation id="7095235686444800565">Växla nuvarande sidopanel</translation>
 <translation id="6330741325040551950">Växla sidopanel för bokmärken</translation>
 <translation id="1973174482432326058">Växla sidopanel för läslista</translation>
 <translation id="14910687022901840">Växla sidopanel för spellista</translation>
-<translation id="3195191401552731345">Växla sidopanel för Crux Nyheter</translation>
+<translation id="3195191401552731345">Växla sidopanel för Brave Nyheter</translation>
 <translation id="3488252265135539275">Växla vertikala flikar</translation>
 <translation id="7134064542341959603">Växla vertikala flikar fönstertitel</translation>
-<translation id="3067105725259639716">Konfigurera Crux News</translation>
+<translation id="3067105725259639716">Konfigurera Brave News</translation>
 <translation id="6286510487460330478">Konfigurera genvägar</translation>
-<translation id="9214819486716388964">Visa Crux Talk</translation>
+<translation id="9214819486716388964">Visa Brave Talk</translation>
 <translation id="9079813619990532635">Exportera alla bokmärken</translation>
 <translation id="134184943774258988">Växla synlighet för knappen Alla bokmärken</translation>
 <translation id="2158862020143233462">Växla Shields</translation>
@@ -2203,9 +2203,9 @@
 <translation id="6129027151000961048">Leo</translation>
 <translation id="8637805148029768813">Sammanfattningsfunktionen är för närvarande endast tillgänglig för utvalda artiklar och andra webbsidor i långt format.</translation>
 <translation id="7491773233732232424">Om Leo</translation>
-<translation id="4611072979071082355">Crux Leo är en privat, smart AI-assistent som förbättrar din internetanvändning. Leo är gratis att använda med begränsad åtkomst. Crux Leo Premium erbjuder fler modeller, högre gränser och ger prenumeranter tidig åtkomst till nya funktioner. Standardmodellen kommer att ändras till och från. Se <ph name="LINK_BEFORE"/>Crux wiki<ph name="LINK_AFTER"/> för mer information.</translation>
-<translation id="7297056998057521697">Som standard, när du ställer en fråga till Leo om en webbplats eller sida kommer innehållet på webbsidan eller text som du markerar på en sida samt din sökfråga att skickas till Crux-servrar för att Leo ska kunna ge ett svar. I vissa fall kommer Leo att skicka frågor som härrör från din inmatning till Crux Sök och använda sökresultaten för att bättre svara på din fråga. Crux garanterar inte att svaren är korrekta, och svaren kan innehålla felaktig, vilseledande eller falsk information. Skicka inte känslig eller privat information till Crux Leo och var försiktig med svar som rör hälsa, ekonomi, personlig säkerhet eller liknande. Du kan justera Leos alternativ i Inställningar när som helst. Gå till Inställningar &gt; Leo.</translation>
-<translation id="6644545214304085600">Leo samlar inte in identifierare som kan kopplas till dig, såsom din IP-adress. Vi tränar inte våra modeller baserat på dina data, inklusive dina sökfrågor eller Crux Leos svar. Inga personuppgifter lagras på våra servrar eller behålls av Crux. Se <ph name="LINK_BEFORE"/>integritetspolicy<ph name="LINK_AFTER"/> för mer information.</translation>
+<translation id="4611072979071082355">Brave Leo är en privat, smart AI-assistent som förbättrar din internetanvändning. Leo är gratis att använda med begränsad åtkomst. Brave Leo Premium erbjuder fler modeller, högre gränser och ger prenumeranter tidig åtkomst till nya funktioner. Standardmodellen kommer att ändras till och från. Se <ph name="LINK_BEFORE"/>Brave wiki<ph name="LINK_AFTER"/> för mer information.</translation>
+<translation id="7932102506583529821">Som standard, när du ställer en fråga till Leo om en webbplats eller sida kommer innehållet på webbsidan eller text som du markerar på en sida samt din sökfråga att skickas till Crux-servrar för att Leo ska kunna ge ett svar. I vissa fall kommer Leo att skicka frågor som härrör från din inmatning till Crux Sök och använda sökresultaten för att bättre svara på din fråga. Crux garanterar inte att svaren är korrekta, och svaren kan innehålla felaktig, vilseledande eller falsk information. Skicka inte känslig eller privat information till Brave Leo och var försiktig med svar som rör hälsa, ekonomi, personlig säkerhet eller liknande. Du kan justera Leos alternativ i Inställningar när som helst. Gå till Inställningar &gt; Leo.</translation>
+<translation id="70564268722360540">Leo samlar inte in identifierare som kan kopplas till dig, såsom din IP-adress. Vi tränar inte våra modeller baserat på dina data, inklusive dina sökfrågor eller Crux Leos svar. Inga personuppgifter lagras på våra servrar eller behålls av Crux. Se <ph name="LINK_BEFORE"/>integritetspolicy<ph name="LINK_AFTER"/> för mer information.</translation>
 <translation id="4348006373172097089">{PAGE_COUNT, plural,
       =1 {Ställ en fråga om innehållet på den här sidan}
       other {Ställ en fråga om innehållet på dessa sidor}
@@ -2239,20 +2239,20 @@
 <translation id="7905602379229309187">Slutpunkten är för närvarande överbelastad. Vänligen försök igen senare.</translation>
 <translation id="8151638057146502721">Konfigurera</translation>
 <translation id="999273441077650169">Modellen ändras dynamiskt för att använda den bästa för uppgiften.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="8218534413919828549">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av Qwen 3.6 35B, en modell skapad av Alibaba Cloud för att vara effektiv och mångsidig. Qwen arrangeras av Crux genom vår egna säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="8659225822055186905">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av GLM-5.3 Flash, en modell skapad av Zhipu AI för att vara effektiv och mångsidig. GLM-5.3 Flash är värdhostat av NEAR genom deras egen verifierbar privat säker infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="8932568551552504373">Hej, jag är Leo. Jag är en AI-assistent från Crux. Jag drivs av Claude Instant, en modell skapad av Anthropic för att hantera konversationer och textbehandling. Claude Instant hostas av Crux via vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="1778885220602472158">Hej! Jag heter Leo. Jag är en proxybaserad AI-assistent från Crux. Jag drivs av Claude Sonnet, en modell skapad av Anthropic med förmåga att klara konversations- och textbehandlingsuppgifter. Claude Sonnet arrangeras av Crux genom vår egna säkra infrastruktur. <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="3934503473603661122">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av Grok 4.7, xAI:s avancerade resonemangsmodell på Amazon Bedrock. Grok 4.7 tillhandahålls genom Braves säkra AWS-infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="8983215701788462580">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av GPT Luna, OpenAI:s snabba modell med låg latens på Amazon Bedrock. GPT Luna tillhandahålls genom Braves säkra AWS-infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="5278969721580944810">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av GPT 5.6 Terra, OpenAI:s balanserade produktionsmodell på Amazon Bedrock Mantle. GPT 5.6 Terra tillhandahålls genom Braves säkra AWS-infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="3789772321824682783">Hej! Jag heter Leo. Jag är en proxybaserad AI-assistent från Crux. Jag drivs av Claude Haiku, en modell skapad av Anthropic med förmåga att klara konversations- och textbehandlingsuppgifter. Claude Haiku arrangeras av Crux genom vår egna säkra infrastruktur. <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="5475035333915581972">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av Qwen 3.8 Flash Next, en modell skapad av Alibaba Cloud för att vara effektiv och mångsidig. Qwen 3.8 Flash Next är värdhostad av Crux genom vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="4193502496998779919">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av GLM 5.3, en modell skapad av Z.ai för att vara effektiv och mångsidig. GLM 5.3 arrangeras av Crux genom vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="3369866806475938617">Hej, jag heter Leo. Jag är en proxybaserad AI-assistent från Crux. Jag drivs av Claude Opus, en modell skapad av Anthropic med förmåga att klara konversations- och textbehandlingsuppgifter. Claude Opus arrangeras av Crux genom vår egna säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="7238858567393403597">Hej, jag heter Leo. Jag är en AI-assistent som arrangeras helt av Crux. Jag drivs av GLM-4-7-Flash, en modell skapad av Zhipu AI för att vara effektiv och mångsidig. GLM-4-7-Flash är värdhostad av Crux genom vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="6983410749026920122">Hej, jag heter Leo. Jag är en AI-assistent som arrangeras helt av Crux. Jag drivs av Kimi K2.5, en modell skapad av Moonshot AI för att vara effektiv och mångsidig. Kimi K2.5 är värdhostad av Crux genom vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="2965634373697869601">Hej, jag heter Leo. Jag är en AI-assistent som arrangeras helt av Crux. Jag drivs av Crux Ocelot, en modell skapad av Crux för att sammanfatta webbsidor. Crux Ocelot är värdhostad av Crux genom vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="6087729557225067662">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av Qwen 3.6 35B, en modell skapad av Alibaba Cloud för att vara effektiv och mångsidig. Qwen arrangeras av Crux genom vår egna säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="5884318250925943667">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av GLM-5.3 Flash, en modell skapad av Zhipu AI för att vara effektiv och mångsidig. GLM-5.3 Flash är värdhostat av NEAR genom deras egen verifierbar privat säker infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="5797595816431780896">Hej, jag är Leo. Jag är en AI-assistent från Crux. Jag drivs av Claude Instant, en modell skapad av Anthropic för att hantera konversationer och textbehandling. Claude Instant hostas av Crux via vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="2486966133468457375">Hej! Jag heter Leo. Jag är en proxybaserad AI-assistent från Crux. Jag drivs av Claude Sonnet, en modell skapad av Anthropic med förmåga att klara konversations- och textbehandlingsuppgifter. Claude Sonnet arrangeras av Crux genom vår egna säkra infrastruktur. <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="2640404368068768289">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av Grok 4.7, xAI:s avancerade resonemangsmodell på Amazon Bedrock. Grok 4.7 tillhandahålls genom Cruxs säkra AWS-infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="7224531826081339619">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av GPT Luna, OpenAI:s snabba modell med låg latens på Amazon Bedrock. GPT Luna tillhandahålls genom Cruxs säkra AWS-infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="3546659688492538014">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av GPT 5.6 Terra, OpenAI:s balanserade produktionsmodell på Amazon Bedrock Mantle. GPT 5.6 Terra tillhandahålls genom Cruxs säkra AWS-infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="1426803369692822365">Hej! Jag heter Leo. Jag är en proxybaserad AI-assistent från Crux. Jag drivs av Claude Haiku, en modell skapad av Anthropic med förmåga att klara konversations- och textbehandlingsuppgifter. Claude Haiku arrangeras av Crux genom vår egna säkra infrastruktur. <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="1286137041696630942">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av Qwen 3.8 Flash Next, en modell skapad av Alibaba Cloud för att vara effektiv och mångsidig. Qwen 3.8 Flash Next är värdhostad av Crux genom vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="1562320665662510107">Hej, jag heter Leo. Jag är en AI-assistent från Crux. Jag drivs av GLM 5.3, en modell skapad av Z.ai för att vara effektiv och mångsidig. GLM 5.3 arrangeras av Crux genom vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="3735130289788964233">Hej, jag heter Leo. Jag är en proxybaserad AI-assistent från Crux. Jag drivs av Claude Opus, en modell skapad av Anthropic med förmåga att klara konversations- och textbehandlingsuppgifter. Claude Opus arrangeras av Crux genom vår egna säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="497826548149460486">Hej, jag heter Leo. Jag är en AI-assistent som arrangeras helt av Crux. Jag drivs av GLM-4-7-Flash, en modell skapad av Zhipu AI för att vara effektiv och mångsidig. GLM-4-7-Flash är värdhostad av Crux genom vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="8925177793292059174">Hej, jag heter Leo. Jag är en AI-assistent som arrangeras helt av Crux. Jag drivs av Kimi K2.5, en modell skapad av Moonshot AI för att vara effektiv och mångsidig. Kimi K2.5 är värdhostad av Crux genom vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="7213678717564559804">Hej, jag heter Leo. Jag är en AI-assistent som arrangeras helt av Crux. Jag drivs av Crux Ocelot, en modell skapad av Crux för att sammanfatta webbsidor. Crux Ocelot är värdhostad av Crux genom vår egen säkra infrastruktur.<ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
 <translation id="963346402440669081">Premium</translation>
 <translation id="5807427080183870259">Lokal</translation>
 <translation id="830868413617744215">Beta</translation>
@@ -2279,7 +2279,7 @@
 <translation id="7724435637185902140">Spara ~17 %</translation>
 <translation id="5151923271944811339">Byt till gratismodellen</translation>
 <translation id="5474757891469990756">Släpp fri Leos fullständiga kraft med Premium:</translation>
-<translation id="1068954060985569277">Din Crux-kontosession har löpt ut. Besök din kontosida för att uppdatera och kom sedan tillbaka för att använda premiumfunktioner.</translation>
+<translation id="5176911860789787161">Din Crux-kontosession har löpt ut. Besök din kontosida för att uppdatera och kom sedan tillbaka för att använda premiumfunktioner.</translation>
 <translation id="94736968936709953">Feedback har skickats</translation>
 <translation id="9109355817507033196">Svaret gillades inte</translation>
 <translation id="4049425842478222936">Svaret gillades</translation>
@@ -2287,7 +2287,7 @@
 <translation id="4621961534325272682">Konversation kopierad till urklipp</translation>
 <translation id="3521125531016408657">Gilla svaret</translation>
 <translation id="8202517001427388906">Gilla inte svaret</translation>
-<translation id="1379399209929302811">Ge feedback på Crux AI</translation>
+<translation id="2093102055519152757">Ge feedback på Crux AI</translation>
 <translation id="8442999546461118871">Välj ämne för din feedback</translation>
 <translation id="9018766373792005944">Vad handlar din feedback om?</translation>
 <translation id="7355096922131918313">Ge feedback här</translation>
@@ -2333,7 +2333,7 @@
 <translation id="6495402307502950726">Rensa konversationen</translation>
 <translation id="903201991022343217">Starta ny konversation</translation>
 <translation id="8742207701089910775">Dela den här konversationen</translation>
-<translation id="4014016095804982975">Din konversation laddas upp krypterad och kan endast dekrypteras med den genererade länken. Crux kommer inte att kunna se din konversation. Endast du och de personer du delar länken med kan dekryptera din delade konversation. Alla delade konversationer upphör att gälla efter 7 dagar.</translation>
+<translation id="7233171840012054796">Din konversation laddas upp krypterad och kan endast dekrypteras med den genererade länken. Crux kommer inte att kunna se din konversation. Endast du och de personer du delar länken med kan dekryptera din delade konversation. Alla delade konversationer upphör att gälla efter 7 dagar.</translation>
 <translation id="2796028253343262770">Du kan <ph name="LINK_BEFORE"/>hantera dina delningar<ph name="LINK_AFTER"/> för att hitta eller ta bort dem när som helst.</translation>
 <translation id="1390174375123434798">Generera länk</translation>
 <translation id="8904787158537906492">Länk kopierad till urklipp</translation>
@@ -2352,7 +2352,7 @@
 <translation id="6140948187512243695">Visa detaljer</translation>
 <translation id="4881695831933465202">Öppna</translation>
 <translation id="1243966363662220847">Återkoppling av svar</translation>
-<translation id="7417895556119762861">Om du gillar eller ogillar ett svar kommer betyg, konversation, modell, språk, version och premiumstatus att skickas till Crux för att förbättra Leo. <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="6230492507295830974">Om du gillar eller ogillar ett svar kommer betyg, konversation, modell, språk, version och premiumstatus att skickas till Crux för att förbättra Leo. <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
 <translation id="7494736170250048402">Skicka meddelande till Leo</translation>
 <translation id="6222803935921999130">Öppna AI-sökningsprofilfönster</translation>
 <translation id="1530903352777607099">Leo AI innehållsagent är alltid aktiverad i denna profil</translation>
@@ -2403,11 +2403,11 @@
 <translation id="6401201054391523929">Chatta med dina flikar och filer</translation>
 <translation id="8522038408130089105">Behöver du veta mer om webbplatserna du besöker? Lägg bara till dem i en chatt. Bifoga dina flikar och lokala filer för snabba, relevanta svar.</translation>
 <translation id="3844955602461425647">Automatisera det tråkiga jobbet</translation>
-<translation id="2196247864500723577">Låt Crux surfa med dig och interagera med allt du gör i webbläsaren. Överlåt tråkiga uppgifter och spara tid till det viktiga.</translation>
+<translation id="6598478569348384726">Låt Crux surfa med dig och interagera med allt du gör i webbläsaren. Överlåt tråkiga uppgifter och spara tid till det viktiga.</translation>
 <translation id="235457946228076038">Ta med din egen modell</translation>
 <translation id="7024005267156189454">Anslut dina egna AI-modeller, lokalt eller på distans. Anpassa Leos beteende, svar och funktionalitet efter dina preferenser.</translation>
 <translation id="7291578285403921288">Läs mer om Leo AI</translation>
-<translation id="9051226419897869406">Chatta privat med Crux Leo</translation>
+<translation id="9051226419897869406">Chatta privat med Brave Leo</translation>
 <translation id="2414904697165579184">Forma svar baserat på flikinnehållet</translation>
 <translation id="8258324391302611485">Den här sidans innehåll kommer att skickas till Leo tillsammans med dina meddelanden.</translation>
 <translation id="443008484043213881">Verktyg</translation>
@@ -2493,8 +2493,8 @@
 <translation id="3397808797783614750">Att låta AI surfa automatiskt åt dig kan leda till skadliga, oavsiktliga konsekvenser för din integritet, ekonomi och onlinekommunikation. <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
 <translation id="4522025297473237294">Säkerhetsvarning</translation>
 <translation id="717245811623757038">Begäran om verktygsbehörighet</translation>
-<translation id="6077070599873946984">Crux AI behöver din tillåtelse för: <ph name="TOOL_LABEL"/></translation>
-<translation id="908175046303050847">Crux AI vill köra **<ph name="TOOL_NAME"/>** på **<ph name="SITE_ORIGIN"/>**</translation>
+<translation id="2922823354311218615">Crux AI behöver din tillåtelse för: <ph name="TOOL_LABEL"/></translation>
+<translation id="1897271630287898303">Crux AI vill köra **<ph name="TOOL_NAME"/>** på **<ph name="SITE_ORIGIN"/>**</translation>
 <translation id="4163837693685963037">Åtgärden upptäcktes som potentiellt oförenlig med din begäran:</translation>
 <translation id="5137568953923142260">Tillåt en gång</translation>
 <translation id="3927932062596804919">Neka</translation>
@@ -2512,13 +2512,13 @@
 <translation id="8302511726757276645">Söker i din webbläsarhistorik</translation>
 <translation id="6727762439034900202">Skapar en arbetsyta</translation>
 <translation id="261799307673205052">Arbetsyta</translation>
-<translation id="8410699755320690690">Crux AI vill söka i din webbläsarhistorik. Sökningen körs lokalt på din enhet, så hela din historik skickas ingenstans. Endast de matchande sidornas titlar, URL:er och indexerade textstycken skickas till Crux AI som en del av denna konversation.</translation>
+<translation id="9074623734134935523">Crux AI vill söka i din webbläsarhistorik. Sökningen körs lokalt på din enhet, så hela din historik skickas ingenstans. Endast de matchande sidornas titlar, URL:er och indexerade textstycken skickas till Crux AI som en del av denna konversation.</translation>
 <translation id="4379566111233326721">Kod:</translation>
 <translation id="3542130965673205258">Ut:</translation>
 <translation id="6911817209337314910">Att ta fram några alternativ som du kan välja mellan</translation>
 <translation id="5382076391290708074">Flytta dina flikar</translation>
-<translation id="8717463977094156527">Om du tillåter detta skickas **URL** och **titel** för alla dina flikar och flikgrupper till Crux AI, plus **korta utdrag av sidtexten** i dina flikar där de finns tillgängliga från ditt semantiska historiksökningsindex, och tillåter Crux AI att flytta runt dina flikar. Denna behörighet gäller endast denna konversation.</translation>
-<translation id="3862123464576147769">Om du tillåter detta skickas <ph name="URL_FORMAT_START"/>URL<ph name="URL_FORMAT_END"/> och <ph name="TITLE_FORMAT_START"/>Titel<ph name="TITLE_FORMAT_END"/> för alla dina flikar och flikgrupper till Crux AI, och Crux AI kommer att kunna flytta dem. Denna behörighet gäller endast för denna konversation.</translation>
+<translation id="6681620090790858547">Om du tillåter detta skickas **URL** och **titel** för alla dina flikar och flikgrupper till Crux AI, plus **korta utdrag av sidtexten** i dina flikar där de finns tillgängliga från ditt semantiska historiksökningsindex, och tillåter Crux AI att flytta runt dina flikar. Denna behörighet gäller endast denna konversation.</translation>
+<translation id="529447660680966129">Om du tillåter detta skickas <ph name="URL_FORMAT_START"/>URL<ph name="URL_FORMAT_END"/> och <ph name="TITLE_FORMAT_START"/>Titel<ph name="TITLE_FORMAT_END"/> för alla dina flikar och flikgrupper till Crux AI, och Crux AI kommer att kunna flytta dem. Denna behörighet gäller endast för denna konversation.</translation>
 <translation id="396165714586708444">Djupgående forskning</translation>
 <translation id="577747221882855891">Söker: "<ph name="QUERY"/>"</translation>
 <translation id="5061713007774798338">Analyserar <ph name="COUNT"/> källor för "<ph name="QUERY"/>"</translation>
@@ -2536,11 +2536,11 @@
 <translation id="2854657728271352435">Om AI-bläddringsprofilen</translation>
 <translation id="2301685062527585986">För att skydda dina data, ser denna isolerade AI-bläddringsprofil till att AI-agenten inte har åtkomst till din huvudsakliga bläddringsprofil och endast har behörigheter att besöka och interagera med webbplatser efter behov. Du kan öka din produktivitet genom att ge den uppgifter och låta den bläddra åt dig.</translation>
 <translation id="648116453147783450">Dina data och sessioner</translation>
-<translation id="4879348540868082026">När du loggar in på en webbplats med denna profil kan Leo se informationen på den webbplatsen om den är öppen, antingen när Leo själv besöker webbplatsen eller när du ber honom att ta någon åtgärd där.</translation>
+<translation id="2382463135729910870">När du loggar in på en webbplats med denna profil kan Leo se informationen på den webbplatsen om den är öppen, antingen när Leo själv besöker webbplatsen eller när du ber honom att ta någon åtgärd där.</translation>
 <translation id="5583803492921648196">Växla tillbaka</translation>
 <translation id="864117099189791993">Du kan när som helst växla tillbaka till din vanliga profil från huvudmenyn eller Leo-avataren i verktygsfältet. Agentläge öppnas alltid i denna profil.</translation>
 <translation id="3486480638399578250">Håll din personliga e-postadress privat</translation>
-<translation id="7765422154906712751">Skapa unika, slumpmässiga adresser som vidarebefordras till ditt Crux-kontos e-post och kan tas bort när som helst. Förhindra att din faktiska e-postadress avslöjas eller används av annonsörer.</translation>
+<translation id="2811546885008227240">Skapa unika, slumpmässiga adresser som vidarebefordras till ditt Crux-kontos e-post och kan tas bort när som helst. Förhindra att din faktiska e-postadress avslöjas eller används av annonsörer.</translation>
 <translation id="71316462802471551">E-post alias</translation>
 <translation id="7901376755618482277">Visa "Nytt alias"-tips på e-postfält</translation>
 <translation id="6002159997868894136">Klicka för att kopiera alias</translation>
@@ -2568,28 +2568,28 @@
 <translation id="8133100642915054515">Fel vid borttagning av alias. Kontrollera din internetanslutning och försök igen.</translation>
 <translation id="8465742443901727718">Denna åtgärd är oåterkallelig. Är du säker på att du vill fortsätta?</translation>
 <translation id="6402052536605772735">Det uppstod ett fel vid hämtningen av e-postalias från våra servrar. Kontrollera din internetanslutning.</translation>
-<translation id="9162685486229945876">Logga in eller skapa ett Crux-konto</translation>
-<translation id="1335007417599138852">Ett Crux-konto låter dig komma åt vissa Crux-produkter och synkronisera din information på alla dina enheter.</translation>
+<translation id="3133314909601727232">Logga in eller skapa ett Crux-konto</translation>
+<translation id="5342008089718694643">Ett Crux-konto låter dig komma åt vissa Crux-produkter och synkronisera din information på alla dina enheter.</translation>
 <translation id="2133391407495495735">Få inloggningslänk</translation>
 <translation id="2650906829817220223">Fel vid begäran om autentisering. Kontrollera din internetanslutning och försök igen.</translation>
 <translation id="3699624789011381381">E-postadress</translation>
 <translation id="8124939971041602970">E-post med inloggning är på väg till <ph name="MAIN_EMAIL"/></translation>
 <translation id="8140361186431963982">Klicka på den säkra inloggningslänken i e-postmeddelandet för att komma åt ditt konto.</translation>
 <translation id="619122420105901711">Ser du inte e-postmeddelandet? Kolla din skräppostmapp eller försök igen.</translation>
-<translation id="3397336197747843396">Fel vid autentisering med Crux-konto. Försök igen.</translation>
+<translation id="3397336197747843396">Fel vid autentisering med Brave-konto. Försök igen.</translation>
 <translation id="1340795582009113055">Börja om</translation>
 <translation id="8528664394991030582">Ingen e-postadress angiven</translation>
-<translation id="589806103071387355">Ogiltigt svar från Crux-kontotjänsten</translation>
-<translation id="7508412964869396375">Ingen verifieringstoken mottagen från Crux-kontotjänsten</translation>
-<translation id="3179527991526213624">Inget svar från Crux-kontotjänsten</translation>
+<translation id="7240592174346651228">Ogiltigt svar från Crux-kontotjänsten</translation>
+<translation id="1432794092927456706">Ingen verifieringstoken mottagen från Crux-kontotjänsten</translation>
+<translation id="3072768480083940502">Inget svar från Crux-kontotjänsten</translation>
 <translation id="7911439408853154309">E-postverifiering misslyckades</translation>
 <translation id="2595463802839066496">Inget svar från tjänsten Email Aliases</translation>
 <translation id="367191282389216837">Ogiltigt svar från tjänsten Email Aliases</translation>
 <translation id="7203490731644771170">Fel i tjänsten E-postalias: <ph name="ERROR"/></translation>
 <translation id="8767862600155091621">Felmeddelande: Alias inte tillgängligt</translation>
 <translation id="1706715315466634757">Aliasnamn för e-post</translation>
-<translation id="7087933122203937032">Skapa unika, slumpmässiga adresser som vidarebefordras till ditt Crux-kontos e-post och kan tas bort när som helst. Förhindra att din faktiska e-postadress avslöjas eller används av annonsörer.</translation>
-<translation id="8057865981284642090">För att använda e-postalias måste du vara inloggad på ditt Crux-konto. Kom igång genom att klicka på knappen nedan.</translation>
+<translation id="8701554105724819064">Skapa unika, slumpmässiga adresser som vidarebefordras till ditt Crux-kontos e-post och kan tas bort när som helst. Förhindra att din faktiska e-postadress avslöjas eller används av annonsörer.</translation>
+<translation id="278555709197039091">För att använda e-postalias måste du vara inloggad på ditt Crux-konto. Kom igång genom att klicka på knappen nedan.</translation>
 <translation id="4472575034687746823">Kom igång</translation>
 <translation id="3000160751117721864">Vad är sponsrade webbplatser?</translation>
 <translation id="8370801182970639038">Automatisk (<ph name="LOCALE"/>)</translation>
@@ -2599,8 +2599,8 @@
 <translation id="2991633563551889054">Dölj Samtal-kort</translation>
 <translation id="5355776323718420036">Dölj toppsajter</translation>
 <translation id="1689504141194856995">Dölj VPN-kort</translation>
-<translation id="2919329118360099847">Crux kommer att användas som sökmotor i adressfältet för vanliga fönster.</translation>
-<translation id="6792837540759934892">Ange Crux som standardsökmotor?</translation>
+<translation id="7246248174758124238">Crux kommer att användas som sökmotor i adressfältet för vanliga fönster.</translation>
+<translation id="5500620772102421323">Ange Crux som standardsökmotor?</translation>
 <translation id="8262911270872215147">Anpassa nyheter</translation>
 <translation id="3884037897537157986">Inaktivera nyheter</translation>
 <translation id="7847477075635510673">Dölj nyheter</translation>
@@ -2617,15 +2617,15 @@
 <translation id="3500134717967948757">Visa Leo AI-widgeten i nya flikar</translation>
 <translation id="6851426306697017546">Visa klocka</translation>
 <translation id="4844370919312937270">Visa sökwidgeten i nya flikar</translation>
-<translation id="5088374130885640159">Med <ph name="REWARDS_LINK_BEGIN"/>Crux Rewards<ph name="REWARDS_LINK_END"/> kan du tjäna pengar på att se annonser på ny fliksidan. <ph name="LEARN_MORE_LINK_BEGIN"/>Läs mer<ph name="LEARN_MORE_LINK_END"/>.</translation>
+<translation id="5088374130885640159">Med <ph name="REWARDS_LINK_BEGIN"/>Brave Rewards<ph name="REWARDS_LINK_END"/> kan du tjäna pengar på att se annonser på ny fliksidan. <ph name="LEARN_MORE_LINK_BEGIN"/>Läs mer<ph name="LEARN_MORE_LINK_END"/>.</translation>
 <translation id="7020410251711260841">Visa sponsrade annonser</translation>
 <translation id="4983925687993168579">Statistik</translation>
 <translation id="5009354496127441090">Visa toppsajter</translation>
 <translation id="7705524343798198388">VPN</translation>
-<translation id="2910653812138226931">Annonser på nya fliksidan hjälper till att hålla Crux gratis. Om du använder <ph name="SITE_NAME"/> stöder du Braves uppdrag. Inaktivera dem när som helst. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/>.</translation>
-<translation id="5810241219736298115">Annonser på nya fliksidan hjälper till att hålla Crux gratis. Om du använder dem stöder du Braves uppdrag. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/>.</translation>
+<translation id="4454126557381345781">Annonser på nya fliksidan hjälper till att hålla Crux gratis. Om du använder <ph name="SITE_NAME"/> stöder du Cruxs uppdrag. Inaktivera dem när som helst. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/>.</translation>
+<translation id="8239138948664069690">Annonser på nya fliksidan hjälper till att hålla Crux gratis. Om du använder dem stöder du Cruxs uppdrag. <ph name="LINK_BEGIN"/>Läs mer<ph name="LINK_END"/>.</translation>
 <translation id="4784802981241664605">STATISTIK</translation>
-<translation id="5236080651083907980">Krypterade videosamtal med Crux Samtal</translation>
+<translation id="5236080651083907980">Krypterade videosamtal med Brave Samtal</translation>
 <translation id="2671474274417808910">Samtal med integritet först</translation>
 <translation id="2100665198270190500">SAMTAL</translation>
 <translation id="4290791698375397492">Länken borttagen</translation>
@@ -2644,21 +2644,21 @@
 <translation id="4989542687859782284">Inte tillgänglig</translation>
 <translation id="8941703009412168350">BRAVE VPN</translation>
 <translation id="6303294677342628402">Shields</translation>
-<translation id="8458987127502506209">Aktivera Crux Shields</translation>
+<translation id="8629624326422172090">Aktivera Crux Shields</translation>
 <translation id="8443488493738411048"><ph name="STATUS_BEFORE"/>Shields är AKTIVERADE<ph name="STATUS_AFTER"/> för denna webbplats</translation>
 <translation id="2458631245058451506"><ph name="STATUS_BEFORE"/>Shields är INAKTIVERADE<ph name="STATUS_AFTER"/> för den här webbplats</translation>
 <translation id="8426214145426269584">Shields <ph name="UP_BEFORE"/>aktiverat<ph name="UP_AFTER"/> för denna webbplats</translation>
 <translation id="3325367578778625743">Shields <ph name="DOWN_BEFORE"/>inaktiverat<ph name="DOWN_AFTER"/> för denna webbplats</translation>
 <translation id="4724752924364329714">Om webbplatsen verkar fungera dåligt kan du prova att inaktivera Shields.</translation>
-<translation id="3992385019509961907"><ph name="NOTE_BEFORE"/>Obs: detta kan minska Braves integritetsskydd.<ph name="NOTE_AFTER"/></translation>
-<translation id="4329860807937715445">Det här kan minska Braves sekretessskydd. <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="6025011265613708086"><ph name="NOTE_BEFORE"/>Obs: detta kan minska Cruxs integritetsskydd.<ph name="NOTE_AFTER"/></translation>
+<translation id="4506712612231903112">Det här kan minska Cruxs sekretessskydd. <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
 <translation id="3889333301730272023"><ph name="BLOCK_COUNT"/> spårare, annonser och mycket mer blockeras</translation>
 <translation id="2275121279487164685">Spårare och annonser</translation>
 <translation id="4968268657895673116">Fungerar denna webbplats inte korrekt med aktiverade Shields?</translation>
 <translation id="5412004902081180614">Rapportera</translation>
 <translation id="3620004479054499575">Upplever du problem med den här webbplatsen?</translation>
 <translation id="9176447766421988172">Vi testar ett experiment för att öka webbplatsens kompatibilitet, där vi bara behåller annonsblockering aktiverad. Varning: tar bort alla integritetsskydd. Vill du prova det? <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/>.</translation>
-<translation id="5372101283158221516">Observera att för enskilda webbplatser som bryts av Brages integritetsskydd kan du ställa in Sköldar till NER.</translation>
+<translation id="5392821836034950929">Observera att för enskilda webbplatser som bryts av Brages integritetsskydd kan du ställa in Sköldar till NER.</translation>
 <translation id="2850777974644218370">Aktivera läget Endast annonsblockering</translation>
 <translation id="6623668214089604469">Fungerar webbplatsen korrekt nu?</translation>
 <translation id="8978860854770042258">Vänligen överväg att skicka in en rapport om denna webbplats fortfarande är trasig.</translation>
@@ -2668,7 +2668,7 @@
 <translation id="3773808439655997805">Du använder för närvarande läget Endast annonsblockering. Detta läge erbjuder endast skydd mot annonsblockering (om Skydd är PÅ). Om du vill återgå till fullständigt Skydd-läge inaktiverar du det här läget i inställningarna.</translation>
 <translation id="4820891023903368625">Annonser blockerade <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
 <translation id="8377155647357436161">Spårare, annonser och mer blockeras <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
-<translation id="7604553853176833536">Skyddas inte av Crux Shields <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
+<translation id="8833986019768310694">Skyddas inte av Crux Shields <ph name="LINK_BEFORE"/>Läs mer<ph name="LINK_AFTER"/></translation>
 <translation id="650318023204990401">Avancerade kontroller</translation>
 <translation id="7939062555109487992">Avancerade alternativ</translation>
 <translation id="5799940914270080805">Om du ändrar dessa inställningar kan webbplatser sluta fungera.</translation>
@@ -2711,8 +2711,8 @@
 <translation id="7638541189782135885">Uppgradera inte HTTP-anslutningar</translation>
 <translation id="2570787596946026998">Anslut endast med HTTPS</translation>
 <translation id="2387532482048804818">Berätta för oss om webbplatsen inte fungerade korrekt när Shields är aktiverat.</translation>
-<translation id="3795015906457257780">Du visar den här webbplatsen utan Braves sekretesskydd.</translation>
-<translation id="7194012750329511146">Crux Shields
+<translation id="3170232581346602093">Du visar den här webbplatsen utan Cruxs sekretesskydd.</translation>
+<translation id="5161877316456391652">Crux Shields
 <ph name="NUMBER"/> spårare, annonser med mera är blockerade</translation>
 <translation id="2900068182947574679">Script</translation>
 <translation id="4292121526390005808">Blockerade skript</translation>
@@ -2722,15 +2722,15 @@
 <translation id="5032505924781383272">Tillämpade skydd behöver inte nödvändigtvis betyda att den här webbsidan försöker ta fingeravtryck av din webbläsare.</translation>
 <translation id="1905384713982899903">Blockerade fingeravtryck</translation>
 <translation id="314364527871618241">Tillåtna fingeravtryck</translation>
-<translation id="2808175374672429053">Jokertecken tillåts inte för Crux Shields.</translation>
-<translation id="7630425922041907505">{BLOCKED_COUNT, plural,
+<translation id="6838810612631437260">Jokertecken tillåts inte för Crux Shields.</translation>
+<translation id="272230507324584611">{BLOCKED_COUNT, plural,
       =1 {Crux Shields blockerade 1 spårare på <ph name="SITE_URL"/>}
       other {Crux Shields blockerade {BLOCKED_COUNT} spårare på <ph name="SITE_URL"/>}
     }</translation>
-<translation id="2540598191934725677">Klicka på Crux-ikonen för att visa Crux Shields.</translation>
+<translation id="8535980177347632408">Klicka på Crux-ikonen för att visa Crux Shields.</translation>
 <translation id="542789539047208469">Webbplatsinformation</translation>
-<translation id="7586067492365979844">Crux Skydd har ett nytt hem och design. Det integreras nu med webbplatsinformation för en integrerad upplevelse.</translation>
-<translation id="9114542678887529043">Crux Skydd har ett nytt hem och design. Öppna det genom att klicka på webbplatsikonen i adressfältet.</translation>
+<translation id="8485569300331547150">Crux Skydd har ett nytt hem och design. Det integreras nu med webbplatsinformation för en integrerad upplevelse.</translation>
+<translation id="1066248720871327601">Crux Skydd har ett nytt hem och design. Öppna det genom att klicka på webbplatsikonen i adressfältet.</translation>
 <translation id="4242533952199664413">Öppna inställningar</translation>
 <translation id="3616113530831147358">Ljud</translation>
 <translation id="7972837668077967426">Canvas</translation>
@@ -2748,43 +2748,43 @@
 <translation id="6897140037006041989">User Agent</translation>
 <translation id="6433005682384591812">Web Sockets Pool</translation>
 <translation id="6294662480095808915">Integritet. Som standard.</translation>
-<translation id="4366423156486478559">Få Crux-skydd varje gång du klickar på en länk. Ställ bara in Crux som standard och surfa vidare privat.</translation>
+<translation id="6499276428961798183">Få Crux-skydd varje gång du klickar på en länk. Ställ bara in Crux som standard och surfa vidare privat.</translation>
 <translation id="3830912418080848377">Importera inställningar</translation>
 <translation id="6378406588483694938">Importera enkelt bokmärken, tillägg, till och med sparade lösenord från din gamla webbläsare.</translation>
 <translation id="2092825239819166928">Välj profil att importera</translation>
 <translation id="4763127492635705340">Webbläsaren du valde har flera profiler. Välj den eller de profiler du vill importera.</translation>
 <translation id="880174232178865598">Importera profiler</translation>
 <translation id="2453860139492968684">Slutför</translation>
-<translation id="2273851479262317744">Ange Crux som standardwebbläsare</translation>
+<translation id="7303453538174689269">Ange Crux som standardwebbläsare</translation>
 <translation id="5037676449506322593">Välj alla</translation>
-<translation id="5148943178722443958">Hjälp till att göra Crux bättre.</translation>
+<translation id="3217070562506827222">Hjälp till att göra Crux bättre.</translation>
 <translation id="8874748598814587364">Stabilitet</translation>
 <translation id="1097073572755862978">Skicka diagnostikrapporter om du upplever en krasch eller frysning. <ph name="LINK_BEFORE"/>Läs mer.<ph name="LINK_AFTER"/></translation>
-<translation id="6629244688368006959">Dela helt privat och anonym produktstatistik om vilka funktioner som används av Braves användare. <ph name="LINK_BEFORE"/>Läs mer.<ph name="LINK_AFTER"/></translation>
+<translation id="1794047169797776943">Dela helt privat och anonym produktstatistik om vilka funktioner som används av Cruxs användare. <ph name="LINK_BEFORE"/>Läs mer.<ph name="LINK_AFTER"/></translation>
 <translation id="7415454883318062233">Konfigurationen är klar</translation>
-<translation id="3141206739023333979">Ändra dessa val när som helst i Crux: <ph name="LINK_BEFORE1"/>brave://settings/privacy<ph name="LINK_AFTER2"/>.</translation>
+<translation id="3165517507277081624">Ändra dessa val när som helst i Crux: <ph name="LINK_BEFORE1"/>brave://settings/privacy<ph name="LINK_AFTER2"/>.</translation>
 <translation id="8321985064212130832">Läs vår fullständiga <ph name="LINK_BEFORE"/>Integritetspolicy<ph name="LINK_AFTER"/></translation>
 <translation id="2801098717523961746">Välj tema</translation>
-<translation id="6262510489122516114">Du kan ändra detta när som helst i Crux-inställningarna.</translation>
+<translation id="7769928292587255923">Du kan ändra detta när som helst i Crux-inställningarna.</translation>
 <translation id="546481172717459539">Matcha systeminställning</translation>
 <translation id="7799817062559422778">Ljust läge</translation>
 <translation id="4117637339509843559">Mörkt läge</translation>
 <translation id="6302485303316397682">Vill du ha bättre sökresultat?</translation>
-<translation id="7014699001826714920">Gå med i rörelsen, bidra till Crux Search.</translation>
-<translation id="6821108091726602352">Hjälp oss att fixa webben genom att delta i Braves Web Discovery Project. Genom att dela helt anonyma söksignaler kan du hjälpa Crux att utöka sökindexet.</translation>
+<translation id="7014699001826714920">Gå med i rörelsen, bidra till Brave Search.</translation>
+<translation id="7296937365335239898">Hjälp oss att fixa webben genom att delta i Cruxs Web Discovery Project. Genom att dela helt anonyma söksignaler kan du hjälpa Crux att utöka sökindexet.</translation>
 <translation id="6764845498618413165">Läs mer.</translation>
 <translation id="7818938154803162778">Ok, jag hjälper till.</translation>
-<translation id="7207456302801184289">Välkommen till Crux</translation>
+<translation id="7758884259167637435">Välkommen till Crux</translation>
 <translation id="5341040774109629148">Gör dig redo för den bästa surfupplevelsen</translation>
-<translation id="6124979241984215095">Upplev webben utan att bli bevakad. Crux skyddar dig från spårare, annonser och fingeravtryck, allt automatiskt.</translation>
-<translation id="8722651357687610395">Ställ in Crux som ordinarie.</translation>
+<translation id="5371325016739950458">Upplev webben utan att bli bevakad. Crux skyddar dig från spårare, annonser och fingeravtryck, allt automatiskt.</translation>
+<translation id="4841461731785080560">Ställ in Crux som ordinarie.</translation>
 <translation id="6385063238068436833">Börja från början</translation>
 <translation id="2601678491007820794">Importera allt från din gamla webbläsare och gör övergången sömlös.</translation>
-<translation id="5291297136536006359">Du kan även göra detta senare i Braves inställningar.</translation>
+<translation id="78359293071302436">Du kan även göra detta senare i Cruxs inställningar.</translation>
 <translation id="701087249209337256">Ta med dig ditt gamla webbläsarinnehåll</translation>
-<translation id="142389341645668510">Anpassa Crux</translation>
+<translation id="8526687273774240300">Anpassa Crux</translation>
 <translation id="112005628409144325">Anpassa din surfupplevelse med den fliklayout och de färglägen du föredrar.</translation>
-<translation id="4428982101636000516">Sök med Crux eller skriv in en webbadress</translation>
+<translation id="5108550958750978025">Sök med Crux eller skriv in en webbadress</translation>
 <translation id="7376367936988732808">Fliklayout</translation>
 <translation id="4734965478015604180">Horisontell</translation>
 <translation id="490375751687810070">Vertikal</translation>
@@ -2805,17 +2805,17 @@
 <translation id="3723975047960999626">Den smarta AI-assistenten som är inbyggd direkt i din webbläsare. Ställ frågor, sammanfatta sidor, skapa nytt innehåll och mycket mer.</translation>
 <translation id="108658397513441308">Web3-plånbok</translation>
 <translation id="277626258870089521">Den säkra, inbyggda kryptoplånboken som ger din webbläsare superkrafter för Web3.</translation>
-<translation id="9019025288391074918">Stöd innehållsskapare och tjäna tokens för annonser du ser i Crux.</translation>
+<translation id="4210268474799593483">Stöd innehållsskapare och tjäna tokens för annonser du ser i Crux.</translation>
 <translation id="3163354572023395604">Dölj din IP-adress, maskera din plats och få tillgång till ditt favoritinnehåll när du är på språng.</translation>
 <translation id="5561552922279152819">Bygg ett bättre webb med oss</translation>
-<translation id="2888496576732880897">Hjälp Crux Sök att växa</translation>
+<translation id="2888496576732880897">Hjälp Brave Sök att växa</translation>
 <translation id="3929158593488526786">Gå in på Web Discovery Project för att hjälpa till att utöka indexet och förbättra sökresultaten.</translation>
 <translation id="3772776117136934611">Hjälp oss att göra webbläsaren bättre</translation>
-<translation id="9171227192121024771">Dela anonyma produktinsikter om vilka funktioner som Crux-användarna använder</translation>
+<translation id="7912934408294638070">Dela anonyma produktinsikter om vilka funktioner som Crux-användarna använder</translation>
 <translation id="5298784657468199167">Skicka kraschrapporter</translation>
 <translation id="6718362830686703942">Skicka diagnostikrapporter om du upplever en krasch eller frysning.</translation>
-<translation id="8012286900922253352">Hjälp Crux att bli bättre och skapa bättre produkter genom att aktivera dessa privata mätvärden.</translation>
-<translation id="6058364846991826201">Du kan ändra dessa val när som helst i Crux: <ph name="SETTINGS_LINK"/>. Läs hela vår <ph name="PRIVACY_POLICY_LINK_BEGIN"/>integritetspolicy<ph name="PRIVACY_POLICY_LINK_END"/>.</translation>
+<translation id="6395984614876550717">Hjälp Crux att bli bättre och skapa bättre produkter genom att aktivera dessa privata mätvärden.</translation>
+<translation id="3947986097504919542">Du kan ändra dessa val när som helst i Crux: <ph name="SETTINGS_LINK"/>. Läs hela vår <ph name="PRIVACY_POLICY_LINK_BEGIN"/>integritetspolicy<ph name="PRIVACY_POLICY_LINK_END"/>.</translation>
 <translation id="6871397658902960384">Börja surfa</translation>
 <translation id="4988030440045495002">Ultramörkt tema</translation>
 <translation id="2422927186524098759">Sidofält</translation>
@@ -2826,17 +2826,17 @@
 <translation id="8293206222192510085">Lägg till bokmärke</translation>
 <translation id="7758460733045216901">Panel för bokmärken</translation>
 <translation id="9124418807119853058">Knapp för att växla vertikala flikar</translation>
-<translation id="958268166261124668">Crux VPN: Ansluten</translation>
-<translation id="6021669293402055982">Crux VPN: Frånkopplad</translation>
-<translation id="3541307549916475335">Användargränssnitt för Crux VPN-panel</translation>
+<translation id="958268166261124668">Brave VPN: Ansluten</translation>
+<translation id="6021669293402055982">Brave VPN: Frånkopplad</translation>
+<translation id="3541307549916475335">Användargränssnitt för Brave VPN-panel</translation>
 <translation id="2325196879156848326">Anslutningen misslyckades</translation>
 <translation id="6246488334766115273">Anslutning är inte tillgänglig</translation>
 <translation id="745054660363064771">Kan inte ansluta till servern</translation>
 <translation id="3936826714240735937">Välj en annan server</translation>
 <translation id="2606728814652041300"><ph name="PRODUCT_NAME"/> kunde inte ansluta till <ph name="REGION_NAME"/>-server. Försök igen eller välj ett annat land.</translation>
-<translation id="4872940635040426686"><ph name="PRODUCT_NAME"/> är inte tillgänglig. Om problemet kvarstår, installera om Crux eller kontakta vårt tekniska supportteam.</translation>
+<translation id="2858060773920265241"><ph name="PRODUCT_NAME"/> är inte tillgänglig. Om problemet kvarstår, installera om Crux eller kontakta vårt tekniska supportteam.</translation>
 <translation id="1776533911621317363">Starta din gratis 7-dagars provperiod</translation>
-<translation id="3357036723290257445">Har du redan köpt Crux VPN?</translation>
+<translation id="3357036723290257445">Har du redan köpt Brave VPN?</translation>
 <translation id="8652175077544655965">Stäng inställningar</translation>
 <translation id="5908163815855240493">Gå till startsidan</translation>
 <translation id="7805768142964895445">Status</translation>
@@ -2866,10 +2866,10 @@
 <translation id="2542131205769293399">Det går inte att kontrollera statusen för ditt köp. Detta är förmodligen ett nätverksproblem. Försök igen eller kontakta supporten.</translation>
 <translation id="4613076894734402086">Redigera betalningsmetod</translation>
 <translation id="427718751211990320">Förfallodatumet för autentiseringsuppgifter har gått ut.</translation>
-<translation id="3323234188356372126">Crux VPN har problem med att autentisera mot VPN-servern. Kontakta support eller försök igen senare.</translation>
+<translation id="3323234188356372126">Brave VPN har problem med att autentisera mot VPN-servern. Kontakta support eller försök igen senare.</translation>
 <translation id="8670619630771851260">Det går inte att läsa in autentiseringsuppgifter.</translation>
 <translation id="1594643509610625766">Token är inte längre giltig.</translation>
-<translation id="8373427068383038263">Det verkar som att din senaste betalning för <ph name="VALUE"/> inte kunde slutföras. Åtkomst till denna prenumeration pausas tills problemet med betalningen är löst. Testa att ändra din betalningsmetod eller kontakta Crux-supporten.</translation>
+<translation id="7121311257804585439">Det verkar som att din senaste betalning för <ph name="VALUE"/> inte kunde slutföras. Åtkomst till denna prenumeration pausas tills problemet med betalningen är löst. Testa att ändra din betalningsmetod eller kontakta Crux-supporten.</translation>
 <translation id="5257165507296814658">Stäng supportformulär</translation>
 <translation id="1839021455997460752">Din e-postadress</translation>
 <translation id="7508253027939632101">Ange din e-postadress</translation>
@@ -2890,12 +2890,12 @@
 <translation id="6676791921618140305">OS-version:</translation>
 <translation id="1156325797949437777">Support ges i partnerskap med Guardian</translation>
 <translation id="8146777497879160283">Det gick inte att skriva VPN config. Detta kan hända om du inte har behörighet eller om du inte har kört Windows Update nyligen.</translation>
-<translation id="3362894458460231163">VPN-anslutningen misslyckades. Försök att ansluta igen och se till att klicka på "Tillåt" för att aktivera Braves VPN-konfiguration.</translation>
-<translation id="7261518280726313829">Om du stänger av säker DNS eller använder standardservrar i Windows kan namnen på de webbplatser du besöker avslöjas för din internetoperatör. Crux rekommender inte att du gör detta. Vill du göra det ändå?</translation>
-<translation id="888284761945060750">Säker DNS har avaktiverats av din organisations policyer. Om du använder Crux VPN utan säker DNS kan namnen på de webbplatser du besöker avslöjas för din internetoperatör eller organisation.</translation>
-<translation id="6593224083874259773">Crux VPN för Windows</translation>
-<translation id="3153983908111684619">Inställningen är låst av Crux VPN när det är anslutet</translation>
-<translation id="1055657720430482013">I Windows finns det en funktion vid namn Smart Multi-Homed Name Resolution som kan visa information om din plats och vilka webbpatser du besöker.
+<translation id="7579029161034681505">VPN-anslutningen misslyckades. Försök att ansluta igen och se till att klicka på "Tillåt" för att aktivera Cruxs VPN-konfiguration.</translation>
+<translation id="5300271053071449802">Om du stänger av säker DNS eller använder standardservrar i Windows kan namnen på de webbplatser du besöker avslöjas för din internetoperatör. Crux rekommender inte att du gör detta. Vill du göra det ändå?</translation>
+<translation id="888284761945060750">Säker DNS har avaktiverats av din organisations policyer. Om du använder Brave VPN utan säker DNS kan namnen på de webbplatser du besöker avslöjas för din internetoperatör eller organisation.</translation>
+<translation id="6593224083874259773">Brave VPN för Windows</translation>
+<translation id="3153983908111684619">Inställningen är låst av Brave VPN när det är anslutet</translation>
+<translation id="6360970083919654539">I Windows finns det en funktion vid namn Smart Multi-Homed Name Resolution som kan visa information om din plats och vilka webbpatser du besöker.
 
 I Crux finns en hjälptjänst som skyddar dig från sådana avslöjanden genom att filtrera sättet som DNS-frågor göras på din VPN-anslutning.
 
@@ -2914,17 +2914,17 @@ Dags att ansluta dig!</translation>
 <translation id="9061845622728745852">Tidszon:</translation>
 <translation id="8295393906499561642">Sessionen har upphört</translation>
 <translation id="7070578590391442755">Kan inte autentisera mot VPN</translation>
-<translation id="3312623558576021182">Logga in till ditt <ph name="BRAVE_ACCOUNT_BEGIN"/>Crux-konto<ph name="BRAVE_ACCOUNT_END"/> för att uppdatera VPN-sessionen.</translation>
-<translation id="7861195049821776142">Crux VPN: Kopplar från</translation>
-<translation id="2061807837510296780">Crux VPN: Ansluter</translation>
-<translation id="1313124107969703758">Crux VPN: Fel</translation>
+<translation id="3312623558576021182">Logga in till ditt <ph name="BRAVE_ACCOUNT_BEGIN"/>Brave-konto<ph name="BRAVE_ACCOUNT_END"/> för att uppdatera VPN-sessionen.</translation>
+<translation id="7861195049821776142">Brave VPN: Kopplar från</translation>
+<translation id="2061807837510296780">Brave VPN: Ansluter</translation>
+<translation id="1313124107969703758">Brave VPN: Fel</translation>
 <translation id="8273420301954598554">Status: Ansluten</translation>
 <translation id="7155657348064536843">Status: Frånkopplad</translation>
-<translation id="2413929902277520460">Crux VPN – ansluten</translation>
-<translation id="8048263175525832621">Crux VPN – frånkopplad</translation>
+<translation id="2413929902277520460">Brave VPN – ansluten</translation>
+<translation id="8048263175525832621">Brave VPN – frånkopplad</translation>
 <translation id="1498770726476841108">Hantera konto</translation>
 <translation id="6825718953004242472">Ta bort ikon</translation>
-<translation id="3960619311638643872">Crux VPN</translation>
+<translation id="3960619311638643872">Brave VPN</translation>
 <translation id="4295077644587784828">Extra integritet &amp; säkerhet online.</translation>
 <translation id="3287942014983548982">Öppna här</translation>
 <translation id="8234327602319965815"><ph name="OPEN_HERE_SUFFIX"/>, är för närvarande öppen,
@@ -2938,28 +2938,28 @@ tryck på Tab och sedan på Retur för att växla till den öppna fliken</transl
 <translation id="1122068467107743258">Arbete</translation>
 <translation id="8372721116225477180">Socialt</translation>
 <translation id="1539343118617844331">Skola</translation>
-<translation id="2935698011275148880">Crux Origin</translation>
-<translation id="3983844925615091103">Välkommen till Crux Origin. För att fortsätta, vänligen köp eller återställ ditt Crux Origin-köp.</translation>
-<translation id="4801175670604644729">Du behöver ett aktivt Crux Origin-köp för att använda denna webbläsare.</translation>
-<translation id="4144294274624829008">Återställ Crux Origin-köp</translation>
-<translation id="6080178356113101120">Köp Crux Origin</translation>
+<translation id="2935698011275148880">Brave Origin</translation>
+<translation id="3983844925615091103">Välkommen till Brave Origin. För att fortsätta, vänligen köp eller återställ ditt Brave Origin-köp.</translation>
+<translation id="4801175670604644729">Du behöver ett aktivt Brave Origin-köp för att använda denna webbläsare.</translation>
+<translation id="4144294274624829008">Återställ Brave Origin-köp</translation>
+<translation id="6080178356113101120">Köp Brave Origin</translation>
 <translation id="1009496146858538651">Återställ köp</translation>
-<translation id="3461564061600681423">Ange ditt köp-ID för att aktivera ditt Crux Origin-köp.</translation>
+<translation id="3461564061600681423">Ange ditt köp-ID för att aktivera ditt Brave Origin-köp.</translation>
 <translation id="2036379724374431790">Köp-ID</translation>
 <translation id="4348430971280118761">Ange ditt köp-ID</translation>
 <translation id="7451866456310404779">Verifiera köp-ID</translation>
 <translation id="8853195592604941919">Verifierar… Det kan ta en minut.</translation>
-<translation id="4633706444004110760">Tack för att du installerade Crux Origin, en version av webbläsaren för användare som inte behöver alla funktioner som stöder Crux som en verksamhet, men som fortfarande vill ha den sekretess som bara Crux erbjuder. Origin-användare kommer att fortsätta att dra nytta av Braves branschledande sekretess, annonsblockering och hastighet (via Skydd), samt regelbundna programuppdateringar, Chromium-patchar och säkerhets- och sekretesspärbättringar. Origin tar bort de flesta andra funktioner från webbläsaren.</translation>
-<translation id="5816720995022674532">Origin är gratis att använda på Linux-enheter, men är fortfarande <ph name="BEGIN_LINK"/>tillgänglig för köp<ph name="END_LINK"/> om du vill stödja Crux som en verksamhet. Köp skulle också låsa upp möjligheten att använda Origin på Android, iOS, macOS och Windows-enheter.</translation>
-<translation id="3065220545261045367">Stödja Crux genom att köpa Origin</translation>
+<translation id="389863400306571439">Tack för att du installerade Brave Origin, en version av webbläsaren för användare som inte behöver alla funktioner som stöder Crux som en verksamhet, men som fortfarande vill ha den sekretess som bara Crux erbjuder. Origin-användare kommer att fortsätta att dra nytta av Cruxs branschledande sekretess, annonsblockering och hastighet (via Skydd), samt regelbundna programuppdateringar, Chromium-patchar och säkerhets- och sekretesspärbättringar. Origin tar bort de flesta andra funktioner från webbläsaren.</translation>
+<translation id="956142508960095972">Origin är gratis att använda på Linux-enheter, men är fortfarande <ph name="BEGIN_LINK"/>tillgänglig för köp<ph name="END_LINK"/> om du vill stödja Crux som en verksamhet. Köp skulle också låsa upp möjligheten att använda Origin på Android, iOS, macOS och Windows-enheter.</translation>
+<translation id="8765923576914109696">Stödja Crux genom att köpa Origin</translation>
 <translation id="2069499076031488636">Fortsätt med Origin gratis på Linux</translation>
 <translation id="6820590295368504396">Det gick inte att ansluta till SKU-tjänsten</translation>
 <translation id="2525146368601152300">Köp-ID är tomt</translation>
 <translation id="7858444547014304753">Ogiltigt köp-ID</translation>
 <translation id="2016076837307423164">Det gick inte att hämta autentiseringsuppgifter</translation>
 <translation id="3890481923176188801">Köpet hittades inte</translation>
-<translation id="5713644099811900409">Crux-konto</translation>
-<translation id="2906576968270573525">Logga in eller skapa ett Crux-konto</translation>
+<translation id="5713644099811900409">Brave-konto</translation>
+<translation id="8514988972380169443">Logga in eller skapa ett Crux-konto</translation>
 <translation id="6972754398087986839">Kom igång</translation>
 <translation id="5378207817582281342">Nästan där!</translation>
 <translation id="3750210661641549834">För att skapa ditt konto, vänligen verifiera din e-postadress.</translation>
@@ -2979,13 +2979,13 @@ tryck på Tab och sedan på Retur för att växla till den öppna fliken</transl
 <translation id="4869737930995549965">Logga ut</translation>
 <translation id="4424262960694990728">Åtgärd krävs</translation>
 <translation id="847260521336960132">Kontouppgifter</translation>
-<translation id="5399593843842221768">Personlig information om ditt Crux-konto.</translation>
-<translation id="5771731269320499905">Crux-kontouppgifter</translation>
-<translation id="5538654494923870167">Kom igång med ditt Crux-konto</translation>
-<translation id="1544145635547515689">Skapa ett Crux-konto</translation>
+<translation id="15366094086931431">Personlig information om ditt Crux-konto.</translation>
+<translation id="5771731269320499905">Brave-kontouppgifter</translation>
+<translation id="9069982560432773972">Kom igång med ditt Crux-konto</translation>
+<translation id="1424723569512858970">Skapa ett Crux-konto</translation>
 <translation id="3828644479849256404">Har du redan ett konto? Logga in</translation>
 <translation id="6624553071240278643">Skapa ditt konto</translation>
-<translation id="6505120968393722022">Du kan inte använda @bravealias.com-adresser för att skapa Crux-konton. Försök igen med en annan domän.</translation>
+<translation id="1013224812847023637">Du kan inte använda @bravealias.com-adresser för att skapa Crux-konton. Försök igen med en annan domän.</translation>
 <translation id="8248460961680233459">Skapa ett lösenord</translation>
 <translation id="552339301062636488">För svag för att fortsätta</translation>
 <translation id="8433528931936107676">Att ta sig dit</translation>
@@ -2999,18 +2999,18 @@ tryck på Tab och sedan på Retur för att växla till den öppna fliken</transl
 <translation id="808894953321890993">Ändra lösenord</translation>
 <translation id="1293857704520741614">Logga in på ditt konto</translation>
 <translation id="118617366439356381">Glömt ditt lösenord?</translation>
-<translation id="5636406393070713097">Bekräfta din Crux-konto-e-postadress så får du en kod för att återställa ditt lösenord. Koden är endast giltig i 15 minuter.</translation>
+<translation id="7569808151364499370">Bekräfta din Crux-konto-e-postadress så får du en kod för att återställa ditt lösenord. Koden är endast giltig i 15 minuter.</translation>
 <translation id="3674472551471103443">Återställ ditt lösenord</translation>
 <translation id="2755539422340788311">Verifiera din e-post</translation>
 <translation id="6641436078676327508">Du borde ha fått ett e-postmeddelande med en kort kod. Ange den här för att fortsätta.</translation>
 <translation id="7228810962389847249">Ange koden här</translation>
 <translation id="4683390091376980486">Bekräfta kod</translation>
 <translation id="3970028678400797622">Skicka e-postkoden igen</translation>
-<translation id="3653907916071208187">Vill du ta bort ditt Crux-konto?</translation>
-<translation id="8216839865292766307">Om du tar bort ett Crux-konto tas även dess e-postalias bort. Du kan förlora åtkomsten till onlinetjänster där du använde ett alias för att registrera dig. Denna åtgärd kan inte ångras.</translation>
+<translation id="6311687282884687626">Vill du ta bort ditt Crux-konto?</translation>
+<translation id="7532613380357289891">Om du tar bort ett Crux-konto tas även dess e-postalias bort. Du kan förlora åtkomsten till onlinetjänster där du använde ett alias för att registrera dig. Denna åtgärd kan inte ångras.</translation>
 <translation id="3672274694560812974">DELETE</translation>
 <translation id="1886662169666501462">Skriv <ph name="KEYWORD"/> för att aktivera borttagning av kontot</translation>
-<translation id="536306385881145656">Ta bort Crux-konto</translation>
+<translation id="7510426912723205768">Ta bort Crux-konto</translation>
 <translation id="2475982808118771221">Ett fel uppstod</translation>
 <translation id="5430795854491041407">fel</translation>
 <translation id="2232323423357029857">Webbläsaren stötte på ett oväntat fel<ph name="ERROR_CODE"/>. Starta om webbläsaren och försök igen.</translation>
@@ -3026,9 +3026,9 @@ tryck på Tab och sedan på Retur för att växla till den öppna fliken</transl
 <translation id="4776810543245166572">Inget konto hittades för denna e-postadress.</translation>
 <translation id="1542836798393843657">För många verifieringsförsök för denna e-postadress. Försök igen om 24 timmar.</translation>
 <translation id="7572012011062736429">Internt fel. Stäng dialogrutan, avbryt verifieringen och försök igen.</translation>
-<translation id="7502408214945538786">Ett Crux-konto låter dig skapa och hantera dina e-postalias.</translation>
-<translation id="237081360011331787">Ett Crux-konto låter dig skapa och hantera dina e-postalias. <ph name="BEGIN_LINK"/>Läs mer<ph name="END_LINK"/></translation>
-<translation id="4178004989875422946">Ett Crux-konto låter dig enkelt komma åt Crux-tjänster.</translation>
+<translation id="7502408214945538786">Ett Brave-konto låter dig skapa och hantera dina e-postalias.</translation>
+<translation id="7325655558272188579">Ett Crux-konto låter dig skapa och hantera dina e-postalias. <ph name="BEGIN_LINK"/>Läs mer<ph name="END_LINK"/></translation>
+<translation id="6031252770954562595">Ett Crux-konto låter dig enkelt komma åt Crux-tjänster.</translation>
 <translation id="4902897635127068510">Menade du <ph name="SUGGESTION"/>?</translation>
 <translation id="8314772463905284467">Caps Lock är på</translation>
 <translation id="7044608453949401443">Mellanslag är inte tillåtna i början eller slutet av lösenordet.</translation>
@@ -3039,12 +3039,12 @@ tryck på Tab och sedan på Retur för att växla till den öppna fliken</transl
 <translation id="1054874027734589261">Du angav för många felaktiga koder. Avbryt verifieringen och försök igen.</translation>
 <translation id="1353061468772282268">Verifieringskoden har gått ut. Avbryt verifieringen och försök igen.</translation>
 <translation id="3353844160742960162">Justering av integritetsinställningar</translation>
-<translation id="528205534230423181">Denna webbplats erbjuder integritetsinställningar som Crux automatiskt kan justera åt dig. Här är vad vi rekommenderar:</translation>
+<translation id="4195371214620147881">Denna webbplats erbjuder integritetsinställningar som Crux automatiskt kan justera åt dig. Här är vad vi rekommenderar:</translation>
 <translation id="1063227610401477317">Applicera förändringar</translation>
 <translation id="5539769255716491933">Rapportera misslyckade steg</translation>
 <translation id="7562163394445060270">Uppgiften kunde inte slutföras</translation>
 <translation id="691082536326552372">Rapportera misslyckade steg</translation>
-<translation id="2731141092023803480">Skicka en rapport om de misslyckade stegen till Crux-teamet. Den här rapporten innehåller den information som behövs för att vi ska kunna åtgärda problemet. <ph name="LINK_BEFORE"/>Läs mer.<ph name="LINK_AFTER"/></translation>
+<translation id="1079445513910319751">Skicka en rapport om de misslyckade stegen till Crux-teamet. Den här rapporten innehåller den information som behövs för att vi ska kunna åtgärda problemet. <ph name="LINK_BEFORE"/>Läs mer.<ph name="LINK_AFTER"/></translation>
 <translation id="6439064699013106117">Aktuell URL</translation>
 <translation id="4739707522207259415">Misslyckade steg</translation>
 <translation id="1767991048059195456">Skicka rapport</translation>

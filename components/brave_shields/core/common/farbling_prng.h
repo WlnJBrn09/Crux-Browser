@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -10,7 +10,7 @@
 
 namespace brave_shields {
 
-// The seeded pseudo-random generator used across Crux's farbling code to
+// The seeded pseudo-random generator used across Brave's farbling code to
 // deterministically derive farbling values for a given origin.
 using FarblingPRNG = absl::random_internal::randen_engine<uint64_t>;
 

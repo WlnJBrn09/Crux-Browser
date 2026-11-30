@@ -1,5 +1,5 @@
 
-// Copyright (c) 2020 The Crux Authors. All rights reserved.
+// Copyright (c) 2020 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -88,19 +88,19 @@ export const useNewTabData = (state: NewTab.State = defaultState) => {
     forceSettingsTab: select('Open settings tab?', [undefined, ...Object.keys(SettingsTabType)], undefined),
     showBackgroundImage: boolean('Show background image?', true),
     showStats: boolean('Show stats?', true),
-    showToday: boolean('Show Crux News?', true),
+    showToday: boolean('Show Brave News?', true),
     showClock: boolean('Show clock?', true),
     clockFormat: select('Clock format?', ['', '12', '24'], ''),
     showTopSites: boolean('Show top sites?', true),
-    braveRewardsSupported: boolean('Crux Rewards supported?', true),
+    braveRewardsSupported: boolean('Brave Rewards supported?', true),
     showRewards: boolean('Show rewards?', true),
-    showBraveTalk: boolean('Show Crux Talk?', true),
+    showBraveTalk: boolean('Show Brave Talk?', true),
     showSearchBox: boolean('Show search box', true),
     promptEnableSearchSuggestions: boolean('Prompt to enable search suggestions', true),
     searchSuggestionsEnabled: boolean('Search suggestions enabled', false),
-    braveTalkSupported: boolean('Crux Talk supported?', true),
+    braveTalkSupported: boolean('Brave Talk supported?', true),
     hideAllWidgets: boolean('Hide all widgets?', false),
-    isBraveNewsOptedIn: boolean('Crux News opted-in?', false),
+    isBraveNewsOptedIn: boolean('Brave News opted-in?', false),
     textDirection: select('Text direction', { ltr: 'ltr', rtl: 'rtl' }, 'ltr'),
     stats: {
       ...state.stats,

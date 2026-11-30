@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <!DOCTYPE translationbundle>
 <translationbundle lang="no">
-<translation id="5725339460980108526">Når du er i inkognitomodus, blokkerer Crux nettsteder fra å bruke informasjonskapsler fra tredjeparter</translation>
+<translation id="4944183080901003105">Når du er i inkognitomodus, blokkerer Crux nettsteder fra å bruke informasjonskapsler fra tredjeparter</translation>
 <translation id="1365023215312302966">Nettsteder kan ikke bruke informasjonskapsler fra tredjeparter for å tilpasse innhold og annonser og finne ut hva du gjør på andre nettsteder.</translation>
 <translation id="7271018957317922139">Når du er i inkognitomodus, kan ikke nettsteder bruke informasjonskapsler fra tredjeparter. Hvis et nettsted som er avhengig av slike informasjonskapsler, ikke fungerer, kan du <ph name="BEGIN_LINK"/>prøve å gi det midlertidig tilgang til informasjonskapsler fra tredjeparter<ph name="END_LINK"/>.</translation>
 <translation id="2004697686368036666">Det kan hende at funksjoner på noen nettsteder ikke fungerer</translation>

@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -24,7 +24,7 @@ class RenderFrameHost;
 
 namespace brave_rewards {
 
-// Responsible for detecting Crux creator information associated with media
+// Responsible for detecting Brave creator information associated with media
 // platform pages, using JS scripts that are injected into an isolated world.
 class CreatorDetectionScriptInjector {
  public:

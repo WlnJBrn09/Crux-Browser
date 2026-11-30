@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -42,9 +42,9 @@ namespace brave_vpn::v2 {
 class BrowserIdentity : public base::RefCounted<BrowserIdentity> {
  public:
   enum class VerificationResult {
-    // Verified as Crux browser.
+    // Verified as Brave browser.
     kAccepted,
-    // Verified as NOT a Crux browser: a verdict about the binary, which does
+    // Verified as NOT a Brave browser: a verdict about the binary, which does
     // not change while it runs.
     kRejected,
     // Could not tell: image replaced mid-update, cert rotated, etc. A later

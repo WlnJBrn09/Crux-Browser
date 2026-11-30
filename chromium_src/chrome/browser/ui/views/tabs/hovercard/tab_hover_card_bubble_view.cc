@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -97,7 +97,7 @@ END_METADATA
 std::unique_ptr<TabHoverCardBubbleView_ChromiumImpl::TabCardView>
 TabHoverCardBubbleView_ChromiumImpl::CreateTabCardView() {
   // Called from the constructor before anything reads `corner_radius_`. Match
-  // the tab radius instead of Emphasis::kHigh, which Crux keeps at 4 for the
+  // the tab radius instead of Emphasis::kHigh, which Brave keeps at 4 for the
   // Linux window corners.
   corner_radius_ = tabs::kTabBorderRadius;
   return std::make_unique<BraveTabCardView>(this);

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -35,7 +35,7 @@ namespace image_metadata_stripper {
 // Name of the directory, directly under the user data directory, that holds
 // the stripped copies of uploaded images. On macOS, for example:
 //
-//   ~/Library/Application Support/CruxBrowser/Crux-Browser/
+//   ~/Library/Application Support/BraveSoftware/Brave-Browser/
 //     ImageMetadataStripperTemp/
 //       brave_image_stripXXXXXX/    <- one per tab
 //         0/photo.jpg               <- one per stripped image

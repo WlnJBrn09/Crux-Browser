@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -9,7 +9,7 @@
 
 // `BrowserViewTabbedLayoutImpl::SeparatorInfo` is a private nested struct
 // defined inside the upstream .cc above. Defining the override here keeps the
-// struct out of any header while still letting Crux consolidate the old
+// struct out of any header while still letting Brave consolidate the old
 // `GetTopSeparatorType()` / `ShadowOverlayVisible()` tweaks into a single
 // hook.
 BrowserViewTabbedLayoutImpl::SeparatorInfo
@@ -23,7 +23,7 @@ BraveBrowserViewTabbedLayoutImpl::CalculateSeparatorInfo() const {
 
   SeparatorInfo info = BrowserViewTabbedLayoutImpl::CalculateSeparatorInfo();
 
-  // Crux manages its own rounded-corners shadow around the contents and side
+  // Brave manages its own rounded-corners shadow around the contents and side
   // panel via BraveContentsViewUtil. Suppress the upstream shadow overlay (and
   // its accompanying main-area padding) so it doesn't double up.
   info.shadow_box = false;
@@ -35,7 +35,7 @@ BraveBrowserViewTabbedLayoutImpl::CalculateSeparatorInfo() const {
     info.top_container_separator = false;
     info.multi_contents_separator = false;
   } else if (!info.top_container_separator) {
-    // Crux wants the divider at the top container's edge rather than inside
+    // Brave wants the divider at the top container's edge rather than inside
     // the multi-contents view, so promote upstream's choice to a full-width
     // top-container separator.
     info.top_container_separator = true;

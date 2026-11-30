@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -19,7 +19,7 @@ namespace tor {
 
 #if BUILDFLAG(IS_WIN)
 inline constexpr char kTorClientComponentName[] =
-    "Crux Tor Client Updater (Windows)";
+    "Brave Tor Client Updater (Windows)";
 inline constexpr uint8_t kTorClientComponentPublicKeySHA256[32] = {
     0x2f, 0xe0, 0xb4, 0x55, 0x82, 0xd2, 0xab, 0x79, 0x5f, 0x6b, 0x58,
     0xfb, 0x4d, 0xbf, 0x22, 0x31, 0xdd, 0x3b, 0xf4, 0xf6, 0x50, 0x9e,
@@ -28,7 +28,7 @@ static_assert(std::size(kTorClientComponentPublicKeySHA256) ==
               crypto::kSHA256Length);
 #elif BUILDFLAG(IS_MAC)
 inline constexpr char kTorClientComponentName[] =
-    "Crux Tor Client Updater (Mac)";
+    "Brave Tor Client Updater (Mac)";
 inline constexpr uint8_t kTorClientComponentPublicKeySHA256[32] = {
     0x2b, 0x3e, 0x83, 0x8a, 0x1e, 0x87, 0x62, 0x95, 0xa7, 0x34, 0x83,
     0x1f, 0x2b, 0xa8, 0xd4, 0x45, 0x6c, 0x2b, 0xea, 0x12, 0x65, 0x2f,
@@ -37,7 +37,7 @@ static_assert(std::size(kTorClientComponentPublicKeySHA256) ==
               crypto::kSHA256Length);
 #elif BUILDFLAG(IS_LINUX)
 inline constexpr char kTorClientComponentName[] =
-    "Crux Tor Client Updater (Linux)";
+    "Brave Tor Client Updater (Linux)";
 #if defined(ARCH_CPU_ARM64)
 inline constexpr uint8_t kTorClientComponentPublicKeySHA256[32] = {
     0xce, 0xde, 0xb0, 0x5a, 0xe6, 0x73, 0xb0, 0xdd, 0x39, 0x54, 0x41,

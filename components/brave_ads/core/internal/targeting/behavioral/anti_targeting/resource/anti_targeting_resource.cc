@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -24,14 +24,14 @@ namespace {
 
 bool DoesRequireResourceForNewTabPageAds() {
   // Require resource only if:
-  // - New tab page ads are enabled and the user has joined Crux Rewards.
+  // - New tab page ads are enabled and the user has joined Brave Rewards.
   return UserHasJoinedBraveRewards() && IsNewTabPageAdsEnabled();
 }
 
 bool DoesRequireResource() {
   // Require resource only if:
-  // - New tab page ads are enabled and the user has joined Crux Rewards.
-  // - The user has joined Crux Rewards and notification ads are enabled.
+  // - New tab page ads are enabled and the user has joined Brave Rewards.
+  // - The user has joined Brave Rewards and notification ads are enabled.
   return DoesRequireResourceForNewTabPageAds() || IsNotificationAdsEnabled();
 }
 

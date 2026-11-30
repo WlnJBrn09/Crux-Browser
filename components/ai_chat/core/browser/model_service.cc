@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Crux Authors. All rights reserved.
+// Copyright (c) 2023 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -412,10 +412,10 @@ const std::vector<mojom::ModelPtr>& GetLeoModels() {
       models.push_back(std::move(model));
     }
 
-    // Crux Summary (Ocelot)
+    // Brave Summary (Ocelot)
     if (features::IsBraveSummaryModelEnabled()) {
       auto options = mojom::LeoModelOptions::New();
-      options->display_maker = "Crux";
+      options->display_maker = "Brave";
       options->name = "brave-summary";
       options->category = mojom::ModelCategory::SUMMARY;
       options->access = features::kFreemiumAvailable.Get()
@@ -426,7 +426,7 @@ const std::vector<mojom::ModelPtr>& GetLeoModels() {
 
       auto model = mojom::Model::New();
       model->key = "chat-brave-summary";
-      model->display_name = "Crux Ocelot";
+      model->display_name = "Brave Ocelot";
       model->vision_support = true;
       model->supports_tools = false;
       model->supported_capabilities = {

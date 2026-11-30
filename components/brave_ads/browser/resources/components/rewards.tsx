@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,7 +15,7 @@ import {
 import { MatchIcon } from './match_icon'
 import { TabHeader } from './tab_header'
 
-// There's no way to connect a Crux Rewards wallet on iOS, so the row would
+// There's no way to connect a Brave Rewards wallet on iOS, so the row would
 // always read "No" there regardless of Rewards state.
 // <if expr="is_ios">
 const WALLET_CONNECTION_SUPPORTED = false
@@ -91,7 +91,7 @@ export function Rewards() {
     <>
       <TabHeader
         title='Rewards'
-        description="Crux Rewards account state. This determines whether
+        description="Brave Rewards account state. This determines whether
           notification ads are served, and whether the user earns rewards
           for viewing notification and new tab page ads."
         onRefresh={actions.loadDiagnostics}

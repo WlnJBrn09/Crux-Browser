@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -29,7 +29,7 @@
 namespace brave_subscription {
 
 // Used on Android to conditionally inject the purchase token (via local
-// storage) for Crux VPN purchased on the Google Play Store. The Crux accounts
+// storage) for Brave VPN purchased on the Google Play Store. The Brave accounts
 // website will use this to link the purchase to a desktop credential.
 //
 // Implementation-wise, those methods will only resolve in a regular

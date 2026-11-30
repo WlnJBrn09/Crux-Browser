@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -102,13 +102,13 @@ void PromptForBraveOnDeviceSpeechModel(
 
 // Sends `kDictation` down upstream's SODA branch, as `kCommand`, in both
 // `Available` and `Install`. That branch is where `BraveSodaInstaller` installs
-// Crux's model, and both functions must take it, so that `available()` reads
+// Brave's model, and both functions must take it, so that `available()` reads
 // the language names that `install()` records for the origin. Otherwise
 // upstream refuses `kDictation` unless `kOnDeviceWebSpeechSmallExpertModel` is
-// enabled, and `install()` asks the optimization guide for a model Crux does
+// enabled, and `install()` asks the optimization guide for a model Brave does
 // not ship.
 //
-// Nothing Crux decides depends on it. Crux's policy answers `kCommand` and
+// Nothing Brave decides depends on it. Brave's policy answers `kCommand` and
 // `kDictation` alike, and `BraveSodaInstaller` installs one model for both.
 media::mojom::SpeechRecognitionQuality ToBraveOnDeviceSpeechQuality(
     media::mojom::SpeechRecognitionQuality quality) {
@@ -118,7 +118,7 @@ media::mojom::SpeechRecognitionQuality ToBraveOnDeviceSpeechQuality(
 }
 
 // Cancels `Install` in a Private, Tor or Guest profile. Otherwise prompts
-// before `Install` starts a download of Crux's model, and runs `Install` again
+// before `Install` starts a download of Brave's model, and runs `Install` again
 // once the user allows it. Returns true when it cancels or prompts, and only
 // then takes `callback`.
 // `frame_can_use_on_device_speech` is what the private
@@ -126,7 +126,7 @@ media::mojom::SpeechRecognitionQuality ToBraveOnDeviceSpeechQuality(
 // for a frame that upstream refuses.
 //
 // `quality` comes before `ToBraveOnDeviceSpeechQuality`. That is fine, because
-// this asks Crux's policy, not upstream's branches, and `Install` maps the
+// this asks Brave's policy, not upstream's branches, and `Install` maps the
 // quality again when it runs again.
 bool MaybePromptOrCancelBraveOnDeviceSpeechInstall(
     bool frame_can_use_on_device_speech,

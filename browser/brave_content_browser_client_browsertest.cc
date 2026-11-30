@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -453,7 +453,7 @@ IN_PROC_BROWSER_TEST_F(BraveContentBrowserClientTest, CheckExpectedExtensions) {
       registry->GetInstalledExtension(brave_extension_id);
   ASSERT_TRUE(brave_extension);
 
-  // Crux Extension background page should be disabled by default.
+  // Brave Extension background page should be disabled by default.
   EXPECT_FALSE(extensions::BackgroundInfo::HasBackgroundPage(brave_extension));
 }
 

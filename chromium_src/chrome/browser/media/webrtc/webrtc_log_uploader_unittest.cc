@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -19,7 +19,7 @@
 
 #include <chrome/browser/media/webrtc/webrtc_log_uploader_unittest.cc>
 
-// The upstream tests that upload or store logs are filtered out, as Crux's
+// The upstream tests that upload or store logs are filtered out, as Brave's
 // WebRtcLogUploader does neither. These tests cover what it does instead, under
 // a different fixture name so that the filter does not exclude them.
 

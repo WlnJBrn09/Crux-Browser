@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -16,7 +16,7 @@ class ExtensionMalwareBlocklist;
 }  // namespace extension_malware_blocklist
 #endif  // BUILDFLAG(ENABLE_EXTENSIONS)
 
-// Owns Crux's globally scoped feature controllers. It is a member of
+// Owns Brave's globally scoped feature controllers. It is a member of
 // GlobalFeatures, so it is also present when tests substitute their own
 // GlobalFeatures. Retrieve it via `GlobalFeatures::brave_global_features()`.
 class BraveGlobalFeatures {

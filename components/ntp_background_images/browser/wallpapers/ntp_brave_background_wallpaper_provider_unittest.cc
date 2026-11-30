@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -49,7 +49,7 @@ class NTPBraveBackgroundWallpaperProviderTest : public testing::Test {
     auto background_images_data = std::make_unique<NTPBackgroundImagesData>();
     background_images_data->backgrounds = {
         {base::FilePath(FILE_PATH_LITERAL("wallpaper.jpg")),
-         /*author=*/"Crux", /*link=*/"https://brave.com/"}};
+         /*author=*/"Brave", /*link=*/"https://brave.com/"}};
     background_images_service_->SetBackgroundImagesData(
         std::move(background_images_data));
     view_counter_model_->set_total_image_count(1);

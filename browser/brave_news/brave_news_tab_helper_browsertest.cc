@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -415,7 +415,7 @@ IN_PROC_BROWSER_TEST_F(BraveNewsTabHelperTest,
 }
 
 // Feeds which resolve to a local address can't be subscribed to from a page,
-// but the user can still add them themselves from the Crux News settings.
+// but the user can still add them themselves from the Brave News settings.
 // See https://github.com/brave/brave-browser/issues/56884.
 IN_PROC_BROWSER_TEST_F(BraveNewsTabHelperTest,
                        CantSubscribeToFeedsWhichResolveToLocalAddresses) {

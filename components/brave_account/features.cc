@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -28,7 +28,7 @@ bool IsBraveAccountEnabled() {
       ;
 }
 
-// Per-profile: "is Crux Account active for this profile?".
+// Per-profile: "is Brave Account active for this profile?".
 // Use for UI gating and other per-profile decisions. The result can differ
 // across profiles because dependent features (Email Aliases) consult a
 // per-profile pref.

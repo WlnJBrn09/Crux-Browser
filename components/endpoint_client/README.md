@@ -120,7 +120,7 @@ using LoginInit = BraveEndpoint<
 }  // namespace brave_account::endpoints
 ```
 
-The `BraveEndpoint<>` `template` simplifies defining endpoints for Crux
+The `BraveEndpoint<>` `template` simplifies defining endpoints for Brave
 services. It uses `brave_domains::GetServicesDomain()` under the hood to
 automatically resolve the service domain to the correct environment. It lives in
 its own `//brave/components/endpoint_client:brave_endpoint` target, so only
@@ -132,7 +132,7 @@ environment can be overridden per service domain prefix with
 `--env-<prefix>={dev,staging,prod}`, or globally with
 `--brave-services-env={dev,staging,prod}`.
 
-For non-Crux services, you can define an endpoint manually:
+For non-Brave services, you can define an endpoint manually:
 
 ```cpp
 struct MyEndpoint {

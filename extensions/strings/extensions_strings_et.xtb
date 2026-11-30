@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="et">
 <translation id="10146536653536065">Üksuse <ph name="EXTENSION_NAME"/> installimine</translation>
-<translation id="6654312501894761082">Muu arvutis olev programm lisas laienduse, mis võib muuta Crux'i tööd.
+<translation id="4060000472131076198">Muu arvutis olev programm lisas laienduse, mis võib muuta Crux'i tööd.
 
 <ph name="EXTENSION_NAME"/></translation>
 <translation id="1076698951459398590">Luba teema</translation>
 <translation id="1135328998467923690">Vale pakett: „<ph name="ERROR_CODE"/>”.</translation>
 <translation id="1140871961407805696">Keskkonna poole suunatud</translation>
-<translation id="7813580490378477695"><ph name="PARTNER_NAME"/> lisas laienduse, mis võib muuta Bravei tööpõhimõtteid.
+<translation id="1304024384020108574"><ph name="PARTNER_NAME"/> lisas laienduse, mis võib muuta Cruxi tööpõhimõtteid.
 
 <ph name="EXTENSION_NAME"/></translation>
 <translation id="1196338895211115272">Privaatvõtme eksportimine nurjus.</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">Saada</translation>
 <translation id="1485015260175968628">See võib nüüd:</translation>
 <translation id="1556537182262721003">Laienduste kataloogi ei õnnestunud profiili teisaldada.</translation>
-<translation id="3225882094369124157">Muu arvutis olev programm lisas teema, mis võib muuta Crux'i tööd.
+<translation id="3843142227356353479">Muu arvutis olev programm lisas teema, mis võib muuta Crux'i tööd.
 
 <ph name="EXTENSION_NAME"/></translation>
 <translation id="1610570795592207282">CSS-i „<ph name="RELATIVE_PATH"/>“ ei saanud skripti jaoks laadida.</translation>
@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">Luba rakendus</translation>
 <translation id="2350172092385603347">Lokaliseerimist kasutatakse, kuid parameetrit default_locale ei olnud manifestis määratud.</translation>
 <translation id="2576842806987913196">Selle nimega CRX-fail on juba olemas.</translation>
-<translation id="8808478386290700967">Crux Web Store</translation>
+<translation id="8808478386290700967">Brave Web Store</translation>
 <translation id="2678063897982469759">Luba uuesti</translation>
 <translation id="2743583586211388067">Juurdepääs sellele laiendusele on teie organisatsiooni laienduste riskieeskirjade alusel blokeeritud.</translation>
 <translation id="2766161002040448006">Küsi vanemalt</translation>
@@ -73,7 +73,7 @@
 <translation id="4633003931260532286">Laiendus nõuab üksust „<ph name="IMPORT_NAME"/>” minimaalse versiooniga „<ph name="IMPORT_VERSION"/>”, kuid installitud on ainult versioon „<ph name="INSTALLED_VERSION"/>”</translation>
 <translation id="4660476621274971848">Eeldatav versioon oli „<ph name="EXPECTED_VERSION"/>”, kuid versioon oli „<ph name="NEW_ID"/>”</translation>
 <translation id="471800408830181311">Privaatvõtit ei õnnestunud väljastada.</translation>
-<translation id="5792597703870189834">Paketti ei õnnestunud installida, sest utiliidiprotsess jooksis kokku. Taaskäivitage Crux ja proovige uuesti.</translation>
+<translation id="4697713332140986770">Paketti ei õnnestunud installida, sest utiliidiprotsess jooksis kokku. Taaskäivitage Crux ja proovige uuesti.</translation>
 <translation id="4988792151665380515">Avalikku võtit ei õnnestunud eksportida.</translation>
 <translation id="501057610015570208">Rakendus manifesti atribuudiga „kiosk_only” tuleb installida Chrome OS Flexi kioskirežiimis</translation>
 <translation id="5026754133087629784">Veebivaade: <ph name="WEBVIEW_TAG_NAME"/></translation>
@@ -84,7 +84,7 @@
 <translation id="5185386675596372454">Laienduse <ph name="EXTENSION_NAME"/> uusim versioon on keelatud, sest see nõuab rohkem õigusi.</translation>
 <translation id="5242724311594467048">Kas lubada laiendus „<ph name="EXTENSION_NAME"/>”?</translation>
 <translation id="5356315618422219272">Rakendusvaade: <ph name="APPVIEW_TAG_NAME"/></translation>
-<translation id="5267531627648004734">Eemalda Braveist</translation>
+<translation id="5886267760260165836">Eemalda Cruxist</translation>
 <translation id="5456409301717116725">Laiendus hõlmab võtmefaili „<ph name="KEY_PATH"/>”. See toiming ei ole soovitatav.</translation>
 <translation id="5485102783864353244">Lisa rakendus</translation>
 <translation id="5486326529110362464">Privaatvõtme sisendi väärtus peab olema olemas.</translation>
@@ -94,7 +94,7 @@
 <translation id="5972529113578162692">Selle seadme administraator nõuab laienduse <ph name="EXTENSION_NAME"/> installimist. Seda ei saa desinstallida.</translation>
 <translation id="6027032947578871493">Tundmatu toode <ph name="PRODUCT_ID"/> teenusepakkujalt <ph name="VENDOR_NAME"/> (seerianumber <ph name="SERIAL_NUMBER"/>)</translation>
 <translation id="6068932090455285721">Toode <ph name="PRODUCT_NAME"/> teenusepakkujalt <ph name="VENDOR_ID"/></translation>
-<translation id="3038354906709778538">Teine programm teie arvutis lisas rakenduse, mis võib muuta Bravei toimimist.
+<translation id="107190881526096622">Teine programm teie arvutis lisas rakenduse, mis võib muuta Cruxi toimimist.
 
 <ph name="EXTENSION_NAME"/></translation>
 <translation id="6220413761270491930">Viga laienduse laadimisel</translation>
@@ -121,7 +121,7 @@
 <translation id="8030852056903932865">Kinnita</translation>
 <translation id="8035920974645200807">Kasutaja poole suunatud</translation>
 <translation id="8047248493720652249">Laiendus ei saanud määrata allalaaditavale failile nimeks „<ph name="ATTEMPTED_FILENAME"/>”, sest teine laiendus (<ph name="EXTENSION_NAME"/>) määras teise failinime „<ph name="ACTUAL_FILENAME"/>”.</translation>
-<translation id="3009487527589249344">Crux märgistas laienduse „<ph name="EXTENSION_NAME"/>” pahatahtlikuks ja installimine blokeeriti</translation>
+<translation id="5020222997502215330">Crux märgistas laienduse „<ph name="EXTENSION_NAME"/>” pahatahtlikuks ja installimine blokeeriti</translation>
 <translation id="8284835137979141223"><ph name="PRODUCT_NAME"/> teenusepakkujalt <ph name="VENDOR_NAME"/></translation>
 <translation id="8353683614194668312">Rakendus saab teha järgmist.</translation>
 <translation id="8517576857589387417">Manifestifail puudub või ei ole seda võimalik lugeda</translation>

@@ -1,19 +1,19 @@
-/* A button title shown on the menu that presents the Crux News feature. */
-"ActionTitles.braveNews" = "Notícies de Crux";
+/* A button title shown on the menu that presents the Brave News feature. */
+"ActionTitles.braveNews" = "Notícies de Brave";
 
-/* A button title shown on the menu that opens a link to the Crux Talk feature. */
-"ActionTitles.braveTalk" = "Conversa de Crux";
+/* A button title shown on the menu that opens a link to the Brave Talk feature. */
+"ActionTitles.braveTalk" = "Conversa de Brave";
 
-/* A button title shown on the menu that presents the Crux Leo AI feature. */
+/* A button title shown on the menu that presents the Brave Leo AI feature. */
 "ActionTitles.leoAIChat" = "Xat IA";
 
-/* A button title shown on the menu that presents the Crux Playlist feature */
+/* A button title shown on the menu that presents the Brave Playlist feature */
 "ActionTitles.playlist" = "Llista de reproducció";
 
 /* A button title shown on the menu that when tapped lets the user print the page they're viewing */
 "ActionTitles.print" = "Imprimeix";
 
-/* A button title shown on the menu that presents the Crux Rewards feature. */
+/* A button title shown on the menu that presents the Brave Rewards feature. */
 "ActionTitles.rewards" = "Recompenses";
 
 /* A button title shown on the menu that when tapped lets the user share the current URL or document they're viewing */
@@ -22,7 +22,7 @@
 /* A button title shown on the menu that translates the page into a different language. */
 "ActionTitles.translate" = "Traduir pàgina";
 
-/* A button title shown on the menu that when tapped presents a Crux VPN paywall */
+/* A button title shown on the menu that when tapped presents a Brave VPN paywall */
 "ActionTitles.vpn" = "VPN";
 
 /* The title of a button that presents the settings screen */
@@ -53,7 +53,7 @@
 "BrowserMenu.resetToDefault" = "Restablir valors predeterminats";
 
 /* A message presented in a confirmation dialog explaining the destructive action of resetting the menu to its default state */
-"BrowserMenu.resetToDefaultDialogMessage" = "En restablir els valors predeterminats, perdràs totes les personalitzacions que hagis realitzat a Crux. Aquesta acció no es pot desfer. Segur que vols continuar?";
+"BrowserMenu.resetToDefaultDialogMessage" = "En restablir els valors predeterminats, perdràs totes les personalitzacions que hagis realitzat a Brave. Aquesta acció no es pot desfer. Segur que vols continuar?";
 
 /* A button title that when taps shows all actions that are hidden by default */
 "BrowserMenu.showAllButtonTitle" = "Mostrar tot…";

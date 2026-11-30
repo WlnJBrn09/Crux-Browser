@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -14,7 +14,7 @@
 
 namespace brave_account {
 
-// Encrypts/decrypts Crux Account data via `os_crypt_async::Encryptor`, with
+// Encrypts/decrypts Brave Account data via `os_crypt_async::Encryptor`, with
 // base64-encoded ciphertext so values can safely round-trip through prefs/JSON.
 // The encryptor is held by `raw_ref` and must outlive this instance.
 // `SetOSCryptCallbacksForTesting()` allows tests to stub the underlying

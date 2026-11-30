@@ -1,10 +1,10 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
 
 // Importing this module registers a mock BraveNewsController on `window` so
-// Storybook can render the Crux News frontend without a Mojo backend. It also
+// Storybook can render the Brave News frontend without a Mojo backend. It also
 // enables the FeedV2 feature flag and opts the configuration in, so the feed
 // actually loads. Import it (for its side effects) at the top of a story,
 // before anything that calls getBraveNewsController().
@@ -76,8 +76,8 @@ const items: FeedItemV2[] = [
     cluster: undefined,
     hero: {
       data: metadata(
-        'Crux News comes to the sidebar',
-        'Crux',
+        'Brave News comes to the sidebar',
+        'Brave',
         'Your personalized feed is now a click away, right inside the side panel.',
         12
       )

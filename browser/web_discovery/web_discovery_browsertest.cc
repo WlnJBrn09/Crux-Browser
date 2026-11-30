@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -59,7 +59,7 @@ IN_PROC_BROWSER_TEST_F(WebDiscoveryTest, InfobarAddedTest) {
   EXPECT_EQ(infobar.get(), infobar->content_view_->parent());
 }
 
-// Verifies that the WDP JS module loads without errors in the Crux Extension
+// Verifies that the WDP JS module loads without errors in the Brave Extension
 // background page. This catches webpack bundling regressions.
 IN_PROC_BROWSER_TEST_F(WebDiscoveryTest, ExtensionModuleLoads) {
   browser()->GetProfile()->GetPrefs()->SetBoolean(kWebDiscoveryEnabled, true);

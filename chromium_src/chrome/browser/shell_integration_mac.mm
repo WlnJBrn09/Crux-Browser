@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -35,7 +35,7 @@ namespace shell_integration {
 
 namespace {
 
-// Returns true if |identifier| is a Crux Origin bundle ID
+// Returns true if |identifier| is a Brave Origin bundle ID
 // (com.brave.Browser.origin or com.brave.Browser.origin.<channel>).
 bool IsBraveOriginBundleId(NSString* identifier) {
   return [identifier isEqualToString:@"com.brave.Browser.origin"] ||
@@ -43,7 +43,7 @@ bool IsBraveOriginBundleId(NSString* identifier) {
 }
 
 #if !BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
-// Returns true if |identifier| is a regular (non-Origin) Crux bundle ID
+// Returns true if |identifier| is a regular (non-Origin) Brave bundle ID
 // (com.brave.Browser or com.brave.Browser.<channel>, excluding Origin).
 bool IsRegularBraveBundleId(NSString* identifier) {
   return ([identifier isEqualToString:@"com.brave.Browser"] ||
@@ -52,10 +52,10 @@ bool IsRegularBraveBundleId(NSString* identifier) {
 }
 #endif
 
-// Returns true if |other_identifier| is another channel of the same Crux
+// Returns true if |other_identifier| is another channel of the same Brave
 // brand as |my_identifier|. Unlike upstream's IsAnotherChromeChannel() which
 // only compares the first 3 bundle ID components, this correctly distinguishes
-// between regular Crux and Crux Origin which share the "com.brave.Browser"
+// between regular Brave and Brave Origin which share the "com.brave.Browser"
 // prefix.
 bool IsAnotherBraveChannel(NSString* my_identifier,
                            NSString* other_identifier) {

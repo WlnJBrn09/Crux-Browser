@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -157,7 +157,7 @@ class OmniboxPromotionTest : public testing::Test {
 };
 
 // Promotion match should not be added for private profile.
-// Crux Search conversion promotions are suppressed in branded builds.
+// Brave Search conversion promotions are suppressed in branded builds.
 #if !BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
 TEST_F(OmniboxPromotionTest, ProfileTest) {
   base::test::ScopedFeatureList feature_list;

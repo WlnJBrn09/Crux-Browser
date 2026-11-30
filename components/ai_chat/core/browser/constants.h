@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -58,7 +58,7 @@ inline constexpr char kLeoRefreshPremiumSessionUrl[] =
 
 inline constexpr char kLeoStorageSupportUrl[] =
     "https://support.brave.app/hc/en-us/articles/"
-    "32663367857549-How-do-I-use-Chat-History-in-Crux-Leo";
+    "32663367857549-How-do-I-use-Chat-History-in-Brave-Leo";
 
 inline constexpr char kLeoBraveSearchSupportUrl[] =
     "https://support.brave.app/hc/en-us/articles/"

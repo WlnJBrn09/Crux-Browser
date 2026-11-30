@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Crux Authors. All rights reserved.
+// Copyright (c) 2021 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -79,7 +79,7 @@ mojo::StructPtr<EventType> CreateChangeEvent(
 }
 
 // After this much time has passed since first run, an automatically opted-in
-// user who has never used Crux News is opted back out.
+// user who has never used Brave News is opted back out.
 constexpr auto kNewUserOptInRevertDelay = base::Days(30);
 
 void MaybeUpdateNewUserOptIn(PrefService* prefs,
@@ -105,7 +105,7 @@ void MaybeUpdateNewUserOptIn(PrefService* prefs,
 
   prefs->SetBoolean(prefs::kBraveNewsOptInTrial, false);
 
-  // A non-null last session time means the user has actually used Crux News,
+  // A non-null last session time means the user has actually used Brave News,
   // so they should stay opted in.
   if (prefs->GetBoolean(prefs::kBraveNewsOptedIn) &&
       prefs->GetTime(p3a::prefs::kBraveNewsLastSessionTime).is_null()) {
@@ -574,7 +574,7 @@ void BraveNewsController::GetImageData(const GURL& padded_image_url,
     return;
   }
   // Use file ending to determine if response
-  // will contain (Crux's PrivateCDN) padding or
+  // will contain (Brave's PrivateCDN) padding or
   // be a direct image
   const auto file_name = padded_image_url.path();
   const std::string ending = ".pad";
@@ -770,7 +770,7 @@ void BraveNewsController::ConditionallyStartOrStopTimer() {
   // If the user has just enabled the feature for the first time,
   // make sure we're setup or migrated.
   MaybeInitPrefs();
-  // Refresh data on an interval only if Crux News is enabled
+  // Refresh data on an interval only if Brave News is enabled
   if (pref_manager_.IsEnabled()) {
     VLOG(1) << "STARTING TIMERS";
     if (!timer_feed_update_.IsRunning()) {
@@ -864,7 +864,7 @@ void BraveNewsController::OnNetworkChanged(
   }
 
   // Ensure publishers are fetched (this won't do anything if they are). This
-  // handles the case where Crux News is started with no network.
+  // handles the case where Brave News is started with no network.
   IN_ENGINE_FF(EnsurePublishersIsUpdating);
 }
 

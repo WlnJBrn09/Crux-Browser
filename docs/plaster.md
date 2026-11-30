@@ -1,6 +1,6 @@
 # 🩹 _Plaster_ and semantical patching
 
-_Plaster_ is an experimental tool being introduced in Crux to allow us to apply
+_Plaster_ is an experimental tool being introduced in Brave to allow us to apply
 changes to upstream sources files, by relying on regex transformations to search
 for patterns and apply substitutions.
 
@@ -16,7 +16,7 @@ for patterns and apply substitutions.
 The two traditional approaches to introduce changes to Chromium have been `git`
 patches (i.e. `patches/`), and language overrides (i.e. `chromium_src/`). The
 use of patches is in general avoided whenever possible, as they tend to easily
-run into conflicts when rebasing Crux onto a newer Chromium version. With
+run into conflicts when rebasing Brave onto a newer Chromium version. With
 language overrides, although more flexible than patches, they tend to be
 invisible in the source code target, hard to interpret, and lead to many cases
 of unintended replacements.
@@ -40,7 +40,7 @@ are supposed to match the path for the file being plastered.
 Each plaster file will be used to apply changes into a given source, and then
 generate a patch for the effected changes.
 
-For example, imagine you want to append Crux-specific entries to the upstream
+For example, imagine you want to append Brave-specific entries to the upstream
 `RequestType` enum in `components/permissions/request_type.h`. You would care
 about the following files.
 
@@ -52,7 +52,7 @@ about the following files.
 
 A plaster file is a YAML file that lists substitutions to be applied to the
 corresponding source, based on its path. The following plaster appends
-Crux-specific values to the upstream `RequestType` enum.
+Brave-specific values to the upstream `RequestType` enum.
 
 Creating the source file with `vscode`:
 
@@ -61,18 +61,18 @@ code rewrite/components/permissions/request_type.h.yaml
 ```
 
 We can use a regex that anchors on the enum's outer braces and on the existing
-`kMaxValue = <something>` line, and then inserts the Crux entries plus a new
+`kMaxValue = <something>` line, and then inserts the Brave entries plus a new
 `kMaxValue` just before the closing `}`:
 
 ```yaml
-# Copyright (c) 2026 The Crux Authors. All rights reserved.
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
 
 substitutions:
   - description: |
-      Append Crux-specific entries to `RequestType`
+      Append Brave-specific entries to `RequestType`
 
       This plaster is generic enough to guarantee that our entries are always last,
       and that they also become the new kMaxValue.
@@ -223,7 +223,7 @@ index 00000000000..bec88027991
 ```
 
 So at the end, you get a regular patch, and everything works as usual with how
-our Crux machinery handles patch files.
+our Brave machinery handles patch files.
 
 There is also `plaster check`, which is a dry-run mode of `plaster apply`.
 

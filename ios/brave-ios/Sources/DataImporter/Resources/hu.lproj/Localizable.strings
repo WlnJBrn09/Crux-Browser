@@ -17,7 +17,7 @@
 "importDataFileSelectorButtonTitle" = "Fájl kiválasztása...";
 
 /* The message of a Text on screen that explains to the user what type of data can be imported. */
-"importDataFileSelectorMessage" = "Importálja a könyvjelzőit, az előzményeket és egyéb böngészőadatait a Crux alkalmazásba.";
+"importDataFileSelectorMessage" = "Importálja a könyvjelzőit, az előzményeket és egyéb böngészőadatait a Brave alkalmazásba.";
 
 /* The title of the main screen that lets the user import data. The title is shown in the navigation bar. */
 "importDataFileSelectorNavigationTitle" = "Böngészési adatok importálása";
@@ -34,8 +34,8 @@
 /* The title shown on the import data screen when importing the data from the browser profile failed. */
 "importStateFailureTitle" = "Az importálás sikertelen volt";
 
-/* The title of the button on the import error screen when there is a conflict, that lets the user keep your existing Crux passwords. */
-"importStatePasswordConflictKeepExistingPasswordsTitle" = "Jelszavak megtartása a Crux-ből";
+/* The title of the button on the import error screen when there is a conflict, that lets the user keep your existing Brave passwords. */
+"importStatePasswordConflictKeepExistingPasswordsTitle" = "Jelszavak megtartása a Brave-ből";
 
 /* The title of the button on the import error screen when there is a conflict, that lets the user use the passwords that were imported, overwriting your existing passwords. */
 "importStatePasswordConflictKeepImportedPasswordsTitle" = "Jelszavak használata a Safariból";
@@ -50,7 +50,7 @@
 "importStateSuccessContinueTitle" = "Folytatás";
 
 /* The message shown on the import data screen when importing the data from the browser profile succeeded. */
-"importStateSuccessMessage" = "Az adatok importálása sikeresen megtörtént.\nKészen áll a Crux böngészés megkezdésére.";
+"importStateSuccessMessage" = "Az adatok importálása sikeresen megtörtént.\nKészen áll a Brave böngészés megkezdésére.";
 
 /* The title shown on the import data screen when importing the data from the browser profile succeeded. */
 "importStateSuccessTitle" = "Sikerült!";

@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -21,8 +21,8 @@ class WebContents;
 namespace brave_search {
 
 // Fetches search results from a backup search provider,
-// for use in Crux Search fallback mixing (GMix) and Web Discovery Project.
-// This class does not interact with Crux Search.
+// for use in Brave Search fallback mixing (GMix) and Web Discovery Project.
+// This class does not interact with Brave Search.
 //
 // Each request will use an OTR profile for temporarily storing cookies, etc.
 //

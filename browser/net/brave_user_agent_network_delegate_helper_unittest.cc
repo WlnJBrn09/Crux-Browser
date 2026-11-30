@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,13 +21,13 @@
 constexpr char kSecCHUAHeader[] = "Sec-CH-UA";
 constexpr char kSecCHUAFullVersionListHeader[] = "Sec-CH-UA-Full-Version-List";
 constexpr char kSecCHUABrave[] =
-    "\"Chromium\";v=\"140\", \"Crux\";v=\"140\", \"NotABrand\";v=\"99\"";
+    "\"Chromium\";v=\"140\", \"Brave\";v=\"140\", \"NotABrand\";v=\"99\"";
 constexpr char kSecCHUAGoogleChrome[] =
     "\"Chromium\";v=\"140\", \"Google Chrome\";v=\"140\", "
     "\"NotABrand\";v=\"99\"";
 constexpr char kSecCHUABraveFullVersionList[] =
     "\"Chromium\";v=\"140.0.0.0\", \"Not/A)Brand\";v=\"24.0.0.0\", "
-    "\"Crux\";v=\"140.0.0.0\"";
+    "\"Brave\";v=\"140.0.0.0\"";
 constexpr char kSecCHUAGoogleChromeFullVersionList[] =
     "\"Chromium\";v=\"140.0.0.0\", \"Not/A)Brand\";v=\"24.0.0.0\", "
     "\"Google Chrome\";v=\"140.0.0.0\"";
@@ -159,9 +159,9 @@ TYPED_TEST(BraveUserAgentNetworkDelegateHelperTest,
   ASSERT_TRUE(res.full_version_list_header_value.has_value());
   EXPECT_EQ(res.header_value.value(), "");
   EXPECT_EQ(res.full_version_list_header_value.value(), "");
-  EXPECT_THAT(*res.header_value, testing::Not(testing::HasSubstr("\"Crux\"")));
+  EXPECT_THAT(*res.header_value, testing::Not(testing::HasSubstr("\"Brave\"")));
   EXPECT_THAT(*res.full_version_list_header_value,
-              testing::Not(testing::HasSubstr("\"Crux\"")));
+              testing::Not(testing::HasSubstr("\"Brave\"")));
   EXPECT_THAT(*res.header_value,
               testing::Not(testing::HasSubstr("\"Google Chrome\"")));
   EXPECT_THAT(res.full_version_list_header_value.value(),

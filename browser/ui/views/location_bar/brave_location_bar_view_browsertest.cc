@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -236,7 +236,7 @@ IN_PROC_BROWSER_TEST_F(BraveLocationBarViewBrowserTest,
       brave_search_conversion::prefs::kDismissed));
 }
 
-// The Crux logo already stands for Shields in the location bar, so Crux
+// The Brave logo already stands for Shields in the location bar, so Brave
 // Search must keep the generic search icon rather than show its own favicon.
 IN_PROC_BROWSER_TEST_F(BraveLocationBarViewBrowserTest,
                        BraveSearchKeepsSearchVectorIconTest) {

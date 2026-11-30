@@ -1,4 +1,4 @@
- /* Copyright (c) 2019 The Crux Authors. All rights reserved.
+ /* Copyright (c) 2019 The Brave Authors. All rights reserved.
   * This Source Code Form is subject to the terms of the Mozilla Public
   * License, v. 2.0. If a copy of the MPL was not distributed with this file,
   * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,14 +21,14 @@ base::FilePath GetLocalizableBraveAppShortcutsSubdirName();
 
 namespace {
 constexpr char kBraveBrowserDevelopmentAppDirName[] =
-    "Crux Browser Development Apps.localized";
-constexpr char kBraveBrowserAppDirName[] = "Crux Browser Apps.localized";
+    "Brave Browser Development Apps.localized";
+constexpr char kBraveBrowserAppDirName[] = "Brave Browser Apps.localized";
 constexpr char kBraveBrowserBetaAppDirName[] =
-    "Crux Browser Beta Apps.localized";
+    "Brave Browser Beta Apps.localized";
 constexpr char kBraveBrowserDevAppDirName[] =
-    "Crux Browser Dev Apps.localized";
+    "Brave Browser Dev Apps.localized";
 constexpr char kBraveBrowserNightlyAppDirName[] =
-    "Crux Browser Nightly Apps.localized";
+    "Brave Browser Nightly Apps.localized";
 
 base::FilePath GetLocalizableBraveAppShortcutsSubdirName() {
   switch (chrome::GetChannel()) {

@@ -1,6 +1,6 @@
 {
   "metrics": {
-    "Crux.Uptime.BrowserOpenMinutes": {
+    "Brave.Uptime.BrowserOpenMinutes": {
       "ephemeral": true,
       "nebula": true,
       "constellation_only": false,
@@ -13,11 +13,11 @@
       "append_attributes": [
         "dtoi"
       ],
-      "activation_metric_name": "Crux.Core.LastUsage",
+      "activation_metric_name": "Brave.Core.LastUsage",
       "cadence": "express",
       "priority": true
     },
-    "Crux.Shields.UsageStatus": {
+    "Brave.Shields.UsageStatus": {
       "ephemeral": false,
       "nebula": false,
       "constellation_only": true,
@@ -25,7 +25,7 @@
       "record_activation_date": false,
       "cadence": "typical"
     },
-    "Crux.Rewards.WalletBalance": {
+    "Brave.Rewards.WalletBalance": {
       "attributes": [
         "answer_index",
         "unknown_attribute",
@@ -33,6 +33,6 @@
         "dtoi"
       ]
     },
-    "Crux.NonExistentMetric": {}
+    "Brave.NonExistentMetric": {}
   }
 } 

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -12,19 +12,19 @@
 #include "components/user_education/common/feature_promo/feature_promo_registry.h"
 #include "components/user_education/common/feature_promo/feature_promo_specification.h"
 
-// This override allows Crux to register its own in-product help features with
+// This override allows Brave to register its own in-product help features with
 // the user education system's feature promo registry.
 
 namespace {
 
-// Registers Crux-specific in-product help features.
+// Registers Brave-specific in-product help features.
 void MaybeRegisterBraveFeaturePromos(
     user_education::FeaturePromoRegistry& registry,
     Profile* profile) {
   using user_education::FeaturePromoSpecification;
   using user_education::HelpBubbleArrow;
 
-  // IPH for Crux Shields in Page Info.
+  // IPH for Brave Shields in Page Info.
   registry.RegisterFeature(std::move(
       FeaturePromoSpecification::CreateForToastPromo(
           feature_engagement::kIPHBraveShieldsInPageInfoFeature,
@@ -41,7 +41,7 @@ void MaybeRegisterBraveFeaturePromos(
 }  // namespace
 
 // BRAVE_MAYBE_REGISTER_CHROME_FEATURE_PROMOS is patched near the beginning of
-// MaybeRegisterChromeFeaturePromos, and allows us to register Crux-specific
+// MaybeRegisterChromeFeaturePromos, and allows us to register Brave-specific
 // in-product help features. Patching is necessary because the token
 // "MaybeRegisterChromeFeaturePromos" appears several times in the source file
 // in different contexts.

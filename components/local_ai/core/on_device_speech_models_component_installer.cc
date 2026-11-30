@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -59,7 +59,7 @@ const ComponentConfig& GetComponentConfig(OnDeviceSpeechModel model) {
                             0xac, 0xaa, 0x39, 0x3b, 0x03, 0xcd, 0xf1, 0x10,
                             0x04, 0x5e, 0xf9, 0x33, 0xf5, 0xe9, 0x6c, 0x4d},
       .install_dir = FILE_PATH_LITERAL("BraveOnDeviceSpeechModels"),
-      .name = "Crux On-Device Speech Models",
+      .name = "Brave On-Device Speech Models",
   };
   static constexpr ComponentConfig kMultilingualConfig = {
       .id = kOnDeviceSpeechMultilingualModelComponentId,
@@ -68,7 +68,7 @@ const ComponentConfig& GetComponentConfig(OnDeviceSpeechModel model) {
                             0x49, 0xe0, 0xcc, 0xf8, 0x75, 0x76, 0x26, 0x41,
                             0xcd, 0xaf, 0xbf, 0x64, 0xfb, 0x20, 0xfe, 0x70},
       .install_dir = FILE_PATH_LITERAL("BraveOnDeviceSpeechMultilingualModels"),
-      .name = "Crux On-Device Speech Multilingual Models",
+      .name = "Brave On-Device Speech Multilingual Models",
   };
   switch (model) {
     case OnDeviceSpeechModel::kEnglish:
@@ -303,7 +303,7 @@ class ModelComponentRegistrar : public component_updater::ServiceObserver {
   scoped_refptr<component_updater::ComponentInstaller> installer_;
 };
 
-// Singleton holding the registrar of each of Crux's on-device speech
+// Singleton holding the registrar of each of Brave's on-device speech
 // recognition models.
 class OnDeviceSpeechModelsComponentRegistrar {
  public:

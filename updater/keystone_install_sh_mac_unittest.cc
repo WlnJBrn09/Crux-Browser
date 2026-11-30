@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -14,7 +14,7 @@
 
 namespace {
 
-// keystone_install_sh_mac_test.py contains behavioral tests for Crux's
+// keystone_install_sh_mac_test.py contains behavioral tests for Brave's
 // customizations to chrome/installer/mac/keystone_install.sh. Run it as a
 // subprocess and fail if any of its Python tests fail.
 TEST(KeystoneInstallShTest, RunTestScript) {

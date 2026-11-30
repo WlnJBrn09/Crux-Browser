@@ -1,16 +1,16 @@
-/* The subtitle of the screen that explains how to add Crux to the iOS dock */
-"focusOnboarding.addToDockScreenDescription" = "Sentuh dan tahan ikon Crux, kemudian seret ke dok anda untuk akses pantas.";
+/* The subtitle of the screen that explains how to add Brave to the iOS dock */
+"focusOnboarding.addToDockScreenDescription" = "Sentuh dan tahan ikon Brave, kemudian seret ke dok anda untuk akses pantas.";
 
-/* The title of the screen that explains how to add Crux to the iOS dock */
-"focusOnboarding.addToDockScreenTitle" = "Tambah Crux ke Dok Anda";
+/* The title of the screen that explains how to add Brave to the iOS dock */
+"focusOnboarding.addToDockScreenTitle" = "Tambah Brave ke Dok Anda";
 
 /* The title of the button that changes the screen to next */
 "focusOnboarding.continueButtonTitle" = "Teruskan";
 
-/* The subtitle of the screen that requests user to set Crux as default */
-"focusOnboarding.defaultBrowserScreenDescription" = "Tetapkan Crux sebagai penyemak imbas lalai anda hari ini.";
+/* The subtitle of the screen that requests user to set Brave as default */
+"focusOnboarding.defaultBrowserScreenDescription" = "Tetapkan Brave sebagai penyemak imbas lalai anda hari ini.";
 
-/* The title of the screen that requests user to set Crux as default */
+/* The title of the screen that requests user to set Brave as default */
 "focusOnboarding.defaultBrowserScreenTitle" = "Dapatkan Sekatan Iklan Dengan Setiap Laman yang Anda Lawati";
 
 /* The title of the button that dismisses the add-to-dock explainer opened from Settings */
@@ -29,10 +29,10 @@
 "focusOnboarding.p3aScreenDescription" = "Beritahu kami tentang ciri yang paling anda nikmati.";
 
 /* The title of the screen which asks user to enable privacy preserving analytics. */
-"focusOnboarding.p3aScreenTitle" = "Jadikan Crux Lebih Baik";
+"focusOnboarding.p3aScreenTitle" = "Jadikan Brave Lebih Baik";
 
 /* The description shown below the toggle for enabling privacy preserving analytics. */
-"focusOnboarding.p3aToggleDescription" = "Kongsikan cerapan produk yang bersifat peribadi dan tanpa nama sepenuhnya tentang jenis ciri yang digunakan oleh pengguna Crux.";
+"focusOnboarding.p3aToggleDescription" = "Kongsikan cerapan produk yang bersifat peribadi dan tanpa nama sepenuhnya tentang jenis ciri yang digunakan oleh pengguna Brave.";
 
 /* The title of the toggle that allows the user to enable/disable the privacy preserving analytics. */
 "focusOnboarding.p3aToggleTitle" = "Cerapan produk peribadi";

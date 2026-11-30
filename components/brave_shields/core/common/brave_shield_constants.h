@@ -1,4 +1,4 @@
-// Copyright (c) 2019 The Crux Authors. All rights reserved.
+// Copyright (c) 2019 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -124,7 +124,7 @@ inline constexpr char kAdblockOnlySupplementalListUuid[] =
     "61C6046C-B040-4CE4-8C8E-F3E8F316AA72";
 
 inline constexpr char kAdBlockResourceComponentName[] =
-    "Crux Ad Block Resources Library";
+    "Brave Ad Block Resources Library";
 inline constexpr uint8_t kAdBlockResourceComponentPublicKeySHA256[32] = {
     0xc5, 0x33, 0x81, 0xc1, 0xbc, 0x12, 0x2f, 0x03, 0x5d, 0x36, 0x0a,
     0x8e, 0xfc, 0xc7, 0x41, 0xef, 0xc6, 0x97, 0x1a, 0x07, 0x29, 0x1c,
@@ -133,7 +133,7 @@ static_assert(std::size(kAdBlockResourceComponentPublicKeySHA256) ==
               crypto::kSHA256Length);
 
 inline constexpr char kAdBlockFilterListCatalogComponentName[] =
-    "Crux Ad Block List Catalog";
+    "Brave Ad Block List Catalog";
 inline constexpr uint8_t kAdBlockFilterListCatalogComponentPublicKeySHA256[32] =
     {0x6a, 0x1e, 0x0e, 0xbf, 0xef, 0xab, 0x76, 0xfb, 0x70, 0x08, 0x1e,
      0x89, 0xda, 0xbe, 0x6c, 0x12, 0xd2, 0x32, 0x31, 0x85, 0xec, 0x24,
@@ -142,9 +142,9 @@ static_assert(std::size(kAdBlockFilterListCatalogComponentPublicKeySHA256) ==
               crypto::kSHA256Length);
 
 inline constexpr char kCookieListEnabledHistogram[] =
-    "Crux.Shields.CookieListEnabled";
+    "Brave.Shields.CookieListEnabled";
 inline constexpr char kCookieListPromptHistogram[] =
-    "Crux.Shields.CookieListPrompt";
+    "Brave.Shields.CookieListPrompt";
 
 // The list of UUIDs of filter lists that will be loaded by AdBlockOnlyMode.
 inline constexpr auto kAdblockOnlyModeFilterListUUIDs =

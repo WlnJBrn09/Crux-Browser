@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -23,7 +23,7 @@ inline constexpr char kHistoryEmbeddingsEnabledProfiles[] =
     "brave.local_ai.history_embeddings_enabled_profiles";
 
 // Local-state-scoped: umbrella master switch for all local AI features.
-// Surfaced as the Crux Origin Settings "Local AI" toggle. When false,
+// Surfaced as the Brave Origin Settings "Local AI" toggle. When false,
 // every local AI surface (history embeddings UI, the brave-history-embeddings
 // chrome://flags entry, the EmbeddingGemma model component install, ...) is
 // dormant regardless of the per-profile toggle.

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -19,7 +19,7 @@ namespace content {
 class RenderFrameHost;
 }  // namespace content
 
-// Headless HID chooser for Crux Wallet WebUI. Creates a standard
+// Headless HID chooser for Brave Wallet WebUI. Creates a standard
 // HidChooserController and subscribes as its View. When
 // OnOptionsInitialized fires, auto-selects the first Ledger device
 // without showing a picker dialog. Only accepts requestDevice calls from

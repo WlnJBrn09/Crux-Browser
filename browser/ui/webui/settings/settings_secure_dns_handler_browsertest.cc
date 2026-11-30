@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -153,7 +153,7 @@ class BraveSecureDnsHandlerTest : public InProcessBrowserTest {
 // If an install is considered managed (one or more policies in place),
 // Chromium will disable the secure DNS feature (set to `off`). This was
 // intentionally done upstream to let the administrator control the policy.
-// Crux removes this restriction. Managed or not, the value can be modified.
+// Brave removes this restriction. Managed or not, the value can be modified.
 IN_PROC_BROWSER_TEST_F(BraveSecureDnsHandlerTest, OtherPoliciesSet) {
   policy::PolicyMap policy_map;
   SetPolicyForPolicyKey(&policy_map, policy::key::kIncognitoModeAvailability,

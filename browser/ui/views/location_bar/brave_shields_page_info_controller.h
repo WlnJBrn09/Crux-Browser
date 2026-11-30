@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -13,7 +13,7 @@
 
 class LocationIconView;
 
-// Controller that listens for Crux Shields events for the current active tab
+// Controller that listens for Brave Shields events for the current active tab
 // and opens the Page Info bubble when appropriate.
 class BraveShieldsPageInfoController
     : public brave_shields::BraveShieldsTabHelper::Observer,

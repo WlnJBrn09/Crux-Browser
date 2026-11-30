@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -35,7 +35,7 @@ constexpr char kDDGBannerCTriggeredKey[] = "ddg_banner_c.triggered";
 constexpr char kDDGBannerDShownKey[] = "ddg_banner_d.shown";
 constexpr char kDDGBannerDTriggeredKey[] = "ddg_banner_d.triggered";
 
-constexpr char kSwitchSearchEngineMetric[] = "Crux.Search.SwitchEngine";
+constexpr char kSwitchSearchEngineMetric[] = "Brave.Search.SwitchEngine";
 
 constexpr int kMaxStoredQueryCount = 41;
 constexpr int kQueriesBeforeChurnBuckets[] = {0, 1, 2, 5, 10, 20, 40};
@@ -145,13 +145,13 @@ void UpdateHistograms(PrefService* prefs) {
         action_statuses.FindBoolByDottedPath(triggered_key_name)
             .value_or(false);
 
-    // 0 = have not triggered promo, have not made Crux default via SERP
-    // 1 = have triggered promo, have not made Crux default via SERP
+    // 0 = have not triggered promo, have not made Brave default via SERP
+    // 1 = have triggered promo, have not made Brave default via SERP
     int answer = promo_triggered;
 
     if (default_engine_triggered) {
-      // 2 = have not triggered promo, have made Crux default via SERP
-      // 3 = have triggered promo, have made Crux default via SERP
+      // 2 = have not triggered promo, have made Brave default via SERP
+      // 3 = have triggered promo, have made Brave default via SERP
       answer += 2;
     }
 

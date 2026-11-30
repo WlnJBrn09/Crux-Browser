@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -2280,7 +2280,7 @@ TEST_F(EthereumProviderImplUnitTest, AccountsChangedEvent) {
   observer_->Reset();
 
   // Does not fire for a different origin that has no permissions
-  Navigate(GURL("https://crux.browser"));
+  Navigate(GURL("https://bravesoftware.com"));
   AddEthereumPermission(account_1->account_id);
   ASSERT_TRUE(WaitForAccountsChanged());
   observer_->Reset();
@@ -2693,7 +2693,7 @@ TEST_F(EthereumProviderImplUnitTest, SignMessageHardware) {
 TEST_F(EthereumProviderImplUnitTest, SwitchEthereumChain) {
   // CreateWallet();
   CreateBraveWalletTabHelper();
-  Navigate(GURL("https://crux.browser"));
+  Navigate(GURL("https://bravesoftware.com"));
   brave_wallet_tab_helper()->SetSkipDelegateForTesting(true);
   mojom::ProviderError error = mojom::ProviderError::kUnknown;
   std::string error_message;
@@ -2759,7 +2759,7 @@ TEST_F(EthereumProviderImplUnitTest, SwitchEthereumChain) {
 TEST_F(EthereumProviderImplUnitTest,
        SwitchEthereumChainCustomNetworkRemovedWhilePending) {
   CreateBraveWalletTabHelper();
-  Navigate(GURL("https://crux.browser"));
+  Navigate(GURL("https://bravesoftware.com"));
   brave_wallet_tab_helper()->SetSkipDelegateForTesting(true);
 
   std::string chain_id = "0x123";
@@ -2802,7 +2802,7 @@ TEST_F(EthereumProviderImplUnitTest,
 
 TEST_F(EthereumProviderImplUnitTest, AddEthereumChainSwitchesForInactive) {
   CreateBraveWalletTabHelper();
-  Navigate(GURL("https://crux.browser"));
+  Navigate(GURL("https://bravesoftware.com"));
   brave_wallet_tab_helper()->SetSkipDelegateForTesting(true);
 
   // AddEthereumChain switches for already added networks

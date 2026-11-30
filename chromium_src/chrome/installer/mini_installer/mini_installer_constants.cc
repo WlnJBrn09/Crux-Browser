@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -61,26 +61,26 @@ const wchar_t kUninstallRegistryValue[] = L"UninstallString";
 #if defined(OFFICIAL_BUILD)
 // The path to the key containing each app's Clients registry key. The trailing
 // slash is required.
-const wchar_t kClientsKeyBase[] = L"Software\\CruxBrowser\\Update\\Clients\\";
+const wchar_t kClientsKeyBase[] = L"Software\\BraveSoftware\\Update\\Clients\\";
 // The path to the key containing each app's Client State registry key. The
 // trailing slash is required.
 const wchar_t kClientStateKeyBase[] =
-    L"Software\\CruxBrowser\\Update\\ClientState\\";
+    L"Software\\BraveSoftware\\Update\\ClientState\\";
 // The path to the key in which kCleanupRegistryValue is found.
 const wchar_t kCleanupRegistryKey[] =
-    L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Crux";
+    L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Brave";
 #else
 
 // The product name in the strings below must be the same as kProductPathName.
 
 // The path to the key containing each app's Clients registry key.
 // No trailing slash on this one because the app's GUID is not appended.
-const wchar_t kClientsKeyBase[] = L"Software\\Crux-Browser-Development";
+const wchar_t kClientsKeyBase[] = L"Software\\Brave-Browser-Development";
 // The path to the key containing each app's Client State registry key.
 // No trailing slash on this one because the app's GUID is not appended.
-const wchar_t kClientStateKeyBase[] = L"Software\\Crux-Browser-Development";
+const wchar_t kClientStateKeyBase[] = L"Software\\Brave-Browser-Development";
 // The path to the key in which kCleanupRegistryValue is found.
-const wchar_t kCleanupRegistryKey[] = L"Software\\Crux-Browser-Development";
+const wchar_t kCleanupRegistryKey[] = L"Software\\Brave-Browser-Development";
 
 #endif
 

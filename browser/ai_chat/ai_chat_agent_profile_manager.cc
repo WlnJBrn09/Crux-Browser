@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -68,7 +68,7 @@ void AIChatAgentProfileManager::OnProfileAdded(Profile* profile) {
     return;
   }
 
-  // Crux Origin manages AI Chat as a profile-scoped policy that might default
+  // Brave Origin manages AI Chat as a profile-scoped policy that might default
   // to disabled for newly-created profiles. The agent profile is only ever
   // opened from a source profile that already has AI Chat enabled, so ensure AI
   // Chat is enabled for the agent profile here. This runs every time the agent

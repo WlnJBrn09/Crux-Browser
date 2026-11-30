@@ -1,4 +1,4 @@
-/* Copyright (c) 2018 The Crux Authors. All rights reserved.
+/* Copyright (c) 2018 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -19,7 +19,7 @@ void BraveUnitTestSuite::Initialize() {
   // When ChromeExtensionsBrowserClient is initialized, it needs
   install_static::InitializeProductDetailsForPrimaryModule();
 #endif
-  // This will also add Crux resources bundle via chromium_src override.
+  // This will also add Brave resources bundle via chromium_src override.
   ChromeUnitTestSuite::Initialize();
 
 }

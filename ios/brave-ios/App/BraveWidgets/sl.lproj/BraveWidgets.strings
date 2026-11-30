@@ -32,7 +32,7 @@
 "AGMpus" = "Konfiguracija bližnjic";
 
 /* (No Comment) */
-"bUHTuL" = "Vprašaj Crux";
+"bUHTuL" = "Vprašaj Brave";
 
 /* (No Comment) */
 "bUXzTx" = "Vrsta statistike";
@@ -47,16 +47,16 @@
 "e13lS3-0W40Cl" = "Samo da potrdi, ste hoteli »Nov zavihek«?";
 
 /* (No Comment) */
-"e13lS3-bUHTuL" = "Samo da potrdi, ste hoteli »Vprašaj Crux«?";
+"e13lS3-bUHTuL" = "Samo da potrdi, ste hoteli »Vprašaj Brave«?";
 
 /* (No Comment) */
 "e13lS3-crhbMy" = "Samo da potrdi, ste hoteli »Zaznamke«?";
 
 /* (No Comment) */
-"e13lS3-FGO5qW" = "Samo da potrdi, ste hoteli »Crux Seznam predvajanja«?";
+"e13lS3-FGO5qW" = "Samo da potrdi, ste hoteli »Brave Seznam predvajanja«?";
 
 /* (No Comment) */
-"e13lS3-jXiFQY" = "Samo da potrdi, ste hoteli »Crux Denarnica«?";
+"e13lS3-jXiFQY" = "Samo da potrdi, ste hoteli »Brave Denarnica«?";
 
 /* (No Comment) */
 "e13lS3-nthxSL" = "Samo da potrdi, ste hoteli »Prenosi«?";
@@ -77,7 +77,7 @@
 "e13lS3-vs094F" = "Samo da potrdi, ste hoteli »Nov zasebni zavihek«?";
 
 /* (No Comment) */
-"e13lS3-XCyA8c" = "Samo da potrdi, ste hoteli »Crux Novice«?";
+"e13lS3-XCyA8c" = "Samo da potrdi, ste hoteli »Brave Novice«?";
 
 /* (No Comment) */
 "e13lS3-Y7TWy8" = "Samo da potrdi, ste hoteli »Iskanje«?";
@@ -89,16 +89,16 @@
 "EvESs0-0W40Cl" = "Samo da potrdi, ste hoteli »Nov zavihek«?";
 
 /* (No Comment) */
-"EvESs0-bUHTuL" = "Samo da potrdi, ste hoteli »Vprašaj Crux«?";
+"EvESs0-bUHTuL" = "Samo da potrdi, ste hoteli »Vprašaj Brave«?";
 
 /* (No Comment) */
 "EvESs0-crhbMy" = "Samo da potrdi, ste hoteli »Zaznamke«?";
 
 /* (No Comment) */
-"EvESs0-FGO5qW" = "Samo da potrdi, ste hoteli »Crux Seznam predvajanja«?";
+"EvESs0-FGO5qW" = "Samo da potrdi, ste hoteli »Brave Seznam predvajanja«?";
 
 /* (No Comment) */
-"EvESs0-jXiFQY" = "Samo da potrdi, ste hoteli »Crux Denarnica«?";
+"EvESs0-jXiFQY" = "Samo da potrdi, ste hoteli »Brave Denarnica«?";
 
 /* (No Comment) */
 "EvESs0-nthxSL" = "Samo da potrdi, ste hoteli »Prenosi«?";
@@ -119,13 +119,13 @@
 "EvESs0-vs094F" = "Samo da potrdi, ste hoteli »Nov zasebni zavihek«?";
 
 /* (No Comment) */
-"EvESs0-XCyA8c" = "Samo da potrdi, ste hoteli »Crux Novice«?";
+"EvESs0-XCyA8c" = "Samo da potrdi, ste hoteli »Brave Novice«?";
 
 /* (No Comment) */
 "EvESs0-Y7TWy8" = "Samo da potrdi, ste hoteli »Iskanje«?";
 
 /* (No Comment) */
-"FGO5qW" = "Seznam predvajanja Crux";
+"FGO5qW" = "Seznam predvajanja Brave";
 
 /* (No Comment) */
 "gpCwrM" = "Konfiguracija statistike";
@@ -140,22 +140,22 @@
 "joEZJM" = "#2";
 
 /* (No Comment) */
-"jXiFQY" = "Denarnica Crux";
+"jXiFQY" = "Denarnica Brave";
 
 /* (No Comment) */
 "L1fziM-0W40Cl" = "Obstaja ${count} možnosti, ki se ujemajo z »Nov zavihek«.";
 
 /* (No Comment) */
-"L1fziM-bUHTuL" = "Obstaja ${count} možnosti, ki se ujemajo z »Vprašaj Crux«.";
+"L1fziM-bUHTuL" = "Obstaja ${count} možnosti, ki se ujemajo z »Vprašaj Brave«.";
 
 /* (No Comment) */
 "L1fziM-crhbMy" = "Obstaja ${count} možnosti, ki se ujemajo z »Zaznamke«.";
 
 /* (No Comment) */
-"L1fziM-FGO5qW" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Seznam predvajanja«.";
+"L1fziM-FGO5qW" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Seznam predvajanja«.";
 
 /* (No Comment) */
-"L1fziM-jXiFQY" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Denarnica«.";
+"L1fziM-jXiFQY" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Denarnica«.";
 
 /* (No Comment) */
 "L1fziM-nthxSL" = "Obstaja ${count} možnosti, ki se ujemajo z »Prenosi«.";
@@ -176,7 +176,7 @@
 "L1fziM-vs094F" = "Obstaja ${count} možnosti, ki se ujemajo z »Nov zasebni zavihek«.";
 
 /* (No Comment) */
-"L1fziM-XCyA8c" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Novice«.";
+"L1fziM-XCyA8c" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Novice«.";
 
 /* (No Comment) */
 "L1fziM-Y7TWy8" = "Obstaja ${count} možnosti, ki se ujemajo z »Iskanje«.";
@@ -197,16 +197,16 @@
 "r2EI05-0W40Cl" = "Samo da potrdi, ste hoteli »Nov zavihek«?";
 
 /* (No Comment) */
-"r2EI05-bUHTuL" = "Samo da potrdi, ste hoteli »Vprašaj Crux«?";
+"r2EI05-bUHTuL" = "Samo da potrdi, ste hoteli »Vprašaj Brave«?";
 
 /* (No Comment) */
 "r2EI05-crhbMy" = "Samo da potrdi, ste hoteli »Zaznamke«?";
 
 /* (No Comment) */
-"r2EI05-FGO5qW" = "Samo da potrdi, ste hoteli »Crux Seznam predvajanja«?";
+"r2EI05-FGO5qW" = "Samo da potrdi, ste hoteli »Brave Seznam predvajanja«?";
 
 /* (No Comment) */
-"r2EI05-jXiFQY" = "Samo da potrdi, ste hoteli »Crux Denarnica«?";
+"r2EI05-jXiFQY" = "Samo da potrdi, ste hoteli »Brave Denarnica«?";
 
 /* (No Comment) */
 "r2EI05-nthxSL" = "Samo da potrdi, ste hoteli »Prenosi«?";
@@ -227,7 +227,7 @@
 "r2EI05-vs094F" = "Samo da potrdi, ste hoteli »Nov zasebni zavihek«?";
 
 /* (No Comment) */
-"r2EI05-XCyA8c" = "Samo da potrdi, ste hoteli »Crux Novice«?";
+"r2EI05-XCyA8c" = "Samo da potrdi, ste hoteli »Brave Novice«?";
 
 /* (No Comment) */
 "r2EI05-Y7TWy8" = "Samo da potrdi, ste hoteli »Iskanje«?";
@@ -245,16 +245,16 @@
 "tNCrcE-0W40Cl" = "Obstaja ${count} možnosti, ki se ujemajo z »Nov zavihek«.";
 
 /* (No Comment) */
-"tNCrcE-bUHTuL" = "Obstaja ${count} možnosti, ki se ujemajo z »Vprašaj Crux«.";
+"tNCrcE-bUHTuL" = "Obstaja ${count} možnosti, ki se ujemajo z »Vprašaj Brave«.";
 
 /* (No Comment) */
 "tNCrcE-crhbMy" = "Obstaja ${count} možnosti, ki se ujemajo z »Zaznamke«.";
 
 /* (No Comment) */
-"tNCrcE-FGO5qW" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Seznam predvajanja«.";
+"tNCrcE-FGO5qW" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Seznam predvajanja«.";
 
 /* (No Comment) */
-"tNCrcE-jXiFQY" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Denarnica«.";
+"tNCrcE-jXiFQY" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Denarnica«.";
 
 /* (No Comment) */
 "tNCrcE-nthxSL" = "Obstaja ${count} možnosti, ki se ujemajo z »Prenosi«.";
@@ -275,7 +275,7 @@
 "tNCrcE-vs094F" = "Obstaja ${count} možnosti, ki se ujemajo z »Nov zasebni zavihek«.";
 
 /* (No Comment) */
-"tNCrcE-XCyA8c" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Novice«.";
+"tNCrcE-XCyA8c" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Novice«.";
 
 /* (No Comment) */
 "tNCrcE-Y7TWy8" = "Obstaja ${count} možnosti, ki se ujemajo z »Iskanje«.";
@@ -287,16 +287,16 @@
 "TxuMja-0W40Cl" = "Obstaja ${count} možnosti, ki se ujemajo z »Nov zavihek«.";
 
 /* (No Comment) */
-"TxuMja-bUHTuL" = "Obstaja ${count} možnosti, ki se ujemajo z »Vprašaj Crux«.";
+"TxuMja-bUHTuL" = "Obstaja ${count} možnosti, ki se ujemajo z »Vprašaj Brave«.";
 
 /* (No Comment) */
 "TxuMja-crhbMy" = "Obstaja ${count} možnosti, ki se ujemajo z »Zaznamke«.";
 
 /* (No Comment) */
-"TxuMja-FGO5qW" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Seznam predvajanja«.";
+"TxuMja-FGO5qW" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Seznam predvajanja«.";
 
 /* (No Comment) */
-"TxuMja-jXiFQY" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Denarnica«.";
+"TxuMja-jXiFQY" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Denarnica«.";
 
 /* (No Comment) */
 "TxuMja-nthxSL" = "Obstaja ${count} možnosti, ki se ujemajo z »Prenosi«.";
@@ -317,7 +317,7 @@
 "TxuMja-vs094F" = "Obstaja ${count} možnosti, ki se ujemajo z »Nov zasebni zavihek«.";
 
 /* (No Comment) */
-"TxuMja-XCyA8c" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Novice«.";
+"TxuMja-XCyA8c" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Novice«.";
 
 /* (No Comment) */
 "TxuMja-Y7TWy8" = "Obstaja ${count} možnosti, ki se ujemajo z »Iskanje«.";
@@ -344,7 +344,7 @@
 "xcI3h9" = "Oglasi blokirani";
 
 /* (No Comment) */
-"XCyA8c" = "Crux novice";
+"XCyA8c" = "Brave novice";
 
 /* (No Comment) */
 "XkwBGY" = "Konfiguracija bližnjice zaslona za zaklepanje";
@@ -356,16 +356,16 @@
 "YQiQuz-0W40Cl" = "Samo da potrdi, ste hoteli »Nov zavihek«?";
 
 /* (No Comment) */
-"YQiQuz-bUHTuL" = "Samo da potrdi, ste hoteli »Vprašaj Crux«?";
+"YQiQuz-bUHTuL" = "Samo da potrdi, ste hoteli »Vprašaj Brave«?";
 
 /* (No Comment) */
 "YQiQuz-crhbMy" = "Samo da potrdi, ste hoteli »Zaznamke«?";
 
 /* (No Comment) */
-"YQiQuz-FGO5qW" = "Samo da potrdi, ste hoteli »Crux Seznam predvajanja«?";
+"YQiQuz-FGO5qW" = "Samo da potrdi, ste hoteli »Brave Seznam predvajanja«?";
 
 /* (No Comment) */
-"YQiQuz-jXiFQY" = "Samo da potrdi, ste hoteli »Crux Denarnica«?";
+"YQiQuz-jXiFQY" = "Samo da potrdi, ste hoteli »Brave Denarnica«?";
 
 /* (No Comment) */
 "YQiQuz-nthxSL" = "Samo da potrdi, ste hoteli »Prenosi«?";
@@ -386,7 +386,7 @@
 "YQiQuz-vs094F" = "Samo da potrdi, ste hoteli »Nov zasebni zavihek«?";
 
 /* (No Comment) */
-"YQiQuz-XCyA8c" = "Samo da potrdi, ste hoteli »Crux Novice«?";
+"YQiQuz-XCyA8c" = "Samo da potrdi, ste hoteli »Brave Novice«?";
 
 /* (No Comment) */
 "YQiQuz-Y7TWy8" = "Samo da potrdi, ste hoteli »Iskanje«?";
@@ -395,16 +395,16 @@
 "z517nu-0W40Cl" = "Obstaja ${count} možnosti, ki se ujemajo z »Nov zavihek«.";
 
 /* (No Comment) */
-"z517nu-bUHTuL" = "Obstaja ${count} možnosti, ki se ujemajo z »Vprašaj Crux«.";
+"z517nu-bUHTuL" = "Obstaja ${count} možnosti, ki se ujemajo z »Vprašaj Brave«.";
 
 /* (No Comment) */
 "z517nu-crhbMy" = "Obstaja ${count} možnosti, ki se ujemajo z »Zaznamke«.";
 
 /* (No Comment) */
-"z517nu-FGO5qW" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Seznam predvajanja«.";
+"z517nu-FGO5qW" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Seznam predvajanja«.";
 
 /* (No Comment) */
-"z517nu-jXiFQY" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Denarnica«.";
+"z517nu-jXiFQY" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Denarnica«.";
 
 /* (No Comment) */
 "z517nu-nthxSL" = "Obstaja ${count} možnosti, ki se ujemajo z »Prenosi«.";
@@ -425,7 +425,7 @@
 "z517nu-vs094F" = "Obstaja ${count} možnosti, ki se ujemajo z »Nov zasebni zavihek«.";
 
 /* (No Comment) */
-"z517nu-XCyA8c" = "Obstaja ${count} možnosti, ki se ujemajo z »Crux Novice«.";
+"z517nu-XCyA8c" = "Obstaja ${count} možnosti, ki se ujemajo z »Brave Novice«.";
 
 /* (No Comment) */
 "z517nu-Y7TWy8" = "Obstaja ${count} možnosti, ki se ujemajo z »Iskanje«.";

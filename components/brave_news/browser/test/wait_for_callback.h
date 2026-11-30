@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -14,7 +14,7 @@
 #include "base/run_loop.h"
 #include "base/test/bind.h"
 
-// A helper function for Crux News tests which waits for a callback to be
+// A helper function for Brave News tests which waits for a callback to be
 // invoked and returns the result.
 template <typename... CallbackArgs>
 std::tuple<std::decay_t<CallbackArgs>...> WaitForCallback(

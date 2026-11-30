@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -7,7 +7,7 @@
 
 namespace brave_search_conversion::features {
 
-// Crux search promotion match located at last low in omnibox popup.
+// Brave search promotion match located at last low in omnibox popup.
 // This type seems more like ads banner.
 BASE_FEATURE(kOmniboxBanner,
              "BraveSearchOmniboxBanner",
@@ -24,7 +24,7 @@ BASE_FEATURE(kOmniboxPromotionButton,
              "BraveSearchPromotionOmniboxButton",
              base::FEATURE_DISABLED_BY_DEFAULT);
 
-// Crux search promotion at NTP.
+// Brave search promotion at NTP.
 BASE_FEATURE(kNTP, "BraveSearchNTP", base::FEATURE_DISABLED_BY_DEFAULT);
 
 }  // namespace brave_search_conversion::features

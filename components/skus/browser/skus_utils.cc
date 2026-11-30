@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -43,7 +43,7 @@ std::string GetDomain(const std::string& prefix,
   if (environment == kEnvProduction) {
     return prefix + ".brave.com";
   } else if (environment == kEnvStaging) {
-    return prefix + ".crux.browser";
+    return prefix + ".bravesoftware.com";
   } else if (environment == kEnvDevelopment) {
     return prefix + ".brave.software";
   }
@@ -56,7 +56,7 @@ std::string GetEnvironmentForDomain(const std::string& domain) {
       domain, net::registry_controlled_domains::INCLUDE_PRIVATE_REGISTRIES);
   if (base_domain == "brave.com")
     return kEnvProduction;
-  if (base_domain == "crux.browser")
+  if (base_domain == "bravesoftware.com")
     return kEnvStaging;
   if (base_domain == "brave.software")
     return kEnvDevelopment;

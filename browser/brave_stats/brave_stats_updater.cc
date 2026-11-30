@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -277,7 +277,7 @@ void BraveStatsUpdater::OnSimpleLoaderComplete(
     g_testing_stats_updated_callback->Run(final_url);
 
   // Log the full URL of the stats ping.
-  VLOG(1) << "Crux stats ping, url: " << final_url.spec();
+  VLOG(1) << "Brave stats ping, url: " << final_url.spec();
 }
 
 void BraveStatsUpdater::OnServerPingTimerFired() {
@@ -361,7 +361,7 @@ void BraveStatsUpdater::OnBravePoliciesReady() {
 
 void BraveStatsUpdater::MaybeStartStartupTimer() {
   // Both gates must have fired: referrals barrier resolved
-  // (`stats_startup_complete_`) and Crux Origin policies merged into local
+  // (`stats_startup_complete_`) and Brave Origin policies merged into local
   // state (`brave_policies_ready_`). Whichever finishes last actually starts
   // the timer.
   if (!stats_startup_complete_ || !brave_policies_ready_) {
@@ -387,7 +387,7 @@ void BraveStatsUpdater::SendServerPing() {
   resource_request->load_flags = net::LOAD_DO_NOT_SAVE_COOKIES |
                                  net::LOAD_BYPASS_CACHE |
                                  net::LOAD_DISABLE_CACHE;
-  resource_request->headers.SetHeader("X-Crux-API-Key",
+  resource_request->headers.SetHeader("X-Brave-API-Key",
                                       brave_stats::GetAPIKey());
   network::mojom::URLLoaderFactory* loader_factory = GetURLLoaderFactory();
   simple_url_loader_ = network::SimpleURLLoader::Create(

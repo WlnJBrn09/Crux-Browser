@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -28,7 +28,7 @@ class BraveExtensionMenuItemView : public ExtensionMenuItemView {
   void UpdatePinButton(bool is_force_pinned, bool is_pinned) override;
 
  private:
-  // Applies Crux-specific styling and refreshes the pin button after the
+  // Applies Brave-specific styling and refreshes the pin button after the
   // upstream constructor has finished building the view.
   void Init();
 };

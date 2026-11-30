@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -549,7 +549,7 @@ IN_PROC_BROWSER_TEST_F(BraveTabMenuVerticalTabsBrowserTest,
                        ShowVerticalTabsAndToggleVerticalAreMutuallyExclusive) {
   // Regression test for the vertical tab migration effort: when upstream's
   // vertical tab is enabled, VerticalTabController::
-  // SupportsBraveVerticalTabs() returns false, so Crux's own
+  // SupportsBraveVerticalTabs() returns false, so Brave's own
   // CommandShowVerticalTabs item must not be present, and upstream's
   // CommandToggleVertical item (added because
   // VerticalTabStripStateController::From() now returns non-null) must be

@@ -1,16 +1,16 @@
-/* The subtitle of the screen that explains how to add Crux to the iOS dock */
-"focusOnboarding.addToDockScreenDescription" = "Toque e mantenha pressionado o ícone do Crux e arraste-o para o seu dock para acesso rápido.";
+/* The subtitle of the screen that explains how to add Brave to the iOS dock */
+"focusOnboarding.addToDockScreenDescription" = "Toque e mantenha pressionado o ícone do Brave e arraste-o para o seu dock para acesso rápido.";
 
-/* The title of the screen that explains how to add Crux to the iOS dock */
-"focusOnboarding.addToDockScreenTitle" = "Adicione o Crux ao seu dock";
+/* The title of the screen that explains how to add Brave to the iOS dock */
+"focusOnboarding.addToDockScreenTitle" = "Adicione o Brave ao seu dock";
 
 /* The title of the button that changes the screen to next */
 "focusOnboarding.continueButtonTitle" = "Continuar";
 
-/* The subtitle of the screen that requests user to set Crux as default */
-"focusOnboarding.defaultBrowserScreenDescription" = "Defina o Crux como seu navegador padrão hoje mesmo.";
+/* The subtitle of the screen that requests user to set Brave as default */
+"focusOnboarding.defaultBrowserScreenDescription" = "Defina o Brave como seu navegador padrão hoje mesmo.";
 
-/* The title of the screen that requests user to set Crux as default */
+/* The title of the screen that requests user to set Brave as default */
 "focusOnboarding.defaultBrowserScreenTitle" = "Obtenha bloqueio de anúncios em todos os sites que você visita";
 
 /* The title of the button that dismisses the add-to-dock explainer opened from Settings */
@@ -29,10 +29,10 @@
 "focusOnboarding.p3aScreenDescription" = "Conte para a gente quais recursos você mais gosta.";
 
 /* The title of the screen which asks user to enable privacy preserving analytics. */
-"focusOnboarding.p3aScreenTitle" = "Deixe o Crux ainda melhor";
+"focusOnboarding.p3aScreenTitle" = "Deixe o Brave ainda melhor";
 
 /* The description shown below the toggle for enabling privacy preserving analytics. */
-"focusOnboarding.p3aToggleDescription" = "Compartilhe insights de produtos completamente privados e anônimos sobre quais recursos estão sendo usados pelos usuários do Crux.";
+"focusOnboarding.p3aToggleDescription" = "Compartilhe insights de produtos completamente privados e anônimos sobre quais recursos estão sendo usados pelos usuários do Brave.";
 
 /* The title of the toggle that allows the user to enable/disable the privacy preserving analytics. */
 "focusOnboarding.p3aToggleTitle" = "Insights privados do produto";

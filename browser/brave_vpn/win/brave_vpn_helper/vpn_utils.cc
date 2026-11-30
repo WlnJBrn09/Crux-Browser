@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -33,15 +33,15 @@ namespace {
 std::wstring GetBraveVpnServiceFilterName() {
   switch (chrome::GetChannel()) {
     case version_info::Channel::CANARY:
-      return L"Crux VPN Nightly Service DNS Filter";
+      return L"Brave VPN Nightly Service DNS Filter";
     case version_info::Channel::DEV:
-      return L"Crux VPN Dev Service DNS Filter";
+      return L"Brave VPN Dev Service DNS Filter";
     case version_info::Channel::BETA:
-      return L"Crux VPN Beta Service DNS Filter";
+      return L"Brave VPN Beta Service DNS Filter";
     case version_info::Channel::STABLE:
-      return L"Crux VPN Service DNS Filter";
+      return L"Brave VPN Service DNS Filter";
     case version_info::Channel::UNKNOWN:
-      return L"Crux VPN Development Service DNS Filter";
+      return L"Brave VPN Development Service DNS Filter";
   }
 
   NOTREACHED();

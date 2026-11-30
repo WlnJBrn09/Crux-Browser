@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,15 +21,15 @@ class PrefService;
 namespace misc_metrics {
 
 inline constexpr char kAutoSecureRequestsHistogramName[] =
-    "Crux.DNS.AutoSecureRequests.2";
+    "Brave.DNS.AutoSecureRequests.2";
 inline constexpr char kQuad9AutoSecureRequestsHistogramName[] =
-    "Crux.DNS.AutoSecureRequests.Quad9.2";
+    "Brave.DNS.AutoSecureRequests.Quad9.2";
 inline constexpr char kWikimediaAutoSecureRequestsHistogramName[] =
-    "Crux.DNS.AutoSecureRequests.Wikimedia.2";
+    "Brave.DNS.AutoSecureRequests.Wikimedia.2";
 inline constexpr char kCloudflareAutoSecureRequestsHistogramName[] =
-    "Crux.DNS.AutoSecureRequests.Cloudflare.2";
+    "Brave.DNS.AutoSecureRequests.Cloudflare.2";
 inline constexpr char kSecureDnsSettingHistogramName[] =
-    "Crux.DNS.SecureSetting";
+    "Brave.DNS.SecureSetting";
 
 // Manages DNS-over-HTTPS metrics. Queries the DNS query counts
 // maintained by SecureDnsCounter in the network process on

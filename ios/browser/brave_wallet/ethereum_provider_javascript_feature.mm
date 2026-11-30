@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -201,7 +201,7 @@ EthereumProviderJavaScriptFeature::GetScripts() const {
   if (!IsAllowed(prefs) || !IsDefaultEthereumWalletBrave(prefs) ||
       !IsWalletCreated(prefs)) {
     // Dont inject wallet scripts if wallet is not enabled for this profile,
-    // Crux is not set as the default ethereum wallet provider, or the user
+    // Brave is not set as the default ethereum wallet provider, or the user
     // hasn't created a wallet yet
     return {};
   }

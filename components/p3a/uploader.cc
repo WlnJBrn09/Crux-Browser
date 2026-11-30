@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -22,10 +22,10 @@ namespace p3a {
 
 namespace {
 
-constexpr char kBraveP3AHeader[] = "X-Crux-P3A";
-constexpr char kBraveP3AVersionHeader[] = "Crux-P3A-Version";
+constexpr char kBraveP3AHeader[] = "X-Brave-P3A";
+constexpr char kBraveP3AVersionHeader[] = "Brave-P3A-Version";
 constexpr char kBraveP3AConstellationThresholdHeader[] =
-    "Crux-P3A-Constellation-Threshold";
+    "Brave-P3A-Constellation-Threshold";
 
 constexpr size_t kCurrentP3AVersionValue = 3;
 

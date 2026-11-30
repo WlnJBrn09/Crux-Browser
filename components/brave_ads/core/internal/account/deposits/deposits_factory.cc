@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -18,7 +18,7 @@ namespace brave_ads {
 std::unique_ptr<DepositInterface> DepositsFactory::Build(
     mojom::ConfirmationType mojom_confirmation_type) {
   if (!UserHasJoinedBraveRewardsAndConnectedWallet()) {
-    // If the user has not joined Crux Rewards and connected a wallet, deposits
+    // If the user has not joined Brave Rewards and connected a wallet, deposits
     // are treated as non-rewardable.
     return std::make_unique<NonCashDeposit>();
   }

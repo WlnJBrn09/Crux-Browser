@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -9,7 +9,7 @@
 // definition.
 #include "components/password_manager/content/common/web_ui_constants.h"
 
-// Make sure IsUrlEligibleForWebApp also checks for allowed Crux WebUI hosts
+// Make sure IsUrlEligibleForWebApp also checks for allowed Brave WebUI hosts
 #define IsUrlEligibleForWebApp IsUrlEligibleForWebApp_ChromiumImpl
 
 #include <components/webapps/browser/web_app_url_config.cc>

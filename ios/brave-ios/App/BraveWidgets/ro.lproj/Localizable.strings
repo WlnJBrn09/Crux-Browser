@@ -1,20 +1,20 @@
-/* Description for the Ask Crux widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.askBraveWidgetDescription" = "Pune o întrebare Crux.";
+/* Description for the Ask Brave widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.askBraveWidgetDescription" = "Pune o întrebare Brave.";
 
-/* Title for the Ask Crux widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.askBraveWidgetTitle" = "Întreabă Crux";
+/* Title for the Ask Brave widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.askBraveWidgetTitle" = "Întreabă Brave";
 
 /* The name of the feature */
-"widgets.braveNews" = "Crux News";
+"widgets.braveNews" = "Brave News";
 
-/* Title for the Crux Search control. Crux is the company name and should not be translated */
-"widgets.braveSearch" = "Căutarea Crux";
+/* Title for the Brave Search control. Brave is the company name and should not be translated */
+"widgets.braveSearch" = "Căutarea Brave";
 
-/* Description for the Crux Search widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.braveSearchWidgetDescription" = "Caută pe web cu Crux.";
+/* Description for the Brave Search widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.braveSearchWidgetDescription" = "Caută pe web cu Brave.";
 
-/* Title for the Crux Search widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.braveSearchWidgetTitle" = "Căutarea Crux";
+/* Title for the Brave Search widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.braveSearchWidgetTitle" = "Căutarea Brave";
 
 /* Description for favorites widget on 'add widget' screen. */
 "widgets.favoritesWidgetDescription" = "Accesează rapid site-urile tale preferate.";
@@ -22,31 +22,31 @@
 /* Displayed on a news widget that has failed to load */
 "widgets.newsClusteringErrorLabel" = "Încearcă din nou mai târziu";
 
-/* Displayed on a news widget that links into the app to read more Crux News content */
+/* Displayed on a news widget that links into the app to read more Brave News content */
 "widgets.newsClusteringReadMoreButtonTitle" = "Citește mai multe";
 
-/* Description for Crux News widgets that display the top news */
+/* Description for Brave News widgets that display the top news */
 "widgets.newsClusteringWidgetDescription" = "Vezi cele mai recente știri";
 
-/* Title for Crux News widgets that display the top news */
+/* Title for Brave News widgets that display the top news */
 "widgets.newsClusteringWidgetTitle" = "Cele mai citite";
 
 /* Displayed on a news widget wont load due to admin policies */
-"widgets.newsUnavailableByPolicy" = "Crux News este dezactivat";
+"widgets.newsUnavailableByPolicy" = "Brave News este dezactivat";
 
 /* Displayed on a news widget wont load due to admin policies */
 "widgets.newsUnavailableByPolicyDescription" = "Dezactivat de politica organizației tale";
 
 /* This shows when you add a widget but have no favorites added in your app */
-"widgets.noFavoritesFound" = "Te rog să deschizi Crux pentru a afișa favoritele tale aici";
+"widgets.noFavoritesFound" = "Te rog să deschizi Brave pentru a afișa favoritele tale aici";
 
-/* Description for Crux Shields widget on 'add widget' screen. */
-"widgets.shieldStatsDescription" = "Un rezumat al modului în care Crux îți economisește timp și te protejează online.";
+/* Description for Brave Shields widget on 'add widget' screen. */
+"widgets.shieldStatsDescription" = "Un rezumat al modului în care Brave îți economisește timp și te protejează online.";
 
-/* Title for Crux Shields widget on 'add widget' screen. */
+/* Title for Brave Shields widget on 'add widget' screen. */
 "widgets.shieldStatsTitle" = "Statistici confidențialitate";
 
-/* Title of Crux Shields widget shown above stat numbers. */
+/* Title of Brave Shields widget shown above stat numbers. */
 "widgets.shieldStatsWidgetTitle" = "Statistici confidențialitate";
 
 /* A label shown on the widget has no available shortcuts to display. */
@@ -56,14 +56,14 @@
 "widgets.shortcutsEnterURLButton" = "Caută sau introdu o adresă URL";
 
 /* Description for shortcuts widget on 'add widget' screen. */
-"widgets.shortcutsWidgetDescription" = "Acces rapid pentru a căuta pe web sau pentru a accesa site-uri în Crux.";
+"widgets.shortcutsWidgetDescription" = "Acces rapid pentru a căuta pe web sau pentru a accesa site-uri în Brave.";
 
 /* Title for shortcuts widget on 'add widget' screen. */
 "widgets.shortcutsWidgetTitle" = "Comenzi rapide";
 
-/* Description for Crux Shields single stat widget on 'add widget' screen. */
-"widgets.singleStatDescription" = "Un rezumat al modului în care Crux te-a protejat online.";
+/* Description for Brave Shields single stat widget on 'add widget' screen. */
+"widgets.singleStatDescription" = "Un rezumat al modului în care Brave te-a protejat online.";
 
-/* Title for Crux Shields single stat widget on 'add widget' screen. */
+/* Title for Brave Shields single stat widget on 'add widget' screen. */
 "widgets.singleStatTitle" = "Statistici de confidențialitate";
 

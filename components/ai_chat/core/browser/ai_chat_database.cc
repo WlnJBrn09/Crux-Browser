@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -246,7 +246,7 @@ const char kAIChatDataTypeStateKey[] = "ai_chat_data_type_state";
 // if lower.
 constexpr int kLowestSupportedDatabaseVersion = 1;
 
-// The oldest version of the schema such that a legacy Crux client using that
+// The oldest version of the schema such that a legacy Brave client using that
 // version can still read/write the current database.
 constexpr int kCompatibleDatabaseVersionNumber = 7;
 

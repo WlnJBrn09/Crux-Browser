@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -25,7 +25,7 @@
 namespace brave_vpn::v2::endpoints {
 
 inline constexpr char kHeaderBravePaymentsEnvironment[] =
-    "Crux-Payments-Environment";
+    "Brave-Payments-Environment";
 
 // GetSubscriberCredential API (legacy, store-purchase based) exchanges store
 // purchase details for a subscriber credential. Shares the success/error bodies

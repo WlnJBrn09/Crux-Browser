@@ -98,7 +98,7 @@ all sources included after it, invisibly and often unintentionally.
 
 ```yaml
 # ✅ CORRECT - rewrite/chrome/browser/ui/web_applications/web_app_launch_process.cc.yaml
-# The helper (here renamed Crux*) still lives in chromium_src; only the call
+# The helper (here renamed Brave*) still lives in chromium_src; only the call
 # redirection moves into the plaster.
 substitutions:
   - description: |

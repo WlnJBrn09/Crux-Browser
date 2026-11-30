@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -26,7 +26,7 @@ class ConvertingAudioFifo;
 
 namespace content {
 
-// Serves a Web Speech session from Crux's own speech worker, opening its
+// Serves a Web Speech session from Brave's own speech worker, opening its
 // recognition stream on a session from ContentBrowserClient::GetAsrSession
 // rather than the ModelBroker session the base class builds.
 //

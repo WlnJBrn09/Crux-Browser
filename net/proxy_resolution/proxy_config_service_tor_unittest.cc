@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -314,7 +314,7 @@ TEST_F(ProxyConfigServiceTorTest, ClearProxyAuthorization) {
 
 TEST_F(ProxyConfigServiceTorTest, SetProxyAuthorization_Subresources) {
   const GURL site_url1("https://brave.com/");
-  const GURL site_url2("https://crux.browser/");  // subresource
+  const GURL site_url2("https://bravesoftware.com/");  // subresource
   const GURL site_url3("https://brave.software.com/");
   const net::SchemefulSite site1(site_url1);
   const net::SchemefulSite site2(site_url2);

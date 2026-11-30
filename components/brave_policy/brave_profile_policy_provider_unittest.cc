@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -70,7 +70,7 @@ TEST_F(BraveProfilePolicyProviderTest, IsInitializationCompleteGated) {
 
   // Before the manager is initialized, the override gates initialisation on
   // `IsInitialized()` so consumers do not observe an empty managed pref
-  // store before Crux Origin policies have been merged.
+  // store before Brave Origin policies have been merged.
   EXPECT_FALSE(provider_.IsInitializationComplete(policy::POLICY_DOMAIN_CHROME))
       << "Before provider Init: manager not initialised, no refresh";
 

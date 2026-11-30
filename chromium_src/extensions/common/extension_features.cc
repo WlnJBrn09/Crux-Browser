@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -7,7 +7,7 @@
 
 #include <extensions/common/extension_features.cc>
 
-// Adds Crux's MV2 extension features here so that we don't have to patch
+// Adds Brave's MV2 extension features here so that we don't have to patch
 // upstream GN files with dependencies.
 namespace extensions_mv2::features {
 

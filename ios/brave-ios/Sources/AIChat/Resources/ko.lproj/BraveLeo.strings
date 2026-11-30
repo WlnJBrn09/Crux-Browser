@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "브라우저에 바로 통합된 AI 기반 스마트 어시스턴트, 레오.";
 
-/* The subtitle for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "다른 기기에서도 레오를 사용하려면 App Store 구매 항목을 Crux 계정에 연결하세요.";
+/* The subtitle for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "다른 기기에서도 레오를 사용하려면 App Store 구매 항목을 Brave 계정에 연결하세요.";
 
-/* The title for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "구매한 항목을 Crux 계정에 연결";
+/* The title for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "구매한 항목을 Brave 계정에 연결";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "빠른 검색 엔진 표시줄에서 레오를 실행하는 바로 가기를 활성화합니다.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "아직 연결한 모델이 없습니다";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "자신이 호스팅하거나 타사에서 호스팅하는 LLM을 레오에 연결하고 브라우저 내에서 사용하세요. Ollama와 같은 OpenAI Chat Protocol 호환 프레임워크를 사용하세요. [자세한 정보](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
+"aichat.byomSectionHeaderDescription" = "자신이 호스팅하거나 타사에서 호스팅하는 LLM을 레오에 연결하고 브라우저 내에서 사용하세요. Ollama와 같은 OpenAI Chat Protocol 호환 프레임워크를 사용하세요. [자세한 정보](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "소유한 모델 가져오기";

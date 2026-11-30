@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -583,7 +583,7 @@ IN_PROC_BROWSER_TEST_F(JSEthereumProviderBrowserTest, OnlyWriteOwnProperty) {
   // 0x1 is used because 0x4 is not a known chain.
   ASSERT_TRUE(GetJsonRpcService()->SetNetwork(
       "0x1", brave_wallet::mojom::CoinType::ETH, std::nullopt));
-  // Wait for the Crux provider to receive the chain change, then check that
+  // Wait for the Brave provider to receive the chain change, then check that
   // the overwritten window.ethereum was left alone.
   ASSERT_EQ(content::EvalJs(primary_main_frame(),
                             WaitForChainIdScript("braveEthereum", "0x1")),

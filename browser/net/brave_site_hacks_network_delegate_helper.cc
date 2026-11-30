@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -100,7 +100,7 @@ int OnBeforeStartTransaction_SiteHacksWork(
       !brave_shields::IsSameOriginNavigation(ctx->redirect_source(),
                                              ctx->request_url())) {
     // This is a hack that notifies the network layer.
-    ctx->mutable_removed_headers().insert("X-Crux-Cap-Referrer");
+    ctx->mutable_removed_headers().insert("X-Brave-Cap-Referrer");
   }
   return net::OK;
 }

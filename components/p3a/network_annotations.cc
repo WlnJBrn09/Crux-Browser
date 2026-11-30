@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -18,7 +18,7 @@ net::NetworkTrafficAnnotationTag GetRandomnessRequestAnnotation() {
         "See https://arxiv.org/abs/2109.10074 for more information."
       trigger:
         "Requests are automatically sent at intervals "
-        "while Crux is running."
+        "while Brave is running."
       data: "Anonymous usage data."
       destination: WEBSITE
     }
@@ -34,7 +34,7 @@ net::NetworkTrafficAnnotationTag GetRandomnessRequestAnnotation() {
 net::NetworkTrafficAnnotationTag GetRandomnessServerInfoAnnotation() {
   return net::DefineNetworkTrafficAnnotation("p3a_star_server_info", R"(
     semantics {
-      sender: "Crux Privacy-Preserving Product Analytics STAR Randomness Server Info"
+      sender: "Brave Privacy-Preserving Product Analytics STAR Randomness Server Info"
       description:
         "Requests randomness server info which includes the current epoch, "
         "and time of the next epoch."
@@ -43,7 +43,7 @@ net::NetworkTrafficAnnotationTag GetRandomnessServerInfoAnnotation() {
         "See https://arxiv.org/abs/2109.10074 for more information."
       trigger:
         "Requests are automatically sent at intervals "
-        "while Crux is running."
+        "while Brave is running."
       data: "Request for randomness server info."
       destination: WEBSITE
     }
@@ -59,13 +59,13 @@ net::NetworkTrafficAnnotationTag GetRandomnessServerInfoAnnotation() {
 net::NetworkTrafficAnnotationTag GetP3AUploadAnnotation() {
   return net::DefineNetworkTrafficAnnotation("p3a", R"(
       semantics {
-        sender: "Crux Privacy-Preserving Product Analytics Uploader"
+        sender: "Brave Privacy-Preserving Product Analytics Uploader"
         description:
           "Report of anonymized usage statistics. For more info, see "
           "https://brave.com/P3A"
         trigger:
           "Reports are automatically generated on startup and at intervals "
-          "while Crux is running."
+          "while Brave is running."
         data:
           "A base64 encoded encrypted payload with anonymized usage data."
           "Encryption is performed using STAR to protect user anonymity."

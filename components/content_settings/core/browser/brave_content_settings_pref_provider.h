@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -21,7 +21,7 @@
 
 namespace content_settings {
 
-// Migration pref key for Crux Remember 1P Storage to Auto Shred feature
+// Migration pref key for Brave Remember 1P Storage to Auto Shred feature
 inline constexpr char kBraveRemember1PStorageMigration[] =
     "brave.brave_remember_1p_storage_migration";
 

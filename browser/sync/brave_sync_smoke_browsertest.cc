@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -24,11 +24,11 @@
 #include "testing/gtest/include/gtest/gtest.h"
 
 // Smoke test for enabling Sync. It runs the real sync engine against an
-// in-process `fake_server::FakeServer`, so it needs neither Crux's sync
+// in-process `fake_server::FakeServer`, so it needs neither Brave's sync
 // server nor an access token.
 //
 // Upstream code reached from the sync engine start-up frequently CHECKs on
-// KeyedServices which Crux disables along with their features. Such a CHECK
+// KeyedServices which Brave disables along with their features. Such a CHECK
 // only fires once the engine completes a sync cycle, which is why reaching
 // `MergeFullSyncData` matters here and why no unit test covers it.
 class BraveSyncSmokeBrowserTest : public PlatformBrowserTest {

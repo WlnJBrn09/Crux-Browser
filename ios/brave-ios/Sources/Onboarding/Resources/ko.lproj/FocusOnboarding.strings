@@ -1,16 +1,16 @@
-/* The subtitle of the screen that explains how to add Crux to the iOS dock */
-"focusOnboarding.addToDockScreenDescription" = "Crux 아이콘을 길게 누른 후 Dock으로 끌어다 놓으면 빠르게 액세스할 수 있습니다.";
+/* The subtitle of the screen that explains how to add Brave to the iOS dock */
+"focusOnboarding.addToDockScreenDescription" = "Brave 아이콘을 길게 누른 후 Dock으로 끌어다 놓으면 빠르게 액세스할 수 있습니다.";
 
-/* The title of the screen that explains how to add Crux to the iOS dock */
-"focusOnboarding.addToDockScreenTitle" = "Dock에 Crux 추가하기";
+/* The title of the screen that explains how to add Brave to the iOS dock */
+"focusOnboarding.addToDockScreenTitle" = "Dock에 Brave 추가하기";
 
 /* The title of the button that changes the screen to next */
 "focusOnboarding.continueButtonTitle" = "계속";
 
-/* The subtitle of the screen that requests user to set Crux as default */
+/* The subtitle of the screen that requests user to set Brave as default */
 "focusOnboarding.defaultBrowserScreenDescription" = "지금 Brave를 기본 브라우저로 설정하세요.";
 
-/* The title of the screen that requests user to set Crux as default */
+/* The title of the screen that requests user to set Brave as default */
 "focusOnboarding.defaultBrowserScreenTitle" = "방문하는 모든 사이트에서 광고 차단 이용";
 
 /* The title of the button that dismisses the add-to-dock explainer opened from Settings */
@@ -29,10 +29,10 @@
 "focusOnboarding.p3aScreenDescription" = "어떤 기능이 가장 마음에 드는지 알려주세요.";
 
 /* The title of the screen which asks user to enable privacy preserving analytics. */
-"focusOnboarding.p3aScreenTitle" = "Crux 사용자 환경 개선";
+"focusOnboarding.p3aScreenTitle" = "Brave 사용자 환경 개선";
 
 /* The description shown below the toggle for enabling privacy preserving analytics. */
-"focusOnboarding.p3aToggleDescription" = "Crux 사용자가 사용하고 있는 기능에 대한 완전히 프라이빗하고 익명인 제품 인사이트를 공유합니다.";
+"focusOnboarding.p3aToggleDescription" = "Brave 사용자가 사용하고 있는 기능에 대한 완전히 프라이빗하고 익명인 제품 인사이트를 공유합니다.";
 
 /* The title of the toggle that allows the user to enable/disable the privacy preserving analytics. */
 "focusOnboarding.p3aToggleTitle" = "프라이빗 제품 인사이트";

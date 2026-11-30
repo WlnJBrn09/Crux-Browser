@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Crux Authors. All rights reserved.
+// Copyright (c) 2023 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -467,8 +467,8 @@ bool AcceleratorService::IsCommandDisabledByPolicy(int command_id) const {
 #endif
     case IDC_TOGGLE_BRAVE_NEWS_SIDE_PANEL:
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-      // The Crux News side panel is only usable when the user has opted into
-      // Crux News (this also respects the disabled-by-policy pref).
+      // The Brave News side panel is only usable when the user has opted into
+      // Brave News (this also respects the disabled-by-policy pref).
       return !brave_news::IsEnabled(pref_service_);
 #else
       return true;  // News not compiled in, always disabled

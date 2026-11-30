@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -161,7 +161,7 @@ void DistillPage(const GURL& url,
 
   auto distill = [](const GURL& url, std::string data,
                     std::unique_ptr<Rewriter> rewriter) -> Result {
-    SCOPED_UMA_HISTOGRAM_TIMER("Crux.Speedreader.Distill");
+    SCOPED_UMA_HISTOGRAM_TIMER("Brave.Speedreader.Distill");
     int written = rewriter->Write(data.c_str(), data.length());
     // Error occurred
     if (written != 0) {

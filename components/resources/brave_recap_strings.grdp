@@ -70,7 +70,7 @@
     Since <ph name="MONTH_YEAR">$1<ex>October 2024</ex></ph>
   </message>
   <message name="IDS_BRAVE_RECAP_CARD_CTA" desc="Call to action at the bottom of the share image" formatter_data="webui=BraveRecap">
-    Get Crux at crux.browser
+    Get Crux at brave.com
   </message>
   <message name="IDS_BRAVE_RECAP_NEXT" desc="Button to go to the next slide" formatter_data="webui=BraveRecap">
     Next

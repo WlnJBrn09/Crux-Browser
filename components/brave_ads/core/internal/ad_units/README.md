@@ -4,11 +4,11 @@ An advertisement, or ad unit, is a form of marketing communication to promote a 
 
 | unit  | served  | when  | description  |
 |---|---|---|---|
-| new tab page ad  | yes¹ ²  | Only when sponsored ads and new tab page background images are enabled. The frequency is then capped once the user has joined Crux Rewards and connected a wallet.  | Displayed on new tab pages  |
-| notification ad  | yes²  | Only when notification ads are enabled and the user has joined Crux Rewards.  | Displayed as system or custom push notifications  |
-| search result ad  | no² ³  | Always, but the frequency is capped when the user has joined Crux Rewards.  | Displayed on [search.crux.browser](https://search.crux.browser).  |
+| new tab page ad  | yes¹ ²  | Only when sponsored ads and new tab page background images are enabled. The frequency is then capped once the user has joined Brave Rewards and connected a wallet.  | Displayed on new tab pages  |
+| notification ad  | yes²  | Only when notification ads are enabled and the user has joined Brave Rewards.  | Displayed as system or custom push notifications  |
+| search result ad  | no² ³  | Always, but the frequency is capped when the user has joined Brave Rewards.  | Displayed on [search.brave.com](https://search.brave.com).  |
 
-Users are rewarded for viewed ad impressions if they join Crux Rewards.
+Users are rewarded for viewed ad impressions if they join Brave Rewards.
 
 1. `kServedImpression` events should not be manually triggered as they are handled when calling `MaybeServe`. `PurgeOrphanedAdEventsForType` should be called periodically to remove orphaned served impression events, i.e., ads that were served but never viewed. Orphaned served impression ad events are removed during initializing.
 2. `kServedImpression` events should not be manually triggered as they are handled when calling `TriggerEvent` with `kViewedImpression` unless already triggerd by ¹.

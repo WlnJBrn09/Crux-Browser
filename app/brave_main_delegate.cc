@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -221,7 +221,7 @@ std::optional<int> BraveMainDelegate::PostEarlyInitialization(
             url::Origin::Create(sync_service_url))) {
       command_line->RemoveSwitch(syncer::kSyncServiceURL);
       LOG(WARNING) << "Provided sync service URL is invalid or insecure; "
-                      "falling back to the default Crux-hosted Sync server.";
+                      "falling back to the default Brave-hosted Sync server.";
     }
   }
 

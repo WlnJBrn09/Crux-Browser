@@ -1,7 +1,7 @@
 ---
 name: remove-unused-includes
 description:
-  'Find and safely remove unused #includes from Crux .cc files with
+  'Find and safely remove unused #includes from Brave .cc files with
   clang-include-cleaner, keeping includes needed on other platforms and
   verifying the result with a build. Triggers on: remove unused includes, clean
   up includes, include-cleaner.'
@@ -12,7 +12,7 @@ argument-hint: '[folder ...]'
 
 Ported from Chromium's `//agents/skills/remove-unused-includes`. The upstream
 script analyses and compiles one file at a time, which does not scale to the
-Crux tree, and it trusts clang-include-cleaner more than is safe for Crux.
+Brave tree, and it trusts clang-include-cleaner more than is safe for Brave.
 `remove_unused_includes.py` in this directory runs the same tool in resumable
 stages:
 
@@ -56,7 +56,7 @@ python3 agents/skills/remove-unused-includes/remove_unused_includes.py analyze \
 
 `--branch` limits the analysis to files changed since the merge-base with
 `--base` (default `origin/master`), including uncommitted changes. Without
-`--folder`, the whole Crux tree is analysed. That takes roughly 15 minutes for
+`--folder`, the whole Brave tree is analysed. That takes roughly 15 minutes for
 about 4000 files on a large machine. The first run generates the compilation
 database from `out/<config>`. Pass `--regenerate-compdb` if the build directory
 has changed since then. Files that were already analysed are cached, so an

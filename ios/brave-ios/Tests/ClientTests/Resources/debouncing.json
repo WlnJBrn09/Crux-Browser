@@ -195,7 +195,7 @@
   },
   {
     "include": [
-      "*://crux.browser/*"
+      "*://brave.com/*"
     ],
     "pref": "brave.de_amp.enabled",
     "exclude": [

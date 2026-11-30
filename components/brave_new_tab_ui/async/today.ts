@@ -1,4 +1,4 @@
-// Copyright (c) 2020 The Crux Authors. All rights reserved.
+// Copyright (c) 2020 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -28,12 +28,12 @@ handler.on<Actions.RefreshPayload>(
   Actions.refresh.getType(),
   async (store) => {
     try {
-      console.debug('Crux News: Getting data...')
+      console.debug('Brave News: Getting data...')
       const [{ feed }, { publishers }] = await Promise.all([
         getBraveNewsController().getFeed(),
         getBraveNewsController().getPublishers()
       ])
-      console.debug('Crux News: ...data received.')
+      console.debug('Brave News: ...data received.')
       store.dispatch(Actions.dataReceived({ feed, publishers }))
     } catch (e) {
       console.error('error receiving feed', e)
@@ -60,7 +60,7 @@ handler.on<Actions.ReadFeedItemPayload>(
       payload.item.deal?.data
     if (!data) {
       console.error(
-        'Crux News: readFeedItem payload item not present',
+        'Brave News: readFeedItem payload item not present',
         payload
       )
       return

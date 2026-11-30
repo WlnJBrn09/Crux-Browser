@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -70,7 +70,7 @@ std::optional<std::string> GetDetectionScript(content::RenderFrameHost* rfh) {
     return std::nullopt;
   }
 
-  // Only run scripts if the user has enabled Crux Rewards.
+  // Only run scripts if the user has enabled Brave Rewards.
   if (!profile || !profile->GetPrefs()->GetBoolean(prefs::kEnabled)) {
     return std::nullopt;
   }

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -182,7 +182,7 @@ IN_PROC_BROWSER_TEST_P(EmailAliasesAutofillTest, NewEmailAliasSuggestion) {
 
   ASSERT_LE(3u, autofill_client()->suggestions().size());
 
-  // Saved profile suggestion — kAddressEntry without the Crux flag.
+  // Saved profile suggestion — kAddressEntry without the Brave flag.
   EXPECT_EQ(autofill_client()->suggestions()[0].main_text.value,
             u"johndoe@hades.com");
   EXPECT_EQ(autofill_client()->suggestions()[0].type,
@@ -196,7 +196,7 @@ IN_PROC_BROWSER_TEST_P(EmailAliasesAutofillTest, NewEmailAliasSuggestion) {
     ASSERT_LE(4u, autofill_client()->suggestions().size());
     ASSERT_NE(brave_suggestion, nullptr);
 
-    // Crux email alias suggestion — last body row, before footer.
+    // Brave email alias suggestion — last body row, before footer.
     ExpectBraveEmailAliasAddressEntry(*brave_suggestion);
     EXPECT_EQ(brave_suggestion, &autofill_client()->suggestions()[1]);
 
@@ -205,7 +205,7 @@ IN_PROC_BROWSER_TEST_P(EmailAliasesAutofillTest, NewEmailAliasSuggestion) {
     EXPECT_EQ(autofill_client()->suggestions()[3].type,
               autofill::SuggestionType::kManageAddress);
   } else {
-    // Feature is disabled — no Crux email alias suggestion.
+    // Feature is disabled — no Brave email alias suggestion.
     EXPECT_EQ(brave_suggestion, nullptr);
 
     EXPECT_EQ(3u, autofill_client()->suggestions().size());
@@ -234,7 +234,7 @@ IN_PROC_BROWSER_TEST_P(EmailAliasesAutofillTest,
   ASSERT_TRUE(base::test::RunUntil(
       [&]() { return !autofill_client()->suggestions().empty(); }));
 
-  // Crux email alias suggestion as the only entry on signup email field.
+  // Brave email alias suggestion as the only entry on signup email field.
   EXPECT_EQ(1u, autofill_client()->suggestions().size());
 
   const autofill::Suggestion* brave_suggestion =

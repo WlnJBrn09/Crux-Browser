@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -23,7 +23,7 @@
 
 static_assert(BUILDFLAG(ENABLE_BRAVE_STATS_UPDATER),
               "BraveStatsUpdater must not be used when "
-              "enable_brave_stats_updater is false (e.g. Crux Origin "
+              "enable_brave_stats_updater is false (e.g. Brave Origin "
               "branded builds).");
 
 class BraveStatsUpdaterBrowserTest;
@@ -52,8 +52,8 @@ class GeneralBrowserUsage;
 namespace brave_stats {
 
 inline constexpr char kP3AMonthlyPingHistogramName[] =
-    "Crux.Core.UsageMonthly";
-inline constexpr char kP3ADailyPingHistogramName[] = "Crux.Core.UsageDaily";
+    "Brave.Core.UsageMonthly";
+inline constexpr char kP3ADailyPingHistogramName[] = "Brave.Core.UsageDaily";
 
 class BraveStatsUpdaterParams;
 
@@ -94,7 +94,7 @@ class BraveStatsUpdater : public ProfileManagerObserver,
 
   void StartServerPingStartupTimer();
   // Fires only when both `stats_startup_complete_` (referrals barrier
-  // resolved) and `brave_policies_ready_` (Crux Origin policies merged) are
+  // resolved) and `brave_policies_ready_` (Brave Origin policies merged) are
   // true. Either path is allowed to be first; the second one's call actually
   // starts the timer.
   void MaybeStartStartupTimer();

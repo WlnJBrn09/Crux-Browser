@@ -10,8 +10,8 @@
 /* A title for a button that when tapped copies the content highlighted into the users clipboard */
 "CredentialProvider.copyMenuItemTitle" = "कॉपी बनाएं";
 
-/* The title shown at the top of a list of credentials. 'Crux' in this case is the company name */
-"CredentialProvider.credentialListTitle" = "Crux पासवर्ड";
+/* The title shown at the top of a list of credentials. 'Brave' in this case is the company name */
+"CredentialProvider.credentialListTitle" = "Brave पासवर्ड";
 
 /* The password field in the details form. Shows the password (if revealed) or a mask of the users password for the website next to it */
 "CredentialProvider.detailsFormPasswordField" = "पासवर्ड";
@@ -34,13 +34,13 @@
 /* The title on a button that dismisses the onboarding view */
 "CredentialProvider.onboardingViewContinueCTA" = "जारी रखें";
 
-/* A footnote shown on a screen shown when the user turns on Crux as a password autofill provider. 'iCloud Keychain' is an Apple product. */
+/* A footnote shown on a screen shown when the user turns on Brave as a password autofill provider. 'iCloud Keychain' is an Apple product. */
 "CredentialProvider.onboardingViewFootnote" = "अपना पासवर्ड तेज़ी से पाने के लिए, iCloud Keychain को न चुनें";
 
-/* The subtitle on a screen shown when the user turns on Crux as a password autofill provider */
+/* The subtitle on a screen shown when the user turns on Brave as a password autofill provider */
 "CredentialProvider.onboardingViewSubtitle" = "आप अपने डिवाइस के दूसरे ऐप्स में सेव किए गए पासवर्ड इस्तेमाल कर सकते हैं";
 
-/* The title on a screen shown when the user turns on Crux as a password autofill provider */
+/* The title on a screen shown when the user turns on Brave as a password autofill provider */
 "CredentialProvider.onboardingViewTitle" = "अपने-आप भरने की सुविधा चालू है";
 
 /* A header label shown above a list of website logins (username/password combinations) */

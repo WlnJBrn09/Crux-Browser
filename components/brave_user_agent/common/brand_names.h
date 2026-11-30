@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -12,7 +12,7 @@ namespace brave_user_agent {
 // the brave-checks.txt list report kGoogleChromeBrand instead of kBraveBrand.
 // Note the Sec-CH-UA header rewrite matches on quoted variants of these, see
 // brave/browser/net/brave_user_agent_network_delegate_helper.cc.
-inline constexpr char kBraveBrand[] = "Crux";
+inline constexpr char kBraveBrand[] = "Brave";
 inline constexpr char kGoogleChromeBrand[] = "Google Chrome";
 
 }  // namespace brave_user_agent

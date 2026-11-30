@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -239,7 +239,7 @@ class BraveWebGLExtensionFarblingTest
       return "uAfPPuXL,aseXyZzC";
     } else if (level == TestFarblingLevel::BALANCED) {
       if (GetParam()) {
-        return "Crux,Crux";
+        return "Brave,Brave";
       } else {
         ADD_FAILURE() << "Must provide a valid expected_override";
         return "";
@@ -395,7 +395,7 @@ IN_PROC_BROWSER_TEST_P(BraveWebGLExtensionFarblingTest,
 // Regression test for https://github.com/brave/brave-browser/issues/57902
 //
 // Plotly.js Scattergl (via regl) lowercases required WebGL extension names
-// before calling getExtension(). Chromium matches case-insensitively; Crux's
+// before calling getExtension(). Chromium matches case-insensitively; Brave's
 // farbling wrapper must do the same or createRegl fails and Plotly shows
 // "WebGL is not supported by your browser".
 IN_PROC_BROWSER_TEST_P(BraveWebGLExtensionFarblingTest,
@@ -595,14 +595,14 @@ IN_PROC_BROWSER_TEST_P(BraveWebGLExtensionFarblingTest,
 IN_PROC_BROWSER_TEST_P(
     BraveWebGLExtensionFarblingTest,
     DebugInfoWebcompatExceptionsAreIndependentPerWebGLVersion) {
-  // Balanced "Crux" farbling only applies when the feature is enabled.
+  // Balanced "Brave" farbling only applies when the feature is enabled.
   if (!GetParam()) {
     GTEST_SKIP() << "Requires kWebGLBalancedFingerprintingProtection";
   }
 
   const std::string domain = "a.com";
   const GURL url = embedded_test_server()->GetURL(domain, "/getParameter.html");
-  const std::string kBraveDebugInfo = "Crux,Crux";
+  const std::string kBraveDebugInfo = "Brave,Brave";
   const std::string kGetWebGL1 = "getWebGL1UnmaskedVendorAndRenderer()";
   const std::string kGetWebGL2 = "getWebGL2UnmaskedVendorAndRenderer()";
 
@@ -615,13 +615,13 @@ IN_PROC_BROWSER_TEST_P(
   ASSERT_NE(webgl1_off, kBraveDebugInfo);
   ASSERT_NE(webgl2_off, kBraveDebugInfo);
 
-  // Default farbling: both versions report "Crux".
+  // Default farbling: both versions report "Brave".
   SetFingerprintingDefault(domain);
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), url));
   EXPECT_EQ(EvalJs(contents(), kGetWebGL1).ExtractString(), kBraveDebugInfo);
   EXPECT_EQ(EvalJs(contents(), kGetWebGL2).ExtractString(), kBraveDebugInfo);
 
-  // Exception for WebGL1 only: WebGL1 real, WebGL2 still "Crux".
+  // Exception for WebGL1 only: WebGL1 real, WebGL2 still "Brave".
   brave_shields::SetWebcompatEnabled(content_settings(),
                                      ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL,
                                      true, url, nullptr);
@@ -629,7 +629,7 @@ IN_PROC_BROWSER_TEST_P(
   EXPECT_EQ(EvalJs(contents(), kGetWebGL1).ExtractString(), webgl1_off);
   EXPECT_EQ(EvalJs(contents(), kGetWebGL2).ExtractString(), kBraveDebugInfo);
 
-  // Exception for WebGL2 only: WebGL2 real, WebGL1 still "Crux".
+  // Exception for WebGL2 only: WebGL2 real, WebGL1 still "Brave".
   brave_shields::SetWebcompatEnabled(content_settings(),
                                      ContentSettingsType::BRAVE_WEBCOMPAT_WEBGL,
                                      false, url, nullptr);

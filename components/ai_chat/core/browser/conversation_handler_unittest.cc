@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -391,7 +391,7 @@ class ConversationHandlerUnitTest : public testing::Test {
         });
   }
 
-  // Pair of text and whether it's from Crux Search SERP
+  // Pair of text and whether it's from Brave Search SERP
   std::vector<mojom::ConversationTurnPtr> SetupHistory(
       std::vector<std::pair<std::string, bool>> entries) {
     std::vector<mojom::ConversationTurnPtr> history;
@@ -8261,7 +8261,7 @@ TEST_F(ConversationHandlerUnitTest,
   auto tool1 = std::make_unique<NiceMock<MockTool>>("test_tool", "Test tool");
   ON_CALL(*tool1, GetPermissionChallengeDescription)
       .WillByDefault([](const mojom::ToolUseEvent& tool_use) {
-        return "Crux AI would like to execute **thing** on "
+        return "Brave AI would like to execute **thing** on "
                "**https://example.com**";
       });
 
@@ -8320,7 +8320,7 @@ TEST_F(ConversationHandlerUnitTest,
   // ...and the Tool's description has been added to the same challenge.
   EXPECT_EQ(
       tool_event->permission_challenge->description,
-      "Crux AI would like to execute **thing** on **https://example.com**");
+      "Brave AI would like to execute **thing** on **https://example.com**");
 }
 
 TEST_F(ConversationHandlerUnitTest,

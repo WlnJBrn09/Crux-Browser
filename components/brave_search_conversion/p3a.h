@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -15,22 +15,22 @@ namespace brave_search_conversion {
 namespace p3a {
 
 inline constexpr char kSearchPromoButtonHistogramName[] =
-    "Crux.Search.Promo.Button";
+    "Brave.Search.Promo.Button";
 inline constexpr char kSearchPromoBannerBHistogramName[] =
-    "Crux.Search.Promo.BannerB";
+    "Brave.Search.Promo.BannerB";
 inline constexpr char kSearchPromoBannerCHistogramName[] =
-    "Crux.Search.Promo.BannerC";
+    "Brave.Search.Promo.BannerC";
 inline constexpr char kSearchPromoBannerDHistogramName[] =
-    "Crux.Search.Promo.BannerD";
+    "Brave.Search.Promo.BannerD";
 inline constexpr char kSearchPromoDDGBannerCHistogramName[] =
-    "Crux.Search.Promo.DDGBannerC";
+    "Brave.Search.Promo.DDGBannerC";
 inline constexpr char kSearchPromoDDGBannerDHistogramName[] =
-    "Crux.Search.Promo.DDGBannerD";
+    "Brave.Search.Promo.DDGBannerD";
 
 inline constexpr char kSearchPromoNTPHistogramName[] =
-    "Crux.Search.Promo.NewTabPage";
+    "Brave.Search.Promo.NewTabPage";
 inline constexpr char kSearchQueriesBeforeChurnHistogramName[] =
-    "Crux.Search.QueriesBeforeChurn";
+    "Brave.Search.QueriesBeforeChurn";
 
 void RegisterLocalStatePrefs(PrefRegistrySimple* registry);
 void RegisterLocalStatePrefsForMigration(PrefRegistrySimple* registry);

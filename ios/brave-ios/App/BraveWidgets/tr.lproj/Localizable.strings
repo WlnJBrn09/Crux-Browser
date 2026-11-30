@@ -1,20 +1,20 @@
-/* Description for the Ask Crux widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.askBraveWidgetDescription" = "Crux'e bir soru sorun.";
+/* Description for the Ask Brave widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.askBraveWidgetDescription" = "Brave'e bir soru sorun.";
 
-/* Title for the Ask Crux widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.askBraveWidgetTitle" = "Crux'e Sor";
+/* Title for the Ask Brave widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.askBraveWidgetTitle" = "Brave'e Sor";
 
 /* The name of the feature */
-"widgets.braveNews" = "Crux News";
+"widgets.braveNews" = "Brave News";
 
-/* Title for the Crux Search control. Crux is the company name and should not be translated */
-"widgets.braveSearch" = "Crux Arama";
+/* Title for the Brave Search control. Brave is the company name and should not be translated */
+"widgets.braveSearch" = "Brave Arama";
 
-/* Description for the Crux Search widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.braveSearchWidgetDescription" = "Crux ile web'de arama yapın.";
+/* Description for the Brave Search widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.braveSearchWidgetDescription" = "Brave ile web'de arama yapın.";
 
-/* Title for the Crux Search widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.braveSearchWidgetTitle" = "Crux Arama";
+/* Title for the Brave Search widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.braveSearchWidgetTitle" = "Brave Arama";
 
 /* Description for favorites widget on 'add widget' screen. */
 "widgets.favoritesWidgetDescription" = "En sevdiğiniz web sitelerine hızlıca erişin.";
@@ -22,31 +22,31 @@
 /* Displayed on a news widget that has failed to load */
 "widgets.newsClusteringErrorLabel" = "Daha sonra tekrar deneyin";
 
-/* Displayed on a news widget that links into the app to read more Crux News content */
+/* Displayed on a news widget that links into the app to read more Brave News content */
 "widgets.newsClusteringReadMoreButtonTitle" = "Daha Fazla Okuyun";
 
-/* Description for Crux News widgets that display the top news */
+/* Description for Brave News widgets that display the top news */
 "widgets.newsClusteringWidgetDescription" = "En son haberleri alın";
 
-/* Title for Crux News widgets that display the top news */
+/* Title for Brave News widgets that display the top news */
 "widgets.newsClusteringWidgetTitle" = "Önemli Haberler";
 
 /* Displayed on a news widget wont load due to admin policies */
-"widgets.newsUnavailableByPolicy" = "Crux Haberler Devre Dışı";
+"widgets.newsUnavailableByPolicy" = "Brave Haberler Devre Dışı";
 
 /* Displayed on a news widget wont load due to admin policies */
 "widgets.newsUnavailableByPolicyDescription" = "Kuruluşunuzun politikası tarafından kapatıldı";
 
 /* This shows when you add a widget but have no favorites added in your app */
-"widgets.noFavoritesFound" = "Lütfen favorilerinizi burada görüntülemek için Crux'i açın";
+"widgets.noFavoritesFound" = "Lütfen favorilerinizi burada görüntülemek için Brave'i açın";
 
-/* Description for Crux Shields widget on 'add widget' screen. */
-"widgets.shieldStatsDescription" = "Crux'in size nasıl zaman kazandırdığı ve çevrimiçi dünyada sizi nasıl koruduğuna dair bir özet.";
+/* Description for Brave Shields widget on 'add widget' screen. */
+"widgets.shieldStatsDescription" = "Brave'in size nasıl zaman kazandırdığı ve çevrimiçi dünyada sizi nasıl koruduğuna dair bir özet.";
 
-/* Title for Crux Shields widget on 'add widget' screen. */
+/* Title for Brave Shields widget on 'add widget' screen. */
 "widgets.shieldStatsTitle" = "Gizlilik İstatistikleri";
 
-/* Title of Crux Shields widget shown above stat numbers. */
+/* Title of Brave Shields widget shown above stat numbers. */
 "widgets.shieldStatsWidgetTitle" = "Gizlilik İstatistikleri";
 
 /* A label shown on the widget has no available shortcuts to display. */
@@ -56,14 +56,14 @@
 "widgets.shortcutsEnterURLButton" = "Bir URL arayın veya yazın";
 
 /* Description for shortcuts widget on 'add widget' screen. */
-"widgets.shortcutsWidgetDescription" = "Web'de arama yapmak veya Crux'de web sayfaları açmak için hızlı erişim.";
+"widgets.shortcutsWidgetDescription" = "Web'de arama yapmak veya Brave'de web sayfaları açmak için hızlı erişim.";
 
 /* Title for shortcuts widget on 'add widget' screen. */
 "widgets.shortcutsWidgetTitle" = "Kısayollar";
 
-/* Description for Crux Shields single stat widget on 'add widget' screen. */
-"widgets.singleStatDescription" = "Crux'in sizi çevrimiçi dünyada nasıl koruduğunun özeti.";
+/* Description for Brave Shields single stat widget on 'add widget' screen. */
+"widgets.singleStatDescription" = "Brave'in sizi çevrimiçi dünyada nasıl koruduğunun özeti.";
 
-/* Title for Crux Shields single stat widget on 'add widget' screen. */
+/* Title for Brave Shields single stat widget on 'add widget' screen. */
 "widgets.singleStatTitle" = "Gizlilik İstatistiği";
 

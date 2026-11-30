@@ -32,7 +32,7 @@
 "AGMpus" = "Configuration des raccourcis";
 
 /* (No Comment) */
-"bUHTuL" = "Demander à Crux";
+"bUHTuL" = "Demander à Brave";
 
 /* (No Comment) */
 "bUXzTx" = "Type de statistique";
@@ -47,16 +47,16 @@
 "e13lS3-0W40Cl" = "Vouliez-vous dire « Nouvel onglet » ?";
 
 /* (No Comment) */
-"e13lS3-bUHTuL" = "Vouliez-vous dire « Demander à Crux » ?";
+"e13lS3-bUHTuL" = "Vouliez-vous dire « Demander à Brave » ?";
 
 /* (No Comment) */
 "e13lS3-crhbMy" = "Vouliez-vous dire « Favoris » ?";
 
 /* (No Comment) */
-"e13lS3-FGO5qW" = "Vouliez-vous dire « Playlist Crux​ » ?";
+"e13lS3-FGO5qW" = "Vouliez-vous dire « Playlist Brave​ » ?";
 
 /* (No Comment) */
-"e13lS3-jXiFQY" = "Vouliez-vous dire « Portefeuille Crux​ » ?";
+"e13lS3-jXiFQY" = "Vouliez-vous dire « Portefeuille Brave​ » ?";
 
 /* (No Comment) */
 "e13lS3-nthxSL" = "Vouliez-vous dire « Téléchargements » ?";
@@ -77,7 +77,7 @@
 "e13lS3-vs094F" = "Vouliez-vous dire « Nouvel onglet de navigation privée » ?";
 
 /* (No Comment) */
-"e13lS3-XCyA8c" = "Vouliez-vous dire « Actualités Crux » ?";
+"e13lS3-XCyA8c" = "Vouliez-vous dire « Actualités Brave » ?";
 
 /* (No Comment) */
 "e13lS3-Y7TWy8" = "Vouliez-vous dire « Recherche » ?";
@@ -89,16 +89,16 @@
 "EvESs0-0W40Cl" = "Vouliez-vous dire « Nouvel onglet » ?";
 
 /* (No Comment) */
-"EvESs0-bUHTuL" = "Vouliez-vous dire « Demander à Crux » ?";
+"EvESs0-bUHTuL" = "Vouliez-vous dire « Demander à Brave » ?";
 
 /* (No Comment) */
 "EvESs0-crhbMy" = "Vouliez-vous dire « Favoris » ?";
 
 /* (No Comment) */
-"EvESs0-FGO5qW" = "Vouliez-vous dire « Playlist Crux​ » ?";
+"EvESs0-FGO5qW" = "Vouliez-vous dire « Playlist Brave​ » ?";
 
 /* (No Comment) */
-"EvESs0-jXiFQY" = "Vouliez-vous dire « Portefeuille Crux​ » ?";
+"EvESs0-jXiFQY" = "Vouliez-vous dire « Portefeuille Brave​ » ?";
 
 /* (No Comment) */
 "EvESs0-nthxSL" = "Vouliez-vous dire « Téléchargements » ?";
@@ -119,13 +119,13 @@
 "EvESs0-vs094F" = "Vouliez-vous dire « Nouvel onglet de navigation privée » ?";
 
 /* (No Comment) */
-"EvESs0-XCyA8c" = "Vouliez-vous dire « Actualités Crux » ?";
+"EvESs0-XCyA8c" = "Vouliez-vous dire « Actualités Brave » ?";
 
 /* (No Comment) */
 "EvESs0-Y7TWy8" = "Vouliez-vous dire « Recherche » ?";
 
 /* (No Comment) */
-"FGO5qW" = "Playlist Crux";
+"FGO5qW" = "Playlist Brave";
 
 /* (No Comment) */
 "gpCwrM" = "Configuration des statistiques";
@@ -140,22 +140,22 @@
 "joEZJM" = "Nº 2";
 
 /* (No Comment) */
-"jXiFQY" = "Portefeuille Crux";
+"jXiFQY" = "Portefeuille Brave";
 
 /* (No Comment) */
 "L1fziM-0W40Cl" = "Il y a ${count} éléments correspondant à « Nouvel onglet ».";
 
 /* (No Comment) */
-"L1fziM-bUHTuL" = "Il y a ${count} options correspondant à « Demander à Crux ».";
+"L1fziM-bUHTuL" = "Il y a ${count} options correspondant à « Demander à Brave ».";
 
 /* (No Comment) */
 "L1fziM-crhbMy" = "Il y a ${count} éléments correspondant à « Favoris ».";
 
 /* (No Comment) */
-"L1fziM-FGO5qW" = "Il y a ${count} éléments correspondant à « Playlist Crux ».";
+"L1fziM-FGO5qW" = "Il y a ${count} éléments correspondant à « Playlist Brave ».";
 
 /* (No Comment) */
-"L1fziM-jXiFQY" = "Il y a ${count} éléments correspondant à « Portefeuille Crux ».";
+"L1fziM-jXiFQY" = "Il y a ${count} éléments correspondant à « Portefeuille Brave ».";
 
 /* (No Comment) */
 "L1fziM-nthxSL" = "Il y a ${count} éléments correspondant à « Téléchargements ».";
@@ -176,7 +176,7 @@
 "L1fziM-vs094F" = "Il y a ${count} éléments correspondant à « Nouvel onglet de navigation privée ».";
 
 /* (No Comment) */
-"L1fziM-XCyA8c" = "Il y a ${count} éléments correspondant à « Actualités Crux ».";
+"L1fziM-XCyA8c" = "Il y a ${count} éléments correspondant à « Actualités Brave ».";
 
 /* (No Comment) */
 "L1fziM-Y7TWy8" = "Il y a ${count} éléments correspondant à « Recherche ».";
@@ -197,16 +197,16 @@
 "r2EI05-0W40Cl" = "Vouliez-vous dire « Nouvel onglet » ?";
 
 /* (No Comment) */
-"r2EI05-bUHTuL" = "Vouliez-vous dire « Demander à Crux » ?";
+"r2EI05-bUHTuL" = "Vouliez-vous dire « Demander à Brave » ?";
 
 /* (No Comment) */
 "r2EI05-crhbMy" = "Vouliez-vous dire « Favoris » ?";
 
 /* (No Comment) */
-"r2EI05-FGO5qW" = "Vouliez-vous dire « Playlist Crux​ » ?";
+"r2EI05-FGO5qW" = "Vouliez-vous dire « Playlist Brave​ » ?";
 
 /* (No Comment) */
-"r2EI05-jXiFQY" = "Vouliez-vous dire « Portefeuille Crux​ » ?";
+"r2EI05-jXiFQY" = "Vouliez-vous dire « Portefeuille Brave​ » ?";
 
 /* (No Comment) */
 "r2EI05-nthxSL" = "Vouliez-vous dire « Téléchargements » ?";
@@ -227,7 +227,7 @@
 "r2EI05-vs094F" = "Vouliez-vous dire « Nouvel onglet de navigation privée » ?";
 
 /* (No Comment) */
-"r2EI05-XCyA8c" = "Vouliez-vous dire « Actualités Crux » ?";
+"r2EI05-XCyA8c" = "Vouliez-vous dire « Actualités Brave » ?";
 
 /* (No Comment) */
 "r2EI05-Y7TWy8" = "Vouliez-vous dire « Recherche » ?";
@@ -245,16 +245,16 @@
 "tNCrcE-0W40Cl" = "Il y a ${count} éléments correspondant à « Nouvel onglet ».";
 
 /* (No Comment) */
-"tNCrcE-bUHTuL" = "Il y a ${count} options correspondant à « Demander à Crux ».";
+"tNCrcE-bUHTuL" = "Il y a ${count} options correspondant à « Demander à Brave ».";
 
 /* (No Comment) */
 "tNCrcE-crhbMy" = "Il y a ${count} éléments correspondant à « Favoris ».";
 
 /* (No Comment) */
-"tNCrcE-FGO5qW" = "Il y a ${count} éléments correspondant à « Playlist Crux ».";
+"tNCrcE-FGO5qW" = "Il y a ${count} éléments correspondant à « Playlist Brave ».";
 
 /* (No Comment) */
-"tNCrcE-jXiFQY" = "Il y a ${count} éléments correspondant à « Portefeuille Crux ».";
+"tNCrcE-jXiFQY" = "Il y a ${count} éléments correspondant à « Portefeuille Brave ».";
 
 /* (No Comment) */
 "tNCrcE-nthxSL" = "Il y a ${count} éléments correspondant à « Téléchargements ».";
@@ -275,7 +275,7 @@
 "tNCrcE-vs094F" = "Il y a ${count} éléments correspondant à « Nouvel onglet de navigation privée ».";
 
 /* (No Comment) */
-"tNCrcE-XCyA8c" = "Il y a ${count} éléments correspondant à « Actualités Crux ».";
+"tNCrcE-XCyA8c" = "Il y a ${count} éléments correspondant à « Actualités Brave ».";
 
 /* (No Comment) */
 "tNCrcE-Y7TWy8" = "Il y a ${count} éléments correspondant à « Recherche ».";
@@ -287,16 +287,16 @@
 "TxuMja-0W40Cl" = "Il y a ${count} éléments correspondant à « Nouvel onglet ».";
 
 /* (No Comment) */
-"TxuMja-bUHTuL" = "Il y a ${count} options correspondant à « Demander à Crux ».";
+"TxuMja-bUHTuL" = "Il y a ${count} options correspondant à « Demander à Brave ».";
 
 /* (No Comment) */
 "TxuMja-crhbMy" = "Il y a ${count} éléments correspondant à « Favoris ».";
 
 /* (No Comment) */
-"TxuMja-FGO5qW" = "Il y a ${count} éléments correspondant à « Playlist Crux ».";
+"TxuMja-FGO5qW" = "Il y a ${count} éléments correspondant à « Playlist Brave ».";
 
 /* (No Comment) */
-"TxuMja-jXiFQY" = "Il y a ${count} éléments correspondant à « Portefeuille Crux ».";
+"TxuMja-jXiFQY" = "Il y a ${count} éléments correspondant à « Portefeuille Brave ».";
 
 /* (No Comment) */
 "TxuMja-nthxSL" = "Il y a ${count} éléments correspondant à « Téléchargements ».";
@@ -317,7 +317,7 @@
 "TxuMja-vs094F" = "Il y a ${count} éléments correspondant à « Nouvel onglet de navigation privée ».";
 
 /* (No Comment) */
-"TxuMja-XCyA8c" = "Il y a ${count} éléments correspondant à « Actualités Crux ».";
+"TxuMja-XCyA8c" = "Il y a ${count} éléments correspondant à « Actualités Brave ».";
 
 /* (No Comment) */
 "TxuMja-Y7TWy8" = "Il y a ${count} éléments correspondant à « Recherche ».";
@@ -344,7 +344,7 @@
 "xcI3h9" = "Publicités bloquées";
 
 /* (No Comment) */
-"XCyA8c" = "Actualités Crux";
+"XCyA8c" = "Actualités Brave";
 
 /* (No Comment) */
 "XkwBGY" = "Configuration des raccourcis sur l’écran de verrouillage";
@@ -356,16 +356,16 @@
 "YQiQuz-0W40Cl" = "Vouliez-vous dire « Nouvel onglet » ?";
 
 /* (No Comment) */
-"YQiQuz-bUHTuL" = "Vouliez-vous dire « Demander à Crux » ?";
+"YQiQuz-bUHTuL" = "Vouliez-vous dire « Demander à Brave » ?";
 
 /* (No Comment) */
 "YQiQuz-crhbMy" = "Vouliez-vous dire « Favoris » ?";
 
 /* (No Comment) */
-"YQiQuz-FGO5qW" = "Vouliez-vous dire « Playlist Crux​ » ?";
+"YQiQuz-FGO5qW" = "Vouliez-vous dire « Playlist Brave​ » ?";
 
 /* (No Comment) */
-"YQiQuz-jXiFQY" = "Vouliez-vous dire « Portefeuille Crux​ » ?";
+"YQiQuz-jXiFQY" = "Vouliez-vous dire « Portefeuille Brave​ » ?";
 
 /* (No Comment) */
 "YQiQuz-nthxSL" = "Vouliez-vous dire « Téléchargements » ?";
@@ -386,7 +386,7 @@
 "YQiQuz-vs094F" = "Vouliez-vous dire « Nouvel onglet de navigation privée » ?";
 
 /* (No Comment) */
-"YQiQuz-XCyA8c" = "Vouliez-vous dire « Actualités Crux » ?";
+"YQiQuz-XCyA8c" = "Vouliez-vous dire « Actualités Brave » ?";
 
 /* (No Comment) */
 "YQiQuz-Y7TWy8" = "Vouliez-vous dire « Recherche » ?";
@@ -395,16 +395,16 @@
 "z517nu-0W40Cl" = "Il y a ${count} éléments correspondant à « Nouvel onglet ».";
 
 /* (No Comment) */
-"z517nu-bUHTuL" = "Il y a ${count} options correspondant à « Demander à Crux ».";
+"z517nu-bUHTuL" = "Il y a ${count} options correspondant à « Demander à Brave ».";
 
 /* (No Comment) */
 "z517nu-crhbMy" = "Il y a ${count} éléments correspondant à « Favoris ».";
 
 /* (No Comment) */
-"z517nu-FGO5qW" = "Il y a ${count} éléments correspondant à « Playlist Crux ».";
+"z517nu-FGO5qW" = "Il y a ${count} éléments correspondant à « Playlist Brave ».";
 
 /* (No Comment) */
-"z517nu-jXiFQY" = "Il y a ${count} éléments correspondant à « Portefeuille Crux ».";
+"z517nu-jXiFQY" = "Il y a ${count} éléments correspondant à « Portefeuille Brave ».";
 
 /* (No Comment) */
 "z517nu-nthxSL" = "Il y a ${count} éléments correspondant à « Téléchargements ».";
@@ -425,7 +425,7 @@
 "z517nu-vs094F" = "Il y a ${count} éléments correspondant à « Nouvel onglet de navigation privée ».";
 
 /* (No Comment) */
-"z517nu-XCyA8c" = "Il y a ${count} éléments correspondant à « Actualités Crux ».";
+"z517nu-XCyA8c" = "Il y a ${count} éléments correspondant à « Actualités Brave ».";
 
 /* (No Comment) */
 "z517nu-Y7TWy8" = "Il y a ${count} éléments correspondant à « Recherche ».";

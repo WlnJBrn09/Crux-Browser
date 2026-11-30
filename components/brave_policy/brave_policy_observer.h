@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -13,10 +13,10 @@
 namespace brave_policy {
 
 // Observer interface for objects that need to be notified when
-// Crux policies are loaded/changed.
+// Brave policies are loaded/changed.
 class BravePolicyObserver : public base::CheckedObserver {
  public:
-  // Called when Crux policies become available or are updated.
+  // Called when Brave policies become available or are updated.
   virtual void OnBravePoliciesReady() = 0;
 
   // Called when a browser-level policy preference is changed.

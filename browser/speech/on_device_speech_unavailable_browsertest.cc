@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -38,8 +38,8 @@ constexpr char kEnglish[] = "en-US";
 }  // namespace
 
 // Makes sure Web Speech's `available()` and `install()` offer nothing for any
-// quality a page can ask for while Crux's feature is off or Local AI is not
-// built, since Crux then serves no on-device speech model.
+// quality a page can ask for while Brave's feature is off or Local AI is not
+// built, since Brave then serves no on-device speech model.
 class OnDeviceSpeechUnavailableBrowserTest : public InProcessBrowserTest {
  public:
   OnDeviceSpeechUnavailableBrowserTest() {
@@ -47,8 +47,8 @@ class OnDeviceSpeechUnavailableBrowserTest : public InProcessBrowserTest {
 #if BUILDFLAG(ENABLE_LOCAL_AI)
     disabled.push_back(local_ai::kBraveOnDeviceSpeechRecognition);
 #endif
-    // Every upstream on-device gate is enabled and Crux's own feature is
-    // pinned off, so each case below measures what Crux answers instead of a
+    // Every upstream on-device gate is enabled and Brave's own feature is
+    // pinned off, so each case below measures what Brave answers instead of a
     // default a roll or a launch could flip.
     scoped_feature_list_.InitWithFeatures(
         {media::kOnDeviceWebSpeech, media::kOnDeviceWebSpeechSmallExpertModel,

@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -74,7 +74,7 @@ BlinkDocumentExtractor::~BlinkDocumentExtractor() = default;
 void BlinkDocumentExtractor::QueryElementAttributes(
     std::vector<mojom::SelectRequestPtr> requests,
     QueryElementAttributesCallback callback) {
-  SCOPED_UMA_HISTOGRAM_TIMER_MICROS("Crux.WebDiscovery.BlinkDocumentExtract");
+  SCOPED_UMA_HISTOGRAM_TIMER_MICROS("Brave.WebDiscovery.BlinkDocumentExtract");
   blink::WebDocument document = render_frame_->GetWebFrame()->GetDocument();
   std::vector<mojom::AttributeResultPtr> results;
   for (const auto& request : requests) {

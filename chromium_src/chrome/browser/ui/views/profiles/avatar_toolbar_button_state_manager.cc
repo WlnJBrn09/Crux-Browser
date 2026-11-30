@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -15,7 +15,7 @@ const gfx::VectorIcon& GetBraveGuestAvatarIcon();
 
 namespace {
 
-// Creates a Crux-specific state provider for the avatar toolbar button.
+// Creates a Brave-specific state provider for the avatar toolbar button.
 // Please see comments on IsRegularProfile() override for more details.
 std::unique_ptr<StateProvider> CreateBraveStateProvider(
     Profile* profile,
@@ -26,12 +26,12 @@ std::unique_ptr<StateProvider> CreateBraveStateProvider(
 // Overrides profile->IsRegularProfile() in CreateStatesAndListeners() to
 // customize state provider for Tor, Incognito, and Guest profiles.
 // StateProvider provides data to visualize the avatar toolbar button's state
-// according to various situations. But Crux has specific requirements for
+// according to various situations. But Brave has specific requirements for
 // Tor, Incognito, and Guest profiles to show different icons for these. So
-// in these cases, we use Crux-specific state providers and do not add any
+// in these cases, we use Brave-specific state providers and do not add any
 // other state providers.
 // Note that in these cases, we don't add any other state providers than the
-// Crux-specific ones. This is because we don't show any other state in those
+// Brave-specific ones. This is because we don't show any other state in those
 // profiles. i.e., we don't have special avatar button for "signed-in", "sync
 // error", and etc for these profiles.
 #define IsRegularProfile()                                                 \
@@ -48,11 +48,11 @@ std::unique_ptr<StateProvider> CreateBraveStateProvider(
 
 namespace {
 
-// Crux-specific state providers for the avatar toolbar button. Customizes
+// Brave-specific state providers for the avatar toolbar button. Customizes
 // icons and tooltip texts for Tor, Incognito, and Guest profiles.
 
 // BraveTorStateProvider is used for Tor profiles. As Tor profile is a special
-// case of Crux, we need to provide a icon and tooltip text for this.
+// case of Brave, we need to provide a icon and tooltip text for this.
 class BraveTorStateProvider : public PrivateBaseStateProvider {
  public:
   BraveTorStateProvider(Profile* profile, StateObserver* state_observer)

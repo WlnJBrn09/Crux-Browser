@@ -1,11 +1,11 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
 
 #include "chrome/browser/ui/views/frame/contents_container_view.h"
 
-// Forward declared to avoid adding a compile-time dependency on Crux's views.
+// Forward declared to avoid adding a compile-time dependency on Brave's views.
 // Implementations are provided by //brave/browser/ui/views/frame/split_view.
 //
 // These are free functions rather than virtual methods on purpose: the

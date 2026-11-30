@@ -32,7 +32,7 @@
 "AGMpus" = "Konfigurace zkratek";
 
 /* (No Comment) */
-"bUHTuL" = "Zeptat se Crux";
+"bUHTuL" = "Zeptat se Brave";
 
 /* (No Comment) */
 "bUXzTx" = "Druh statistiky";
@@ -47,16 +47,16 @@
 "e13lS3-0W40Cl" = "Jen pro potvrzení, chtěli jste „Nová karta“?";
 
 /* (No Comment) */
-"e13lS3-bUHTuL" = "Jen pro potvrzení, chtěli jste „Zeptejte se Crux“?";
+"e13lS3-bUHTuL" = "Jen pro potvrzení, chtěli jste „Zeptejte se Brave“?";
 
 /* (No Comment) */
 "e13lS3-crhbMy" = "Jen pro potvrzení, chtěli jste „Záložky“?";
 
 /* (No Comment) */
-"e13lS3-FGO5qW" = "Jen pro potvrzení, chtěli jste „Seznam skladeb Crux“?";
+"e13lS3-FGO5qW" = "Jen pro potvrzení, chtěli jste „Seznam skladeb Brave“?";
 
 /* (No Comment) */
-"e13lS3-jXiFQY" = "Jen pro potvrzení, chtěli jste „Peněženka Crux“?";
+"e13lS3-jXiFQY" = "Jen pro potvrzení, chtěli jste „Peněženka Brave“?";
 
 /* (No Comment) */
 "e13lS3-nthxSL" = "Jen pro potvrzení, chtěli jste „Stahování“?";
@@ -77,7 +77,7 @@
 "e13lS3-vs094F" = "Jen pro potvrzení, chtěli jste „Nová soukromá karta“?";
 
 /* (No Comment) */
-"e13lS3-XCyA8c" = "Jen pro potvrzení, chtěli jste „Novinky Crux“?";
+"e13lS3-XCyA8c" = "Jen pro potvrzení, chtěli jste „Novinky Brave“?";
 
 /* (No Comment) */
 "e13lS3-Y7TWy8" = "Jen pro potvrzení, chtěli jste „Vyhledat“?";
@@ -89,16 +89,16 @@
 "EvESs0-0W40Cl" = "Jen pro potvrzení, chtěli jste „Nová karta“?";
 
 /* (No Comment) */
-"EvESs0-bUHTuL" = "Jen pro potvrzení, chtěli jste „Zeptejte se Crux“?";
+"EvESs0-bUHTuL" = "Jen pro potvrzení, chtěli jste „Zeptejte se Brave“?";
 
 /* (No Comment) */
 "EvESs0-crhbMy" = "Jen pro potvrzení, chtěli jste „Záložky“?";
 
 /* (No Comment) */
-"EvESs0-FGO5qW" = "Jen pro potvrzení, chtěli jste „Seznam skladeb Crux“?";
+"EvESs0-FGO5qW" = "Jen pro potvrzení, chtěli jste „Seznam skladeb Brave“?";
 
 /* (No Comment) */
-"EvESs0-jXiFQY" = "Jen pro potvrzení, chtěli jste „Peněženka Crux“?";
+"EvESs0-jXiFQY" = "Jen pro potvrzení, chtěli jste „Peněženka Brave“?";
 
 /* (No Comment) */
 "EvESs0-nthxSL" = "Jen pro potvrzení, chtěli jste „Stahování“?";
@@ -119,13 +119,13 @@
 "EvESs0-vs094F" = "Jen pro potvrzení, chtěli jste „Nová soukromá karta“?";
 
 /* (No Comment) */
-"EvESs0-XCyA8c" = "Jen pro potvrzení, chtěli jste „Novinky Crux“?";
+"EvESs0-XCyA8c" = "Jen pro potvrzení, chtěli jste „Novinky Brave“?";
 
 /* (No Comment) */
 "EvESs0-Y7TWy8" = "Jen pro potvrzení, chtěli jste „Vyhledat“?";
 
 /* (No Comment) */
-"FGO5qW" = "Seznam stop Crux";
+"FGO5qW" = "Seznam stop Brave";
 
 /* (No Comment) */
 "gpCwrM" = "Konfigurace statistik";
@@ -140,22 +140,22 @@
 "joEZJM" = "#2";
 
 /* (No Comment) */
-"jXiFQY" = "Peněženka Crux";
+"jXiFQY" = "Peněženka Brave";
 
 /* (No Comment) */
 "L1fziM-0W40Cl" = "Existují/existuje ${počet} možnosti/možností odpovídající „Nová karta“.";
 
 /* (No Comment) */
-"L1fziM-bUHTuL" = "Existují/existuje ${count} možnosti/možností odpovídající „Zeptejte se Crux“.";
+"L1fziM-bUHTuL" = "Existují/existuje ${count} možnosti/možností odpovídající „Zeptejte se Brave“.";
 
 /* (No Comment) */
 "L1fziM-crhbMy" = "Existují/existuje ${počet} možnosti/možností odpovídající „Záložky“.";
 
 /* (No Comment) */
-"L1fziM-FGO5qW" = "Existují/existuje ${počet} možnosti/možností odpovídající „Seznam skladeb Crux“.";
+"L1fziM-FGO5qW" = "Existují/existuje ${počet} možnosti/možností odpovídající „Seznam skladeb Brave“.";
 
 /* (No Comment) */
-"L1fziM-jXiFQY" = "Existují/existuje ${počet} možnosti/možností odpovídající „Peněženka Crux“.";
+"L1fziM-jXiFQY" = "Existují/existuje ${počet} možnosti/možností odpovídající „Peněženka Brave“.";
 
 /* (No Comment) */
 "L1fziM-nthxSL" = "Existují/existuje ${počet} možnosti/možností odpovídající „Stahování“.";
@@ -176,7 +176,7 @@
 "L1fziM-vs094F" = "Existují/existuje ${počet} možnosti/možností odpovídající „Nová soukromá karta“.";
 
 /* (No Comment) */
-"L1fziM-XCyA8c" = "Existují/existuje ${počet} možnosti/možností odpovídající „Novinky Crux“.";
+"L1fziM-XCyA8c" = "Existují/existuje ${počet} možnosti/možností odpovídající „Novinky Brave“.";
 
 /* (No Comment) */
 "L1fziM-Y7TWy8" = "Existují/existuje ${počet} možnosti/možností odpovídající „Vyhledat“.";
@@ -197,16 +197,16 @@
 "r2EI05-0W40Cl" = "Jen pro potvrzení, chtěli jste „Nová karta“?";
 
 /* (No Comment) */
-"r2EI05-bUHTuL" = "Jen pro potvrzení, chtěli jste „Zeptejte se Crux“?";
+"r2EI05-bUHTuL" = "Jen pro potvrzení, chtěli jste „Zeptejte se Brave“?";
 
 /* (No Comment) */
 "r2EI05-crhbMy" = "Jen pro potvrzení, chtěli jste „Záložky“?";
 
 /* (No Comment) */
-"r2EI05-FGO5qW" = "Jen pro potvrzení, chtěli jste „Seznam skladeb Crux“?";
+"r2EI05-FGO5qW" = "Jen pro potvrzení, chtěli jste „Seznam skladeb Brave“?";
 
 /* (No Comment) */
-"r2EI05-jXiFQY" = "Jen pro potvrzení, chtěli jste „Peněženka Crux“?";
+"r2EI05-jXiFQY" = "Jen pro potvrzení, chtěli jste „Peněženka Brave“?";
 
 /* (No Comment) */
 "r2EI05-nthxSL" = "Jen pro potvrzení, chtěli jste „Stahování“?";
@@ -227,7 +227,7 @@
 "r2EI05-vs094F" = "Jen pro potvrzení, chtěli jste „Nová soukromá karta“?";
 
 /* (No Comment) */
-"r2EI05-XCyA8c" = "Jen pro potvrzení, chtěli jste „Novinky Crux“?";
+"r2EI05-XCyA8c" = "Jen pro potvrzení, chtěli jste „Novinky Brave“?";
 
 /* (No Comment) */
 "r2EI05-Y7TWy8" = "Jen pro potvrzení, chtěli jste „Vyhledat“?";
@@ -245,16 +245,16 @@
 "tNCrcE-0W40Cl" = "Existují/existuje ${počet} možnosti/možností odpovídající „Nová karta“.";
 
 /* (No Comment) */
-"tNCrcE-bUHTuL" = "Existují/existuje ${count} možnosti/možností odpovídající „Zeptejte se Crux“.";
+"tNCrcE-bUHTuL" = "Existují/existuje ${count} možnosti/možností odpovídající „Zeptejte se Brave“.";
 
 /* (No Comment) */
 "tNCrcE-crhbMy" = "Existují/existuje ${počet} možnosti/možností odpovídající „Záložky“.";
 
 /* (No Comment) */
-"tNCrcE-FGO5qW" = "Existují/existuje ${počet} možnosti/možností odpovídající „Seznam skladeb Crux“.";
+"tNCrcE-FGO5qW" = "Existují/existuje ${počet} možnosti/možností odpovídající „Seznam skladeb Brave“.";
 
 /* (No Comment) */
-"tNCrcE-jXiFQY" = "Existují/existuje ${počet} možnosti/možností odpovídající „Peněženka Crux“.";
+"tNCrcE-jXiFQY" = "Existují/existuje ${počet} možnosti/možností odpovídající „Peněženka Brave“.";
 
 /* (No Comment) */
 "tNCrcE-nthxSL" = "Existují/existuje ${počet} možnosti/možností odpovídající „Stahování“.";
@@ -275,7 +275,7 @@
 "tNCrcE-vs094F" = "Existují/existuje ${počet} možnosti/možností odpovídající „Nová soukromá karta“.";
 
 /* (No Comment) */
-"tNCrcE-XCyA8c" = "Existují/existuje ${počet} možnosti/možností odpovídající „Novinky Crux“.";
+"tNCrcE-XCyA8c" = "Existují/existuje ${počet} možnosti/možností odpovídající „Novinky Brave“.";
 
 /* (No Comment) */
 "tNCrcE-Y7TWy8" = "Existují/existuje ${počet} možnosti/možností odpovídající „Vyhledat“.";
@@ -287,16 +287,16 @@
 "TxuMja-0W40Cl" = "Existují/existuje ${počet} možnosti/možností odpovídající „Nová karta“.";
 
 /* (No Comment) */
-"TxuMja-bUHTuL" = "Existují/existuje ${count} možnosti/možností odpovídající „Zeptejte se Crux“.";
+"TxuMja-bUHTuL" = "Existují/existuje ${count} možnosti/možností odpovídající „Zeptejte se Brave“.";
 
 /* (No Comment) */
 "TxuMja-crhbMy" = "Existují/existuje ${počet} možnosti/možností odpovídající „Záložky“.";
 
 /* (No Comment) */
-"TxuMja-FGO5qW" = "Existují/existuje ${počet} možnosti/možností odpovídající „Seznam skladeb Crux“.";
+"TxuMja-FGO5qW" = "Existují/existuje ${počet} možnosti/možností odpovídající „Seznam skladeb Brave“.";
 
 /* (No Comment) */
-"TxuMja-jXiFQY" = "Existují/existuje ${počet} možnosti/možností odpovídající „Peněženka Crux“.";
+"TxuMja-jXiFQY" = "Existují/existuje ${počet} možnosti/možností odpovídající „Peněženka Brave“.";
 
 /* (No Comment) */
 "TxuMja-nthxSL" = "Existují/existuje ${počet} možnosti/možností odpovídající „Stahování“.";
@@ -317,7 +317,7 @@
 "TxuMja-vs094F" = "Existují/existuje ${počet} možnosti/možností odpovídající „Nová soukromá karta“.";
 
 /* (No Comment) */
-"TxuMja-XCyA8c" = "Existují/existuje ${počet} možnosti/možností odpovídající „Novinky Crux“.";
+"TxuMja-XCyA8c" = "Existují/existuje ${počet} možnosti/možností odpovídající „Novinky Brave“.";
 
 /* (No Comment) */
 "TxuMja-Y7TWy8" = "Existují/existuje ${počet} možnosti/možností odpovídající „Vyhledat“.";
@@ -344,7 +344,7 @@
 "xcI3h9" = "Reklamy blokované";
 
 /* (No Comment) */
-"XCyA8c" = "Zprávy Crux";
+"XCyA8c" = "Zprávy Brave";
 
 /* (No Comment) */
 "XkwBGY" = "Konfigurace klávesové zkratky uzamčení obrazovky";
@@ -356,16 +356,16 @@
 "YQiQuz-0W40Cl" = "Jen pro potvrzení, chtěli jste „Nová karta“?";
 
 /* (No Comment) */
-"YQiQuz-bUHTuL" = "Jen pro potvrzení, chtěli jste „Zeptejte se Crux“?";
+"YQiQuz-bUHTuL" = "Jen pro potvrzení, chtěli jste „Zeptejte se Brave“?";
 
 /* (No Comment) */
 "YQiQuz-crhbMy" = "Jen pro potvrzení, chtěli jste „Záložky“?";
 
 /* (No Comment) */
-"YQiQuz-FGO5qW" = "Jen pro potvrzení, chtěli jste „Seznam skladeb Crux“?";
+"YQiQuz-FGO5qW" = "Jen pro potvrzení, chtěli jste „Seznam skladeb Brave“?";
 
 /* (No Comment) */
-"YQiQuz-jXiFQY" = "Jen pro potvrzení, chtěli jste „Peněženka Crux“?";
+"YQiQuz-jXiFQY" = "Jen pro potvrzení, chtěli jste „Peněženka Brave“?";
 
 /* (No Comment) */
 "YQiQuz-nthxSL" = "Jen pro potvrzení, chtěli jste „Stahování“?";
@@ -386,7 +386,7 @@
 "YQiQuz-vs094F" = "Jen pro potvrzení, chtěli jste „Nová soukromá karta“?";
 
 /* (No Comment) */
-"YQiQuz-XCyA8c" = "Jen pro potvrzení, chtěli jste „Novinky Crux“?";
+"YQiQuz-XCyA8c" = "Jen pro potvrzení, chtěli jste „Novinky Brave“?";
 
 /* (No Comment) */
 "YQiQuz-Y7TWy8" = "Jen pro potvrzení, chtěli jste „Vyhledat“?";
@@ -395,16 +395,16 @@
 "z517nu-0W40Cl" = "Existují/existuje ${počet} možnosti/možností odpovídající „Nová karta“.";
 
 /* (No Comment) */
-"z517nu-bUHTuL" = "Existují/existuje ${count} možnosti/možností odpovídající „Zeptejte se Crux“.";
+"z517nu-bUHTuL" = "Existují/existuje ${count} možnosti/možností odpovídající „Zeptejte se Brave“.";
 
 /* (No Comment) */
 "z517nu-crhbMy" = "Existují/existuje ${počet} možnosti/možností odpovídající „Záložky“.";
 
 /* (No Comment) */
-"z517nu-FGO5qW" = "Existují/existuje ${počet} možnosti/možností odpovídající „Seznam skladeb Crux“.";
+"z517nu-FGO5qW" = "Existují/existuje ${počet} možnosti/možností odpovídající „Seznam skladeb Brave“.";
 
 /* (No Comment) */
-"z517nu-jXiFQY" = "Existují/existuje ${počet} možnosti/možností odpovídající „Peněženka Crux“.";
+"z517nu-jXiFQY" = "Existují/existuje ${počet} možnosti/možností odpovídající „Peněženka Brave“.";
 
 /* (No Comment) */
 "z517nu-nthxSL" = "Existují/existuje ${počet} možnosti/možností odpovídající „Stahování“.";
@@ -425,7 +425,7 @@
 "z517nu-vs094F" = "Existují/existuje ${počet} možnosti/možností odpovídající „Nová soukromá karta“.";
 
 /* (No Comment) */
-"z517nu-XCyA8c" = "Existují/existuje ${počet} možnosti/možností odpovídající „Novinky Crux“.";
+"z517nu-XCyA8c" = "Existují/existuje ${počet} možnosti/možností odpovídající „Novinky Brave“.";
 
 /* (No Comment) */
 "z517nu-Y7TWy8" = "Existují/existuje ${počet} možnosti/možností odpovídající „Vyhledat“.";

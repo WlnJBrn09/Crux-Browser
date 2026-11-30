@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -14,7 +14,7 @@ import { browserProxyFactory } from './tab_search.mojom-webui.js'
 import { getHtml } from './brave_tab_search_app.html.js'
 import { getCss } from './brave_tab_search_app.css.js'
 
-// Crux wrapper component that adds tab routing between the tab search page
+// Brave wrapper component that adds tab routing between the tab search page
 // and the Leo AI tab organization page.
 export class BraveTabSearchAppElement extends CrLitElement {
   static get is() {

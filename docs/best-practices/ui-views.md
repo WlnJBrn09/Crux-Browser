@@ -85,7 +85,7 @@ whose dereference is undefined behaviour on a type mismatch.
 ```cpp
 // ❌ WRONG - no type check; UB on dereference if type assumption is wrong.
 //            static_cast also cannot detect a partially constructed object —
-//            e.g. when a Crux-specific subclass overrides a Chromium view and
+//            e.g. when a Brave-specific subclass overrides a Chromium view and
 //            the object is accessed before the subclass metadata is installed,
 //            UBSan will not catch the invalid access.
 auto* my_view = static_cast<MyCustomView*>(some_view);

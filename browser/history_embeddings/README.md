@@ -1,6 +1,6 @@
 # browser/history_embeddings/
 
-Crux's local embedder for history embeddings (semantic history search).
+Brave's local embedder for history embeddings (semantic history search).
 
 ## Overview
 
@@ -11,7 +11,7 @@ its `service_remote_` to a `PassageEmbeddingsService`
 upstream-owned `SchedulingEmbedder` drives the job queue and calls into that
 service.
 
-Crux keeps that sandboxed-utility architecture but swaps the model and the
+Brave keeps that sandboxed-utility architecture but swaps the model and the
 executor: `BravePassageEmbeddingsServiceController` subclasses
 `PassageEmbeddingsServiceController` and launches the real utility via its
 `LitertServiceLauncher`. Inside the utility, a chromium_src override of
@@ -24,7 +24,7 @@ is unchanged.
 
 The EmbeddingGemma model (`model.tflite` plus its SentencePiece tokenizer) is
 delivered by the local AI component updater and resolved from the component's
-`litert/` subdir; Crux does not use the `optimization_guide` TFLite model.
+`litert/` subdir; Brave does not use the `optimization_guide` TFLite model.
 
 The upstream extraction pipeline is enabled by chromium_src overrides of
 `OptimizationGuideKeyedServiceFactory`, `PageContentAnnotationsServiceFactory`,
@@ -36,7 +36,7 @@ of the upstream feature flags.
 Two prefs gate the feature, via the `IsHistoryEmbeddings*` overrides in
 [`chromium_src/.../history_embeddings_utils.cc`](../../chromium_src/chrome/browser/history_embeddings/history_embeddings_utils.cc):
 
-- **`kBraveLocalAIEnabled`** — local-state master switch (Crux Origin "Local
+- **`kBraveLocalAIEnabled`** — local-state master switch (Brave Origin "Local
   AI"); gates `IsHistoryEmbeddingsFeatureEnabled()`.
 - **`kBraveHistoryEmbeddingsEnabled`** — per-profile "Semantic history search"
   toggle in brave://settings/privacy; gates
@@ -53,7 +53,7 @@ build without `PassageEmbedderModelObserverFactory`, so
 [`chromium_src/.../passage_embedder_model_observer_factory.cc`](../../chromium_src/chrome/browser/passage_embeddings/passage_embedder_model_observer_factory.cc)
 gates that one shared dependency on `IsHistoryEmbeddingsEnabledForProfile()` —
 toggle off ⇒ neither service is built ⇒ no embedder. (Its other upstream gates,
-`kPassageEmbedder`/`kPermissionsAIv4`, are disabled in Crux.) Applied at
+`kPassageEmbedder`/`kPermissionsAIv4`, are disabled in Brave.) Applied at
 service creation, so changes take effect on restart.
 
 Because of that, the gate reads the setting through
@@ -81,7 +81,7 @@ turned off.
 
 `SchedulingEmbedder` waits for `EmbedderMetadataUpdated` before it dispatches
 any work, and the base controller opens the model files the paths point at.
-Crux's model is delivered by the local AI component updater, so the controller
+Brave's model is delivered by the local AI component updater, so the controller
 observes `LocalModelsUpdaterState`: when the EmbeddingGemma component is
 installed, `OnLocalModelsReady` loads the component's `litert/` subdir with
 `optimization_guide::LoadAndVerifyModelInfoOffThread` and hands the resulting
@@ -111,7 +111,7 @@ stored history rather than mix vector spaces. The file is generated in
   which launches the real sandboxed Passage Embeddings utility process. Observes
   `LocalModelsUpdaterState` and loads the component's `litert/` model dir in
   `OnLocalModelsReady`, and ignores `optimization_guide` model updates
-  (`MaybeUpdateModelInfo`) since Crux doesn't use that model — the component's
+  (`MaybeUpdateModelInfo`) since Brave doesn't use that model — the component's
   own `ModelInfo` reaches the base implementation directly. `GetEmbeddings` is
   the base implementation: the upstream launch + `LoadModels` flow opens the
   model files and drives the embedder in the utility.
@@ -145,7 +145,7 @@ utility through the standard `LoadModels` mojo call.
 - **`components/history_embeddings/content/brave_history_embeddings_service.h`**
   — Template wrapping `ChromeHistoryEmbeddingsService` that overrides
   `OnPassageVisibilityCalculated` to synthesize passing visibility scores, since
-  Crux doesn't use `PageContentAnnotationsService` for content visibility
+  Brave doesn't use `PageContentAnnotationsService` for content visibility
   filtering.
 
 - **`chromium_src/chrome/browser/passage_embeddings/passage_embedder_model_observer_factory.cc`**

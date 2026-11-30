@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -53,7 +53,7 @@ class BravePolicyConversionsTest : public ::testing::Test {
   void SetUp() override {}
 };
 
-// Test that Crux policy source appears in policy conversions
+// Test that Brave policy source appears in policy conversions
 // This tests the override in
 // chromium_src/components/policy/core/browser/policy_conversions.cc The test
 // ensures that "policySourceBrave" appears in the policy source mapping array
@@ -91,7 +91,7 @@ TEST_F(BravePolicyConversionsTest, BraveStringResourceExists) {
   EXPECT_NE(IDS_POLICY_SOURCE_BRAVE, 0);
 }
 
-// Test that kPolicySources array has the correct entry for Crux
+// Test that kPolicySources array has the correct entry for Brave
 TEST_F(BravePolicyConversionsTest, BraveInPolicySourcesArray) {
   // Verify that the kPolicySources array has "policySourceBrave" at the correct
   // index
@@ -116,7 +116,7 @@ TEST_F(BravePolicyConversionsTest, GetSourceHandlesBrave) {
   base::DictValue policies;
   policies.Set("chromePolicies", std::move(chrome_policies));
 
-  // Test that AppendChromePolicyInfoIntoProfileReport handles Crux
+  // Test that AppendChromePolicyInfoIntoProfileReport handles Brave
   // source without hitting NOTREACHED() in the GetSource function
   enterprise_management::ChromeUserProfileInfo profile_info;
   EXPECT_NO_FATAL_FAILURE(

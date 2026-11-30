@@ -1,4 +1,4 @@
-/*  Copyright (c) 2020 The Crux Authors. All rights reserved.
+/*  Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -39,7 +39,7 @@ TEST_F(BraveContentSettingsUtilsTest,
   EXPECT_EQ(std::nullopt, ConvertPatternToWildcardSchemeAndPort(
                               ContentSettingsPattern::Wildcard()));
 
-  // Crux first party placeholder pattern.
+  // Brave first party placeholder pattern.
   EXPECT_EQ(std::nullopt,
             ConvertPatternToWildcardSchemeAndPort(
                 ContentSettingsPattern::FromString("https://firstParty/*")));

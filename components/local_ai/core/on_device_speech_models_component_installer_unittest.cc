@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -490,7 +490,7 @@ TEST_P(OnDeviceSpeechModelsComponentInstallerUnitTest,
 }
 
 // Tests that `ManageOnDeviceSpeechModelsComponentRegistration` removes both
-// models, and clears both prefs, when Crux's own feature flag is off, one of
+// models, and clears both prefs, when Brave's own feature flag is off, one of
 // the two conditions `CanOfferOnDeviceSpeech` requires.
 TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
@@ -506,7 +506,7 @@ TEST_P(
 
 // Tests that `ManageOnDeviceSpeechModelsComponentRegistration` removes both
 // models, and clears both prefs, when the Local AI master switch is off, the
-// other condition `CanOfferOnDeviceSpeech` requires. Crux Origin manages this
+// other condition `CanOfferOnDeviceSpeech` requires. Brave Origin manages this
 // one, so it can turn off long after startup.
 TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
@@ -538,7 +538,7 @@ TEST_P(
 
 // Tests that the pref is followed for the rest of the session rather than read
 // once, so both models, already registered and downloaded, are taken away when
-// the switch turns off later. Crux Origin resolves it asynchronously, so it
+// the switch turns off later. Brave Origin resolves it asynchronously, so it
 // can land well after components are registered.
 TEST_P(
     OnDeviceSpeechModelsComponentInstallerUnitTest,
@@ -580,7 +580,7 @@ TEST_P(
 
 // The other direction, and the one a first run takes: the switch is off while
 // components are registered, so nothing is registered and whatever was on disk
-// goes, and it turns on once Crux Origin has verified the purchase. Turning
+// goes, and it turns on once Brave Origin has verified the purchase. Turning
 // it on downloads nothing, because enabling the model does not outlive the
 // switch. The model registers once it is enabled again, and goes when it is
 // disabled.

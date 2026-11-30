@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -29,7 +29,7 @@ inline constexpr char kVivaldiBrowser[] = "Vivaldi";
 inline constexpr char kOperaBrowser[] = "Opera";
 inline constexpr char kYandexBrowser[] = "Yandex";
 inline constexpr char kWhaleBrowser[] = "NAVER Whale";
-inline constexpr char kBraveBrowser[] = "Crux";
+inline constexpr char kBraveBrowser[] = "Brave";
 // End of browser names section
 
 #endif  // BRAVE_COMMON_IMPORTER_IMPORTER_CONSTANTS_H_

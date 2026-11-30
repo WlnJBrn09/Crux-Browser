@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -10,10 +10,10 @@
 
 namespace brave::features {
 
-// Whether or not to use the new Crux-Translate feature
+// Whether or not to use the new Brave-Translate feature
 BASE_DECLARE_FEATURE(kBraveTranslateEnabled);
 
-// Whether or not to use the new Crux-Translate with Apple feature
+// Whether or not to use the new Brave-Translate with Apple feature
 BASE_DECLARE_FEATURE(kBraveAppleTranslateEnabled);
 
 }  // namespace brave::features

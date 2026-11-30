@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -18,8 +18,8 @@ class PageActionControllerImpl;
 
 namespace page_actions {
 
-// Crux override of the upstream concrete page-action controller. Used by
-// PartitionedStoragePageActionController to drive Crux-specific page actions
+// Brave override of the upstream concrete page-action controller. Used by
+// PartitionedStoragePageActionController to drive Brave-specific page actions
 // (chip colors, label, height, triggerable event).
 class PageActionControllerImpl : public PageActionControllerImpl_ChromiumImpl {
  public:

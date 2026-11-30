@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -39,7 +39,7 @@ void RunCommandForUser(base::UserTokenHandle token,
 }  // namespace
 
 // Looking for explorer.exe to extract user token and launch tray process
-// to setup Crux VPN tray icon.
+// to setup Brave VPN tray icon.
 void RunWireGuardCommandForUsers(const std::string& command) {
   VLOG(1) << __func__;
   base::NamedProcessIterator iter(kWindowsExplorerExecutableName, nullptr);

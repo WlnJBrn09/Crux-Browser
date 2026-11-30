@@ -26,7 +26,7 @@
 "wallet.addCustomNetworkBarItemTitle" = "Ajouter un réseau";
 
 /* The description of the view shown over a dapps website that describes what adding a new network will do. */
-"wallet.addNetworkDescription" = "Cela permettra d’utiliser ce réseau dans le portefeuille Crux.";
+"wallet.addNetworkDescription" = "Cela permettra d’utiliser ce réseau dans le portefeuille Brave.";
 
 /* The subtitle of the view shown over a dapps website that requests permission from the user to add a new network. */
 "wallet.addNetworkSubtitle" = "Autoriser ce site à ajouter un réseau ?";
@@ -56,7 +56,7 @@
 "wallet.approveNetworkButtonTitle" = "Approuver";
 
 /* The footer beneath the auto-lock title and interval duration */
-"wallet.autoLockFooter" = "Le nombre de minutes à attendre avant que le portefeuille Crux se verrouille automatiquement";
+"wallet.autoLockFooter" = "Le nombre de minutes à attendre avant que le portefeuille Brave se verrouille automatiquement";
 
 /* The title that appears before an auto-lock interval. Example: Automatically lock after 5 minutes */
 "wallet.autoLockTitle" = "Verrouiller automatiquement après";
@@ -107,10 +107,10 @@
 "wallet.biometricsSetupFaceId" = "Face ID";
 
 /* The sub-title shown when a user is asked if they would like to setup biometric unlock. `%@` will be replaced with the biometric type name of the current device. */
-"wallet.biometricsSetupSubTitle" = "Voulez-vous utiliser %@ pour déverrouiller le portefeuille Crux ?";
+"wallet.biometricsSetupSubTitle" = "Voulez-vous utiliser %@ pour déverrouiller le portefeuille Brave ?";
 
 /* The title shown when a user is asked if they would like to setup biometric unlock. `%@` will be replaced with the biometric type name of the current device. */
-"wallet.biometricsSetupTitle" = "Déverrouiller le portefeuille Crux avec %@";
+"wallet.biometricsSetupTitle" = "Déverrouiller le portefeuille Brave avec %@";
 
 /* Type of biometrics. This will be used in Biometric setup screen. */
 "wallet.biometricsSetupTouchId" = "Touch ID";
@@ -118,7 +118,7 @@
 /* The label displayed in Add Account above the private key box when adding or importing a Bitcoin account. The '%@' is the standard supported for the selected network (for example "Only zprv extended keys are supported.") */
 "wallet.bitcoinImportExtendedKeyWarning" = "Seules les clés étendues %@ sont prises en charge.";
 
-/* The text beside the striked-through percentage Crux would normally charge for a swap. */
+/* The text beside the striked-through percentage Brave would normally charge for a swap. */
 "wallet.braveSwapFree" = "Gratuits";
 
 /* A description of an Bitcoin account, displayed in Accounts tab. */
@@ -275,7 +275,7 @@
 "wallet.creatingWallet" = "Création du portefeuille…";
 
 /* The title of the crypto tab */
-"wallet.cryptoTitle" = "Portefeuille Crux";
+"wallet.cryptoTitle" = "Portefeuille Brave";
 
 /* The title above the input fields for users to input network block explorer urls in Custom Network Details Screen. */
 "wallet.customNetworkBlockExplorerUrlsTitle" = "URL de l’explorateur de blocs";
@@ -337,14 +337,14 @@
 /* The placeholder for the input field for users to input network rpc url in Custom Network Details Screen. */
 "wallet.customNetworkUrlsPlaceholder" = "Saisir une ou plusieurs URL";
 
-/* The title of the notification which will prompt at the top of the browser when users are visiting web3 site that is not yet connected with Crux Wallet. The '%@' will be the site attempting to connect. For example: "app.uniswap.org wants to interact with Crux Wallet" */
-"wallet.dappsConnectionNotificationOriginTitle" = "%@ souhaite interagir avec le portefeuille Crux";
+/* The title of the notification which will prompt at the top of the browser when users are visiting web3 site that is not yet connected with Brave Wallet. The '%@' will be the site attempting to connect. For example: "app.uniswap.org wants to interact with Brave Wallet" */
+"wallet.dappsConnectionNotificationOriginTitle" = "%@ souhaite interagir avec le portefeuille Brave";
 
-/* The title of the notification which will prompt at the top of the browser when users are visiting web3 site that is not yet connected with Crux Wallet. */
-"wallet.dappsConnectionNotificationTitle" = "Cette page souhaite interagir avec le portefeuille Crux.";
+/* The title of the notification which will prompt at the top of the browser when users are visiting web3 site that is not yet connected with Brave Wallet. */
+"wallet.dappsConnectionNotificationTitle" = "Cette page souhaite interagir avec le portefeuille Brave.";
 
 /* A message that will be displayed under the section header when there is no dapps have been granted wallet connection. */
-"wallet.dappsSettingsConnectedSitesSectionEmpty" = "Les DApps que vous connectez au portefeuille Crux s’affichent ici";
+"wallet.dappsSettingsConnectedSitesSectionEmpty" = "Les DApps que vous connectez au portefeuille Brave s’affichent ici";
 
 /* The title of the section that will list all the permitted dapp connections */
 "wallet.dappsSettingsConnectedSitesSectionTitle" = "DApps connectés";
@@ -445,7 +445,7 @@
 /* The amount of current permitted wallet accounts to the dapp site. It is displayed below the origin url of the dapp site in edit site connection screen. '%lld' refers to a number, %@ is `account` for singular and `accounts` for plural (for example "1 account connected" or "2 accounts connected") */
 "wallet.editSiteConnectionConnectedAccount" = "%1$lld %2$@ connecté(s)";
 
-/* The navigation title of the screen for users to edit dapps site connection with users' Crux Wallet accounts. */
+/* The navigation title of the screen for users to edit dapps site connection with users' Brave Wallet accounts. */
 "wallet.editSiteConnectionScreenTitle" = "Connexions";
 
 /* The error alert body when something is wrong when users try to edit transaction gas fee, priority fee, nonce value or allowance value. */
@@ -454,23 +454,23 @@
 /* The transaction edit error alert button which will dismiss the alert. */
 "wallet.editTransactionErrorCTA" = "Retour";
 
-/* Title on the button that users can click to enable Crux to resolve the ENS domain they entered. */
+/* Title on the button that users can click to enable Brave to resolve the ENS domain they entered. */
 "wallet.ensDomainInterstitialPageButtonProceed" = "Continuer avec le serveur Chainstack";
 
-/* Description displayed when users chose Crux to ask them if they want the ENS to be resolved every time they enter one. The first '%@' will be replaced with a link to Chainstack's terms of use page. The second '%@' will be replaced with the value of 'Web3DomainInterstitialPageTAndU'. The third '%@' will be replaced with a link to Chainstack's privacy policy page. The last '%@' will be replaced with the value of 'Web3DomainInterstitialPagePrivacyPolicy'. */
-"wallet.ensDomainInterstitialPageDescription" = "Crux s'appuiera sur votre service RPC Ethereum Mainnet configuré, qui est Chainstack par défaut, pour résoudre les noms de domaine en .eth enregistrés sur Ethereum Name Service (ENS). Crux masque votre adresse IP. Si vous activez cette option, Chainstack verra que quelqu'un essaie d'accéder à ces domaines en .eth, mais n'aura accès à aucune autre information. Consultez les <a href=%1$@>%2$@</a> et la <a href=%3$@>%4$@</a> de Chainstack.";
+/* Description displayed when users chose Brave to ask them if they want the ENS to be resolved every time they enter one. The first '%@' will be replaced with a link to Chainstack's terms of use page. The second '%@' will be replaced with the value of 'Web3DomainInterstitialPageTAndU'. The third '%@' will be replaced with a link to Chainstack's privacy policy page. The last '%@' will be replaced with the value of 'Web3DomainInterstitialPagePrivacyPolicy'. */
+"wallet.ensDomainInterstitialPageDescription" = "Brave s'appuiera sur votre service RPC Ethereum Mainnet configuré, qui est Chainstack par défaut, pour résoudre les noms de domaine en .eth enregistrés sur Ethereum Name Service (ENS). Brave masque votre adresse IP. Si vous activez cette option, Chainstack verra que quelqu'un essaie d'accéder à ces domaines en .eth, mais n'aura accès à aucune autre information. Consultez les <a href=%1$@>%2$@</a> et la <a href=%3$@>%4$@</a> de Chainstack.";
 
-/* Title displayed when users chose Crux to ask them if they want the ENS domain to be resolved every time they enter one. */
-"wallet.ensDomainInterstitialPageTitle" = "Activer la prise en charge des domaines Ethereum Name Service (ENS) dans Crux ?";
+/* Title displayed when users chose Brave to ask them if they want the ENS domain to be resolved every time they enter one. */
+"wallet.ensDomainInterstitialPageTitle" = "Activer la prise en charge des domaines Ethereum Name Service (ENS) dans Brave ?";
 
-/* Title on the button that users can click to enable Crux to resolve the ENS offchain lookup for the domain they entered. */
+/* Title on the button that users can click to enable Brave to resolve the ENS offchain lookup for the domain they entered. */
 "wallet.ensOffchainDomainInterstitialPageButtonProceed" = "Continuer avec la résolution hors chaîne";
 
-/* Description displayed when users chose Crux to ask them if they want the ENS to be resolved every time they enter one. The first '%@' will be replaced with a link to Crux Wallet's offchain lookup privacy considerations. The second '%@' will be replaced with the value of 'ensOffchainDomainInterstitialLearnMore'. */
+/* Description displayed when users chose Brave to ask them if they want the ENS to be resolved every time they enter one. The first '%@' will be replaced with a link to Brave Wallet's offchain lookup privacy considerations. The second '%@' will be replaced with the value of 'ensOffchainDomainInterstitialLearnMore'. */
 "wallet.ensOffchainDomainInterstitialPageDescription" = "Ce nom de domaine .eth est stocké hors chaîne et sera résolu par une passerelle tierce. Si vous activez la résolution hors chaîne d’ENS, la passerelle tierce verra que vous tentez de consulter le domaine .eth. .<a href=%1$@>%2$@</a>.";
 
-/* Title displayed when users chose Crux to ask them if they want the ENS Offchain domain to be resolved every time they enter one. */
-"wallet.ensOffchainDomainInterstitialPageTitle" = "Activer la prise en charge de la résolution hors chaîne d’Ethereum Name Service (ENS) dans Crux ?";
+/* Title displayed when users chose Brave to ask them if they want the ENS Offchain domain to be resolved every time they enter one. */
+"wallet.ensOffchainDomainInterstitialPageTitle" = "Activer la prise en charge de la résolution hors chaîne d’Ethereum Name Service (ENS) dans Brave ?";
 
 /* The description for the options to allow Ethereum Name service domain names offchain. '%@' will be replaced with a url to explain more about ENS offchain lookup. */
 "wallet.ensOffchainResolveMethodDescription" = "[En savoir plus](%@) sur les considérations relatives à la confidentialité de la résolution hors chaîne d’ENS.";
@@ -590,7 +590,7 @@
 "wallet.legalTitle" = "Avant de commencer";
 
 /* The responsibility explained in screen for users to check indicates they understand before setting up a wallet. */
-"wallet.legalUserResponsibility" = "Je comprends qu’il s’agit d’un portefeuille dont j’ai la garde, que je suis la seule personne responsable des fonds, actifs ou comptes associés, et que je dois prendre les mesures appropriées pour sécuriser, protéger et sauvegarder mon portefeuille. Je comprends que Crux ne peut pas accéder à mon portefeuille ou inverser des transactions en mon nom, et que ma phrase de récupération est le SEUL moyen de retrouver l’accès en cas de perte du mot de passe, de vol de l’appareil ou de circonstances similaires.";
+"wallet.legalUserResponsibility" = "Je comprends qu’il s’agit d’un portefeuille dont j’ai la garde, que je suis la seule personne responsable des fonds, actifs ou comptes associés, et que je dois prendre les mesures appropriées pour sécuriser, protéger et sauvegarder mon portefeuille. Je comprends que Brave ne peut pas accéder à mon portefeuille ou inverser des transactions en mon nom, et que ma phrase de récupération est le SEUL moyen de retrouver l’accès en cas de perte du mot de passe, de vol de l’appareil ou de circonstances similaires.";
 
 /* The title of the lock option inside the menu when user clicks the three dots button beside assets search button. */
 "wallet.lock" = "Verrouiller";
@@ -628,8 +628,8 @@
 /* The title of the edit gas fee screen for EIP-1559 transactions */
 "wallet.maxPriorityFeeTitle" = "Frais de priorité max.";
 
-/* The title shown on the wallet settings page, and the value shown when selecting the default wallet as Crux Wallet in wallet settings. */
-"wallet.module" = "Portefeuille Crux";
+/* The title shown on the wallet settings page, and the value shown when selecting the default wallet as Brave Wallet in wallet settings. */
+"wallet.module" = "Portefeuille Brave";
 
 /* The footer beneath the networks title in settings screen. */
 "wallet.networkFooter" = "Personnalisation des réseaux du portefeuille";
@@ -665,7 +665,7 @@
 "wallet.newSiteConnectFooter" = "Ne vous connectez qu’aux sites auxquels vous faites confiance.";
 
 /* The message displayed below the dapp's origin url in new site connection screen. */
-"wallet.newSiteConnectMessage" = "Connexion au portefeuille Crux";
+"wallet.newSiteConnectMessage" = "Connexion au portefeuille Brave";
 
 /* The transaction edit error alert button which will dismiss the alert. */
 "wallet.newSiteConnectScreenTitle" = "Connexion";
@@ -686,7 +686,7 @@
 "wallet.onboardingNetworkSelectionTitle" = "Réseaux pris en charge";
 
 /* The subtitle of the last step of creating a new wallet. */
-"wallet.onbordingCompletedSubTitle" = "Votre portefeuille Crux est prêt à être utilisé.";
+"wallet.onbordingCompletedSubTitle" = "Votre portefeuille Brave est prêt à être utilisé.";
 
 /* The title of the last step of creating a new wallet. */
 "wallet.onbordingCompletedTitle" = "C’est tout bon !";
@@ -731,7 +731,7 @@
 "wallet.popular" = "Populaires";
 
 /* The message displayed when the user takes a screenshot of their recovery phrase */
-"wallet.recoveryPhraseScreenshotDetectedMessage" = "Avertissement : Une capture d’écran de votre phrase de récupération peut être sauvegardée sur un service de fichiers sur le cloud. Elle pourra être lue par n’importe quelle application disposant d’un accès aux photos. Crux vous recommande de ne pas enregistrer cette capture d’écran et de la supprimer dès que possible.";
+"wallet.recoveryPhraseScreenshotDetectedMessage" = "Avertissement : Une capture d’écran de votre phrase de récupération peut être sauvegardée sur un service de fichiers sur le cloud. Elle pourra être lue par n’importe quelle application disposant d’un accès aux photos. Brave vous recommande de ne pas enregistrer cette capture d’écran et de la supprimer dès que possible.";
 
 /* A button title that allows the user to reject all unapproved transactions at once. %d will be replaced with a number, example: Reject 4 Transactions */
 "wallet.rejectAllTransactions" = "Refuser %d transactions";
@@ -749,9 +749,9 @@
 "wallet.repeatedPasswordPlaceholder" = "Confirmer le mot de passe";
 
 /* A label for toggle for user to use to indicate importing a legacy brave wallet or not */
-"wallet.restoreLegacyBraveWalletToggleTitle" = "Importer depuis les portefeuilles de cryptomonnaie Crux existants ?";
+"wallet.restoreLegacyBraveWalletToggleTitle" = "Importer depuis les portefeuilles de cryptomonnaie Brave existants ?";
 
-/* The button title for showing the restore wallet screen. As in to use your recovery phrase to bring a wallet into Crux */
+/* The button title for showing the restore wallet screen. As in to use your recovery phrase to bring a wallet into Brave */
 "wallet.restoreWalletButtonTitle" = "Restaurer";
 
 /* A button title when 12 recovery-word grids are displayed for users to restore regular wallet. Users can click this button to display the 24 recovery-word grids to restore legacy wallet. */
@@ -866,19 +866,19 @@
 "wallet.settingsResetWalletAlertMessage" = "Cette action est irréversible. Votre phrase de récupération est le seul moyen de récupérer l’accès au compte associé à vos crypto-actifs.";
 
 /* The title the confirmation dialog when resetting the wallet. As in to erase the users wallet from the device */
-"wallet.settingsResetWalletAlertTitle" = "Voulez-vous vraiment réinitialiser le portefeuille Crux ?";
+"wallet.settingsResetWalletAlertTitle" = "Voulez-vous vraiment réinitialiser le portefeuille Brave ?";
 
 /* The title that will be displayed when long-pressing the back button in the navigation bar. As in the first step of an onboarding process is to welcome a user. */
 "wallet.setupCryptoButtonBackButtonTitle" = "Bienvenue";
 
 /* The subtitle displayed in the section for user that need to create a brand new wallet */
-"wallet.setupCryptoCreateNewSubTitle" = "Démarrez avec le portefeuille Crux en quelques minutes.";
+"wallet.setupCryptoCreateNewSubTitle" = "Démarrez avec le portefeuille Brave en quelques minutes.";
 
 /* The title displayed in the section for user that need to create a brand new wallet */
 "wallet.setupCryptoCreateNewTitle" = "Besoin d’un nouveau portefeuille ?";
 
 /* The disclaimer text at the bottom of the first step of onboarding flow. */
-"wallet.setupCryptoDisclaimer" = "©2023 Crux Browser Project. Crux et le logo Crux sont des marques déposées de Crux. Les autres noms de produit et logos peuvent être des marques déposées de leurs sociétés respectives. Tous droits réservés.";
+"wallet.setupCryptoDisclaimer" = "©2023 Brave Software Inc. Brave et le logo Brave sont des marques déposées de Brave. Les autres noms de produit et logos peuvent être des marques déposées de leurs sociétés respectives. Tous droits réservés.";
 
 /* The subtitle displayed in the section for user that need to restore an existed wallet */
 "wallet.setupCryptoRestoreSubTitle" = "Importez votre portefeuille existant.";
@@ -887,7 +887,7 @@
 "wallet.setupCryptoRestoreTitle" = "Vous avez déjà un portefeuille ?";
 
 /* The subtitle displayed on the 'setup crypto' onboarding screen */
-"wallet.setupCryptoSubtitle" = "Prenez le contrôle de votre crypto-monnaie et de vos NFT. Le portefeuille Crux prend en charge Ethereum, les chaînes EVM, Solana et plus encore.";
+"wallet.setupCryptoSubtitle" = "Prenez le contrôle de votre crypto-monnaie et de vos NFT. Le portefeuille Brave prend en charge Ethereum, les chaînes EVM, Solana et plus encore.";
 
 /* The title displayed on the 'setup crypto' onboarding screen */
 "wallet.setupCryptoTitle" = "Le portefeuille intégré au navigateur.\nEn garde autonome.\nEt multi-chaîne.";
@@ -944,10 +944,10 @@
 "wallet.signedTransactionTitle" = "Transaction signée";
 
 /* The title of the view shown above a Sign In With Ethereum request. */
-"wallet.signInWithBraveWallet" = "Se connecter au portefeuille Crux";
+"wallet.signInWithBraveWallet" = "Se connecter au portefeuille Brave";
 
 /* The title of the view shown when a security issue is detected with a Sign In With Ethereum request. */
-"wallet.signInWithBraveWalletMessage" = "Vous vous connectez à %1$@. Le portefeuille Crux partagera l’adresse de votre portefeuille avec %2$@.";
+"wallet.signInWithBraveWalletMessage" = "Vous vous connectez à %1$@. Le portefeuille Brave partagera l’adresse de votre portefeuille avec %2$@.";
 
 /* A warning message to tell users that the sign request message contains consecutive new-line characters. */
 "wallet.signMessageConsecutiveNewlineWarning" = "Caractères de saut de ligne consécutifs détectés !";
@@ -967,56 +967,56 @@
 /* The title of the view shown over a dapps website that requests the user sign a transaction. */
 "wallet.signTransactionTitle" = "Signer la transaction";
 
-/* The label displayed in details for Sign In With Ethereum/Crux Wallet requests beside the address. */
+/* The label displayed in details for Sign In With Ethereum/Brave Wallet requests beside the address. */
 "wallet.siweAddressLabel" = "Adresse";
 
-/* The label displayed in details for Sign In With Ethereum/Crux Wallet requests beside the chain ID. */
+/* The label displayed in details for Sign In With Ethereum/Brave Wallet requests beside the chain ID. */
 "wallet.siweChainIDLabel" = "ID de chaîne";
 
-/* The title of the details view for Sign In With Ethereum/Crux Wallet requests. */
+/* The title of the details view for Sign In With Ethereum/Brave Wallet requests. */
 "wallet.siweDetailsTitle" = "Détails";
 
-/* The label displayed in details for Sign In With Ethereum/Crux Wallet requests beside the expiration time. */
+/* The label displayed in details for Sign In With Ethereum/Brave Wallet requests beside the expiration time. */
 "wallet.siweExpirationTimeLabel" = "Délai d’expiration";
 
-/* The label displayed in details for Sign In With Ethereum/Crux Wallet requests beside the issued at date. */
+/* The label displayed in details for Sign In With Ethereum/Brave Wallet requests beside the issued at date. */
 "wallet.siweIssuedAtLabel" = "Heure d’émission";
 
 /* The label displayed above the Sign In With Ethereum message. */
 "wallet.siweMessageLabel" = "Message";
 
-/* The label displayed in details view for Sign In With Ethereum/Crux Wallet requests beside the nonce. */
+/* The label displayed in details view for Sign In With Ethereum/Brave Wallet requests beside the nonce. */
 "wallet.siweNonceLabel" = "Nonce";
 
-/* The label displayed in details for Sign In With Ethereum/Crux Wallet requests beside the origin. */
+/* The label displayed in details for Sign In With Ethereum/Brave Wallet requests beside the origin. */
 "wallet.siweOriginLabel" = "Origin";
 
 /* The label displayed above the Sign In With Ethereum resources. */
 "wallet.siweResourcesLabel" = "Ressources";
 
-/* The label displayed on the button to sign in for Sign In With Ethereum/Crux Wallet requests. */
+/* The label displayed on the button to sign in for Sign In With Ethereum/Brave Wallet requests. */
 "wallet.siweSignInButtonTitle" = "Connexion";
 
-/* The label displayed in details view for Sign In With Ethereum/Crux Wallet requests beside the statement. */
+/* The label displayed in details view for Sign In With Ethereum/Brave Wallet requests beside the statement. */
 "wallet.siweStatementLabel" = "Déclaration";
 
-/* The label displayed in details for Sign In With Ethereum/Crux Wallet requests beside the URI. */
+/* The label displayed in details for Sign In With Ethereum/Brave Wallet requests beside the URI. */
 "wallet.siweURILabel" = "URI";
 
-/* The label displayed in details for Sign In With Ethereum/Crux Wallet requests beside the version. */
+/* The label displayed in details for Sign In With Ethereum/Brave Wallet requests beside the version. */
 "wallet.siweVersionLabel" = "Version";
 
 /* The button title to skip recovery phrase backup */
 "wallet.skipButtonTitle" = "Ignorer";
 
-/* Title on the button that users can click to enable Crux to resolve the SNS domain they entered. */
+/* Title on the button that users can click to enable Brave to resolve the SNS domain they entered. */
 "wallet.snsDomainInterstitialPageButtonProceed" = "Continuer avec un serveur SNS";
 
-/* Description displayed when users chose Crux to ask them if they want the SNS to be resolved every time they enter one. The first '%@' will be replaced with a link to Crux's wiki page which will link to the providersterms of use page and privacy policy page. The last '%@' will be replaced with the value of 'snsDomainInterstitialPagePrivacyPolicy'. */
-"wallet.snsDomainInterstitialPageDescription" = "Crux utilisera un tiers pour résoudre les noms de domaine .sol. Crux masque votre adresse IP. Si vous activez cette option, le tiers verra que quelqu’un essaie d’accéder à ces domaines .sol, mais n’aura accès à aucune autre information. Pour en savoir plus sur les tiers auxquels nous faisons appel et sur leur politique de confidentialité, veuillez consulter notre <a href=%@>page d’aide</a>.";
+/* Description displayed when users chose Brave to ask them if they want the SNS to be resolved every time they enter one. The first '%@' will be replaced with a link to Brave's wiki page which will link to the providersterms of use page and privacy policy page. The last '%@' will be replaced with the value of 'snsDomainInterstitialPagePrivacyPolicy'. */
+"wallet.snsDomainInterstitialPageDescription" = "Brave utilisera un tiers pour résoudre les noms de domaine .sol. Brave masque votre adresse IP. Si vous activez cette option, le tiers verra que quelqu’un essaie d’accéder à ces domaines .sol, mais n’aura accès à aucune autre information. Pour en savoir plus sur les tiers auxquels nous faisons appel et sur leur politique de confidentialité, veuillez consulter notre <a href=%@>page d’aide</a>.";
 
-/* Title displayed when users chose Crux to ask them if they want the SNS to be resolved every time they enter one. */
-"wallet.snsDomainInterstitialPageTitle" = "Activer la prise en charge de Solana Name Service (SNS) dans Crux ?";
+/* Title displayed when users chose Brave to ask them if they want the SNS to be resolved every time they enter one. */
+"wallet.snsDomainInterstitialPageTitle" = "Activer la prise en charge de Solana Name Service (SNS) dans Brave ?";
 
 /* A description of an Solana account, displayed in Accounts tab. */
 "wallet.solAccountDescription" = "Chaînes Solana + SVM";
@@ -1120,8 +1120,8 @@
 /* The title on top of a separater, and the transaction details will be displayed below the separater. */
 "wallet.solanaSignTransactionDetails" = "Détails";
 
-/* The warning message to let users understand the risk of using Crux Wallet to sign any transaction. */
-"wallet.solanaSignTransactionWarning" = "Crux ne peut pas vérifier ce qui se passera si vous signez. Une signature peut autoriser presque n’importe quelle opération sur votre compte ou en votre nom, y compris (mais sans s’y limiter) donner le contrôle total de votre compte et de vos crypto-actifs au site qui en fait la demande. Ne signez que si vous voulez vraiment effectuer cette action et que vous faites confiance au site demandeur.";
+/* The warning message to let users understand the risk of using Brave Wallet to sign any transaction. */
+"wallet.solanaSignTransactionWarning" = "Brave ne peut pas vérifier ce qui se passera si vous signez. Une signature peut autoriser presque n’importe quelle opération sur votre compte ou en votre nom, y compris (mais sans s’y limiter) donner le contrôle total de votre compte et de vos crypto-actifs au site qui en fait la demande. Ne signez que si vous voulez vraiment effectuer cette action et que vous faites confiance au site demandeur.";
 
 /* The title displayed above the Token Program Sync Native instruction type for Solana Instruction details. */
 "wallet.solanaSyncNativeInstructionName" = "Synchroniser natifs";
@@ -1342,17 +1342,17 @@
 /* The title for the button. User would tap on this button to view the transaction status in the `Activity` tab. */
 "wallet.txStatusViewInActivity" = "Afficher dans l’activité";
 
-/* Description displayed when users chose Crux to ask them if they want the Unstoppable Domains to be resolved every time they enter one. The first '%@' will be replaced with a list of supported TLDs like '.x' or '.bitcoin'. The second '%@' be replaced with a link to Chainstack's terms of use page. The third '%@' will be replaced with the value of 'Web3DomainInterstitialPageTAndU'. The fourth '%@' will be replaced with a link to Chainstack's privacy policy page. The last '%@' will be replaced with the value of 'Web3DomainInterstitialPagePrivacyPolicy'. */
-"wallet.udDomainInterstitialPageDescription" = "noms de domaine qui sont sur Unstoppable Domains. Crux masque votre adresse IP. Si vous activez cette option, Chainstack verra que quelqu'un essaie d'accéder à ces domaines, mais n'aura accès à aucune autre information. Consultez les <a href=%1$@>%2$@</a> et la <a href=%3$@>%4$@</a> de Chainstack.";
+/* Description displayed when users chose Brave to ask them if they want the Unstoppable Domains to be resolved every time they enter one. The first '%@' will be replaced with a list of supported TLDs like '.x' or '.bitcoin'. The second '%@' be replaced with a link to Chainstack's terms of use page. The third '%@' will be replaced with the value of 'Web3DomainInterstitialPageTAndU'. The fourth '%@' will be replaced with a link to Chainstack's privacy policy page. The last '%@' will be replaced with the value of 'Web3DomainInterstitialPagePrivacyPolicy'. */
+"wallet.udDomainInterstitialPageDescription" = "noms de domaine qui sont sur Unstoppable Domains. Brave masque votre adresse IP. Si vous activez cette option, Chainstack verra que quelqu'un essaie d'accéder à ces domaines, mais n'aura accès à aucune autre information. Consultez les <a href=%1$@>%2$@</a> et la <a href=%3$@>%4$@</a> de Chainstack.";
 
 /* The intro displayed below `udDomainInterstitialPageTitle`. */
-"wallet.udDomainInterstitialPageIntro" = "Crux sera le service RPC Ethereum configuré, dont la valeur par défaut est Chainstack, pour résoudre :";
+"wallet.udDomainInterstitialPageIntro" = "Brave sera le service RPC Ethereum configuré, dont la valeur par défaut est Chainstack, pour résoudre :";
 
 /* The title of the button that user can tap to reveal more unstoppable domain extensions we support to resolve. */
 "wallet.udDomainInterstitialPageMore" = "+ plus";
 
-/* Title displayed when users chose Crux to ask them if they want the Unstoppable Domains domain to be resolved every time they enter one. */
-"wallet.udDomainInterstitialPageTitle" = "Activer la prise en charge des domaines Unstoppable Domains dans Crux ?";
+/* Title displayed when users chose Brave to ask them if they want the Unstoppable Domains domain to be resolved every time they enter one. */
+"wallet.udDomainInterstitialPageTitle" = "Activer la prise en charge des domaines Unstoppable Domains dans Brave ?";
 
 /* The description for the options to allow Unstoppable Domain domain names. '%@' will be replaced with a url to explain more about Unstoppable Domains. */
 "wallet.udResolveMethodDescription" = "[En savoir plus](%@) sur les considérations d’Unstoppable Domains en ce qui concerne la protection de la vie privée.";
@@ -1405,7 +1405,7 @@
 /* A button title when a user will tap to reveal the recovery phrases. */
 "wallet.viewRecoveryPhraseButtonTitle" = "Voir ma phrase de récupération";
 
-/* The title shown on the menu to access Crux Wallet */
+/* The title shown on the menu to access Brave Wallet */
 "wallet.wallet" = "Portefeuille";
 
 /* The label read out when a user is using VoiceOver and highlights the two-arrow button on the wallet panel top left corner. */
@@ -1435,22 +1435,22 @@
 /* The title shown on the settings menu to Web3 settings. */
 "wallet.web3" = "Web3";
 
-/* Title on the button that users can click to disable Crux to resolve the ENS/SNS domain they entered. */
+/* Title on the button that users can click to disable Brave to resolve the ENS/SNS domain they entered. */
 "wallet.web3DomainInterstitialPageButtonDisable" = "Désactiver";
 
-/* Hyper link copy displayed as part of 'snsDomainInterstitialPageDescription'. It will redirect user to the privay policy webpage of the server that Crux uses to resolve SNS domain. */
+/* Hyper link copy displayed as part of 'snsDomainInterstitialPageDescription'. It will redirect user to the privay policy webpage of the server that Brave uses to resolve SNS domain. */
 "wallet.web3DomainInterstitialPagePrivacyPolicy" = "politique de confidentialité";
 
-/* Hyper link copy displayed as part of 'snsDomainInterstitialPageDescription'. It will redirect user to the 'terms of use' webpage of the server that Crux uses to resolve SNS domain. */
+/* Hyper link copy displayed as part of 'snsDomainInterstitialPageDescription'. It will redirect user to the 'terms of use' webpage of the server that Brave uses to resolve SNS domain. */
 "wallet.web3DomainInterstitialPageTAndU" = "conditions d’utilisation";
 
-/* One of the options for Crux to handle Ethereum/Solana Name Service domain name and IPFS scheme url. 'Ask' means Crux will ask user first before enable or disable resolving ENS/SNS domain name and IPFS scheme url. */
+/* One of the options for Brave to handle Ethereum/Solana Name Service domain name and IPFS scheme url. 'Ask' means Brave will ask user first before enable or disable resolving ENS/SNS domain name and IPFS scheme url. */
 "wallet.web3DomainOptionAsk" = "Demander";
 
-/* One of the options for Crux to handle Ethereum/Solana Name Service domain name and IPFS scheme url. 'Disabled' means Crux will disable resolving ENS/SNS domain name and IPFS scheme url. */
+/* One of the options for Brave to handle Ethereum/Solana Name Service domain name and IPFS scheme url. 'Disabled' means Brave will disable resolving ENS/SNS domain name and IPFS scheme url. */
 "wallet.web3DomainOptionDisabled" = "Désactivé";
 
-/* One of the options for Crux to handle Ethereum/Solana Name Service domain name and IPFS scheme url. 'Enabled' means Crux will enable resolving ENS/SNS domain name and IPFS scheme url. */
+/* One of the options for Brave to handle Ethereum/Solana Name Service domain name and IPFS scheme url. 'Enabled' means Brave will enable resolving ENS/SNS domain name and IPFS scheme url. */
 "wallet.web3DomainOptionEnabled" = "Activé";
 
 /* The header for the options to resolve Solana Name service domain names. */

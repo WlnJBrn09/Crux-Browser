@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -42,7 +42,7 @@ class BraveColorMixersTest : public testing::Test {
   }
 
   // TabStyle::GetTabForegroundColor() reads the hover IDs for hovered inactive
-  // tabs; Crux doesn't change the text colour on hover.
+  // tabs; Brave doesn't change the text colour on hover.
   void ExpectHoveredInactiveTabForegroundUnchanged() {
     EXPECT_EQ(
         color_provider().GetColor(kColorTabForegroundInactiveHoverFrameActive),

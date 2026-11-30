@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,7 +21,7 @@
 #include "content/public/test/browser_test.h"
 #include "ui/base/l10n/l10n_util.h"
 
-// Crux doesn't offer browser sign-in to Google, but kSigninAllowed is on for
+// Brave doesn't offer browser sign-in to Google, but kSigninAllowed is on for
 // users who allow Google login for extensions. Upstream must never show its
 // avatar button promos to them.
 class BraveAvatarToolbarButtonBrowserTest : public InProcessBrowserTest {
@@ -45,7 +45,7 @@ IN_PROC_BROWSER_TEST_F(BraveAvatarToolbarButtonBrowserTest,
   browser()->GetProfile()->GetPrefs()->SetBoolean(
       prefs::kSigninAllowedOnNextStartup, true);
 
-  // Crux only shows the avatar button when there are several profiles.
+  // Brave only shows the avatar button when there are several profiles.
   ProfileManager* profile_manager = g_browser_process->profile_manager();
   profiles::testing::CreateProfileSync(
       profile_manager, profile_manager->GenerateNextProfileDirectoryPath());

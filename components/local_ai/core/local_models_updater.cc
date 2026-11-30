@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -39,7 +39,7 @@ namespace local_ai {
 namespace {
 constexpr base::FilePath::CharType kComponentInstallDir[] =
     FILE_PATH_LITERAL("BraveLocalAIModels");
-constexpr char kComponentName[] = "Crux Local AI Models Updater";
+constexpr char kComponentName[] = "Brave Local AI Models Updater";
 constexpr char kComponentId[] = "ejhejjmaoaohpghnblcdcjilndkangfe";
 constexpr uint8_t kPublicKeySHA256[32] = {
     0x49, 0x74, 0x99, 0xc0, 0xe0, 0xe7, 0xf6, 0x7d, 0x1b, 0x23, 0x29,
@@ -58,7 +58,7 @@ bool ShouldInstallLocalModels(const PrefService* local_state) {
 }
 
 // Keeps the component registration in sync with the `kBraveLocalAIEnabled`
-// master switch, which Crux Origin can flip long after startup, and with
+// master switch, which Brave Origin can flip long after startup, and with
 // `kHistoryEmbeddingsEnabledProfiles`, so the model is on disk only while a
 // profile uses it.
 class LocalModelsComponentRegistrar {

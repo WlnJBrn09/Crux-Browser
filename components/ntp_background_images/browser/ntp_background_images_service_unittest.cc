@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -361,7 +361,7 @@ constexpr char kTestBackgroundImages[] = R"(
         {
           "name": "ntp-2020/2021-1",
           "source": "background-image-source.webp",
-          "author": "Crux Browser Project",
+          "author": "Brave Software",
           "link": "https://brave.com/",
           "originalUrl": "Contributor sent the hi-res version through email",
           "license": "https://brave.com/about/"
@@ -369,7 +369,7 @@ constexpr char kTestBackgroundImages[] = R"(
         {
           "name": "ntp-2020/2021-2",
           "source": "background-image-source.avif",
-          "author": "Crux Browser Project",
+          "author": "Brave Software",
           "link": "https://brave.com/",
           "originalUrl": "Contributor sent the hi-res version through email",
           "license": "https://brave.com/about/"
@@ -772,7 +772,7 @@ TEST_F(NTPBackgroundImagesServiceTest, InternalDataTest) {
       {
         "name": "ntp-2020/2021-1",
         "source": "background-image-source.png",
-        "author": "Crux Browser Project",
+        "author": "Brave Software",
         "link": "https://brave.com/",
         "originalUrl": "Contributor sent the hi-res version through email",
         "license": "https://brave.com/about/"

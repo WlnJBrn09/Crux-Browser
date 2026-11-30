@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -47,29 +47,29 @@ class HistoryService;
 namespace misc_metrics {
 
 inline constexpr char kPagesLoadedNonRewardsHistogramName[] =
-    "Crux.Core.PagesLoaded.NonRewards";
+    "Brave.Core.PagesLoaded.NonRewards";
 inline constexpr char kPagesLoadedRewardsHistogramName[] =
-    "Crux.Core.PagesLoaded.Rewards";
+    "Brave.Core.PagesLoaded.Rewards";
 inline constexpr char kPagesLoadedRewardsWalletHistogramName[] =
-    "Crux.Core.PagesLoaded.RewardsWallet";
+    "Brave.Core.PagesLoaded.RewardsWallet";
 inline constexpr char kPagesReloadedHistogramName[] =
-    "Crux.Core.PagesReloaded";
+    "Brave.Core.PagesReloaded";
 inline constexpr char kDomainsLoadedDefaultHistogramName[] =
-    "Crux.Core.DomainsLoaded.Default";
+    "Brave.Core.DomainsLoaded.Default";
 inline constexpr char kDomainsLoadedNonDefaultHistogramName[] =
-    "Crux.Core.DomainsLoaded.NonDefault";
+    "Brave.Core.DomainsLoaded.NonDefault";
 inline constexpr char kFailedHTTPSUpgradesHistogramName[] =
-    "Crux.Core.FailedHTTPSUpgrades.2";
+    "Brave.Core.FailedHTTPSUpgrades.2";
 inline constexpr char kBookmarkCountHistogramName[] =
-    "Crux.Core.BookmarkCount";
+    "Brave.Core.BookmarkCount";
 inline constexpr char kFirstPageLoadTimeHistogramName[] =
-    "Crux.Core.FirstPageLoadTime";
+    "Brave.Core.FirstPageLoadTime";
 inline constexpr char kSearchBraveDailyHistogramName[] =
-    "Crux.Search.BraveDaily.2";
+    "Brave.Search.BraveDaily.2";
 inline constexpr char kTorWindowUsedHistogramName[] =
-    "Crux.Core.TorWindowUsed";
+    "Brave.Core.TorWindowUsed";
 inline constexpr char kCombinedSearchStudyHistogramName[] =
-    "Crux.Core.CombinedSearchStudy";
+    "Brave.Core.CombinedSearchStudy";
 inline constexpr char kCombinedSearchStudySearchQueryAttributeName[] =
     "search_query";
 inline constexpr char kCombinedSearchStudyMediaUsageAttributeName[] =

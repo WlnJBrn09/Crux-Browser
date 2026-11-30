@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -365,7 +365,7 @@ TEST_F(BraveSearchProviderTest, SearchSuggestionsSendTest) {
     std::string input;
     const bool expect_to_send_to_default_provider;
   } cases[] = {
-      // Crux specific constraints.
+      // Brave specific constraints.
       // Block long query longer than 50 chars.
       {"looooooooooooooooooooooooooong loooooooooooong query", false},
       {"https://www.amazon.de/Samsung-MLT-D101S-Toner-Cartridge-Black/dp/"

@@ -1,8 +1,8 @@
-/* The title of the screen explaining Crux Shields */
-"AboutBraveShields" = "Про щити Crux";
+/* The title of the screen explaining Brave Shields */
+"AboutBraveShields" = "Про щити Brave";
 
-/* The body of the screen explaining Crux Shields */
-"AboutBraveShieldsBody" = "Вебсайти зазвичай містять файли cookie та скрипти, що використовуються для ідентифікації вашої особи й пристрою з метою визначення ваших вподобань і відстеження дій на інших сайтах.\n\nБраузер Crux блокує ці засоби відстеження, щоб ви могли безпечно переглядати вміст у Інтернеті.";
+/* The body of the screen explaining Brave Shields */
+"AboutBraveShieldsBody" = "Вебсайти зазвичай містять файли cookie та скрипти, що використовуються для ідентифікації вашої особи й пристрою з метою визначення ваших вподобань і відстеження дій на інших сайтах.\n\nБраузер Brave блокує ці засоби відстеження, щоб ви могли безпечно переглядати вміст у Інтернеті.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
 "AddCustomFilterListDescription" = "Додавайте окремі списки, що створені довіреною спільнотою та які підтримуються нею.";
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "Заблоковано\nреклами";
 
-/* A discription of the Crux Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "**Програвач Crux** — це можливість переглядати відео без зупинок і реклами.";
+/* A discription of the Brave Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "**Програвач Brave** — це можливість переглядати відео без зупинок і реклами.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "Налаштувати Shields для мене";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "Цей сайт почали блокувати деякі блокувальники реклами, тому він може працювати неналежним чином.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "Щоб вирішити цю проблему, Crux може налаштувати Shields для вас. Після налаштування ви можете спробувати переглянути цей уміст у програвачі Crux.";
+"AntiAdBlockWarningDescription2" = "Щоб вирішити цю проблему, Brave може налаштувати Shields для вас. Після налаштування ви можете спробувати переглянути цей уміст у програвачі Brave.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "Зберегти поточні налаштування";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "Блокує JavaScript (може порушити роботу вебсайтів).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Програвач Crux";
+"BravePlayer" = "Програвач Brave";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "Завжди відкривати відео з цього сайту за допомогою програвача Crux";
+"BravePlayerAlwaysOpenYouTubeLinks" = "Завжди відкривати відео з цього сайту за допомогою програвача Brave";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "Спробувати";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "Не зараз";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "Програвач Crux дає змогу переглядати відео без зупинок.";
+"BravePlayerInfoMessage" = "Програвач Brave дає змогу переглядати відео без зупинок.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "Краще дивіться у програвачі Crux";
+"BravePlayerInfoTitle" = "Краще дивіться у програвачі Brave";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "Додаткові налаштування";
@@ -107,7 +107,7 @@
 "BraveShieldsBlockedInfoButtonAccessibilityLabel" = "Докладніше";
 
 /* No comment provided by engineer. */
-"BraveShieldsGlobalChangeButton" = "Змінити налаштування глобальних щитів Crux за замовчуванням";
+"BraveShieldsGlobalChangeButton" = "Змінити налаштування глобальних щитів Brave за замовчуванням";
 
 /* No comment provided by engineer. */
 "BraveShieldsGlobalControls" = "Глобальні налаштування";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "Якщо вебсайт не працює, спробуйте вимкнути щити";
 
-/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
-"BraveShieldsStatusTitle" = "Щити Crux";
+/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
+"BraveShieldsStatusTitle" = "Щити Brave";
 
-/* Context: The 'Down' in 'Crux Shields Down' */
+/* Context: The 'Down' in 'Brave Shields Down' */
 "BraveShieldsStatusValueDown" = "Вимкн.";
 
-/* Context: The 'Up' in 'Crux Shields Up' */
+/* Context: The 'Up' in 'Brave Shields Up' */
 "BraveShieldsStatusValueUp" = "Увімкн.";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "Торкніться двічі, щоб увімкнути Crux Shields";
+"BraveShieldsToggleHint" = "Торкніться двічі, щоб увімкнути Brave Shields";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "Фільтрація вмісту";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "Списки фільтрів за замовчуванням";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "Оскільки ви попросили агресивно блокувати стеження і рекламу, Crux блокує цей сайт перед його першим з’єднанням з мережею.";
+"DomainBlockedPageDescription" = "Оскільки ви попросили агресивно блокувати стеження і рекламу, Brave блокує цей сайт перед його першим з’єднанням з мережею.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Crux запобіг завантаженню наступного сайту:";
+"DomainBlockedPageMessage" = "Brave запобіг завантаженню наступного сайту:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "Цей вебсайт може спробувати відстежити вас на інших вебсайтах";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "Оберіть один з варіантів";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "Повідомте розробників Crux, що вебсайт працює неправильно:";
+"ReportBrokenSiteBody1" = "Повідомте розробників Brave, що вебсайт працює неправильно:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "Примітка. У повідомленні, надісланому на сервери Crux, міститиметься адреса вебсайта, номер версії Crux, параметри Shields, статус VPN і налаштування мови.";
+"ReportBrokenSiteBody2" = "Примітка. У повідомленні, надісланому на сервери Brave, міститиметься адреса вебсайта, номер версії Brave, параметри Shields, статус VPN і налаштування мови.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "Надіслати";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "Сайт працює неправильно зі щитами увімкненими?";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "Якщо цей сайт виглядає несправно, спробуйте вимкнути Щити. Це може послабити захист конфіденційності Crux. [Докладніше](%@)";
+"shields.siteSeemsBroken" = "Якщо цей сайт виглядає несправно, спробуйте вимкнути Щити. Це може послабити захист конфіденційності Brave. [Докладніше](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "URL джерела";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "заблоковано стеження, рекламу та інше";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Глобальні налаштування Crux Shields за замовчуванням";
+"ShieldsDefaults" = "Глобальні налаштування Brave Shields за замовчуванням";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "Це налаштування Shields за замовчуванням для нових вебсайтів. Якщо ви їх зміните, це не вплине на ваші налаштування для окремих вебсайтів.";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "Ви переглядаєте вебсайт з вимкненим засобом захисту конфіденційності від Crux. Вебсайт не працює належним чином, якщо щити увімкнено?";
+"ShieldsDownDisclaimer" = "Ви переглядаєте вебсайт з вимкненим засобом захисту конфіденційності від Brave. Вебсайт не працює належним чином, якщо щити увімкнено?";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "дн.";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "Застосунок закрито";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "Дані перегляду автоматично знищуються, коли застосунок Crux закривається / перезапускається";
+"ShredOnAppCloseDescription" = "Дані перегляду автоматично знищуються, коли застосунок Brave закривається / перезапускається";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "Вкладки сайту закрито";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "Сайт незахищений";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "Дякуємо, що повідомили розробникам Crux про проблему з вебсайтом. Ми спробуємо вирішити її якнайшвидше!";
+"SiteReportedBody" = "Дякуємо, що повідомили розробникам Brave про проблему з вебсайтом. Ми спробуємо вирішити її якнайшвидше!";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "Дякуємо";

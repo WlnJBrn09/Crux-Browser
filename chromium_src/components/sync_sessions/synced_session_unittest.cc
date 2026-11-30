@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -13,7 +13,7 @@ namespace sync_sessions {
 
 // Test that virtual_url_prefix is correctly prepended to virtual_url when
 // converting a SerializedNavigationEntry to sync protocol buffer.
-// This is used by Crux Containers to encode StoragePartitionConfig info
+// This is used by Brave Containers to encode StoragePartitionConfig info
 // in the URL for session persistence and sync.
 TEST(SyncedSessionTest, VirtualUrlPrefixIncludedInSyncData) {
   using sessions::SerializedNavigationEntry;
@@ -22,7 +22,7 @@ TEST(SyncedSessionTest, VirtualUrlPrefixIncludedInSyncData) {
   SerializedNavigationEntry navigation =
       SerializedNavigationEntryTestHelper::CreateNavigationForTest();
 
-  // Set a container URL prefix (simulating Crux Containers)
+  // Set a container URL prefix (simulating Brave Containers)
   const std::string container_prefix =
       "containers+550e8400-e29b-41d4-a716-446655440000:";
   navigation.set_virtual_url_prefix(container_prefix);

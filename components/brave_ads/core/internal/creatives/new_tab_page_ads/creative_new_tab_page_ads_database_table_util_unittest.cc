@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -129,7 +129,7 @@ TEST_F(BraveAdsCreativeNewTabPageAdsDatabaseTableUtilTest,
       "advertiser-id-foo", /*priority=*/10, /*per_day=*/1, /*per_week=*/7,
       /*per_month=*/42, /*total_max=*/100, /*value=*/0.05,
       /*condition_matchers=*/"", "segment-foo", "US", "https://example.com",
-      "image", "Crux Company", "Alt text foo.", /*pass_through_rate=*/1.0,
+      "image", "Brave Company", "Alt text foo.", /*pass_through_rate=*/1.0,
       "0123456", /*start_minute=*/0, /*end_minute=*/1439);
 
   // Act
@@ -158,7 +158,7 @@ TEST_F(BraveAdsCreativeNewTabPageAdsDatabaseTableUtilTest,
   EXPECT_EQ(GURL("https://example.com"), creative_ad.target_url);
   EXPECT_EQ(CreativeNewTabPageAdWallpaperType::kImage,
             creative_ad.wallpaper_type);
-  EXPECT_EQ("Crux Company", creative_ad.company_name);
+  EXPECT_EQ("Brave Company", creative_ad.company_name);
   EXPECT_EQ("Alt text foo.", creative_ad.alt);
   EXPECT_DOUBLE_EQ(1.0, creative_ad.pass_through_rate);
 

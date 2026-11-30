@@ -5,7 +5,7 @@
 "AccessPhotoDeniedAlertMessage" = "Questa impostazione ti consente di salvare l’immagine in Foto.";
 
 /* See http://mzl.la/1G7uHo7 */
-"AccessPhotoDeniedAlertTitle" = "Crux vorrebbe accedere alle tue foto";
+"AccessPhotoDeniedAlertTitle" = "Brave vorrebbe accedere alle tue foto";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "addBookmarkTitle" = "Aggiungi segnalibro";
@@ -19,7 +19,7 @@
 /* Cell title for add folder action */
 "AddFolderActionCellTitle" = "Nuova cartella";
 
-/* Settings item that opens instructions for adding Crux to the iOS dock. */
+/* Settings item that opens instructions for adding Brave to the iOS dock. */
 "addToDockSettingsCell" = "Aggiungi al Dock";
 
 /* Add to favorites share action. */
@@ -28,8 +28,8 @@
 /* Title for the button to add a new website bookmark. */
 "AddToMenuItem" = "Aggiungi segnalibro";
 
-/* Text for the toggle switch to clear 'Crux Ads' data in settings */
-"ads.braveAdsDataToggleOption" = "Dati di Annunci Crux";
+/* Text for the toggle switch to clear 'Brave Ads' data in settings */
+"ads.braveAdsDataToggleOption" = "Dati di Annunci Brave";
 
 /* Setting to always request the desktop version of a website. */
 "AlwaysRequestDesktopSite" = "Richiedi sempre sito desktop";
@@ -40,11 +40,11 @@
 /* Setting preference to always show the browser tabs bar. */
 "AlwaysShow" = "Attivato";
 
-/* Title for Ask Crux menu item. Crux is the company name and should not be translated */
-"AskBraveMenuItem" = "Chiedi a Crux";
+/* Title for Ask Brave menu item. Brave is the company name and should not be translated */
+"AskBraveMenuItem" = "Chiedi a Brave";
 
-/* Touch ID or PIN entry prompt subtitle when accessing Crux with the Browser Lock feature enabled */
-"AuthenticationLoginsTouchReason" = "In questo modo puoi autenticarti per l’accesso a Crux";
+/* Touch ID or PIN entry prompt subtitle when accessing Brave with the Browser Lock feature enabled */
+"AuthenticationLoginsTouchReason" = "In questo modo puoi autenticarti per l’accesso a Brave";
 
 /* Label for Cancel button */
 "AuthPromptAlertCancelButtonTitle" = "Annulla";
@@ -121,16 +121,16 @@
 /* Settings autofill section title */
 "autofill.settings.title" = "Compilazione automatica";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
+/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
 "backgroundDownloadingSubtitle" = "%@";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
+/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
 "backgroundDownloadingSubtitleWithExpectedSize" = "%1$@ di %2$@";
 
-/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %lld is replaced with the number of active downloads */
+/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %lld is replaced with the number of active downloads */
 "backgroundDownloadingTitleMultiDownload" = "Download di %lld file in corso";
 
-/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %@ is replaced with a file name */
+/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %@ is replaced with a file name */
 "backgroundDownloadingTitleSingleDownload" = "Download di \"%@\" in corso";
 
 /* cookie settings option */
@@ -188,46 +188,46 @@
 "BookmarkUrlPlaceholderText" = "Indirizzo";
 
 /* Button to show the brave panel */
-"BravePanel" = "Pannello Crux";
+"BravePanel" = "Pannello Brave";
 
 /* No comment provided by engineer. */
-"BraveRewardsAdNotificationTitle" = "Ricompense Crux";
+"BraveRewardsAdNotificationTitle" = "Ricompense Brave";
 
 /* No comment provided by engineer. */
 "BraveRewardsOpen" = "Apri";
 
-/* Crux Rewards title in settings */
+/* Brave Rewards title in settings */
 "BraveRewardsSettingsTitle" = "Ricompense";
 
-/* Crux Rewards title */
-"BraveRewardsTitle" = "Ricompense Crux";
+/* Brave Rewards title */
+"BraveRewardsTitle" = "Ricompense Brave";
 
-/* Crux Search Banner Promotion description content in Search Suggestions */
-"braveSearchPromotion.bannerDescription" = "Ricerca Crux non effettua la profilazione dell’utente.";
+/* Brave Search Banner Promotion description content in Search Suggestions */
+"braveSearchPromotion.bannerDescription" = "Ricerca Brave non effettua la profilazione dell’utente.";
 
-/* Crux Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
+/* Brave Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
 "braveSearchPromotion.bannerMaybeLaterButtonTitle" = "Forse più tardi";
 
-/* Crux Search Banner Promotion title in Search Suggestions */
+/* Brave Search Banner Promotion title in Search Suggestions */
 "braveSearchPromotion.bannerTitle" = "Supporta la ricerca indipendente con maggiore privacy";
 
-/* Crux Search Banner Promotion title for try button in Search Suggestions */
-"braveSearchPromotion.bannerTryButtonTitle" = "Prova Crux Search";
+/* Brave Search Banner Promotion title for try button in Search Suggestions */
+"braveSearchPromotion.bannerTryButtonTitle" = "Prova Brave Search";
 
 /* Button title for Bottom Bar Callout View for action later */
 "braveSearchPromotion.bottomBarCalloutDismissButtonTitle" = "Forse più tardi";
 
-/* Crux Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
+/* Brave Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
 "braveSearchPromotion.braveSearchPromotionBannerDismissButtonTitle" = "Ignora";
 
 /* No comment provided by engineer. */
-"BraveShieldsAndPrivacy" = "Protezioni Crux e Privacy";
+"BraveShieldsAndPrivacy" = "Protezioni Brave e Privacy";
 
 /* No comment provided by engineer. */
 "BraveShieldsAndPrivacyTitle" = "Protezioni e Privacy";
 
 /* The name of the feature */
-"bravetalk.braveTalkTitle" = "Videoconferenze Crux";
+"bravetalk.braveTalkTitle" = "Videoconferenze Brave";
 
 /* Title for the button that allows you go to the language selection screen, to select a language you want to translate to/from. */
 "BraveTranslate.languageSelectionButtonTitle" = "Seleziona lingua";
@@ -238,14 +238,14 @@
 /* Title for the search field in the navigation bar for the translate language selection page. The user can search for a language to translate to or from. */
 "BraveTranslate.searchInputTitle" = "Ricerca";
 
-/* This text is for the settings menu for all Crux-Translate options. */
-"BraveTranslate.settingsMenuTitle" = "Traduttore di Crux";
+/* This text is for the settings menu for all Brave-Translate options. */
+"BraveTranslate.settingsMenuTitle" = "Traduttore di Brave";
 
 /* This text is for the translate settings screen. It's the title of the settings menu. */
-"BraveTranslate.settingsScreenTitle" = "Traduttore di Crux";
+"BraveTranslate.settingsScreenTitle" = "Traduttore di Brave";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
-"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Se attivato, il Traduttore di Crux rileverà automaticamente la lingua corrente della pagina e mostrerà un pulsante per tradurla nella barra degli indirizzi.";
+"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Se attivato, il Traduttore di Brave rileverà automaticamente la lingua corrente della pagina e mostrerà un pulsante per tradurla nella barra degli indirizzi.";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
 "BraveTranslate.settingsTranslateEnabledOptionTitle" = "Traduttore attivato";
@@ -260,7 +260,7 @@
 "BrowserLock" = "Blocco del browser";
 
 /* Description for setting to enable the browser lock privacy feature */
-"BrowserLockDescription" = "Sblocca Crux con Touch ID, Face ID o passcode di sistema.";
+"BrowserLockDescription" = "Sblocca Brave con Touch ID, Face ID o passcode di sistema.";
 
 /* Settings item for clearing browsing history */
 "BrowsingHistory" = "Cronologia di navigazione";
@@ -275,10 +275,10 @@
 "callout.bottomBarCalloutDescription" = "Sposta in fondo al browser la barra degli indirizzi, le schede, i segnalibri e altri strumenti.";
 
 /* Title for Bottom Bar Callout View */
-"callout.bottomBarCalloutTitle" = "Personalizza la barra delle schede di Crux";
+"callout.bottomBarCalloutTitle" = "Personalizza la barra delle schede di Brave";
 
 /* Subtitle - Description for Privacy Everywhere Full Screen Callout */
-"callout.privacyEverywhereCalloutDescription" = "Ottieni la privacy di Crux sul tuo computer o tablet e sincronizza segnalibri ed estensioni tra i dispositivi.";
+"callout.privacyEverywhereCalloutDescription" = "Ottieni la privacy di Brave sul tuo computer o tablet e sincronizza segnalibri ed estensioni tra i dispositivi.";
 
 /* Title for button in Default Browser Full Screen Callout */
 "callout.privacyEverywhereCalloutPrimaryButtonTitle" = "Sincronizza subito";
@@ -358,7 +358,7 @@
 /* Title of the section for Department of the Company. Example: Human Resources. */
 "certificateViewer.organizationalUnitTitle" = "Unità organizzativa";
 
-/* Title of the section for Name of the Company. Example: Crux Inc. */
+/* Title of the section for Name of the Company. Example: Brave Inc. */
 "certificateViewer.organizationTitle" = "Organizzazione";
 
 /* Title indicating 'Parameters' or Input passed to a function/algorithm. */
@@ -523,19 +523,19 @@
 /* A placeholder in the text filed for user to input the custom search engine name. */
 "customSearchEngine.engineTitlePlaceholder" = "Aggiungi il nome del motore di ricerca";
 
-/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Crux Search, Crux Search is a search engineand on a new seperate line */
+/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Brave Search, Brave Search is a search engineand on a new seperate line */
 "customSearchEngine.insecureSearchTemplateURLErrorDescription" = "Ci sono dei problemi di sicurezza per il modello di ricerca personalizzata di";
 
-/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Crux Search, Crux Search is name of search engine on a new seperate line */
+/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Brave Search, Brave Search is name of search engine on a new seperate line */
 "customSearchEngine.insecureSuggestionTemplateURLErrorDescription" = "Ci sono dei problemi di sicurezza per il modello dei suggerimenti personalizzati di";
 
 /* Navigation Bar title */
 "customSearchEngine.navigationTitle" = "Aggiungi motore di ricerca";
 
-/* Search Template title - for instance it will be used Search Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
+/* Search Template title - for instance it will be used Search Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
 "customSearchEngine.searchTemplateTitle" = "Modello di ricerca:";
 
-/* Suggestion Template title - for instance it will be used Suggestion Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
+/* Suggestion Template title - for instance it will be used Suggestion Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
 "customSearchEngine.suggestionTemplateTitle" = "Modello dei suggerimenti:";
 
 /* The message that asks the user to Add the search provider explaining where the search engine will appear */
@@ -575,25 +575,25 @@
 "defaultBrowserCallout.introOpenSettingsButtonText" = "Apri impostazioni";
 
 /* Primary text on default browser popup screen */
-"defaultBrowserCallout.introPrimaryText" = "Per difendere la tua privacy apri tutti i link con Crux";
+"defaultBrowserCallout.introPrimaryText" = "Per difendere la tua privacy apri tutti i link con Brave";
 
 /* Secondary text on default browser popup. */
-"defaultBrowserCallout.introSecondaryText" = "Crux Shields blocca i tracker e gli annunci pubblicitari, tutela i dati e ti fa risparmiare tempo ogni volta che visiti un sito";
+"defaultBrowserCallout.introSecondaryText" = "Brave Shields blocca i tracker e gli annunci pubblicitari, tutela i dati e ti fa risparmiare tempo ogni volta che visiti un sito";
 
 /* Tertiary text on default browser popup screen */
-"defaultBrowserCallout.introTertiaryText" = "Apri Impostazioni, seleziona App per il browser di default, poi scegli Crux.";
+"defaultBrowserCallout.introTertiaryText" = "Apri Impostazioni, seleziona App per il browser di default, poi scegli Brave.";
 
-/* Notification body to promote setting Crux app as default browser */
-"defaultBrowserCallout.notificationBody" = "Imposta Crux come browser predefinito";
+/* Notification body to promote setting Brave app as default browser */
+"defaultBrowserCallout.notificationBody" = "Imposta Brave come browser predefinito";
 
-/* Notification title to promote setting Crux app as default browser */
-"defaultBrowserCallout.notificationTitle" = "Fatti proteggere da Crux, in ogni link";
+/* Notification title to promote setting Brave app as default browser */
+"defaultBrowserCallout.notificationTitle" = "Fatti proteggere da Brave, in ogni link";
 
 /* No comment provided by engineer. */
 "defaultBrowserCalloutCloseAccesabilityLabel" = "Chiudi la finestra del browser predefinito";
 
-/* Name for default Crux theme. */
-"defaultThemeName" = "Predefinito di Crux";
+/* Name for default Brave theme. */
+"defaultThemeName" = "Predefinito di Brave";
 
 /* No comment provided by engineer. */
 "Delete" = "Elimina";
@@ -683,7 +683,7 @@
 "EditQuickSearchEnginesAccessibilityTitle" = "Modifica i motori di ricerca rapida";
 
 /* The message on an alert presented to the user after the app crashes */
-"EnableCrashReporterAlertMessage" = "Se si verifica un arresto anomalo o un blocco, Crux può inviare automaticamente report diagnostici anonimi per risolvere il problema. Puoi sempre disattivare questa opzione nelle Impostazioni in un secondo momento.";
+"EnableCrashReporterAlertMessage" = "Se si verifica un arresto anomalo o un blocco, Brave può inviare automaticamente report diagnostici anonimi per risolvere il problema. Puoi sempre disattivare questa opzione nelle Impostazioni in un secondo momento.";
 
 /* The title on an alert presented to the user after the app crashes */
 "EnableCrashReporterAlertTitle" = "Abilita i report automatici di arresto anomalo";
@@ -701,7 +701,7 @@
 "EnterFolderName" = "Inserisci nome cartella";
 
 /* Additional warning text when clicking the Advanced button on error pages. %@ is a placeholder, do not localize it. Do not localize <br />. */
-"ErrorPagesAdvancedErrorPinningDetails" = "%1$@ in genere usa la crittografia per proteggere i tuoi dati. Questa volta, quando Crux ha provato a collegarsi a %2$@, il sito web ha restituito credenziali insolite ed errate. Questo può capitare se un utente malintenzionato si finge %3$@ o se una schermata di accesso Wi-Fi interrompe la connessione. I tuoi dati sono ancora al sicuro perché Crux ha interrotto la connessione prima che venissero inviati.<br />Al momento non puoi visitare %4$@ perché il sito web usa il pinning dei certificati. Gli errori e gli attacchi di rete in genere sono temporanei, e questa pagina probabilmente tornerà a funzionare.";
+"ErrorPagesAdvancedErrorPinningDetails" = "%1$@ in genere usa la crittografia per proteggere i tuoi dati. Questa volta, quando Brave ha provato a collegarsi a %2$@, il sito web ha restituito credenziali insolite ed errate. Questo può capitare se un utente malintenzionato si finge %3$@ o se una schermata di accesso Wi-Fi interrompe la connessione. I tuoi dati sono ancora al sicuro perché Brave ha interrotto la connessione prima che venissero inviati.<br />Al momento non puoi visitare %4$@ perché il sito web usa il pinning dei certificati. Gli errori e gli attacchi di rete in genere sono temporanei, e questa pagina probabilmente tornerà a funzionare.";
 
 /* Additional warning text when clicking the Advanced button on error pages */
 "ErrorPagesAdvancedWarningDetails" = "Questo server non ha potuto verificare che si tratta di %@; il suo certificato di sicurezza non è considerato attendibile dal sistema operativo del dispositivo. Ciò può essere causato da una configurazione errata o da un utente malintenzionato che tenta di intercettare la connessione.";
@@ -757,10 +757,10 @@
 /* Allow link to switch apps? */
 "ExternalAppURLAlertTitle" = "Autorizzi il link per cambiare app?";
 
-/* Allow Crux to open the external app URL */
+/* Allow Brave to open the external app URL */
 "ExternalAppURLAllow" = "Autorizza";
 
-/* Don't allow Crux to open the external app URL */
+/* Don't allow Brave to open the external app URL */
 "ExternalAppURLDontAllow" = "Non autorizzare";
 
 /* Footer text when user selects to save to favorites when editing a bookmark */
@@ -821,10 +821,10 @@
 "HideLinkPreviewsActionTitle" = "Nascondi le anteprime dei link";
 
 /* Hides the rewards icon */
-"HideRewardsIcon" = "Nascondi icona Crux Rewards";
+"HideRewardsIcon" = "Nascondi icona Brave Rewards";
 
 /* Hide the rewards icon explination. */
-"HideRewardsIconSubtitle" = "Nasconde l’icona Crux Rewards quando Crux Rewards non è abilitato";
+"HideRewardsIconSubtitle" = "Nasconde l’icona Brave Rewards quando Brave Rewards non è abilitato";
 
 /* Title for history menu item */
 "HistortMenuItem" = "Cronologia";
@@ -886,10 +886,10 @@
 /* No comment provided by engineer. */
 "learnMore" = "Per saperne di più";
 
-/* Title for Crux Leo menu item. Crux Leo is the name of a product and should not be translated */
+/* Title for Brave Leo menu item. Brave Leo is the name of a product and should not be translated */
 "LeoMenuItem" = "Leo";
 
-/* Title for Crux Leo voice input menu item. Crux Leo is the name of a product and should not be translated */
+/* Title for Brave Leo voice input menu item. Brave Leo is the name of a product and should not be translated */
 "LeoVoiceInputMenuItem" = "Input vocale Leo";
 
 /* The message displayed in alert when a login entry deleted */
@@ -1024,14 +1024,14 @@
 /* Setting title for option to automatically redirect a url to another url */
 "nprRedirectFooter" = "Reindirizza automaticamente i link NPR alla loro versione basata su testo (su text.npr.org).";
 
-/* Bookmark title for Crux Support */
-"ntp.braveSupportFavoriteTitle" = "Assistenza Crux";
+/* Bookmark title for Brave Support */
+"ntp.braveSupportFavoriteTitle" = "Assistenza Brave";
 
 /* No comment provided by engineer. */
 "ntp.claimRewards" = "Richiedi i token";
 
-/* Placeholder example: 'You earned 42 BAT by browsing with Crux.' */
-"ntp.earningsReport" = "Usando Crux hai guadagnato %@.";
+/* Placeholder example: 'You earned 42 BAT by browsing with Brave.' */
+"ntp.earningsReport" = "Usando Brave hai guadagnato %@.";
 
 /* The context is to praise the user that they did a good job, to keep it up. It is used in full sentence like: 'Way to go! You earned 40 BAT last month.' */
 "ntp.goodJob" = "Continua così!";
@@ -1040,10 +1040,10 @@
 "ntp.hideSponsoredImages" = "Nascondi le immagini sponsorizzate";
 
 /* The text description of image type which is being used NTP. The text inside the square brackets should be translated and is a link */
-"ntp.imageTypeSelectionDescription" = "Le immagini sponsorizzate sono sfondi a marchio che appaiono nei nuovi tab aperti nel browser. L'attivazione di queste immagini sponsorizzate supporta la missione di Crux. [Ulteriori informazioni](#learn-more)";
+"ntp.imageTypeSelectionDescription" = "Le immagini sponsorizzate sono sfondi a marchio che appaiono nei nuovi tab aperti nel browser. L'attivazione di queste immagini sponsorizzate supporta la missione di Brave. [Ulteriori informazioni](#learn-more)";
 
 /* No comment provided by engineer. */
-"ntp.learnMoreAboutRewards" = "Scopri di più su Crux Rewards";
+"ntp.learnMoreAboutRewards" = "Scopri di più su Brave Rewards";
 
 /* No comment provided by engineer. */
 "ntp.learnMoreAboutSI" = "Scopri di più sulle immagini sponsorizzate";
@@ -1094,10 +1094,10 @@
 "OBAdsOptInMessageJapan" = "Ottieni dei punti e mentre navighi potrai premiare gli autori per i contenuti che hanno creato.";
 
 /* Title when opting into brave Ads when region becomes available */
-"OBAdsOptInTitle" = "Crux Ads è disponibile!";
+"OBAdsOptInTitle" = "Brave Ads è disponibile!";
 
 /* Title for ads onboarding screen */
-"OBAdsTitle" = "Crux mostrerà il tuo primo annuncio tra";
+"OBAdsTitle" = "Brave mostrerà il tuo primo annuncio tra";
 
 /* Title for when the user completes onboarding */
 "OBCompleteTitle" = "Ora è tutto pronto per iniziare.";
@@ -1117,14 +1117,14 @@
 /* Button to finish onboarding and start using the app. */
 "OBFinishButton" = "Inizia a navigare";
 
-/* Button to join Crux Rewards. */
+/* Button to join Brave Rewards. */
 "OBJoinButton" = "Iscriviti";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentClipboardPermission" = "Autorizzo Crux a verificare i miei appunti per cercare il codice di sponsorizzazione";
+"OBPrivacyConsentClipboardPermission" = "Autorizzo Brave a verificare i miei appunti per cercare il codice di sponsorizzazione";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentDetail" = "Forse hai scaricato Crux per sostenere il tuo sponsor. Per individuare il tuo sponsor, Crux esegue una verifica una tantum mei tuoi appunti e cerca il codice collegato allo sponsor. La verifica si limita al codice e non saranno inviati altri dati personali. Se rinunci, il tuo sponsor non riceverà ricompense da Crux.";
+"OBPrivacyConsentDetail" = "Forse hai scaricato Brave per sostenere il tuo sponsor. Per individuare il tuo sponsor, Brave esegue una verifica una tantum mei tuoi appunti e cerca il codice collegato allo sponsor. La verifica si limita al codice e non saranno inviati altri dati personali. Se rinunci, il tuo sponsor non riceverà ricompense da Brave.";
 
 /* No comment provided by engineer. */
 "OBPrivacyConsentNoButton" = "Non autorizzo questa verifica";
@@ -1145,10 +1145,10 @@
 "OBRewardsAgreementDetailsAnd" = "e";
 
 /* Title for rewards agreement onboarding screen */
-"OBRewardsAgreementTitle" = "Ricompense Crux";
+"OBRewardsAgreementTitle" = "Ricompense Brave";
 
 /* Detail text for rewards onboarding screen */
-"OBRewardsDetail" = "L’attivazione di Crux Private Ads sostiene editori e creatori di contenuti con ogni annuncio visualizzato.";
+"OBRewardsDetail" = "L’attivazione di Brave Private Ads sostiene editori e creatori di contenuti con ogni annuncio visualizzato.";
 
 /* Detail text for rewards onboarding screen */
 "OBRewardsDetailInAdRegion" = "Ottieni dei token e mentre navighi potrai premiare gli autori per i contenuti che hanno creato.";
@@ -1157,7 +1157,7 @@
 "OBRewardsPrivacyPolicyDetailLink" = "Informativa sulla privacy";
 
 /* Title for rewards onboarding screen */
-"OBRewardsTitle" = "Ricompense Crux";
+"OBRewardsTitle" = "Ricompense Brave";
 
 /* Save button to save current selection */
 "OBSaveButton" = "Salva";
@@ -1166,34 +1166,34 @@
 "OBSearchEngineDetail" = "Scegli il tuo motore di ricerca predefinito";
 
 /* Title for search engine onboarding screen */
-"OBSearchEngineTitle" = "Ciao, questo è il browser di Crux";
+"OBSearchEngineTitle" = "Ciao, questo è il browser di Brave";
 
 /* Detail text for shields onboarding screen */
 "OBShieldsDetail" = "Difendi la tua privacy bloccando i tracker, per navigare senza che nessuno tracci la tua attività sul web";
 
 /* Title for shields onboarding screen */
-"OBShieldsTitle" = "Protezioni Crux";
+"OBShieldsTitle" = "Protezioni Brave";
 
-/* Button to show the Crux Rewards Ads. */
+/* Button to show the Brave Rewards Ads. */
 "OBShowMeButton" = "Mostra";
 
-/* Button to show Crux Rewards. */
+/* Button to show Brave Rewards. */
 "OBTurnOnButton" = "Inizia";
 
 /* Button text to let users know they can use the vpn on all their devices */
 "onboarding.linkReceiptButton" = "Collega il tuo abbonamento alla VPN";
 
 /* Popup description to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptDescription" = "L’abbonamento alla VPN di Crux protegge fino a 10 dispositivi Android, iOS e desktop. Basta collegare al proprio account Crux l’abbonamento sottoscritto nell’App Store.";
+"onboarding.linkReceiptDescription" = "L’abbonamento alla VPN di Brave protegge fino a 10 dispositivi Android, iOS e desktop. Basta collegare al proprio account Brave l’abbonamento sottoscritto nell’App Store.";
 
 /* Popup title to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptTitle" = "Estendi la protezione Firewall + VPN di Crux";
+"onboarding.linkReceiptTitle" = "Estendi la protezione Firewall + VPN di Brave";
 
 /* Description for the NTP pop-over that describes the tracking information on NTP */
 "onboarding.ntpOnboardingPopOverTrackerDescription" = "Bloccando i tracker e gli annunci, i siti web utilizzano meno dati e si caricano molto più velocemente.";
 
 /* Description for the Omnibox (URL Bar) pop-over that describes faster load times. */
-"onboarding.omniboxOnboardingPopOverDescription" = "Ecco in cosa è diverso Crux:\nNiente pubblicità, niente tracker, pagine che si caricano più rapidamente.";
+"onboarding.omniboxOnboardingPopOverDescription" = "Ecco in cosa è diverso Brave:\nNiente pubblicità, niente tracker, pagine che si caricano più rapidamente.";
 
 /* Title for the Omnibox (URL Bar) pop-over that describes faster load times. */
 "onboarding.omniboxOnboardingPopOverTitle" = "Scrivi il nome o l’URL di un sito web";
@@ -1210,8 +1210,8 @@
 /* Context menu item for opening all folder bookmarks */
 "OpenAllBookmarks" = "Apri tutti (%i)";
 
-/* Button title for opening the Crux Rewards panel to settings */
-"OpenBraveRewardsSettings" = "Apri le impostazioni di Crux Rewards";
+/* Button title for opening the Brave Rewards panel to settings */
+"OpenBraveRewardsSettings" = "Apri le impostazioni di Brave Rewards";
 
 /* Error description when there is an error while navigating to Files App */
 "OpenDownloadsFolderErrorDescription" = "Si è verificato un errore ignoto nell’apertura della cartella Download nell’app File.";
@@ -1274,13 +1274,13 @@
 "opentabs.noSyncChainPlaceHolderViewDescription" = "Per iniziare, configura una catena di sincronizzazione e seleziona “Schede aperte” alla voce Impostazioni di sincronizzazione.";
 
 /* The additional description of the view describing tab syncing should be enabled. */
-"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "Gestisci le sincronizzazioni di Crux andando su Impostazioni.";
+"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "Gestisci le sincronizzazioni di Brave andando su Impostazioni.";
 
 /* The description of the view describing no other sessions are active in sync. */
 "opentabs.noSyncSessionPlaceHolderViewDescription" = "Non ci sono sessioni attive da mostrare da altri dispositivi.";
 
 /* The title of the view showing no synced sessions */
-"opentabs.noSyncSessionPlaceHolderViewTitle" = "Questo spazio mostra le schede di Crux aperte su altri dispositivi";
+"opentabs.noSyncSessionPlaceHolderViewTitle" = "Questo spazio mostra le schede di Brave aperte su altri dispositivi";
 
 /* The title for the action to hide open session with all tabs */
 "opentabs.openSessionHideAllActionTitle" = "Nascondi per ora";
@@ -1351,10 +1351,10 @@
 /* Button title to open a website. */
 "OpenWebsite" = "Apri sito web";
 
-/* Crux News Item Menu title */
+/* Brave News Item Menu title */
 "optionsMenu.braveNewsItemTitle" = "Notizie";
 
-/* Crux News Item Menu title */
+/* Brave News Item Menu title */
 "optionsMenu.bravePlaylistItemTitle" = "Playlist";
 
 /* Section name for other privacy settings */
@@ -1366,10 +1366,10 @@
 /* A button to proceed with the rest of the user onboarding after they see the P3A introduction. It means to continue browsing or continue with the rest of the onboarding */
 "p3a.continue" = "Continua";
 
-/* A subtitle shown on the setting that toggles analytics on Crux. */
-"p3a.settingSubtitle" = "Queste risposte anonime aiutano Crux a stimare l’utilizzo complessivo di alcune funzioni e a migliorarle per te.";
+/* A subtitle shown on the setting that toggles analytics on Brave. */
+"p3a.settingSubtitle" = "Queste risposte anonime aiutano Brave a stimare l’utilizzo complessivo di alcune funzioni e a migliorarle per te.";
 
-/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Crux. */
+/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Brave. */
 "p3a.settingTitle" = "Acconsenti alle analisi di prodotto rispettose della privacy (P3A)";
 
 /* No comment provided by engineer. */
@@ -1427,7 +1427,7 @@
 "PersistentPrivateBrowsing" = "Navigazione privata continua";
 
 /* Persistent private browsing alert message to existing users */
-"PersistentPrivateBrowsingAlertMessage" = "Consenti a Crux di ripristinare le schede private di navigazione anche se chiudi / riapri l’app";
+"PersistentPrivateBrowsingAlertMessage" = "Consenti a Brave di ripristinare le schede private di navigazione anche se chiudi / riapri l’app";
 
 /* Persistent private browsing alert title to existing users */
 "PersistentPrivateBrowsingAlertTitle" = "Ripristina le schede private";
@@ -1442,7 +1442,7 @@
 "playList.addToPlayListAlertDescription" = "Vuoi aggiungere questo video alla playlist?";
 
 /* Alert Title for adding videos to playlist */
-"playList.addToPlayListAlertTitle" = "Aggiungi alla Crux Playlist";
+"playList.addToPlayListAlertTitle" = "Aggiungi alla Brave Playlist";
 
 /* The title of the screen in CarPlay that contains all the audio/playback options */
 "playlist.carplayOptionsScreenTitle" = "Opzioni di riproduzione";
@@ -1463,7 +1463,7 @@
 "playlist.carplaySettingsSectionTitle" = "Impostazioni";
 
 /* The title of the playlist when in Carplay mode */
-"playlist.carplayTitle" = "Playlist di Crux";
+"playlist.carplayTitle" = "Playlist di Brave";
 
 /* Title for changing the folder of the current media playlist item */
 "playList.changeFoldersButtonTitle" = "Cambia playlist";
@@ -1478,7 +1478,7 @@
 "playList.loadResourcesErrorAlertDescription" = "Si è verificato un problema durante il caricamento della risorsa!";
 
 /* Detail Text when there are no items in the playlist */
-"playList.noItemLabelDetailLabel" = "Puoi aggiungere elementi alla tua playlist di Crux dal browser";
+"playList.noItemLabelDetailLabel" = "Puoi aggiungere elementi alla tua playlist di Brave dal browser";
 
 /* Text when there are no items in the playlist */
 "playList.noItemLabelTitle" = "Nessun elemento disponibile";
@@ -1583,7 +1583,7 @@
 "playList.undoRemoveButtonTitle" = "Annulla";
 
 /* Footer for option to disable URL-Bar button */
-"playlist.urlBarButtonOptionFooter" = "Aggiunge un pulsante per la playlist accanto alla barra dell’indirizzo nel browser Crux. Questo pulsante ti consente di accedere rapidamente alla playlist per aprirla oppure per aggiungere o rimuovere elementi multimediali.";
+"playlist.urlBarButtonOptionFooter" = "Aggiunge un pulsante per la playlist accanto alla barra dell’indirizzo nel browser Brave. Questo pulsante ti consente di accedere rapidamente alla playlist per aprirla oppure per aggiungere o rimuovere elementi multimediali.";
 
 /* Title for option to disable URL-Bar button */
 "playlist.urlBarButtonOptionTitle" = "Abilita il pulsante di accesso rapido";
@@ -1621,7 +1621,7 @@
 /* Header text, under it we show items blocked by our ad blocker. 'All  time' sentence context is like 'All time items blocked by our ad blocker. */
 "privacyHub.allTimeListsHeader" = "Sempre";
 
-/* Title of a section to show total count of trackers blocked by Crux */
+/* Title of a section to show total count of trackers blocked by Brave */
 "privacyHub.allTimeListsTrackersView" = "Tracker e annunci pubblicitari";
 
 /* Title of a section to show websites containing highest amount of trackers */
@@ -1645,10 +1645,10 @@
 /* Title under which we display a website on which there's the highest number of trackers or ads. */
 "privacyHub.allTimeWebsiteTitle" = "Sito web";
 
-/* Text for a button to display a list of all alerts caught by the Crux VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
+/* Text for a button to display a list of all alerts caught by the Brave VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
 "privacyHub.allVPNAlertsButtonText" = "Tutti gli avvisi";
 
-/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Crux Shields', 'Blocked by BraveVPN */
+/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Brave Shields', 'Blocked by BraveVPN */
 "privacyHub.blockedBy" = "Bloccato da";
 
 /* It says that a ad or tracker was blocked. Think of it in context of 'A tracker X was blocked' */
@@ -1672,8 +1672,8 @@
 /* Header text, under it we display blocked items from last week */
 "privacyHub.lastWeekHeader" = "Ultima settimana";
 
-/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Crux Shields on 42 sites' */
-"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** è stato bloccato dalle Protezioni Crux su **%2$lld** siti";
+/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Brave Shields on 42 sites' */
+"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** è stato bloccato dalle Protezioni Brave su **%2$lld** siti";
 
 /* Title under which we display a tracker which was most frequently detected by our ad blocking mechanism. */
 "privacyHub.mostFrequentTrackerAndAdTitle" = "Tracker e annuncio più frequente";
@@ -1691,7 +1691,7 @@
 "privacyHub.notificationCalloutButtonText" = "Attiva le notifiche";
 
 /* Message of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
-"privacyHub.notificationMessage" = "Un riassunto di come Crux ha protetto la tua navigazione questa settimana.";
+"privacyHub.notificationMessage" = "Un riassunto di come Brave ha protetto la tua navigazione questa settimana.";
 
 /* Title of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
 "privacyHub.notificationTitle" = "Report settimanale sulla privacy";
@@ -1705,7 +1705,7 @@
 /* Text of a disclaimer that explains how the data for generating privacy reprots is stored. */
 "privacyHub.privacyReportsDisclaimer" = "I dati del Centro privacy vengono archiviati in locale e non vengono mai inviati altrove.";
 
-/* Title of main privacy hub screen. This screen shows various stats caught by Crux's ad blockers. */
+/* Title of main privacy hub screen. This screen shows various stats caught by Brave's ad blockers. */
 "privacyHub.privacyReportsTitle" = "Centro privacy";
 
 /* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which website had the most tracker per visit, example usage: 'example.com had an average of 10 trackers & ads blocked per visit ' */
@@ -1714,22 +1714,22 @@
 /* Title of a website that contained the most trackers per visit. */
 "privacyHub.riskiestWebsiteTitle" = "Sito con più tracker";
 
-/* This text explains a setting that lets Crux monitor blocked network requests */
+/* This text explains a setting that lets Brave monitor blocked network requests */
 "privacyHub.settingsEnableShieldsFooter" = "Il Centro privacy mostra il numero di elementi bloccati dalle Protezioni. La sua configurazione non avrà conseguenze per il contatore delle Protezioni nella nuova scheda. I dati delle Protezioni non sono conteggiati nelle finestre private.";
 
-/* Title of a setting that lets Crux monitor blocked network requests */
+/* Title of a setting that lets Brave monitor blocked network requests */
 "privacyHub.settingsEnableShieldsTitle" = "Mostra i dati delle Protezioni";
 
-/* This text explains a setting that lets Crux monitor blocked network requests captured by Crux VPN */
+/* This text explains a setting that lets Brave monitor blocked network requests captured by Brave VPN */
 "privacyHub.settingsEnableVPNAlertsFooter" = "L’impostazione si applica solo a chi ha acquistato un abbonamento VPN.";
 
-/* Title of a setting that lets Crux monitor blocked network requests captured by Crux VPN */
+/* Title of a setting that lets Brave monitor blocked network requests captured by Brave VPN */
 "privacyHub.settingsEnableVPNAlertsTitle" = "Mostra gli avvisi della VPN";
 
 /* This text explains what the button to clear datain the Privacy Hub is for. */
 "privacyHub.settingsSlearDataFooter" = "Azzera il conteggio di tutti gli elementi bloccati dalle Protezioni.";
 
-/* Button that lets user clear all blocked requests and vpn alerts data that Crux captured for them. */
+/* Button that lets user clear all blocked requests and vpn alerts data that Brave captured for them. */
 "privacyHub.settingsSlearDataTitle" = "Cancella i dati delle Protezioni";
 
 /* This label says shields, as a source of by what a resource was blocked. Think of it in context of 'Blocked by Shields' */
@@ -1757,15 +1757,15 @@
 "privacyHub.vpnAlertRegularTrackerTypeSingular" = "Tracker o annuncio";
 
 /* Section title, this section displays vpn alerts: items which the vpn managed to block on users behalf. */
-"privacyHub.vpnAlertsHeader" = "Avvisi Firewall + VPN di Crux";
+"privacyHub.vpnAlertsHeader" = "Avvisi Firewall + VPN di Brave";
 
-/* This label says about Crux VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
+/* This label says about Brave VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
 "privacyHub.vpnLabel" = "Firewall + VPN";
 
 /* It shows a total count of items blocked by our VPN shields */
 "privacyHub.vpvnAlertsTotalCount" = "Numero totale";
 
-/* Show Crux Browser Privacy Policy page from the Privacy section in the settings. */
+/* Show Brave Browser Privacy Policy page from the Privacy section in the settings. */
 "PrivacyPolicy" = "Informativa sulla privacy";
 
 /* Private button title */
@@ -1781,10 +1781,10 @@
 "PrivateBrowsingOnlyWarning" = "Con la modalità “Solo navigazione privata”, verranno chiuse tutte le schede aperte e uscirai da tutti i siti.";
 
 /* Private tab details */
-"PrivateTabBody" = "Le schede private non vengono salvate in Crux, ma non ti danno l’anonimato online. I siti che visiti in una scheda privata non verranno visualizzati nella tua cronologia e i loro cookie svaniscono sempre quando li chiudi: non ne rimarrà alcuna traccia in Crux. Tuttavia, i download verranno salvati.\nIl tuo operatore di telefonia mobile (o il proprietario della rete Wi-Fi o VPN alla quale hai la connessione) può vedere quali siti visiti e quei siti conosceranno il tuo indirizzo IP pubblico, anche nelle schede private.";
+"PrivateTabBody" = "Le schede private non vengono salvate in Brave, ma non ti danno l’anonimato online. I siti che visiti in una scheda privata non verranno visualizzati nella tua cronologia e i loro cookie svaniscono sempre quando li chiudi: non ne rimarrà alcuna traccia in Brave. Tuttavia, i download verranno salvati.\nIl tuo operatore di telefonia mobile (o il proprietario della rete Wi-Fi o VPN alla quale hai la connessione) può vedere quali siti visiti e quei siti conosceranno il tuo indirizzo IP pubblico, anche nelle schede private.";
 
 /* Private tab detail text */
-"PrivateTabDetails" = "L’utilizzo delle schede private ha effetto solo su come Crux agisce sul tuo dispositivo, non cambia il comportamento di altri.\n\nI siti conoscono sempre il tuo indirizzo IP quando li visiti. Da questo, spesso possono indovinare approssimativamente dove ti trovi, in genere la tua città. A volte quell’ipotesi di posizione può essere molto più specifica. I siti sanno anche tutto ciò che dici loro specificamente, come i termini di ricerca. Se accedi a un sito, sapranno che quell’account ti appartiene. La tua connessione sarà chiusa quando chiudi le schede private perché Crux eliminerà il cookie che mantiene la connessione.\n\nChiunque ti fornisca la connessione a Internet (il tuo ISP) può vedere tutta la tua attività di rete. Spesso, questo è il tuo operatore di telefonia mobile. Se hai una connessione a una rete Wi-Fi, questo è il proprietario di quella rete, e se stai utilizzando una VPN, allora è chi esegue quella VPN. Il tuo ISP può vedere quali siti visiti mentre li visiti. Se quei siti utilizzano HTTPS, non possono fare molto di più di un’ipotesi plausibile su ciò che fai su quei siti. Ma se un sito utilizza solo HTTP, il tuo ISP può vedere tutto: i tuoi termini di ricerca, quali pagine leggi e quali link segui.\n\nSe un datore di lavoro gestisce il tuo dispositivo, potrebbe anche tenere traccia di come lo utilizzi. L’uso delle schede private probabilmente non impedirà loro di sapere quali siti hai visitato. Qualcun altro con accesso al tuo dispositivo potrebbe anche aver installato un software che monitora la tua attività e anche le schede private non ti proteggeranno da questo monitoraggio.";
+"PrivateTabDetails" = "L’utilizzo delle schede private ha effetto solo su come Brave agisce sul tuo dispositivo, non cambia il comportamento di altri.\n\nI siti conoscono sempre il tuo indirizzo IP quando li visiti. Da questo, spesso possono indovinare approssimativamente dove ti trovi, in genere la tua città. A volte quell’ipotesi di posizione può essere molto più specifica. I siti sanno anche tutto ciò che dici loro specificamente, come i termini di ricerca. Se accedi a un sito, sapranno che quell’account ti appartiene. La tua connessione sarà chiusa quando chiudi le schede private perché Brave eliminerà il cookie che mantiene la connessione.\n\nChiunque ti fornisca la connessione a Internet (il tuo ISP) può vedere tutta la tua attività di rete. Spesso, questo è il tuo operatore di telefonia mobile. Se hai una connessione a una rete Wi-Fi, questo è il proprietario di quella rete, e se stai utilizzando una VPN, allora è chi esegue quella VPN. Il tuo ISP può vedere quali siti visiti mentre li visiti. Se quei siti utilizzano HTTPS, non possono fare molto di più di un’ipotesi plausibile su ciò che fai su quei siti. Ma se un sito utilizza solo HTTP, il tuo ISP può vedere tutto: i tuoi termini di ricerca, quali pagine leggi e quali link segui.\n\nSe un datore di lavoro gestisce il tuo dispositivo, potrebbe anche tenere traccia di come lo utilizzi. L’uso delle schede private probabilmente non impedirà loro di sapere quali siti hai visitato. Qualcun altro con accesso al tuo dispositivo potrebbe anche aver installato un software che monitora la tua attività e anche le schede private non ti proteggeranno da questo monitoraggio.";
 
 /* Private tab information link */
 "PrivateTabLink" = "Scopri di più sulle schede private.";
@@ -1834,8 +1834,8 @@
 /* Accessibility text for an icon button which will translate the current page in QuickView mode. */
 "quickview.translate.accessibility.label" = "Attiva la traduzione";
 
-/* Open the App Store to rate Crux. */
-"RateBrave" = "Valuta Crux";
+/* Open the App Store to rate Brave. */
+"RateBrave" = "Valuta Brave";
 
 /* Accessibility label for button increasing font size in display settings of reader mode */
 "ReaderModeBiggerFontButtonAccessibilityLabel" = "Aumenta dimensioni testo";
@@ -1864,13 +1864,13 @@
 /* Accessibility hint for the font type buttons in reader mode display settings */
 "ReaderModeFontTypeButtonAccessibilityHint" = "Modifica tipo di font.";
 
-/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Crux reader mode from another app. */
+/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModeLoadingContentDisplayText" = "Caricamento in corso...";
 
-/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
+/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModeLoadOriginalLinkText" = "Carica la pagina originale";
 
-/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
+/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModePageCantShowDisplayText" = "Impossibile visualizzare la pagina in modalità di lettura";
 
 /* Title of a bar that show up when you enter reader mode. */
@@ -2000,40 +2000,40 @@
 "RestoreTabNegativeButtonTitle" = "No";
 
 /* Restore Tabs Prompt Description */
-"RestoreTabOnCrashAlertMessage" = "Purtroppo Crux si è arrestato in modo anomalo o non si è chiuso correttamente.\nVuoi ripristinare le tue schede?";
+"RestoreTabOnCrashAlertMessage" = "Purtroppo Brave si è arrestato in modo anomalo o non si è chiuso correttamente.\nVuoi ripristinare le tue schede?";
 
 /* Restore Tabs Prompt Title */
-"RestoreTabOnCrashAlertTitle" = "Crux si è chiuso in modo inatteso.";
+"RestoreTabOnCrashAlertTitle" = "Brave si è chiuso in modo inatteso.";
 
-/* Displayed when Crux Rewards is disabled */
-"rewards.disabledBody" = "Attiva per sostenere Crux e la community di BAT.";
+/* Displayed when Brave Rewards is disabled */
+"rewards.disabledBody" = "Attiva per sostenere Brave e la community di BAT.";
 
 /* Displayed in the status container when rewards is disabled */
-"rewards.disabledStatusBody" = "Utilizzando le ricompense di Crux sostieni Crux e la community BAT.";
+"rewards.disabledStatusBody" = "Utilizzando le ricompense di Brave sostieni Brave e la community BAT.";
 
-/* Displayed when Crux Rewards is enabled */
-"rewards.enabledBody" = "Stai sostenendo Crux e la community BAT.";
+/* Displayed when Brave Rewards is enabled */
+"rewards.enabledBody" = "Stai sostenendo Brave e la community BAT.";
 
 /* Displayed in the status container when rewards is enabled but you're not currently supporting any publishers (0 AC count) */
-"rewards.enabledStatusBody" = "Grazie per il tuo sostegno a Crux e alla community BAT!";
+"rewards.enabledStatusBody" = "Grazie per il tuo sostegno a Brave e alla community BAT!";
 
-/* Message of a confirmation dialog shown before resetting Crux Rewards */
-"rewards.settingsResetConfirmationMessage" = "Effettuando il ripristino, il tuo profilo Ricompense Crux attuale verrà eliminato e Ricompense Crux non sarà più attivo.";
+/* Message of a confirmation dialog shown before resetting Brave Rewards */
+"rewards.settingsResetConfirmationMessage" = "Effettuando il ripristino, il tuo profilo Ricompense Brave attuale verrà eliminato e Ricompense Brave non sarà più attivo.";
 
-/* Title of a confirmation dialog shown before resetting Crux Rewards */
-"rewards.settingsResetConfirmationTitle" = "Ripristina Ricompense Crux";
+/* Title of a confirmation dialog shown before resetting Brave Rewards */
+"rewards.settingsResetConfirmationTitle" = "Ripristina Ricompense Brave";
 
-/* Title of a button that resets the user's Crux Rewards profile */
+/* Title of a button that resets the user's Brave Rewards profile */
 "rewards.settingsResetTitle" = "Azzeramento";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleMessage" = "Sostieni Crux e la community BAT: ti basta attivare le ricompense di Crux e guardare gli annunci di Crux.";
+"rewards.settingsToggleMessage" = "Sostieni Brave e la community BAT: ti basta attivare le ricompense di Brave e guardare gli annunci di Brave.";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleTitle" = "Abilita Crux Rewards";
+"rewards.settingsToggleTitle" = "Abilita Brave Rewards";
 
 /* Displayed under verified publishers */
-"rewards.supportingPublisher" = "Questo creatore di contenuti è verificato con il programma Autori Crux";
+"rewards.supportingPublisher" = "Questo creatore di contenuti è verificato con il programma Autori Brave";
 
 /* Displayed next to a number representing the total number of publishers supported */
 "rewards.totalSupportedCount" = "Numero di creatori di contenuti che stai aiutando questo mese.";
@@ -2060,7 +2060,7 @@
 "RewardsInternalsContributionAmount" = "Importo del contributo";
 
 /* No comment provided by engineer. */
-"RewardsInternalsContributionProcessorBraveTokens" = "Token Crux";
+"RewardsInternalsContributionProcessorBraveTokens" = "Token Brave";
 
 /* No comment provided by engineer. */
 "RewardsInternalsContributionProcessorNone" = "Niente";
@@ -2182,7 +2182,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsShare" = "Condividi";
 
-/* 'Rewards' as in 'Crux Rewards' */
+/* 'Rewards' as in 'Brave Rewards' */
 "RewardsInternalsShareInternalsTitle" = "Condividi dati interni Rewards";
 
 /* No comment provided by engineer. */
@@ -2200,7 +2200,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsSupported" = "Supportato";
 
-/* 'Rewards' as in 'Crux Rewards' */
+/* 'Rewards' as in 'Brave Rewards' */
 "RewardsInternalsTitle" = "Dati interni Rewards";
 
 /* No comment provided by engineer. */
@@ -2321,24 +2321,24 @@
 "searchSuggestionsSubtitle" = "Vuoi abilitare i suggerimenti di ricerca?";
 
 /* Title of an action that allows user to perform a one-click web search for selected text */
-"SearchWithBrave" = "Cerca con Crux";
+"SearchWithBrave" = "Cerca con Brave";
 
 /* No comment provided by engineer. */
 "sendButtonTitle" = "Invia";
 
 /* Message displayed in the crash dialog above the buttons used to select when sending reports */
-"SendCrashReportAlertMessage" = "Vuoi inviare una segnalazione di arresto anomalo per aiutare Crux a risolvere il problema?";
+"SendCrashReportAlertMessage" = "Vuoi inviare una segnalazione di arresto anomalo per aiutare Brave a risolvere il problema?";
 
 /* Title for prompt displayed to user after the app crashes */
-"SendCrashReportAlertTitle" = "Ops, Crux si è arrestato in modo anomalo";
+"SendCrashReportAlertTitle" = "Ops, Brave si è arrestato in modo anomalo";
 
 /* Used as a button label for crash dialog prompt */
 "SendReportButtonTitle" = "Invia segnalazione";
 
-/* A callout that explains how to set Crux as the default browser. This is a markdown string, the ** is for bold. */
-"setDefaultBrowserCalloutTitle" = "**Imposta Crux come browser predefinito e blocca gli annunci su ogni sito che visiti.** Tocca qui per aprire le Impostazioni e impostare Crux come predefinito.";
+/* A callout that explains how to set Brave as the default browser. This is a markdown string, the ** is for bold. */
+"setDefaultBrowserCalloutTitle" = "**Imposta Brave come browser predefinito e blocca gli annunci su ogni sito che visiti.** Tocca qui per aprire le Impostazioni e impostare Brave come predefinito.";
 
-/* Settings item to set the Crux as a default browser on the iOS device. */
+/* Settings item to set the Brave as a default browser on the iOS device. */
 "setDefaultBrowserSettingsCell" = "Imposta come browser predefinito";
 
 /* No comment provided by engineer. */
@@ -2360,7 +2360,7 @@
 "settings.autocloseTabsSetting" = "Chiudi schede";
 
 /* Description of autoclose tabs feature. */
-"settings.autocloseTabsSettingFooter" = "Permetti a Crux di chiudere automaticamente le schede che non sono state visualizzate di recente.";
+"settings.autocloseTabsSettingFooter" = "Permetti a Brave di chiudere automaticamente le schede che non sono state visualizzate di recente.";
 
 /* Description beside the toggle for blocking YouTube distracting elements */
 "settings.blockYouTubeDistractingElementsDesc" = "Blocca gli elementi intrusivi di YouTube";
@@ -2392,8 +2392,8 @@
 /* Setting title for 'Media' sections. Media section offerts various options to manipulate media playback */
 "settings.media.rootSetting" = "Multimediali";
 
-/* A toggle label which lets the user always open YouTube urls in Crux */
-"settings.openYouTubeInBrave" = "Apri i link di YouTube su Crux";
+/* A toggle label which lets the user always open YouTube urls in Brave */
+"settings.openYouTubeInBrave" = "Apri i link di YouTube su Brave";
 
 /* No comment provided by engineer. */
 "settings.privacy.screenTimeSetting" = "Attiva il tempo di utilizzo";
@@ -2411,13 +2411,13 @@
 "settings.sendCrashReportsTitle" = "Invia report di arresto anomalo";
 
 /* Description to explain the daily usage ping toggle */
-"settings.sendUsagePingDescription" = "Questo messaggio privato permette a Crux di calcolare gli utenti attivi.";
+"settings.sendUsagePingDescription" = "Questo messaggio privato permette a Brave di calcolare gli utenti attivi.";
 
 /* Title to explain the daily usage ping toggle */
-"settings.sendUsagePingTitle" = "Invia automaticamente un ping di utilizzo giornaliero a Crux";
+"settings.sendUsagePingTitle" = "Invia automaticamente un ping di utilizzo giornaliero a Brave";
 
 /* Markdown formatted description under the settings toggle that enables Sponsored Ads. %@ is replaced by a URL and should not be localized. */
-"settings.sponsoredAdsEnabledDescription" = "Aiuta a sostenere la missione di Crux di costruire un Web indipendente e incentrato sull'utente con gli annunci sponsorizzati. Misuriamo le prestazioni degli annunci in modo privato, senza identificarti. [Scopri di più](%@)";
+"settings.sponsoredAdsEnabledDescription" = "Aiuta a sostenere la missione di Brave di costruire un Web indipendente e incentrato sull'utente con gli annunci sponsorizzati. Misuriamo le prestazioni degli annunci in modo privato, senza identificarti. [Scopri di più](%@)";
 
 /* Title of the settings toggle that enables Sponsored Ads */
 "settings.sponsoredAdsEnabledTitle" = "Attiva gli annunci sponsorizzati";
@@ -2480,7 +2480,7 @@
 "shieldEducation.shareTheNewsTitle" = "Condividi la notizia";
 
 /* Subtitle for Shield Education Tracker Ad Warning */
-"shieldEducation.trackerAdWarningSubTitle" = "Crux Shields ha appena tutelato la tua privacy online.";
+"shieldEducation.trackerAdWarningSubTitle" = "Brave Shields ha appena tutelato la tua privacy online.";
 
 /* Subtitle for Shield Education Tracker Count Share */
 "shieldEducation.trackerCountShareSubtitle" = "Congratulazioni, sei davvero speciale.";
@@ -2494,8 +2494,8 @@
 /* Title for Shield Education Tracker Video Ad Block */
 "shieldEducation.videoAdBlockTitle" = "Quando guardi dei video su questo sito web, gli annunci sono bloccati.";
 
-/* Title for the Crux Wallet shortcut. Crux Wallet is the name of a product and should not be translated */
-"shortcut.braveWallet" = "Portafoglio Crux";
+/* Title for the Brave Wallet shortcut. Brave Wallet is the name of a product and should not be translated */
+"shortcut.braveWallet" = "Portafoglio Brave";
 
 /* Title for the private tab shortcut. */
 "shortcut.privateTab" = "Scheda privata";
@@ -2516,7 +2516,7 @@
 "ShortcutItemTitleQRCode" = "Scansiona codice QR";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeBraveNewsDescription" = "Apri Crux News e consulta Le migliori storie di oggi";
+"shortcuts.activityTypeBraveNewsDescription" = "Apri Brave News e consulta Le migliori storie di oggi";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeClearHistoryDescription" = "Apri il browser in una nuova scheda ed elimina tutti i dati della cronologia del browser";
@@ -2525,7 +2525,7 @@
 "shortcuts.activityTypeClearHistorySuggestedPhrase" = "Cancella la cronologia del browser";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeClearHistoryTitle" = "Cancella la cronologia di navigazione di Crux";
+"shortcuts.activityTypeClearHistoryTitle" = "Cancella la cronologia di navigazione di Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeEnableVPNDescription" = "Apri il browser in una nuova scheda e abilita la VPN";
@@ -2534,7 +2534,7 @@
 "shortcuts.activityTypeEnableVPNSuggestedPhrase" = "Abilita VPN";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeEnableVPNTitle" = "Apri il browser di Crux e abilita la VPN";
+"shortcuts.activityTypeEnableVPNTitle" = "Apri il browser di Brave e abilita la VPN";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeNewPrivateTabSuggestedPhrase" = "Apri nuova scheda privata";
@@ -2555,13 +2555,13 @@
 "shortcuts.activityTypeOpenBookmarksSuggestedPhrase" = "Apri i segnalibri";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBookmarksTitle" = "Apri i segnalibri del browser di Crux";
+"shortcuts.activityTypeOpenBookmarksTitle" = "Apri i segnalibri del browser di Brave";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveNewsTitle" = "Apri Crux News";
+"shortcuts.activityTypeOpenBraveNewsTitle" = "Apri Brave News";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "Apri Crux News";
+"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "Apri Brave News";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenHistoryListDescription" = "Apri la schermata della cronologia del browser";
@@ -2570,7 +2570,7 @@
 "shortcuts.activityTypeOpenHistoryListSuggestedPhrase" = "Apri la cronologia del browser";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenHistoryListTitle" = "Apri la cronologia del browser di Crux";
+"shortcuts.activityTypeOpenHistoryListTitle" = "Apri la cronologia del browser di Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenPlaylistDescription" = "Inizia a riprodurre i tuoi video nella playlist";
@@ -2582,7 +2582,7 @@
 "shortcuts.activityTypeOpenPlaylistTitle" = "Apri playlist";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenSyncedTabsDescription" = "Apri le schede di Crux su altri dispositivi";
+"shortcuts.activityTypeOpenSyncedTabsDescription" = "Apri le schede di Brave su altri dispositivi";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenSyncedTabsSuggestedPhrase" = "Apri le schede da altri dispositivi";
@@ -2591,7 +2591,7 @@
 "shortcuts.activityTypeOpenSyncedTabsTitle" = "Apri le schede da altri dispositivi";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeTabDescription" = "Inizia a eseguire ricerche nel web in modo sicuro con Crux";
+"shortcuts.activityTypeTabDescription" = "Inizia a eseguire ricerche nel web in modo sicuro con Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenBookmarkSuggestedPhrase" = "Apri sito web Segnalibro";
@@ -2602,8 +2602,8 @@
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenWebsiteSuggestedPhrase" = "Apri sito web";
 
-/* Description for opening Crux Settings for altering Siri shortcut. */
-"shortcuts.shortcutOpenApplicationSettingsDescription" = "Questa opzione aprirà le impostazioni di Crux. Per poter cambiare varie opzioni di Siri, seleziona l’elemento del menu ‘Siri e ricerca’ e personalizza le tue scelte.";
+/* Description for opening Brave Settings for altering Siri shortcut. */
+"shortcuts.shortcutOpenApplicationSettingsDescription" = "Questa opzione aprirà le impostazioni di Brave. Per poter cambiare varie opzioni di Siri, seleziona l’elemento del menu ‘Siri e ricerca’ e personalizza le tue scelte.";
 
 /* Button title that open application settings */
 "shortcuts.shortcutOpenApplicationSettingsTitle" = "Apri impostazioni";
@@ -2615,7 +2615,7 @@
 "shortcuts.shortcutSettingsClearBrowserHistoryTitle" = "Cancella la cronologia del browser";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsEnableVPNDescription" = "Usa Comandi rapidi per abilitare la VPN di Crux tramite Siri - Assistente vocale";
+"shortcuts.shortcutSettingsEnableVPNDescription" = "Usa Comandi rapidi per abilitare la VPN di Brave tramite Siri - Assistente vocale";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsEnableVPNTitle" = "Abilita VPN";
@@ -2626,11 +2626,11 @@
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenBookmarksTitle" = "Apri i segnalibri";
 
-/* Description of Open Crux News Siri Shortcut in Settings Screen */
+/* Description of Open Brave News Siri Shortcut in Settings Screen */
 "shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Usa i Comandi rapidi per aprire una nuova scheda e mostrare il News Feed utilizzando Siri come assistente vocale";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "Apri Crux News";
+"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "Apri Brave News";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenHistoryListDescription" = "Usa la funzione Comandi Rapidi per aprire la cronologia del browser da altri dispositivi con l’assistente vocale Siri";
@@ -2693,10 +2693,10 @@
 "SiteAndShieldsSettings" = "Impostazioni Sito e Shields";
 
 /* Title used when in warning pop-over when domain specific data save appears */
-"socialSharing.domainSpecificDataSavedTitle" = "Navigo tutti i giorni con Crux e consumo meno dati.";
+"socialSharing.domainSpecificDataSavedTitle" = "Navigo tutti i giorni con Brave e consumo meno dati.";
 
-/* Text used for social sharing together with Crux Shield values */
-"socialSharing.shareDescriptionTitle" = "Navigo tutti i giorni con Crux e consumo meno dati.";
+/* Text used for social sharing together with Brave Shield values */
+"socialSharing.shareDescriptionTitle" = "Navigo tutti i giorni con Brave e consumo meno dati.";
 
 /* Open search section of settings */
 "StandardTabSearch" = "Scheda standard";
@@ -2813,7 +2813,7 @@
 "sync.deleteAccount" = "Eliminare l’account del servizio di sincronizzazione";
 
 /* Part 1 Description for Alert used action Delete Sync Account. */
-"sync.deleteAccountAlertDescriptionPart1" = "L’eliminazione dell’account rimuoverà i tuoi dati crittografati dai server Crux e disabiliterà Sincronizzazione su tutti i tuoi dispositivi connessi.";
+"sync.deleteAccountAlertDescriptionPart1" = "L’eliminazione dell’account rimuoverà i tuoi dati crittografati dai server Brave e disabiliterà Sincronizzazione su tutti i tuoi dispositivi connessi.";
 
 /* Part 2 Description for Alert used action Delete Sync Account. */
 "sync.deleteAccountAlertDescriptionPart2" = "Tuttavia non eliminerà i dati memorizzati localmente su quei dispositivi.";
@@ -2822,13 +2822,13 @@
 "sync.deleteAccountAlertTitle" = "Eliminare l’account del servizio di sincronizzazione";
 
 /* Sync Error Description */
-"sync.deprecatedVersionError" = "Sembra che questo codice sia stato creato su un dispositivo con una versione precedente di Crux. Aggiorna alla versione più recente di Crux sull’altro dispositivo e crea un nuovo codice di sincronizzazione.";
+"sync.deprecatedVersionError" = "Sembra che questo codice sia stato creato su un dispositivo con una versione precedente di Brave. Aggiorna alla versione più recente di Brave sull’altro dispositivo e crea un nuovo codice di sincronizzazione.";
 
 /* The message displayed in alert when a there is a problem with fetching devices */
 "sync.deviceFetchErrorAlertDescription" = "Si è verificato un errore durante la ricerca dei dispositivi nella catena di sincronizzazione.";
 
 /* Message for alert when the user has restored their device from a backup */
-"sync.deviceRestoreDetectedMessage" = "Sembra che il tuo dispositivo sia stato ripristinato da un backup. Questo può alterare il comportamento di Crux Sync. Ti consigliamo di resettare il tuo dispositivo e ricollegarti al sistema di sincronizzazione.";
+"sync.deviceRestoreDetectedMessage" = "Sembra che il tuo dispositivo sia stato ripristinato da un backup. Questo può alterare il comportamento di Brave Sync. Ti consigliamo di resettare il tuo dispositivo e ricollegarti al sistema di sincronizzazione.";
 
 /* Title for alert when the user has restored their device from a backup */
 "sync.deviceRestoreDetectedTitle" = "Ripristina rilevati";
@@ -2918,7 +2918,7 @@
 "sync.removeDeviceDefaultName" = "Dispositivo";
 
 /* Message for removing last device from Sync */
-"sync.removeLastDeviceMessage" = "I dati attualmente sincronizzati verranno mantenuti, ma tutti i dati presenti nella cache di sincronizzazione di Crux saranno eliminati. Dovrai avviare una nuova catena di sincronizzazione per sincronizzare nuovamente i dati del dispositivo.";
+"sync.removeLastDeviceMessage" = "I dati attualmente sincronizzati verranno mantenuti, ma tutti i dati presenti nella cache di sincronizzazione di Brave saranno eliminati. Dovrai avviare una nuova catena di sincronizzazione per sincronizzare nuovamente i dati del dispositivo.";
 
 /* Button name for removing last device from Sync */
 "sync.removeLastDeviceRemoveButtonName" = "Elimina catena di sincronizzazione";
@@ -2987,7 +2987,7 @@
 "sync.toDevice" = "Sincronizza con il dispositivo";
 
 /* Sync to existing device description */
-"sync.toDeviceDescription" = "Usando un dispositivo già sincronizzato, apri le impostazioni di Crux e vai su Impostazioni -> Sincronizza. Scegli “Aggiungi dispositivo” e scansiona il codice visualizzato sulla schermata.";
+"sync.toDeviceDescription" = "Usando un dispositivo già sincronizzato, apri le impostazioni di Brave e vai su Impostazioni -> Sincronizza. Scegli “Aggiungi dispositivo” e scansiona il codice visualizzato sulla schermata.";
 
 /* Description on popup when setting up a sync group fails */
 "sync.unableCreateGroup" = "Impossibile sincronizzare il dispositivo";
@@ -3002,7 +3002,7 @@
 "sync.validForTooLongError" = "Questo codice non è valido. Controlla che l’ora e il fuso orario siano impostati in modo corretto sul tuo dispositivo.";
 
 /* Sync settings welcome */
-"sync.welcome" = "Per iniziare, avrai bisogno che Crux sia installato su tutti i dispositivi che prevedi di sincronizzare. Per metterli in collegamento, crea una catena di sincronizzazione che userai per collegare in modo sicuro tutti i tuoi dispositivi.";
+"sync.welcome" = "Per iniziare, avrai bisogno che Brave sia installato su tutti i dispositivi che prevedi di sincronizzare. Per metterli in collegamento, crea una catena di sincronizzazione che userai per collegare in modo sicuro tutti i tuoi dispositivi.";
 
 /* Word count title */
 "sync.wordCount" = "Conteggio parole: %i";
@@ -3034,11 +3034,11 @@
 /* A bullet point explaining the benefits of private browsing */
 "tabGrid.privateBrowsingInfoBulletOneTitle" = "Non lasciare tracce sul dispositivo";
 
-/* A bullet point explaining the benefits of Crux VPN */
-"tabGrid.privateBrowsingInfoBulletThreeBody" = "Crux VPN cripta e protegge tutto ciò che fai online, anche all'esterno del browser Crux.";
+/* A bullet point explaining the benefits of Brave VPN */
+"tabGrid.privateBrowsingInfoBulletThreeBody" = "Brave VPN cripta e protegge tutto ciò che fai online, anche all'esterno del browser Brave.";
 
-/* A bullet point explaining the benefits of Crux VPN */
-"tabGrid.privateBrowsingInfoBulletThreeTitle" = "VPN di Crux";
+/* A bullet point explaining the benefits of Brave VPN */
+"tabGrid.privateBrowsingInfoBulletThreeTitle" = "VPN di Brave";
 
 /* A bullet point explaining that your browsing data is still visible to the users ISP, network observers, or your employer */
 "tabGrid.privateBrowsingInfoBulletTwoBody" = "NOTA BENE: anche usando le finestre private, la tua attività di navigazione potrebbe essere visibile al tuo ISP, a osservatori della rete o al tuo datore di lavoro (se usi un PC, dispositivo o rete di lavoro).";
@@ -3110,7 +3110,7 @@
 "tabs.settings.autoOpenKeyboardTitle" = "Apertura automatica della tastiera";
 
 /* The description of the toggle for user to turn on open link in quick view mode. */
-"tabs.settings.openLinkInQuickViewModeDescription" = "Apri i link di Ask Crux e Ricerca Crux nelle schede di anteprima";
+"tabs.settings.openLinkInQuickViewModeDescription" = "Apri i link di Ask Brave e Ricerca Brave nelle schede di anteprima";
 
 /* The title of the toggle for user to turn on open link in quick view mode. */
 "tabs.settings.openLinkInQuickViewModeTitle" = "Attiva le schede Quickview";
@@ -3232,14 +3232,14 @@
 /* No comment provided by engineer. */
 "TermsOfService" = "Termini di servizio";
 
-/* Show Crux Browser TOS page from the Privacy section in the settings. */
+/* Show Brave Browser TOS page from the Privacy section in the settings. */
 "TermsOfUse" = "Termini d’uso";
 
 /* Text for button to share referral's QR code. */
 "themeQRCodeShareButton" = "Condividi...";
 
 /* Title for QR popup encouraging users to share the code with their friends. */
-"themeQRCodeShareTitle" = "Condividi Crux con i tuoi amici!";
+"themeQRCodeShareTitle" = "Condividi Brave con i tuoi amici!";
 
 /* Selection to automatically color/style the user interface. */
 "ThemesAutomaticOption" = "Automatico";
@@ -3278,13 +3278,13 @@
 "today.addSourceNoFeedsFoundMessage" = "Ci spiace, ma all’indirizzo del feed non c’è nessun contenuto.";
 
 /* The action title displayed in the iOS share menu */
-"today.addSourceShareTitle" = "Aggiungi fonte a Crux News";
+"today.addSourceShareTitle" = "Aggiungi fonte a Brave News";
 
 /* A header title shown above a button that will allow the user to fetch RSS feeds for a website they have typed in */
 "today.availableRSSFeedsHeaderTitle" = "Feed RSS disponibili";
 
 /* The name of the feature */
-"today.braveToday" = "News di Crux";
+"today.braveToday" = "News di Brave";
 
 /* The name of the feature in settings */
 "today.braveToday.title" = "Notizie";
@@ -3307,13 +3307,13 @@
 /* No comment provided by engineer. */
 "today.deals" = "Affari";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
-"today.disabledAlertBody" = "Crux News smetterà di mostrare contenuti di %@";
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
+"today.disabledAlertBody" = "Brave News smetterà di mostrare contenuti di %@";
 
 /* No comment provided by engineer. */
 "today.disabledAlertTitle" = "Disattivata";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
 "today.disablePublisherContent" = "Nascondi i contenuti di %@";
 
 /* No comment provided by engineer. */
@@ -3322,11 +3322,11 @@
 /* No comment provided by engineer. */
 "today.emptyFeedTitle" = "Nessun articolo da mostrare";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
 "today.enablePublisherContent" = "Consenti i contenuti di %@";
 
 /* No comment provided by engineer. */
-"today.errorGeneralBody" = "Si stanno verificando dei problemi con Crux News. Riprova.";
+"today.errorGeneralBody" = "Si stanno verificando dei problemi con Brave News. Riprova.";
 
 /* No comment provided by engineer. */
 "today.errorGeneralTitle" = "Ops…";
@@ -3352,20 +3352,20 @@
 /* The header above the list of insecure sources */
 "today.insecureSourcesHeader" = "Fonti non sicure: le aggiungi a tuo rischio";
 
-/* Shown above a button that turns on the "Crux News" product in the app. by sources & feeds they mean websites & blogs. */
-"today.introCardBody" = "Segui le tue fonti preferite in un unico feed. Ti basta aprire una scheda su Crux, scorrere verso il basso e… voilà!\nIl servizio News di Crux è finanziato tramite annunci anonimi e rispettosi della privacy.";
+/* Shown above a button that turns on the "Brave News" product in the app. by sources & feeds they mean websites & blogs. */
+"today.introCardBody" = "Segui le tue fonti preferite in un unico feed. Ti basta aprire una scheda su Brave, scorrere verso il basso e… voilà!\nIl servizio News di Brave è finanziato tramite annunci anonimi e rispettosi della privacy.";
 
-/* Shown above a button that turns on the "Crux News" product in the app. */
-"today.introCardTitle" = "Attiva News Crux e non perderti neanche una notizia";
+/* Shown above a button that turns on the "Brave News" product in the app. */
+"today.introCardTitle" = "Attiva News Brave e non perderti neanche una notizia";
 
 /* No comment provided by engineer. */
-"today.isEnabledToggleLabel" = "Mostra Crux News";
+"today.isEnabledToggleLabel" = "Mostra Brave News";
 
 /* No comment provided by engineer. */
 "today.learnMoreTitle" = "Scopri di più sui tuoi dati";
 
-/* 'Crux Offers' is a product name */
-"today.moreBraveOffers" = "Altre offerte da Crux";
+/* 'Brave Offers' is a product name */
+"today.moreBraveOffers" = "Altre offerte da Brave";
 
 /* No comment provided by engineer. */
 "today.noInternet" = "Internet assente";
@@ -3389,19 +3389,19 @@
 "today.promoted" = "In promozione";
 
 /* Title for long press action sheet list which has item for rate / hide */
-"today.rateBraveCardActionSheetTitle" = "Valuta Crux sull’App Store";
+"today.rateBraveCardActionSheetTitle" = "Valuta Brave sull’App Store";
 
-/* Title for long press action that will hide Crux Rate Card */
+/* Title for long press action that will hide Brave Rate Card */
 "today.rateBraveCardHideActionTitle" = "Nascondi";
 
 /* Button title / Title for long press action that will perform an action which open AppStore Rate screen */
-"today.rateBraveCardRateActionTitle" = "Valuta Crux";
+"today.rateBraveCardRateActionTitle" = "Valuta Brave";
 
-/* Subtitle shown on the Rate Crux Card */
+/* Subtitle shown on the Rate Brave Card */
 "today.rateBraveCardSubtitle" = "Dicci cosa ne pensi!";
 
-/* Title shown on the Rate Crux Card */
-"today.rateBraveCardTitle" = "Ti piace Crux?";
+/* Title shown on the Rate Brave Card */
+"today.rateBraveCardTitle" = "Ti piace Brave?";
 
 /* No comment provided by engineer. */
 "today.refresh" = "Aggiorna";
@@ -3428,7 +3428,7 @@
 "today.suggestedTitle" = "Suggerimenti";
 
 /* No comment provided by engineer. */
-"today.turnOnBraveToday" = "Attiva Crux News";
+"today.turnOnBraveToday" = "Attiva Brave News";
 
 /* A toggle title shown next to a source or channel that the user can unfollow. When tapped switches to 'Follow' */
 "today.unfollowToggleTitle" = "Non seguire più";
@@ -3478,20 +3478,20 @@
 /* Title for error alert when a VCard contact file cannot be parsed or opened */
 "VCard.unableToOpenContactErrorTitle" = "Impossibile aprire il contatto";
 
-/* Version number of Crux shown in settings */
+/* Version number of Brave shown in settings */
 "VersionTemplate" = "Versione %1$@ (%2$@)";
 
 /* Label that says where to view an item. '%@' is a placeholder and will include things like 'Instagram', 'unsplash'. The full label will look like 'View  on Instagram'. */
 "ViewOn" = "Visualizza su %@";
 
 /* Explanation for warning alert why the microphone access required. */
-"voice.search.microphone.description.required" = "Autorizza l’accesso al microfono nelle Impostazioni di Sistema di iOS per permettere a Crux di usare la ricerca vocale anonima.";
+"voice.search.microphone.description.required" = "Autorizza l’accesso al microfono nelle Impostazioni di Sistema di iOS per permettere a Brave di usare la ricerca vocale anonima.";
 
 /* Title for warning alert microphone access is required. */
 "voice.search.microphone.title.required" = "È necessario l’accesso al microfono";
 
 /* Disclaimer for screen to search using voice. */
-"voice.search.screen.disclaimer" = "Crux non memorizza né condivide le tue ricerche vocali.";
+"voice.search.screen.disclaimer" = "Brave non memorizza né condivide le tue ricerche vocali.";
 
 /* The date your wallet was created */
 "WalletCreationDate" = "Data di creazione del portafoglio";

@@ -1,7 +1,7 @@
-/* The title of the screen explaining Crux Shields */
-"AboutBraveShields" = "אודות Crux Shields";
+/* The title of the screen explaining Brave Shields */
+"AboutBraveShields" = "אודות Brave Shields";
 
-/* The body of the screen explaining Crux Shields */
+/* The body of the screen explaining Brave Shields */
 "AboutBraveShieldsBody" = "אתרים לרוב כוללים קובצי עוגיות וסקריפטים שמנסים לזהות אותך ואת המכשיר שלך במטרה להבין מי את/ה ולעקוב אחריך ברחבי הרשת  — תוך מעקב אחר הפעולות שלך בכל אתר.\n\nBrave חוסם את הדברים האלה כדי שתהיה לך אפשרות לגלוש בלי שיעקבו אחריך.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "מודעות\nנחסמו";
 
-/* A discription of the Crux Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "**נגן Crux** הוא כרטיס הכניסה שלך לחוויית וידאו חלקה ללא פרסומות.";
+/* A discription of the Brave Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "**נגן Brave** הוא כרטיס הכניסה שלך לחוויית וידאו חלקה ללא פרסומות.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "התאימו עבורי את המגנים";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "האתר התחיל לחסום חוסמי-פרסומות, אז ייתכן שהאתר שלהם לא עובד כפי שמצופה.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "כדי לטפל בבעיה, Crux יכול להתאים עבורך את הגדרות המגנים שלך. לאחר ההתאמה, תהיה לך אפשרות לנסות לצפות בתוכן הזה בנגן Crux במקום זאת.";
+"AntiAdBlockWarningDescription2" = "כדי לטפל בבעיה, Brave יכול להתאים עבורך את הגדרות המגנים שלך. לאחר ההתאמה, תהיה לך אפשרות לנסות לצפות בתוכן הזה בנגן Brave במקום זאת.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "שמירת ההגדרות הנוכחיות";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "זה חוסם את JavaScript (עלול להפריע לפעולה של אתרים).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "נגן Crux";
+"BravePlayer" = "נגן Brave";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "פתיחה תמידית של סרטונים מתוך אתר זה עם נגן Crux";
+"BravePlayerAlwaysOpenYouTubeLinks" = "פתיחה תמידית של סרטונים מתוך אתר זה עם נגן Brave";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "לנסות את זה";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "לא עכשיו";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "נגן Crux מאפשר לך לצפות בסרטונים ללא הפרעות.";
+"BravePlayerInfoMessage" = "נגן Brave מאפשר לך לצפות בסרטונים ללא הפרעות.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "צפייה בנגן Crux במקום זאת";
+"BravePlayerInfoTitle" = "צפייה בנגן Brave במקום זאת";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "בקרות מתקדמות";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "אם האתר לא מופיע כהלכה, אפשר לנסות לכבות את המגנים";
 
-/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
-"BraveShieldsStatusTitle" = "Crux Shields";
+/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
+"BraveShieldsStatusTitle" = "Brave Shields";
 
-/* Context: The 'Down' in 'Crux Shields Down' */
+/* Context: The 'Down' in 'Brave Shields Down' */
 "BraveShieldsStatusValueDown" = "למטה";
 
-/* Context: The 'Up' in 'Crux Shields Up' */
+/* Context: The 'Up' in 'Brave Shields Up' */
 "BraveShieldsStatusValueUp" = "למעלה";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "יש ללחוץ לחיצה כפולה כדי להפעיל או לכבות את המגנים של Crux";
+"BraveShieldsToggleHint" = "יש ללחוץ לחיצה כפולה כדי להפעיל או לכבות את המגנים של Brave";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "סינון תוכן";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "רשימות ברירת מחדל של מסננים";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "מכיוון שביקשת לחסום באגרסיביות עוקבים ופרסומות, Crux חוסמת את האתר הזה לפני החיבור הראשון לרשת.";
+"DomainBlockedPageDescription" = "מכיוון שביקשת לחסום באגרסיביות עוקבים ופרסומות, Brave חוסמת את האתר הזה לפני החיבור הראשון לרשת.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Crux מנע את טעינת האתר הבא";
+"DomainBlockedPageMessage" = "Brave מנע את טעינת האתר הבא";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "ייתכן שהאתר הזה ינסה לעקוב אחריך במהלך השימוש באתרים אחרים";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "יש לבחור אפשרות אחת";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "אפשר להודיע למפתחים של Crux שהאתר הזה לא עובד כצפוי:";
+"ReportBrokenSiteBody1" = "אפשר להודיע למפתחים של Brave שהאתר הזה לא עובד כצפוי:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "הערה: הדוח שנשלח לשרתי Crux יכלול את כתובת האתר, מספר גרסה של Crux, הגדרות Shields, סטטוס VPN והגדרות שפה.";
+"ReportBrokenSiteBody2" = "הערה: הדוח שנשלח לשרתי Brave יכלול את כתובת האתר, מספר גרסה של Brave, הגדרות Shields, סטטוס VPN והגדרות שפה.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "שלח";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "האם אתר זה לא פועל כשורה כאשר מגנים מופעלים?";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "אם האתר הזה נראה מקולקל, נסה להשבית את המגנים. זה עשוי להפחית את הגנת הפרטיות של Crux. [מידע נוסף](%@)";
+"shields.siteSeemsBroken" = "אם האתר הזה נראה מקולקל, נסה להשבית את המגנים. זה עשוי להפחית את הגנת הפרטיות של Brave. [מידע נוסף](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "כתובת URL של מקור";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "עוקבים, מודעות ועוד חסומים";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "הגדרות גלובליות של מגני Crux";
+"ShieldsDefaults" = "הגדרות גלובליות של מגני Brave";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "אלו הן הגדרות ברירת המחדל של Shields עבור אתרים חדשים. שינוי הגדרות אלו לא ישפיע על ההגדרות הספציפיות הקיימות עבור אתר מסוים.";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "הינך גולש/ת באתר זה ללא הגנת הפרטיות של Crux. האם זה לא עובד כמו שצריך עם Shields?";
+"ShieldsDownDisclaimer" = "הינך גולש/ת באתר זה ללא הגנת הפרטיות של Brave. האם זה לא עובד כמו שצריך עם Shields?";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "י׳";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "כשהאפליקציה סגורה";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "נתוני הגלישה נמחקים באופן אוטומטי כאשר האפליקציה Crux נסגרת / מופעלת מחדש";
+"ShredOnAppCloseDescription" = "נתוני הגלישה נמחקים באופן אוטומטי כאשר האפליקציה Brave נסגרת / מופעלת מחדש";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "כשכרטיסיות האתר סגורות";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "האתר אינו מאובטח";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "תודה שהודעת למפתחים של Crux שמשהו לא תקין באתר זה. נעשה כמיטב יכולתנו לתקן זאת!";
+"SiteReportedBody" = "תודה שהודעת למפתחים של Brave שמשהו לא תקין באתר זה. נעשה כמיטב יכולתנו לתקן זאת!";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "תודה";

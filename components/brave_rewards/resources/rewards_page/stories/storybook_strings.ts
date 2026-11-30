@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -10,11 +10,11 @@ export const localeStrings: { [K in StringKey]: string } = {
     'Your browser needs to be updated to continue seeing ads.',
   adsHistoryButtonLabel: '30-day Ads History',
   adsHistoryMarkInappropriateLabel: 'Mark as inappropriate',
-  adsHistoryEmptyText: 'There is currently no Crux Ads history.',
+  adsHistoryEmptyText: 'There is currently no Brave Ads history.',
   adsHistoryTitle: 'Ads history',
   adsHistoryText: "Ads you've received in the past 30 days",
   adsRegionNotSupportedText:
-    'Crux Private Ads are not yet available in your region.',
+    'Brave Private Ads are not yet available in your region.',
   adsSettingsAdsPerHourNoneText: 'None',
   adsSettingsAdsPerHourText: 'Max $1/hr',
   adsSettingsAdTypeTitle: 'Ad type',
@@ -22,60 +22,60 @@ export const localeStrings: { [K in StringKey]: string } = {
   adsSettingsButtonLabel: 'Ads Settings',
   adsSettingsPayoutDateLabel: 'Next earnings payout date',
   adsSettingsTotalAdsLabel: 'Total ads received this month',
-  adsSettingsNewsOffTooltip: 'Crux News is currently disabled.',
+  adsSettingsNewsOffTooltip: 'Brave News is currently disabled.',
   adsSettingsNewsOnTooltip:
-    'Crux News contains ads that cannot be independently disabled.',
+    'Brave News contains ads that cannot be independently disabled.',
   adsSettingsSubdivisionLabel: 'Regional ad relevance',
   adsSettingsSubdivisionText:
-    'This allows Crux to show you ads meant specifically for your region.',
+    'This allows Brave to show you ads meant specifically for your region.',
   adsSettingsSubdivisionDisabledLabel: 'Disabled',
   adsSettingsSubdivisionAutoLabel: 'Auto-detect',
   adsSettingsTitle: 'Ads settings',
   adsSettingsText:
-    'Control what kinds of Crux Ads you see, and how often. The more you see, the more you can earn.',
+    'Control what kinds of Brave Ads you see, and how often. The more you see, the more you can earn.',
   adsViewedTooltip:
-    "This shows the number of Crux Ads you've seen this month that qualify for earning BAT.",
+    "This shows the number of Brave Ads you've seen this month that qualify for earning BAT.",
   adTypeNewTabPageLabel: 'New tab page ads',
   adTypeNotificationLabel: 'Notification ads',
   adTypeOffLabel: 'Off',
   adTypeOnLabel: 'On',
   appErrorTitle: 'Something went wrong',
   authorizeDeviceLimitReachedText:
-    'You’ve connected the maximum number of Crux Rewards profiles to this $1 account.',
+    'You’ve connected the maximum number of Brave Rewards profiles to this $1 account.',
   authorizeDeviceLimitReachedTitle: 'Limit reached on payout account',
   authorizeErrorTitle: 'Error',
   authorizeFlaggedWalletText1:
-    'Unfortunately, your Crux Rewards profile was flagged because our automated checks found some unexpected Crux Ads activity.',
+    'Unfortunately, your Brave Rewards profile was flagged because our automated checks found some unexpected Brave Ads activity.',
   authorizeFlaggedWalletText2:
-    "While your profile is flagged, you may continue to see ads, but won't be eligible to receive payouts. You also won't be able to connect a custodial account to Crux Rewards.",
+    "While your profile is flagged, you may continue to see ads, but won't be eligible to receive payouts. You also won't be able to connect a custodial account to Brave Rewards.",
   authorizeFlaggedWalletText3:
     "It's possible your profile was flagged in error, and no immediate action is required on your part. The flag on your profile may be removed in the future.",
   authorizeFlaggedWalletText4:
-    "Learn more about Crux's process for flagging Rewards profiles.",
-  authorizeFlaggedWalletTitle: 'Crux Rewards profile is flagged',
+    "Learn more about Brave's process for flagging Rewards profiles.",
+  authorizeFlaggedWalletTitle: 'Brave Rewards profile is flagged',
   authorizeKycRequiredText:
     'Please try again after you have completed ID verification on $1.',
   authorizeKycRequiredTitle: 'You need a verified account to log in',
   authorizeMismatchedCountriesText:
-    "Hmm, it looks like your Crux Rewards country does not match the country of the $1 account you're trying to connect.",
+    "Hmm, it looks like your Brave Rewards country does not match the country of the $1 account you're trying to connect.",
   authorizeMismatchedCountriesTitle: 'Country mismatch',
   authorizeMismatchedProviderAccountsText:
-    'Hmm, it looks like your Crux Rewards has already been verified with another $1 account. Please try verifying again using your previous account.',
+    'Hmm, it looks like your Brave Rewards has already been verified with another $1 account. Please try verifying again using your previous account.',
   authorizeMismatchedProviderAccountsTitle: 'Different account',
   authorizeProcessingText:
     'Your request is still being processed, please wait.',
   authorizeProviderUnavailableTitle:
     'Connecting to selected custodian temporarily unavailable',
   authorizeProviderUnavailableText1:
-    'It looks like connecting $1 to Crux Rewards is temporarily unavailable. Please try again later.',
+    'It looks like connecting $1 to Brave Rewards is temporarily unavailable. Please try again later.',
   authorizeProviderUnavailableText2: 'You can view $1service status here/$1.',
   authorizeRegionNotSupportedText1:
-    "Your $1 account can't be connected to your Crux Rewards profile at this time. Your $1 account is registered in a country that's not currently supported for connecting to Crux Rewards.",
+    "Your $1 account can't be connected to your Brave Rewards profile at this time. Your $1 account is registered in a country that's not currently supported for connecting to Brave Rewards.",
   authorizeRegionNotSupportedText2:
-    'See the $1current list of supported regions and learn more/$1 about connecting a custodial account to Crux Rewards.',
+    'See the $1current list of supported regions and learn more/$1 about connecting a custodial account to Brave Rewards.',
   authorizeRegionNotSupportedTitle: 'Region currently not supported',
   authorizeSignatureVerificationErrorText:
-    'There was a problem validating your request to connect your $1 account to Crux Rewards. You can $2contact support/$2 for more help.',
+    'There was a problem validating your request to connect your $1 account to Brave Rewards. You can $2contact support/$2 for more help.',
   authorizeSignatureVerificationErrorTitle: 'Request could not be validated',
   authorizeUnexpectedErrorText:
     'We weren’t able to complete your request. Please try again, and $1contact support/$1 if the problem persists.',
@@ -89,15 +89,15 @@ export const localeStrings: { [K in StringKey]: string } = {
     'Limited Uphold account functionality',
   batUtilityTitle: 'Basic Attention Token – BAT',
   benefitsStoreSubtext:
-    'Use promo code BRAVEREWARDS to get 10% off on all Crux merch store items.',
-  benefitsStoreText: 'Crux merch store',
+    'Use promo code BRAVEREWARDS to get 10% off on all Brave merch store items.',
+  benefitsStoreText: 'Brave merch store',
   benefitsTitle: 'Your benefits',
   cancelButtonLabel: 'Cancel',
   captchaMaxAttemptsExceededText:
-    'Looks like this is not working, Crux ads will remain paused. Contact us if you need help with the captcha.',
+    'Looks like this is not working, Brave ads will remain paused. Contact us if you need help with the captcha.',
   captchaMaxAttemptsExceededTitle: 'Max attempts exceeded',
   captchaSolvedText:
-    'Crux Ads will resume. Thanks for helping us protect Crux Rewards.',
+    'Brave Ads will resume. Thanks for helping us protect Brave Rewards.',
   captchaSolvedTitle: 'Solved!',
   captchaSupportButtonLabel: 'Contact support',
   closeButtonLabel: 'Close',
@@ -122,7 +122,7 @@ export const localeStrings: { [K in StringKey]: string } = {
   connectSelfCustodyTitle: 'Self-custody',
   connectSelfCustodyTooltip:
     'Self-custody gives you exclusive control over your BAT, along with complete responsibility for its security.',
-  connectSolanaButtonLabel: 'Crux Wallet',
+  connectSolanaButtonLabel: 'Brave Wallet',
   connectSolanaMessage: 'Or other wallet that supports Solana',
   connectText:
     'To begin earning Basic Attention Token (BAT) rewards, connect an account. BAT you earn will be automatically transferred to your account every month.',
@@ -136,14 +136,14 @@ export const localeStrings: { [K in StringKey]: string } = {
   contributeBalanceUnavailableText: 'Not available',
   contributeButtonLabel: 'Contribute',
   contributeChooseMethodText:
-    'Choose the method you want to use to contribute to Crux Browser Project:',
+    'Choose the method you want to use to contribute to Brave Software:',
   contributeCustodialSubtext: 'Custodial wallet',
   contributeErrorText: 'You can try again later.',
   contributeErrorTitle: 'There was a problem sending your contribution',
   contributeInsufficientFundsButtonLabel: 'Insufficient Funds',
   contributeLoginButtonLabel: 'Log in to $1',
   contributeLoggedOutText:
-    'It looks like you’re logged out of $1 for Crux Rewards. Log in again to continue.',
+    'It looks like you’re logged out of $1 for Brave Rewards. Log in again to continue.',
   contributeLoggedOutTitle: 'Logged out of $1',
   contributeLoggedOutWeb3ButtonLabel: 'Use Web3 Wallet',
   contributeLoggedOutWeb3Text:
@@ -167,7 +167,7 @@ export const localeStrings: { [K in StringKey]: string } = {
   earningsAdsReceivedText: '$1 Ads received this month',
   helpButtonLabel: 'Help',
   learnMoreLink: 'Learn more',
-  merchStoreTitle: 'Crux merch store',
+  merchStoreTitle: 'Brave merch store',
   moreButtonLabel: 'More',
   navigationCreatorsLabel: 'Creators',
   navigationExploreLabel: 'Explore',
@@ -183,25 +183,25 @@ export const localeStrings: { [K in StringKey]: string } = {
   notificationMonthlyTipCompletedText:
     'Your monthly contributions have been processed.',
   notificationMonthlyTipCompletedTitle: 'Contributions',
-  onboardingButtonLabel: 'Start using Crux Rewards',
+  onboardingButtonLabel: 'Start using Brave Rewards',
   onboardingErrorCountryDeclaredText:
     'Unfortunately, there was an error while trying to set your country. Please try again.',
   onboardingErrorDisabledText:
-    'New signups for Crux Rewards are currently disabled in your region. However, you can always try again later. $1Learn more/$1',
-  onboardingErrorDisabledTitle: 'Crux Rewards not available',
+    'New signups for Brave Rewards are currently disabled in your region. However, you can always try again later. $1Learn more/$1',
+  onboardingErrorDisabledTitle: 'Brave Rewards not available',
   onboardingErrorText:
-    'Unfortunately, there was an error while trying to set up Crux Rewards. Please try again.',
+    'Unfortunately, there was an error while trying to set up Brave Rewards. Please try again.',
   onboardingErrorTitle: 'Something went wrong',
   onboardingLearnMoreLabel: 'How does it work?',
-  onboardingSuccessLearnMoreLabel: 'How does Crux Rewards work?',
+  onboardingSuccessLearnMoreLabel: 'How does Brave Rewards work?',
   onboardingSuccessText:
     'Now you can get rewarded for viewing ads. You’re helping make the web a better place for everyone. And that’s awesome!',
   onboardingSuccessTitle: "Woohoo! You're all set!",
   onboardingTermsText:
     'By enabling Rewards, you agree to the $1Terms of Service/$1 and $2Privacy Policy/$2.',
-  onboardingTextItem1: 'Get paid for private ads you see in Crux',
+  onboardingTextItem1: 'Get paid for private ads you see in Brave',
   onboardingTextItem2: 'Get special benefits and discounts',
-  onboardingTitle: 'Turn on Crux Rewards',
+  onboardingTitle: 'Turn on Brave Rewards',
   payoutAccountBalanceLabel: 'Your balance',
   payoutAccountConnectedLabel: 'Connected',
   payoutAccountLabel: 'Payout account',
@@ -222,18 +222,18 @@ export const localeStrings: { [K in StringKey]: string } = {
   removeButtonLabel: 'Remove',
   resetButtonLabel: 'Reset',
   resetConsentText:
-    "I understand that my current Crux Rewards profile and Crux Rewards data will be deleted from my device, and I've read the $1support article about resetting/$1.",
+    "I understand that my current Brave Rewards profile and Brave Rewards data will be deleted from my device, and I've read the $1support article about resetting/$1.",
   resetExternalWalletButtonLabel: 'Reset now',
   resetExternalWalletNote:
     'Don’t worry: Any BAT already in your $1 account won’t be affected by resetting.',
   resetExternalWalletText:
-    'You will not earn for ads while connected to $1. Reset Crux Rewards and '
+    'You will not earn for ads while connected to $1. Reset Brave Rewards and '
     + 'connect a different payout account to keep earning. $2Learn more/$2',
   resetExternalWalletTitle: '$1 account no longer supported.',
   resetRewardsButtonLabel: 'Disable and reset Rewards',
   resetRewardsText:
-    'By resetting, your current Crux Rewards profile will be deleted, and Crux Rewards will no longer be enabled. If you enable Crux Rewards again later, you will start with a new profile. Read our $1support article about resetting/$1 for more details.',
-  resetRewardsTitle: 'Reset Crux Rewards',
+    'By resetting, your current Brave Rewards profile will be deleted, and Brave Rewards will no longer be enabled. If you enable Brave Rewards again later, you will start with a new profile. Read our $1support article about resetting/$1 for more details.',
+  resetRewardsTitle: 'Reset Brave Rewards',
   rewardsPageTitle: 'Rewards',
   selfCustodyInviteDismissButtonLabel: 'Not now',
   selfCustodyInviteText:
@@ -244,26 +244,26 @@ export const localeStrings: { [K in StringKey]: string } = {
   switchAccountCountrySelectLabel: 'Confirm your region',
   switchAccountText1: 'Any BAT already in your $1 account will stay there.',
   switchAccountText2:
-    'Your 30-day Ads History and other Crux Rewards settings will reset.',
+    'Your 30-day Ads History and other Brave Rewards settings will reset.',
   switchAccountText3:
     'You can choose a different payout account after this step.',
   switchAccountTitle:
-    'Your $1 account will be disconnected, and your Crux Rewards profile will be reset.',
+    'Your $1 account will be disconnected, and your Brave Rewards profile will be reset.',
   tosUpdateAcceptButtonLabel: 'I agree',
   tosUpdateLink: 'See $1Brave Rewards Terms of Service/$1',
   tosUpdateRequiredText:
-    'We’ve updated the Terms of Service for Crux Rewards. We’ve made these updates to clarify our terms and ensure they cover new features. If you continue to use Crux Rewards, you are agreeing to the updated Terms of Service. If you do not agree, you can $1reset/$1 Crux Rewards, which will disable the feature.',
+    'We’ve updated the Terms of Service for Brave Rewards. We’ve made these updates to clarify our terms and ensure they cover new features. If you continue to use Brave Rewards, you are agreeing to the updated Terms of Service. If you do not agree, you can $1reset/$1 Brave Rewards, which will disable the feature.',
   tosUpdateRequiredTitle: 'Updated Terms of Service',
   unconnectedAdsViewedText: "You've seen $1 # Ads/$1 this month",
   unsupportedRegionText1:
-    'Unfortunately, it looks like you’re in a region where Crux Rewards is not available.',
+    'Unfortunately, it looks like you’re in a region where Brave Rewards is not available.',
   unsupportedRegionText2: 'Don’t worry.',
   unsupportedRegionText3: 'You can still browse privately!',
-  unsupportedRegionTitle: 'Sorry, Crux Rewards is not available',
+  unsupportedRegionTitle: 'Sorry, Brave Rewards is not available',
   viewStoreLink: 'View Store',
   wdpCheckboxLabel:
-    'Yes, I’d also like to contribute to Crux Search and opt in to $1Web Discovery Project/$1.',
+    'Yes, I’d also like to contribute to Brave Search and opt in to $1Web Discovery Project/$1.',
   wdpOptInText:
-    'Contribute some anonymous search and browsing data to refine Crux Search with Web Discovery Project. It’s completely open-source.',
+    'Contribute some anonymous search and browsing data to refine Brave Search with Web Discovery Project. It’s completely open-source.',
   wdpOptInTitle: 'Web Discovery Project',
 }

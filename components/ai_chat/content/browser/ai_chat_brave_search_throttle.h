@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -33,14 +33,14 @@ class PrefService;
 namespace ai_chat {
 class AIChatService;
 
-// A network throttle which intercepts Crux Search requests.
+// A network throttle which intercepts Brave Search requests.
 // Currently the only use case is to intercept requests to open Leo AI chat, so
-// it is only created when navigating to open Leo button URL from Crux Search.
-// It could be extended to other Crux Search URLs in the future.
+// it is only created when navigating to open Leo button URL from Brave Search.
+// It could be extended to other Brave Search URLs in the future.
 //
 // For Open Leo feature, we check:
 // 1) If AI chat is enabled.
-// 2) If the request is from Crux Search and is trying to navigate to open Leo
+// 2) If the request is from Brave Search and is trying to navigate to open Leo
 // button URL.
 // 3) If the nonce property in the a tag element is equal to the one in url ref.
 // 4) If the user has granted permission to open Leo.

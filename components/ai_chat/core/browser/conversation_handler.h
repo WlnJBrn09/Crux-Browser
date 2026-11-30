@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -304,7 +304,7 @@ class ConversationHandler : public mojom::ConversationHandler,
   void SubmitSuggestion(const std::string& suggestion_title) override;
 
   // Some associated content may provide some conversation that the user wants
-  // to continue, e.g. Crux Search.
+  // to continue, e.g. Brave Search.
   void MaybeFetchOrClearContentStagedConversation();
 
   base::WeakPtr<ConversationHandler> GetWeakPtr() {

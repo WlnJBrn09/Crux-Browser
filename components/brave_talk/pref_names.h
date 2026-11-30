@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -8,7 +8,7 @@
 
 #include "brave/components/brave_talk/buildflags/buildflags.h"
 
-// Ensure this header is only included when Crux Talk is enabled
+// Ensure this header is only included when Brave Talk is enabled
 static_assert(BUILDFLAG(ENABLE_BRAVE_TALK),
               "brave_talk/pref_names.h should not be included when "
               "ENABLE_BRAVE_TALK is false");

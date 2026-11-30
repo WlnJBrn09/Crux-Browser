@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -19,12 +19,12 @@ TEST(BraveWinConstantsTest, MatchOmaha3) {
   EXPECT_EQ(std::wstring_view(kLegacyExeName), L"BraveUpdate.exe");
   EXPECT_EQ(std::wstring_view(kLegacyServiceNamePrefix), L"brave");
   EXPECT_EQ(std::wstring_view(kLegacyServiceDisplayNamePrefix),
-            L"Crux Update Service");
-  EXPECT_EQ(std::wstring_view(kLegacyRunValuePrefix), L"CruxBrowser Update");
+            L"Brave Update Service");
+  EXPECT_EQ(std::wstring_view(kLegacyRunValuePrefix), L"BraveSoftware Update");
   EXPECT_EQ(std::wstring_view(kLegacyTaskNamePrefixSystem),
-            L"CruxBrowserUpdateTaskMachine");
+            L"BraveSoftwareUpdateTaskMachine");
   EXPECT_EQ(std::wstring_view(kLegacyTaskNamePrefixUser),
-            L"CruxBrowserUpdateTaskUser");
+            L"BraveSoftwareUpdateTaskUser");
   EXPECT_EQ(std::wstring_view(kLegacyGoogleUpdateAppID),
             L"{B131C935-9BE6-41DA-9599-1F776BEB8019}");
 }

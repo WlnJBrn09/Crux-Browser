@@ -1,12 +1,12 @@
 # Test best-practices audit brief
 
-Audit Crux's **{TYPE_NAME}** against the project's documented test best
+Audit Brave's **{TYPE_NAME}** against the project's documented test best
 practices. This is a READ-ONLY audit.
 
 - Do NOT modify any repo file, build, run tests, use `gh`, or post anything.
 - Your only writes are to `{DIR}/audit/results/shard-NN.jsonl`.
 
-Repo root (cwd): `{REPO_ROOT}` (Crux customizations). Chromium is the parent
+Repo root (cwd): `{REPO_ROOT}` (Brave customizations). Chromium is the parent
 dir `src/`. Your file list is `{DIR}/audit/shards/shard-NN.txt` (tab-separated:
 path relative to the repo root, line count, test count). Review **every** file
 in it.
@@ -35,7 +35,7 @@ being weak, short or untested is not a finding.
   `[]` when the problem is in the fixture or file scope. Use the first offending
   line for `line`.
 - Only code in this file counts. A `chromium_src` test override that `#include`s
-  the upstream test file does not own the upstream tests; flag only Crux's own
+  the upstream test file does not own the upstream tests; flag only Brave's own
   lines.
 - Follow each rule's own exceptions and its audit note. If the documented
   alternative cannot be used here (no callback to capture, nothing to observe),
@@ -47,8 +47,8 @@ being weak, short or untested is not a finding.
 
 ## Test-type notes ({TYPE})
 
-- **unittest:** many files are upstream Chromium tests that Crux overrides or
-  extends; judge Crux's lines only. Component tests live under `components/`;
+- **unittest:** many files are upstream Chromium tests that Brave overrides or
+  extends; judge Brave's lines only. Component tests live under `components/`;
   tests under `browser/` and `ios/` have a different dependency budget.
 - **browsertest / interactive_uitest:** most timing and JS rules apply. Read the
   wait helpers a test calls before deciding it doesn't wait.

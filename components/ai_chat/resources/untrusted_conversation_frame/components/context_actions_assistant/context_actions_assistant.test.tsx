@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -34,7 +34,7 @@ const mockModels: Mojom.Model[] = [
   },
   {
     key: BRAVE_SUMMARY_MODEL_KEY,
-    displayName: 'Crux Summary',
+    displayName: 'Brave Summary',
     visionSupport: false,
     supportsTools: false,
     supportedCapabilities: [],
@@ -43,7 +43,7 @@ const mockModels: Mojom.Model[] = [
     options: {
       leoModelOptions: {
         name: 'brave-summary',
-        displayMaker: 'Crux',
+        displayMaker: 'Brave',
         category: Mojom.ModelCategory.SUMMARY,
         access: Mojom.ModelAccess.BASIC_AND_PREMIUM,
         maxAssociatedContentLength: 180000,

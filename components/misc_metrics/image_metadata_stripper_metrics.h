@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -42,9 +42,9 @@ inline constexpr char kUploadStrippedPrefKey[] = "upload_stripped";
 
 // Histogram goes here. Keep them in sync with components/p3a/metric_names.h.
 inline constexpr char kDownloadFBMDCountStrippedHistogramName[] =
-    "Crux.Shields.DownloadFBMDStripped";
+    "Brave.Shields.DownloadFBMDStripped";
 inline constexpr char kUploadFBMDCountStrippedHistogramName[] =
-    "Crux.Shields.UploadFBMDStripped";
+    "Brave.Shields.UploadFBMDStripped";
 
 // Collects the FBMD metadata stripping counts and reports them to P3A once a
 // week. Owned by the browser (e.g. ProcessMiscMetrics) and created on the UI

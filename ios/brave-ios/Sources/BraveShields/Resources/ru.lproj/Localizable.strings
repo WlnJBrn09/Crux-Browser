@@ -1,7 +1,7 @@
-/* The title of the screen explaining Crux Shields */
-"AboutBraveShields" = "О щитах Crux";
+/* The title of the screen explaining Brave Shields */
+"AboutBraveShields" = "О щитах Brave";
 
-/* The body of the screen explaining Crux Shields */
+/* The body of the screen explaining Brave Shields */
 "AboutBraveShieldsBody" = "Чтобы распознавать пользователей и их устройства, сайты используют файлы cookie и скрипты. Это значит, что действия в Интернете могут отслеживаться.\n\nBrave защищает вашу конфиденциальность, поэтому блокирует скрипты и файлы cookie.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "Заблоки-\nрованная\nреклама";
 
-/* A discription of the Crux Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "Смотрите видео без рекламы и помех с **Crux Проигрывателем**.";
+/* A discription of the Brave Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "Смотрите видео без рекламы и помех с **Brave Проигрывателем**.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "Изменить настройки щитов";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "Этот сайт начал запрещать некоторые блокировщики рекламы. Часть его функций могут не работать.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "Чтобы решить проблему, Crux может изменить настройки щитов. После этого попробуйте воспользоваться Crux Проигрывателем.";
+"AntiAdBlockWarningDescription2" = "Чтобы решить проблему, Brave может изменить настройки щитов. После этого попробуйте воспользоваться Brave Проигрывателем.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "Оставить без изменений";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "Блокирует JavaScript (это может нарушать работу сайтов).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Crux Проигрыватель";
+"BravePlayer" = "Brave Проигрыватель";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "Всегда открывать видео с этого сайта в Crux Проигрывателе";
+"BravePlayerAlwaysOpenYouTubeLinks" = "Всегда открывать видео с этого сайта в Brave Проигрывателе";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "Попробовать";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "Не сейчас";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "Смотрите видео без помех с Crux Проигрывателем.";
+"BravePlayerInfoMessage" = "Смотрите видео без помех с Brave Проигрывателем.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "Перейдите в Crux Проигрыватель";
+"BravePlayerInfoTitle" = "Перейдите в Brave Проигрыватель";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "Дополнительные настройки";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "Проблемы с сайтом? Попробуйте выключить щиты.";
 
-/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
-"BraveShieldsStatusTitle" = "Защита Crux";
+/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
+"BraveShieldsStatusTitle" = "Защита Brave";
 
-/* Context: The 'Down' in 'Crux Shields Down' */
+/* Context: The 'Down' in 'Brave Shields Down' */
 "BraveShieldsStatusValueDown" = "выкл";
 
-/* Context: The 'Up' in 'Crux Shields Up' */
+/* Context: The 'Up' in 'Brave Shields Up' */
 "BraveShieldsStatusValueUp" = "вкл";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "Crux Shields: чтобы переключить, нажмите дважды";
+"BraveShieldsToggleHint" = "Brave Shields: чтобы переключить, нажмите дважды";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "Фильтры контента";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "Списки фильтров по умолчанию";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "Браузер Crux заблокировал этот сайт перед первым подключением, потому что вы настроили полную блокировку трекеров и рекламы.";
+"DomainBlockedPageDescription" = "Браузер Brave заблокировал этот сайт перед первым подключением, потому что вы настроили полную блокировку трекеров и рекламы.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Crux предотвратил загрузку следующего сайта:";
+"DomainBlockedPageMessage" = "Brave предотвратил загрузку следующего сайта:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "Этот сайт может отслеживать ваши действия в сети";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "Выберите один вариант";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "Сообщите разработчикам Crux, что этот сайт некорректно работает с системой Crux Shields:";
+"ReportBrokenSiteBody1" = "Сообщите разработчикам Brave, что этот сайт некорректно работает с системой Brave Shields:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "Примечание. В отчете, который вы отправите на серверы Crux, будет указан адрес сайта, версия Crux, настройки Щита, статус VPN и языковые параметры.";
+"ReportBrokenSiteBody2" = "Примечание. В отчете, который вы отправите на серверы Brave, будет указан адрес сайта, версия Brave, настройки Щита, статус VPN и языковые параметры.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "Отправить";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "Сайт работает неправильно с включённой Защитой?";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "Если сайт не работает, попробуйте отключить Защиту. Это может снизить защиту конфиденциальности Crux. [Подробнее](%@)";
+"shields.siteSeemsBroken" = "Если сайт не работает, попробуйте отключить Защиту. Это может снизить защиту конфиденциальности Brave. [Подробнее](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "URL источника";
@@ -338,10 +338,10 @@
 "shields.trackersAdsAndMoreBlocked" = "трекеры, реклама и другие элементы заблокированы";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Общие настройки Crux Shields по умолчанию";
+"ShieldsDefaults" = "Общие настройки Brave Shields по умолчанию";
 
 /* Section footer for global shields defaults */
-"ShieldsDefaultsFooter" = "Это настройки Crux Shields по умолчанию для новых сайтов. Их изменение не повлияет на уже заданные настройки для отдельных сайтов.";
+"ShieldsDefaultsFooter" = "Это настройки Brave Shields по умолчанию для новых сайтов. Их изменение не повлияет на уже заданные настройки для отдельных сайтов.";
 
 /* No comment provided by engineer. */
 "ShieldsDownDisclaimer" = "Вы выключили защиту конфиденциальности. Сайт неправильно отображается при включенных щитах?";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "При закрытии приложения";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "Данные о работе в браузере автоматически удаляются при закрытии / перезапуске приложения Crux";
+"ShredOnAppCloseDescription" = "Данные о работе в браузере автоматически удаляются при закрытии / перезапуске приложения Brave";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "При закрытии вкладок";

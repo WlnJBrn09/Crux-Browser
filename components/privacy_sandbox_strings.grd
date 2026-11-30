@@ -279,7 +279,7 @@
     <file path="strings/privacy_sandbox_strings_zu.xtb" lang="zu" />
   </translations>
   <release seq="1">
-    <!--For strings used exclusively within the Privacy Sandbox Dialogs, those containing the word "Crux" do not require a "Crux" conditional variant, as these dialogs only appear in Crux-branded builds-->
+    <!--For strings used exclusively within the Privacy Sandbox Dialogs, those containing the word "Brave" do not require a "Brave" conditional variant, as these dialogs only appear in Brave-branded builds-->
     <messages fallback_to_english="true">
       <!-- User Bypass -->
       <message name="IDS_TRACKING_PROTECTION_BUBBLE_3PC_ALLOWED_SUBTITLE" desc="The subtitle label for the third-party cookies item in User Bypass when 3PC are allowed.">

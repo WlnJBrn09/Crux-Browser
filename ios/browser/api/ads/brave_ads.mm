@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -105,11 +105,11 @@ constexpr NSString* kAdsResourceComponentMetadataVersion = @".v1";
   raw_ptr<ProfileIOS> _profile;
 }
 
-// TODO(https://github.com/brave/brave-browser/issues/33730): Unify Crux Ads
+// TODO(https://github.com/brave/brave-browser/issues/33730): Unify Brave Ads
 // common operations.
 @property(nonatomic) BraveCommonOperations* commonOps;
 
-// TODO(https://github.com/brave/brave-browser/issues/33574): Unify Crux Ads
+// TODO(https://github.com/brave/brave-browser/issues/33574): Unify Brave Ads
 // component updater.
 @property(nonatomic) dispatch_group_t componentUpdaterPrefsWriteGroup;
 @property(nonatomic) dispatch_queue_t componentUpdaterPrefsWriteThread;
@@ -415,7 +415,7 @@ constexpr NSString* kAdsResourceComponentMetadataVersion = @".v1";
 
   NSString* languageCodeAdsResourceId =
       [languageCodeAdsResourceIds firstObject];
-  BLOG(1, @"Registering Crux Ads Resources Installer (%@) with id %@",
+  BLOG(1, @"Registering Brave Ads Resources Installer (%@) with id %@",
        languageCode, languageCodeAdsResourceId);
 
   BLOG(1, @"Notifying ads resource observers");
@@ -452,7 +452,7 @@ constexpr NSString* kAdsResourceComponentMetadataVersion = @".v1";
   }
 
   NSString* countryCodeAdsResourceId = [countryCodeAdsResourceIds firstObject];
-  BLOG(1, @"Registering Crux Ads Resources Installer (%@) with id %@",
+  BLOG(1, @"Registering Brave Ads Resources Installer (%@) with id %@",
        countryCode, countryCodeAdsResourceId);
 
   BLOG(1, @"Notifying ads resource observers");
@@ -596,7 +596,7 @@ constexpr NSString* kAdsResourceComponentMetadataVersion = @".v1";
       case brave_rewards::RewardsFlags::Environment::kDevelopment:
       case brave_rewards::RewardsFlags::Environment::kStaging:
         baseUrl = @"https://"
-                  @"brave-user-model-installer-input-dev.s3.crux.browser";
+                  @"brave-user-model-installer-input-dev.s3.bravesoftware.com";
         break;
       case brave_rewards::RewardsFlags::Environment::kProduction:
         break;
@@ -1245,7 +1245,7 @@ constexpr NSString* kAdsResourceComponentMetadataVersion = @".v1";
 - (void)getSiteHistory:(int)max_count
                forDays:(int)days_ago
               callback:(brave_ads::GetSiteHistoryCallback)callback {
-  // TODO(https://github.com/brave/brave-browser/issues/33681): Unify Crux Ads
+  // TODO(https://github.com/brave/brave-browser/issues/33681): Unify Brave Ads
   // site history.
   std::move(callback).Run({});
 }

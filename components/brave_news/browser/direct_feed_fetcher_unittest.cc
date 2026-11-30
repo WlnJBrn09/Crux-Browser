@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Crux Authors. All rights reserved.
+// Copyright (c) 2023 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -408,7 +408,7 @@ TEST(BraveNewsDirectFeed, ParseAtomWithoutPublished) {
 }
 
 TEST(BraveNewsDirectFeed, ParseToArticle) {
-  // Create a feed item which should be valid as a Crux News Article
+  // Create a feed item which should be valid as a Brave News Article
   FeedItem item;
   item.published_timestamp = 1672793966;
   item.title = "Title";
@@ -425,7 +425,7 @@ TEST(BraveNewsDirectFeed, ParseToArticle) {
 }
 
 TEST(BraveNewsDirectFeed, ParseOnlyAllowsHTTPLinks) {
-  // Create a feed item which should be invalid as a Crux News Article
+  // Create a feed item which should be invalid as a Brave News Article
   FeedItem item;
   item.published_timestamp = 1672793966;
   item.title = "Title";

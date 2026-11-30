@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -49,10 +49,10 @@ constexpr uint8_t kTestExpressEpoch = 7;
 constexpr char kTestSlowNextEpochTime[] = "2086-06-22T18:00:00Z";
 constexpr char kTestTypicalNextEpochTime[] = "2086-06-24T18:00:00Z";
 constexpr char kTestExpressNextEpochTime[] = "2086-07-01T18:00:00Z";
-constexpr char kTestHistogramName[] = "Crux.Test.Histogram";
+constexpr char kTestHistogramName[] = "Brave.Test.Histogram";
 constexpr char kTestActivationHistogramName[] =
-    "Crux.Test.ActivationHistogram";
-constexpr char kTestNebulaHistogramName[] = "Crux.Core.WeeklyUsage.Nebula";
+    "Brave.Test.ActivationHistogram";
+constexpr char kTestNebulaHistogramName[] = "Brave.Core.WeeklyUsage.Nebula";
 constexpr char kTestHost[] = "https://localhost:8443";
 
 std::string FormatUTCDateFromTime(const base::Time& time) {

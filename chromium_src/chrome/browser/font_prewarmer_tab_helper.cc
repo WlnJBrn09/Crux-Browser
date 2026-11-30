@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -7,7 +7,7 @@
 
 #include "components/pref_registry/pref_registry_syncable.h"
 
-// Overrides the upstream class to be a no-op. Crux does not prewarm the fonts
+// Overrides the upstream class to be a no-op. Brave does not prewarm the fonts
 // of search results pages, so this observes nothing and never touches prefs.
 
 namespace {

@@ -5,7 +5,7 @@
 "AccessPhotoDeniedAlertMessage" = "Asta îți va permite să salvezi imaginea în Galerie.";
 
 /* See http://mzl.la/1G7uHo7 */
-"AccessPhotoDeniedAlertTitle" = "Crux dorește să acceseze galeria ta de poze.";
+"AccessPhotoDeniedAlertTitle" = "Brave dorește să acceseze galeria ta de poze.";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "addBookmarkTitle" = "Adaugă marcaj";
@@ -19,7 +19,7 @@
 /* Cell title for add folder action */
 "AddFolderActionCellTitle" = "Dosar nou";
 
-/* Settings item that opens instructions for adding Crux to the iOS dock. */
+/* Settings item that opens instructions for adding Brave to the iOS dock. */
 "addToDockSettingsCell" = "Adaugă în Dock";
 
 /* Add to favorites share action. */
@@ -28,8 +28,8 @@
 /* Title for the button to add a new website bookmark. */
 "AddToMenuItem" = "Adaugă marcaj";
 
-/* Text for the toggle switch to clear 'Crux Ads' data in settings */
-"ads.braveAdsDataToggleOption" = "Date Crux Ads";
+/* Text for the toggle switch to clear 'Brave Ads' data in settings */
+"ads.braveAdsDataToggleOption" = "Date Brave Ads";
 
 /* Setting to always request the desktop version of a website. */
 "AlwaysRequestDesktopSite" = "Cere mereu versiunea de site Desktop";
@@ -40,11 +40,11 @@
 /* Setting preference to always show the browser tabs bar. */
 "AlwaysShow" = "Activat";
 
-/* Title for Ask Crux menu item. Crux is the company name and should not be translated */
-"AskBraveMenuItem" = "Întreabă Crux";
+/* Title for Ask Brave menu item. Brave is the company name and should not be translated */
+"AskBraveMenuItem" = "Întreabă Brave";
 
-/* Touch ID or PIN entry prompt subtitle when accessing Crux with the Browser Lock feature enabled */
-"AuthenticationLoginsTouchReason" = "Asta îți autentifică accesul la Crux";
+/* Touch ID or PIN entry prompt subtitle when accessing Brave with the Browser Lock feature enabled */
+"AuthenticationLoginsTouchReason" = "Asta îți autentifică accesul la Brave";
 
 /* Label for Cancel button */
 "AuthPromptAlertCancelButtonTitle" = "Anulare";
@@ -121,16 +121,16 @@
 /* Settings autofill section title */
 "autofill.settings.title" = "Completare automată";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
+/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
 "backgroundDownloadingSubtitle" = "%@";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
+/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
 "backgroundDownloadingSubtitleWithExpectedSize" = "%1$@ din %2$@";
 
-/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %lld is replaced with the number of active downloads */
+/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %lld is replaced with the number of active downloads */
 "backgroundDownloadingTitleMultiDownload" = "Se descarcă %lld fișiere";
 
-/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %@ is replaced with a file name */
+/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %@ is replaced with a file name */
 "backgroundDownloadingTitleSingleDownload" = "Se descarcă „%@”";
 
 /* cookie settings option */
@@ -188,46 +188,46 @@
 "BookmarkUrlPlaceholderText" = "Adresă";
 
 /* Button to show the brave panel */
-"BravePanel" = "Panoul Crux";
+"BravePanel" = "Panoul Brave";
 
 /* No comment provided by engineer. */
-"BraveRewardsAdNotificationTitle" = "Crux Rewards";
+"BraveRewardsAdNotificationTitle" = "Brave Rewards";
 
 /* No comment provided by engineer. */
 "BraveRewardsOpen" = "Deschide";
 
-/* Crux Rewards title in settings */
+/* Brave Rewards title in settings */
 "BraveRewardsSettingsTitle" = "Recompense";
 
-/* Crux Rewards title */
-"BraveRewardsTitle" = "Crux Rewards";
+/* Brave Rewards title */
+"BraveRewardsTitle" = "Brave Rewards";
 
-/* Crux Search Banner Promotion description content in Search Suggestions */
-"braveSearchPromotion.bannerDescription" = "Crux Search nu te profilează.";
+/* Brave Search Banner Promotion description content in Search Suggestions */
+"braveSearchPromotion.bannerDescription" = "Brave Search nu te profilează.";
 
-/* Crux Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
+/* Brave Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
 "braveSearchPromotion.bannerMaybeLaterButtonTitle" = "Poate mai târziu";
 
-/* Crux Search Banner Promotion title in Search Suggestions */
+/* Brave Search Banner Promotion title in Search Suggestions */
 "braveSearchPromotion.bannerTitle" = "Susține căutarea independentă cu condiții de confidențialitate mai bune";
 
-/* Crux Search Banner Promotion title for try button in Search Suggestions */
-"braveSearchPromotion.bannerTryButtonTitle" = "Încearcă motorul de căutare Crux Search";
+/* Brave Search Banner Promotion title for try button in Search Suggestions */
+"braveSearchPromotion.bannerTryButtonTitle" = "Încearcă motorul de căutare Brave Search";
 
 /* Button title for Bottom Bar Callout View for action later */
 "braveSearchPromotion.bottomBarCalloutDismissButtonTitle" = "Poate mai târziu";
 
-/* Crux Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
+/* Brave Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
 "braveSearchPromotion.braveSearchPromotionBannerDismissButtonTitle" = "Închide";
 
 /* No comment provided by engineer. */
-"BraveShieldsAndPrivacy" = "Crux Shields și Confidențialitate";
+"BraveShieldsAndPrivacy" = "Brave Shields și Confidențialitate";
 
 /* No comment provided by engineer. */
 "BraveShieldsAndPrivacyTitle" = "Shields și Confidențialitate";
 
 /* The name of the feature */
-"bravetalk.braveTalkTitle" = "Crux Talk";
+"bravetalk.braveTalkTitle" = "Brave Talk";
 
 /* Title for the button that allows you go to the language selection screen, to select a language you want to translate to/from. */
 "BraveTranslate.languageSelectionButtonTitle" = "Selectează limba";
@@ -238,14 +238,14 @@
 /* Title for the search field in the navigation bar for the translate language selection page. The user can search for a language to translate to or from. */
 "BraveTranslate.searchInputTitle" = "Căutare";
 
-/* This text is for the settings menu for all Crux-Translate options. */
-"BraveTranslate.settingsMenuTitle" = "Crux Translate";
+/* This text is for the settings menu for all Brave-Translate options. */
+"BraveTranslate.settingsMenuTitle" = "Brave Translate";
 
 /* This text is for the translate settings screen. It's the title of the settings menu. */
-"BraveTranslate.settingsScreenTitle" = "Crux Translate";
+"BraveTranslate.settingsScreenTitle" = "Brave Translate";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
-"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Atunci când este activat, Crux Translate va detecta automat limba curentă a paginii tale și va afișa un buton de traducere în bara URL.";
+"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Atunci când este activat, Brave Translate va detecta automat limba curentă a paginii tale și va afișa un buton de traducere în bara URL.";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
 "BraveTranslate.settingsTranslateEnabledOptionTitle" = "Traducere activată";
@@ -260,7 +260,7 @@
 "BrowserLock" = "Blocare Browser";
 
 /* Description for setting to enable the browser lock privacy feature */
-"BrowserLockDescription" = "Deblocare Crux cu Touch ID, Face ID sau passcode de sistem.";
+"BrowserLockDescription" = "Deblocare Brave cu Touch ID, Face ID sau passcode de sistem.";
 
 /* Settings item for clearing browsing history */
 "BrowsingHistory" = "Istoric de navigare";
@@ -275,10 +275,10 @@
 "callout.bottomBarCalloutDescription" = "Mută bara de adrese, filele, marcajele și alte instrumente în partea de jos a browser-ului.";
 
 /* Title for Bottom Bar Callout View */
-"callout.bottomBarCalloutTitle" = "Personalizează bara de file Crux";
+"callout.bottomBarCalloutTitle" = "Personalizează bara de file Brave";
 
 /* Subtitle - Description for Privacy Everywhere Full Screen Callout */
-"callout.privacyEverywhereCalloutDescription" = "Beneficiază de confidențialitatea Crux pe computerul sau tableta ta și sincronizează marcajele și extensiile între dispozitive.";
+"callout.privacyEverywhereCalloutDescription" = "Beneficiază de confidențialitatea Brave pe computerul sau tableta ta și sincronizează marcajele și extensiile între dispozitive.";
 
 /* Title for button in Default Browser Full Screen Callout */
 "callout.privacyEverywhereCalloutPrimaryButtonTitle" = "Sincronizează acum";
@@ -358,7 +358,7 @@
 /* Title of the section for Department of the Company. Example: Human Resources. */
 "certificateViewer.organizationalUnitTitle" = "Unitate organizațională";
 
-/* Title of the section for Name of the Company. Example: Crux Inc. */
+/* Title of the section for Name of the Company. Example: Brave Inc. */
 "certificateViewer.organizationTitle" = "Organizație";
 
 /* Title indicating 'Parameters' or Input passed to a function/algorithm. */
@@ -523,19 +523,19 @@
 /* A placeholder in the text filed for user to input the custom search engine name. */
 "customSearchEngine.engineTitlePlaceholder" = "Introdu numele motorului de căutare";
 
-/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Crux Search, Crux Search is a search engineand on a new seperate line */
+/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Brave Search, Brave Search is a search engineand on a new seperate line */
 "customSearchEngine.insecureSearchTemplateURLErrorDescription" = "Șablon personalizat de căutare nesigur pentru";
 
-/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Crux Search, Crux Search is name of search engine on a new seperate line */
+/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Brave Search, Brave Search is name of search engine on a new seperate line */
 "customSearchEngine.insecureSuggestionTemplateURLErrorDescription" = "Șablon de sugestie personalizat nesigur pentru";
 
 /* Navigation Bar title */
 "customSearchEngine.navigationTitle" = "Adaugă motor de căutare";
 
-/* Search Template title - for instance it will be used Search Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
+/* Search Template title - for instance it will be used Search Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
 "customSearchEngine.searchTemplateTitle" = "Șablon de căutare:";
 
-/* Suggestion Template title - for instance it will be used Suggestion Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
+/* Suggestion Template title - for instance it will be used Suggestion Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
 "customSearchEngine.suggestionTemplateTitle" = "Șablon sugestie:";
 
 /* The message that asks the user to Add the search provider explaining where the search engine will appear */
@@ -575,25 +575,25 @@
 "defaultBrowserCallout.introOpenSettingsButtonText" = "Deschide Setările";
 
 /* Primary text on default browser popup screen */
-"defaultBrowserCallout.introPrimaryText" = "Deschide toate link-urile în Crux pentru a îți proteja confidențialitatea";
+"defaultBrowserCallout.introPrimaryText" = "Deschide toate link-urile în Brave pentru a îți proteja confidențialitatea";
 
 /* Secondary text on default browser popup. */
-"defaultBrowserCallout.introSecondaryText" = "Crux Shields blochează reclamele și urmăritorii și îți economisește date și timp la fiecare site vizitat";
+"defaultBrowserCallout.introSecondaryText" = "Brave Shields blochează reclamele și urmăritorii și îți economisește date și timp la fiecare site vizitat";
 
 /* Tertiary text on default browser popup screen */
-"defaultBrowserCallout.introTertiaryText" = "Deschide Setările, apasă pe \"Aplicație implicită browser\" și selectează Crux.";
+"defaultBrowserCallout.introTertiaryText" = "Deschide Setările, apasă pe \"Aplicație implicită browser\" și selectează Brave.";
 
-/* Notification body to promote setting Crux app as default browser */
-"defaultBrowserCallout.notificationBody" = "Setează Crux ca browser implicit";
+/* Notification body to promote setting Brave app as default browser */
+"defaultBrowserCallout.notificationBody" = "Setează Brave ca browser implicit";
 
-/* Notification title to promote setting Crux app as default browser */
-"defaultBrowserCallout.notificationTitle" = "Obține protecția Crux pentru fiecare link";
+/* Notification title to promote setting Brave app as default browser */
+"defaultBrowserCallout.notificationTitle" = "Obține protecția Brave pentru fiecare link";
 
 /* No comment provided by engineer. */
 "defaultBrowserCalloutCloseAccesabilityLabel" = "Închide fereastra de browser implicit";
 
-/* Name for default Crux theme. */
-"defaultThemeName" = "Crux implicit";
+/* Name for default Brave theme. */
+"defaultThemeName" = "Brave implicit";
 
 /* No comment provided by engineer. */
 "Delete" = "Șterge";
@@ -683,7 +683,7 @@
 "EditQuickSearchEnginesAccessibilityTitle" = "Editare motoare de căutare rapidă";
 
 /* The message on an alert presented to the user after the app crashes */
-"EnableCrashReporterAlertMessage" = "Dacă întâmpinați o blocare sau o înghețare, Crux poate trimite automat rapoarte de diagnostic anonime pentru a remedia problema. Puteți dezactiva oricând această funcție ulterior în Setări.";
+"EnableCrashReporterAlertMessage" = "Dacă întâmpinați o blocare sau o înghețare, Brave poate trimite automat rapoarte de diagnostic anonime pentru a remedia problema. Puteți dezactiva oricând această funcție ulterior în Setări.";
 
 /* The title on an alert presented to the user after the app crashes */
 "EnableCrashReporterAlertTitle" = "Activați rapoartele de crash automate";
@@ -701,7 +701,7 @@
 "EnterFolderName" = "Introdu numele dosarului";
 
 /* Additional warning text when clicking the Advanced button on error pages. %@ is a placeholder, do not localize it. Do not localize <br />. */
-"ErrorPagesAdvancedErrorPinningDetails" = "%1$@ utilizează în mod normal criptarea pentru a-ți proteja informațiile. Când Crux a încercat să se conecteze la %2$@ de data aceasta, site-ul a trimis înapoi acreditări neobișnuite și incorecte. Acest lucru se poate întâmpla atunci când un atacator încearcă să pretindă că este %3$@ sau un ecran de conectare Wi-Fi a întrerupt conexiunea. Informațiile tale sunt în continuare securizate, deoarece Crux a întrerupt conexiunea înainte ca orice date să fie schimbate.<br />Nu poți vizita %4$@ în acest moment, deoarece site-ul web utilizează certificate pinning. Erorile de rețea și atacurile sunt de obicei temporare, astfel încât această pagină va funcționa probabil mai târziu.";
+"ErrorPagesAdvancedErrorPinningDetails" = "%1$@ utilizează în mod normal criptarea pentru a-ți proteja informațiile. Când Brave a încercat să se conecteze la %2$@ de data aceasta, site-ul a trimis înapoi acreditări neobișnuite și incorecte. Acest lucru se poate întâmpla atunci când un atacator încearcă să pretindă că este %3$@ sau un ecran de conectare Wi-Fi a întrerupt conexiunea. Informațiile tale sunt în continuare securizate, deoarece Brave a întrerupt conexiunea înainte ca orice date să fie schimbate.<br />Nu poți vizita %4$@ în acest moment, deoarece site-ul web utilizează certificate pinning. Erorile de rețea și atacurile sunt de obicei temporare, astfel încât această pagină va funcționa probabil mai târziu.";
 
 /* Additional warning text when clicking the Advanced button on error pages */
 "ErrorPagesAdvancedWarningDetails" = "Acest server nu a putut dovedi că este %@; certificatul său de securitate nu este recunoscut de către sistemul de operare. Acest lucru poate fi cauzat de o configurație greșită sau de un atacator care încearcă să îți intercepteze conexiunea.";
@@ -757,10 +757,10 @@
 /* Allow link to switch apps? */
 "ExternalAppURLAlertTitle" = "Permite legătura pentru a schimba aplicațiile?";
 
-/* Allow Crux to open the external app URL */
+/* Allow Brave to open the external app URL */
 "ExternalAppURLAllow" = "Permite";
 
-/* Don't allow Crux to open the external app URL */
+/* Don't allow Brave to open the external app URL */
 "ExternalAppURLDontAllow" = "Nu permite";
 
 /* Footer text when user selects to save to favorites when editing a bookmark */
@@ -821,10 +821,10 @@
 "HideLinkPreviewsActionTitle" = "Ascunde previzualizări";
 
 /* Hides the rewards icon */
-"HideRewardsIcon" = "Ascunde pictograma Crux Rewards";
+"HideRewardsIcon" = "Ascunde pictograma Brave Rewards";
 
 /* Hide the rewards icon explination. */
-"HideRewardsIconSubtitle" = "Ascunde pictograma Crux Rewards atunci când Crux Rewards nu este activat.";
+"HideRewardsIconSubtitle" = "Ascunde pictograma Brave Rewards atunci când Brave Rewards nu este activat.";
 
 /* Title for history menu item */
 "HistortMenuItem" = "Istoric";
@@ -886,10 +886,10 @@
 /* No comment provided by engineer. */
 "learnMore" = "Află mai multe";
 
-/* Title for Crux Leo menu item. Crux Leo is the name of a product and should not be translated */
+/* Title for Brave Leo menu item. Brave Leo is the name of a product and should not be translated */
 "LeoMenuItem" = "Leo";
 
-/* Title for Crux Leo voice input menu item. Crux Leo is the name of a product and should not be translated */
+/* Title for Brave Leo voice input menu item. Brave Leo is the name of a product and should not be translated */
 "LeoVoiceInputMenuItem" = "Input vocal Leo";
 
 /* The message displayed in alert when a login entry deleted */
@@ -1024,14 +1024,14 @@
 /* Setting title for option to automatically redirect a url to another url */
 "nprRedirectFooter" = "Redirecționează automat link-urile NPR către versiunea lor bazată pe text (la text.npr.org).";
 
-/* Bookmark title for Crux Support */
-"ntp.braveSupportFavoriteTitle" = "Asistență Crux";
+/* Bookmark title for Brave Support */
+"ntp.braveSupportFavoriteTitle" = "Asistență Brave";
 
 /* No comment provided by engineer. */
 "ntp.claimRewards" = "Revendică token-uri";
 
-/* Placeholder example: 'You earned 42 BAT by browsing with Crux.' */
-"ntp.earningsReport" = "Ai câștigat %@ navigând cu Crux.";
+/* Placeholder example: 'You earned 42 BAT by browsing with Brave.' */
+"ntp.earningsReport" = "Ai câștigat %@ navigând cu Brave.";
 
 /* The context is to praise the user that they did a good job, to keep it up. It is used in full sentence like: 'Way to go! You earned 40 BAT last month.' */
 "ntp.goodJob" = "Bravo!";
@@ -1040,10 +1040,10 @@
 "ntp.hideSponsoredImages" = "Ascunde imaginile sponsorizate";
 
 /* The text description of image type which is being used NTP. The text inside the square brackets should be translated and is a link */
-"ntp.imageTypeSelectionDescription" = "Imaginile sponsorizate sunt fundaluri marcate care apar în filele nou deschise în browser. Activarea acestor imagini sponsorizate sprijină misiunea Crux. [Aflați mai multe](#learn-more)";
+"ntp.imageTypeSelectionDescription" = "Imaginile sponsorizate sunt fundaluri marcate care apar în filele nou deschise în browser. Activarea acestor imagini sponsorizate sprijină misiunea Brave. [Aflați mai multe](#learn-more)";
 
 /* No comment provided by engineer. */
-"ntp.learnMoreAboutRewards" = "Află mai multe despre Crux Rewards";
+"ntp.learnMoreAboutRewards" = "Află mai multe despre Brave Rewards";
 
 /* No comment provided by engineer. */
 "ntp.learnMoreAboutSI" = "Află mai multe despre imaginile sponsorizate";
@@ -1094,10 +1094,10 @@
 "OBAdsOptInMessageJapan" = "Câștigă puncte și recompensează creatorii de conținut în timp ce navighezi.";
 
 /* Title when opting into brave Ads when region becomes available */
-"OBAdsOptInTitle" = "Crux Ads este aici!";
+"OBAdsOptInTitle" = "Brave Ads este aici!";
 
 /* Title for ads onboarding screen */
-"OBAdsTitle" = "Crux va afișa prima reclamă în";
+"OBAdsTitle" = "Brave va afișa prima reclamă în";
 
 /* Title for when the user completes onboarding */
 "OBCompleteTitle" = "Ești gata!";
@@ -1117,14 +1117,14 @@
 /* Button to finish onboarding and start using the app. */
 "OBFinishButton" = "Începe navigarea";
 
-/* Button to join Crux Rewards. */
+/* Button to join Brave Rewards. */
 "OBJoinButton" = "Alătură-te";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentClipboardPermission" = "Permite ca Crux să verifice clipboard-ul pentru un cod de recomandare ce corespunde";
+"OBPrivacyConsentClipboardPermission" = "Permite ca Brave să verifice clipboard-ul pentru un cod de recomandare ce corespunde";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentDetail" = "Este posibil să fi descărcat Crux în sprijinul celui care te-a recomandat. Pentru a îl putea detecta, Crux efectuează o verificare unică a clipboard-ului pentru a găsi codul de recomandare corespunzător. Această verificare se limitează doar la acest cod și nu vor fi transmise alte date personale.  Dacă renunți, persoana care te-a recomandat nu va primi recompense din partea Crux.";
+"OBPrivacyConsentDetail" = "Este posibil să fi descărcat Brave în sprijinul celui care te-a recomandat. Pentru a îl putea detecta, Brave efectuează o verificare unică a clipboard-ului pentru a găsi codul de recomandare corespunzător. Această verificare se limitează doar la acest cod și nu vor fi transmise alte date personale.  Dacă renunți, persoana care te-a recomandat nu va primi recompense din partea Brave.";
 
 /* No comment provided by engineer. */
 "OBPrivacyConsentNoButton" = "Nu permite această verificare";
@@ -1145,10 +1145,10 @@
 "OBRewardsAgreementDetailsAnd" = "și";
 
 /* Title for rewards agreement onboarding screen */
-"OBRewardsAgreementTitle" = "Crux Rewards";
+"OBRewardsAgreementTitle" = "Brave Rewards";
 
 /* Detail text for rewards onboarding screen */
-"OBRewardsDetail" = "Optând pentru Crux Private Ads susții editorii și creatorii de conținut cu fiecare reclamă văzută.";
+"OBRewardsDetail" = "Optând pentru Brave Private Ads susții editorii și creatorii de conținut cu fiecare reclamă văzută.";
 
 /* Detail text for rewards onboarding screen */
 "OBRewardsDetailInAdRegion" = "Câștigă token-uri și recompensează creatorii de conținut în timp ce navighezi.";
@@ -1157,7 +1157,7 @@
 "OBRewardsPrivacyPolicyDetailLink" = "Politica de Confidențialitate";
 
 /* Title for rewards onboarding screen */
-"OBRewardsTitle" = "Crux Rewards";
+"OBRewardsTitle" = "Brave Rewards";
 
 /* Save button to save current selection */
 "OBSaveButton" = "Salvează";
@@ -1166,34 +1166,34 @@
 "OBSearchEngineDetail" = "Selectează motorul de căutare implicit";
 
 /* Title for search engine onboarding screen */
-"OBSearchEngineTitle" = "Bun venit la browser-ul Crux";
+"OBSearchEngineTitle" = "Bun venit la browser-ul Brave";
 
 /* Detail text for shields onboarding screen */
 "OBShieldsDetail" = "Blochează urmăritorii ce îți afectează confidențialitatea astfel încât să poți naviga fără a fi urmărit pe internet";
 
 /* Title for shields onboarding screen */
-"OBShieldsTitle" = "Crux Shields";
+"OBShieldsTitle" = "Brave Shields";
 
-/* Button to show the Crux Rewards Ads. */
+/* Button to show the Brave Rewards Ads. */
 "OBShowMeButton" = "Arată-mi";
 
-/* Button to show Crux Rewards. */
+/* Button to show Brave Rewards. */
 "OBTurnOnButton" = "Începe";
 
 /* Button text to let users know they can use the vpn on all their devices */
 "onboarding.linkReceiptButton" = "Conectează-ți abonamentul VPN";
 
 /* Popup description to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptDescription" = "Abonamentul tău la Crux VPN poate proteja până la 10 dispozitive, pe Android, iOS și desktop. Trebuie doar să îți asociezi abonamentul din App Store cu contul tău Crux.";
+"onboarding.linkReceiptDescription" = "Abonamentul tău la Brave VPN poate proteja până la 10 dispozitive, pe Android, iOS și desktop. Trebuie doar să îți asociezi abonamentul din App Store cu contul tău Brave.";
 
 /* Popup title to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptTitle" = "Extinde protecția Crux Firewall + VPN";
+"onboarding.linkReceiptTitle" = "Extinde protecția Brave Firewall + VPN";
 
 /* Description for the NTP pop-over that describes the tracking information on NTP */
 "onboarding.ntpOnboardingPopOverTrackerDescription" = "Prin blocarea urmăritorilor și a reclamelor, site-urile web utilizează mai puține date și se încarcă mult mai repede.";
 
 /* Description for the Omnibox (URL Bar) pop-over that describes faster load times. */
-"onboarding.omniboxOnboardingPopOverDescription" = "Vezi diferența Crux:\nFără reclame. Fără urmăritori. Încărcarea paginii este mult mai rapidă.";
+"onboarding.omniboxOnboardingPopOverDescription" = "Vezi diferența Brave:\nFără reclame. Fără urmăritori. Încărcarea paginii este mult mai rapidă.";
 
 /* Title for the Omnibox (URL Bar) pop-over that describes faster load times. */
 "onboarding.omniboxOnboardingPopOverTitle" = "Tastează numele sau adresa URL a unui site";
@@ -1210,8 +1210,8 @@
 /* Context menu item for opening all folder bookmarks */
 "OpenAllBookmarks" = "Deschide toate (%i)";
 
-/* Button title for opening the Crux Rewards panel to settings */
-"OpenBraveRewardsSettings" = "Deschide setările Crux Rewards";
+/* Button title for opening the Brave Rewards panel to settings */
+"OpenBraveRewardsSettings" = "Deschide setările Brave Rewards";
 
 /* Error description when there is an error while navigating to Files App */
 "OpenDownloadsFolderErrorDescription" = "A apărut o eroare necunoscută la deschiderea dosarului de descărcări din aplicația Fișiere.";
@@ -1274,13 +1274,13 @@
 "opentabs.noSyncChainPlaceHolderViewDescription" = "Pentru a începe, configurează un lanț de sincronizare și activează \"File deschise\" în setările de sincronizare.";
 
 /* The additional description of the view describing tab syncing should be enabled. */
-"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "Gestionează ceea ce Crux sincronizează în Setări.";
+"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "Gestionează ceea ce Brave sincronizează în Setări.";
 
 /* The description of the view describing no other sessions are active in sync. */
 "opentabs.noSyncSessionPlaceHolderViewDescription" = "Nu există sesiuni active care să fie afișate de pe celelalte dispozitive.";
 
 /* The title of the view showing no synced sessions */
-"opentabs.noSyncSessionPlaceHolderViewTitle" = "Acest loc afișează filele Crux deschise pe alte dispozitive";
+"opentabs.noSyncSessionPlaceHolderViewTitle" = "Acest loc afișează filele Brave deschise pe alte dispozitive";
 
 /* The title for the action to hide open session with all tabs */
 "opentabs.openSessionHideAllActionTitle" = "Ascunde pentru moment";
@@ -1351,10 +1351,10 @@
 /* Button title to open a website. */
 "OpenWebsite" = "Deschide site web";
 
-/* Crux News Item Menu title */
+/* Brave News Item Menu title */
 "optionsMenu.braveNewsItemTitle" = "Știri";
 
-/* Crux News Item Menu title */
+/* Brave News Item Menu title */
 "optionsMenu.bravePlaylistItemTitle" = "Playlist";
 
 /* Section name for other privacy settings */
@@ -1366,10 +1366,10 @@
 /* A button to proceed with the rest of the user onboarding after they see the P3A introduction. It means to continue browsing or continue with the rest of the onboarding */
 "p3a.continue" = "Continuă";
 
-/* A subtitle shown on the setting that toggles analytics on Crux. */
-"p3a.settingSubtitle" = "Aceste răspunsuri confidențiale ajută Crux să estimeze măsura în care sunt utilizate anumite funcții cu scopul de a le îmbunătăți.";
+/* A subtitle shown on the setting that toggles analytics on Brave. */
+"p3a.settingSubtitle" = "Aceste răspunsuri confidențiale ajută Brave să estimeze măsura în care sunt utilizate anumite funcții cu scopul de a le îmbunătăți.";
 
-/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Crux. */
+/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Brave. */
 "p3a.settingTitle" = "Permite datele de produs cu protecția confidențialității (P3A)";
 
 /* No comment provided by engineer. */
@@ -1427,7 +1427,7 @@
 "PersistentPrivateBrowsing" = "Navigare privată persistentă";
 
 /* Persistent private browsing alert message to existing users */
-"PersistentPrivateBrowsingAlertMessage" = "Permite ca Crux să restabilească filele de navigare privată chiar dacă închizi / redeschizi aplicația";
+"PersistentPrivateBrowsingAlertMessage" = "Permite ca Brave să restabilească filele de navigare privată chiar dacă închizi / redeschizi aplicația";
 
 /* Persistent private browsing alert title to existing users */
 "PersistentPrivateBrowsingAlertTitle" = "Restabilește filele private";
@@ -1442,7 +1442,7 @@
 "playList.addToPlayListAlertDescription" = "Vrei să adaugi acest videoclip la playlist-ul tău?";
 
 /* Alert Title for adding videos to playlist */
-"playList.addToPlayListAlertTitle" = "Adaugă la Crux Playlist";
+"playList.addToPlayListAlertTitle" = "Adaugă la Brave Playlist";
 
 /* The title of the screen in CarPlay that contains all the audio/playback options */
 "playlist.carplayOptionsScreenTitle" = "Opțiuni de redare";
@@ -1463,7 +1463,7 @@
 "playlist.carplaySettingsSectionTitle" = "Setări";
 
 /* The title of the playlist when in Carplay mode */
-"playlist.carplayTitle" = "Crux Playlist";
+"playlist.carplayTitle" = "Brave Playlist";
 
 /* Title for changing the folder of the current media playlist item */
 "playList.changeFoldersButtonTitle" = "Schimbă playlist";
@@ -1478,7 +1478,7 @@
 "playList.loadResourcesErrorAlertDescription" = "A apărut o problemă la încărcarea resursei!";
 
 /* Detail Text when there are no items in the playlist */
-"playList.noItemLabelDetailLabel" = "Poți adăuga elemente la Crux Playlist direct din browser";
+"playList.noItemLabelDetailLabel" = "Poți adăuga elemente la Brave Playlist direct din browser";
 
 /* Text when there are no items in the playlist */
 "playList.noItemLabelTitle" = "Nu există elemente disponibile";
@@ -1583,7 +1583,7 @@
 "playList.undoRemoveButtonTitle" = "Anulează";
 
 /* Footer for option to disable URL-Bar button */
-"playlist.urlBarButtonOptionFooter" = "Adaugă un buton de playlist lângă bara de adrese în browser-ul Crux. Acest buton îți oferă acces rapid pentru a deschide Playlist-ul sau pentru a adăuga sau elimina conținut media.";
+"playlist.urlBarButtonOptionFooter" = "Adaugă un buton de playlist lângă bara de adrese în browser-ul Brave. Acest buton îți oferă acces rapid pentru a deschide Playlist-ul sau pentru a adăuga sau elimina conținut media.";
 
 /* Title for option to disable URL-Bar button */
 "playlist.urlBarButtonOptionTitle" = "Activează butonul de acces rapid";
@@ -1621,7 +1621,7 @@
 /* Header text, under it we show items blocked by our ad blocker. 'All  time' sentence context is like 'All time items blocked by our ad blocker. */
 "privacyHub.allTimeListsHeader" = "Din toate timpurile";
 
-/* Title of a section to show total count of trackers blocked by Crux */
+/* Title of a section to show total count of trackers blocked by Brave */
 "privacyHub.allTimeListsTrackersView" = "Urmăritori & reclame";
 
 /* Title of a section to show websites containing highest amount of trackers */
@@ -1645,10 +1645,10 @@
 /* Title under which we display a website on which there's the highest number of trackers or ads. */
 "privacyHub.allTimeWebsiteTitle" = "Site web";
 
-/* Text for a button to display a list of all alerts caught by the Crux VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
+/* Text for a button to display a list of all alerts caught by the Brave VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
 "privacyHub.allVPNAlertsButtonText" = "Toate alertele";
 
-/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Crux Shields', 'Blocked by BraveVPN */
+/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Brave Shields', 'Blocked by BraveVPN */
 "privacyHub.blockedBy" = "Blocat de";
 
 /* It says that a ad or tracker was blocked. Think of it in context of 'A tracker X was blocked' */
@@ -1672,8 +1672,8 @@
 /* Header text, under it we display blocked items from last week */
 "privacyHub.lastWeekHeader" = "Săptămâna trecută";
 
-/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Crux Shields on 42 sites' */
-"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** a fost blocat de Crux Shields pe **%2$lld** site-uri.";
+/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Brave Shields on 42 sites' */
+"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** a fost blocat de Brave Shields pe **%2$lld** site-uri.";
 
 /* Title under which we display a tracker which was most frequently detected by our ad blocking mechanism. */
 "privacyHub.mostFrequentTrackerAndAdTitle" = "Cel mai frecvent urmăritor / reclamă";
@@ -1691,7 +1691,7 @@
 "privacyHub.notificationCalloutButtonText" = "Activează notificările";
 
 /* Message of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
-"privacyHub.notificationMessage" = "O recapitulare a modului în care Crux te-a protejat online în această săptămână.";
+"privacyHub.notificationMessage" = "O recapitulare a modului în care Brave te-a protejat online în această săptămână.";
 
 /* Title of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
 "privacyHub.notificationTitle" = "Raportul săptămânal de confidențialitate ";
@@ -1705,7 +1705,7 @@
 /* Text of a disclaimer that explains how the data for generating privacy reprots is stored. */
 "privacyHub.privacyReportsDisclaimer" = "Datele din centrul de confidențialitate sunt stocate local și nu sunt distribuite nicăieri.";
 
-/* Title of main privacy hub screen. This screen shows various stats caught by Crux's ad blockers. */
+/* Title of main privacy hub screen. This screen shows various stats caught by Brave's ad blockers. */
 "privacyHub.privacyReportsTitle" = "Centrul de confidențialitate";
 
 /* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which website had the most tracker per visit, example usage: 'example.com had an average of 10 trackers & ads blocked per visit ' */
@@ -1714,22 +1714,22 @@
 /* Title of a website that contained the most trackers per visit. */
 "privacyHub.riskiestWebsiteTitle" = "Site cu cei mai mulți urmăritori";
 
-/* This text explains a setting that lets Crux monitor blocked network requests */
+/* This text explains a setting that lets Brave monitor blocked network requests */
 "privacyHub.settingsEnableShieldsFooter" = "Centrul de confidențialitate arată un număr al elementelor blocate de Shields. Modificarea setărilor nu va afecta contorul Shields pe pagina filă nouă. Datele Shields nu sunt contorizate în ferestrele private.";
 
-/* Title of a setting that lets Crux monitor blocked network requests */
+/* Title of a setting that lets Brave monitor blocked network requests */
 "privacyHub.settingsEnableShieldsTitle" = "Afișează date despre Shields";
 
-/* This text explains a setting that lets Crux monitor blocked network requests captured by Crux VPN */
+/* This text explains a setting that lets Brave monitor blocked network requests captured by Brave VPN */
 "privacyHub.settingsEnableVPNAlertsFooter" = "Setare se aplică numai dacă ai achiziționat un abonament VPN.";
 
-/* Title of a setting that lets Crux monitor blocked network requests captured by Crux VPN */
+/* Title of a setting that lets Brave monitor blocked network requests captured by Brave VPN */
 "privacyHub.settingsEnableVPNAlertsTitle" = "Afișează alerte VPN";
 
 /* This text explains what the button to clear datain the Privacy Hub is for. */
 "privacyHub.settingsSlearDataFooter" = "Resetează contorul cu tot ce a blocat Shields.";
 
-/* Button that lets user clear all blocked requests and vpn alerts data that Crux captured for them. */
+/* Button that lets user clear all blocked requests and vpn alerts data that Brave captured for them. */
 "privacyHub.settingsSlearDataTitle" = "Șterge datele Shields";
 
 /* This label says shields, as a source of by what a resource was blocked. Think of it in context of 'Blocked by Shields' */
@@ -1757,15 +1757,15 @@
 "privacyHub.vpnAlertRegularTrackerTypeSingular" = "Urmăritor sau reclamă";
 
 /* Section title, this section displays vpn alerts: items which the vpn managed to block on users behalf. */
-"privacyHub.vpnAlertsHeader" = "Alerte Firewall Crux + VPN";
+"privacyHub.vpnAlertsHeader" = "Alerte Firewall Brave + VPN";
 
-/* This label says about Crux VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
+/* This label says about Brave VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
 "privacyHub.vpnLabel" = "Firewall + VPN";
 
 /* It shows a total count of items blocked by our VPN shields */
 "privacyHub.vpvnAlertsTotalCount" = "Număr total";
 
-/* Show Crux Browser Privacy Policy page from the Privacy section in the settings. */
+/* Show Brave Browser Privacy Policy page from the Privacy section in the settings. */
 "PrivacyPolicy" = "Politica de Confidențialitate";
 
 /* Private button title */
@@ -1781,10 +1781,10 @@
 "PrivateBrowsingOnlyWarning" = "Navigarea exclusiv privată va închide toate filele curente și te va deconecta de pe toate site-urile.";
 
 /* Private tab details */
-"PrivateTabBody" = "Filele private nu sunt salvate în Crux insă asta nu îți acordă anonimitate online. Site-urile pe care le vizitezi într-o filă privată  nu vor apărea în istoric iar cookie-urile asociate dispar întotdeauna când le închizi - nu va rămâne nicio urmă a acestora în Crux. Cu toate acestea, descărcările vor fi salvate.\nOperatorul tău de telefonie mobilă (sau proprietarul rețelei Wi-Fi sau VPN la care ești conectat) poate vedea ce site-uri vizitezi iar aceste site-uri vor afla adresa ta IP publică chiar și în navigarea din filele private.";
+"PrivateTabBody" = "Filele private nu sunt salvate în Brave insă asta nu îți acordă anonimitate online. Site-urile pe care le vizitezi într-o filă privată  nu vor apărea în istoric iar cookie-urile asociate dispar întotdeauna când le închizi - nu va rămâne nicio urmă a acestora în Brave. Cu toate acestea, descărcările vor fi salvate.\nOperatorul tău de telefonie mobilă (sau proprietarul rețelei Wi-Fi sau VPN la care ești conectat) poate vedea ce site-uri vizitezi iar aceste site-uri vor afla adresa ta IP publică chiar și în navigarea din filele private.";
 
 /* Private tab detail text */
-"PrivateTabDetails" = "Utilizarea filelor private modifică doar ceea ce face Crux pe dispozitiv, nu schimbă comportamentul altcuiva.\n\nSite-urile îți află adresa IP de fiecare dată când le vizitezi. Pe baza adresei IP pot aproxima deseori unde te afli - de obicei, orașul tău. Uneori, această localizare poate fi mult mai specifică. De asemenea, site-urile știu tot ceea ce le spui în mod specific, cum ar fi termenii de căutare. Dacă te conectezi la un site prin folosirea de credențiale, site-ul te va asocia ca proprietarul acelui cont. Vei fi în continuare deconectat atunci când închizi fila privată deoarece Crux va elimina cookie-urile care te mențin conectat.\n\nCine te conectează la Internet (ISP-ul) poate vedea toată activitatea ta în rețea. Adesea, acesta este operatorul tău de telefonie mobilă. Dacă ești conectat la o rețea Wi-Fi, acesta este proprietarul rețelei respective iar dacă utilizezi un VPN, atunci este cel care administrează acel VPN. ISP-ul poate vedea ce site-uri vizitezi pe măsură ce le vizitezi. Dacă acele site-uri utilizează HTTPS, nu pot face mai mult decât o presupunere despre ceea ce faci pe acele site-uri. Dacă un site utilizează însă doar HTTP, atunci ISP-ul poate vedea totul: termenii de căutare, paginile pe care le citești cât și link-urile pe care le urmezi.\n\nÎn cazul în care un angajator îți gestionează dispozitivul, acesta ar putea, de asemenea, să urmărească to ce faci cu el. Folosirea filelor private probabil că nu îi va împiedica să știe ce site-uri ai accesat. Altcineva care are acces la dispozitiv ar putea, de asemenea, să fi instalat un software care îți monitorizează activitatea, iar filele private nu te vor proteja nici în acest caz.";
+"PrivateTabDetails" = "Utilizarea filelor private modifică doar ceea ce face Brave pe dispozitiv, nu schimbă comportamentul altcuiva.\n\nSite-urile îți află adresa IP de fiecare dată când le vizitezi. Pe baza adresei IP pot aproxima deseori unde te afli - de obicei, orașul tău. Uneori, această localizare poate fi mult mai specifică. De asemenea, site-urile știu tot ceea ce le spui în mod specific, cum ar fi termenii de căutare. Dacă te conectezi la un site prin folosirea de credențiale, site-ul te va asocia ca proprietarul acelui cont. Vei fi în continuare deconectat atunci când închizi fila privată deoarece Brave va elimina cookie-urile care te mențin conectat.\n\nCine te conectează la Internet (ISP-ul) poate vedea toată activitatea ta în rețea. Adesea, acesta este operatorul tău de telefonie mobilă. Dacă ești conectat la o rețea Wi-Fi, acesta este proprietarul rețelei respective iar dacă utilizezi un VPN, atunci este cel care administrează acel VPN. ISP-ul poate vedea ce site-uri vizitezi pe măsură ce le vizitezi. Dacă acele site-uri utilizează HTTPS, nu pot face mai mult decât o presupunere despre ceea ce faci pe acele site-uri. Dacă un site utilizează însă doar HTTP, atunci ISP-ul poate vedea totul: termenii de căutare, paginile pe care le citești cât și link-urile pe care le urmezi.\n\nÎn cazul în care un angajator îți gestionează dispozitivul, acesta ar putea, de asemenea, să urmărească to ce faci cu el. Folosirea filelor private probabil că nu îi va împiedica să știe ce site-uri ai accesat. Altcineva care are acces la dispozitiv ar putea, de asemenea, să fi instalat un software care îți monitorizează activitatea, iar filele private nu te vor proteja nici în acest caz.";
 
 /* Private tab information link */
 "PrivateTabLink" = "Află mai multe despre filele private.";
@@ -1832,10 +1832,10 @@
 "quickview.shield.accessibility.label" = "Shield";
 
 /* Accessibility text for an icon button which will translate the current page in QuickView mode. */
-"quickview.translate.accessibility.label" = "Activează Crux Translate";
+"quickview.translate.accessibility.label" = "Activează Brave Translate";
 
-/* Open the App Store to rate Crux. */
-"RateBrave" = "Evaluează Crux";
+/* Open the App Store to rate Brave. */
+"RateBrave" = "Evaluează Brave";
 
 /* Accessibility label for button increasing font size in display settings of reader mode */
 "ReaderModeBiggerFontButtonAccessibilityLabel" = "Măreste dimensiunea textului";
@@ -1864,13 +1864,13 @@
 /* Accessibility hint for the font type buttons in reader mode display settings */
 "ReaderModeFontTypeButtonAccessibilityHint" = "Schimbă tipul de font.";
 
-/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Crux reader mode from another app. */
+/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModeLoadingContentDisplayText" = "Se încarcă...";
 
-/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
+/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModeLoadOriginalLinkText" = "Încarcă pagina originală";
 
-/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
+/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModePageCantShowDisplayText" = "Pagina nu a putut fi afișată în Reader View.";
 
 /* Title of a bar that show up when you enter reader mode. */
@@ -2000,40 +2000,40 @@
 "RestoreTabNegativeButtonTitle" = "Nu";
 
 /* Restore Tabs Prompt Description */
-"RestoreTabOnCrashAlertMessage" = "Din păcate, Crux s-a blocat sau nu a fost închis corect.\nRestabilește filele?";
+"RestoreTabOnCrashAlertMessage" = "Din păcate, Brave s-a blocat sau nu a fost închis corect.\nRestabilește filele?";
 
 /* Restore Tabs Prompt Title */
-"RestoreTabOnCrashAlertTitle" = "Crux s-a închis în mod neașteptat.";
+"RestoreTabOnCrashAlertTitle" = "Brave s-a închis în mod neașteptat.";
 
-/* Displayed when Crux Rewards is disabled */
-"rewards.disabledBody" = "Activează pentru a susține Crux si comunitatea BAT";
+/* Displayed when Brave Rewards is disabled */
+"rewards.disabledBody" = "Activează pentru a susține Brave si comunitatea BAT";
 
 /* Displayed in the status container when rewards is disabled */
-"rewards.disabledStatusBody" = "Folosind recompensele Crux Rewards ajută la susținerea Crux și a comunității BAT.";
+"rewards.disabledStatusBody" = "Folosind recompensele Brave Rewards ajută la susținerea Brave și a comunității BAT.";
 
-/* Displayed when Crux Rewards is enabled */
-"rewards.enabledBody" = "Ajuți la susținerea Crux și a comunității BAT.";
+/* Displayed when Brave Rewards is enabled */
+"rewards.enabledBody" = "Ajuți la susținerea Brave și a comunității BAT.";
 
 /* Displayed in the status container when rewards is enabled but you're not currently supporting any publishers (0 AC count) */
-"rewards.enabledStatusBody" = "Îți mulțumim pentru susținerea Crux și a comunității BAT!";
+"rewards.enabledStatusBody" = "Îți mulțumim pentru susținerea Brave și a comunității BAT!";
 
-/* Message of a confirmation dialog shown before resetting Crux Rewards */
-"rewards.settingsResetConfirmationMessage" = "Prin resetare, profilul dvs. Crux Rewards actual va fi șters, iar Crux Rewards nu va mai fi activat.";
+/* Message of a confirmation dialog shown before resetting Brave Rewards */
+"rewards.settingsResetConfirmationMessage" = "Prin resetare, profilul dvs. Brave Rewards actual va fi șters, iar Brave Rewards nu va mai fi activat.";
 
-/* Title of a confirmation dialog shown before resetting Crux Rewards */
-"rewards.settingsResetConfirmationTitle" = "Resetați recompensele Crux";
+/* Title of a confirmation dialog shown before resetting Brave Rewards */
+"rewards.settingsResetConfirmationTitle" = "Resetați recompensele Brave";
 
-/* Title of a button that resets the user's Crux Rewards profile */
+/* Title of a button that resets the user's Brave Rewards profile */
 "rewards.settingsResetTitle" = "Resetează";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleMessage" = "Susține Crux și comunitatea BAT prin activarea Crux Rewards și afișarea reclamelor Crux Ads.";
+"rewards.settingsToggleMessage" = "Susține Brave și comunitatea BAT prin activarea Brave Rewards și afișarea reclamelor Brave Ads.";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleTitle" = "Activează Crux Rewards";
+"rewards.settingsToggleTitle" = "Activează Brave Rewards";
 
 /* Displayed under verified publishers */
-"rewards.supportingPublisher" = "Acest creator de conținut este validat prin Crux Creators";
+"rewards.supportingPublisher" = "Acest creator de conținut este validat prin Brave Creators";
 
 /* Displayed next to a number representing the total number of publishers supported */
 "rewards.totalSupportedCount" = "Numărul de creatori de conținut pe care îi ajuți luna aceasta.";
@@ -2060,7 +2060,7 @@
 "RewardsInternalsContributionAmount" = "Suma contribuției";
 
 /* No comment provided by engineer. */
-"RewardsInternalsContributionProcessorBraveTokens" = "Token-uri Crux";
+"RewardsInternalsContributionProcessorBraveTokens" = "Token-uri Brave";
 
 /* No comment provided by engineer. */
 "RewardsInternalsContributionProcessorNone" = "Niciuna";
@@ -2182,8 +2182,8 @@
 /* No comment provided by engineer. */
 "RewardsInternalsShare" = "Trimite";
 
-/* 'Rewards' as in 'Crux Rewards' */
-"RewardsInternalsShareInternalsTitle" = "Trimite detaliile Crux Rewards";
+/* 'Rewards' as in 'Brave Rewards' */
+"RewardsInternalsShareInternalsTitle" = "Trimite detaliile Brave Rewards";
 
 /* No comment provided by engineer. */
 "RewardsInternalsSharingWarningMessage" = "Datele de pe aceste pagini pot fi sensibile. Ai grijă cui le distribui.";
@@ -2200,7 +2200,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsSupported" = "Acceptat";
 
-/* 'Rewards' as in 'Crux Rewards' */
+/* 'Rewards' as in 'Brave Rewards' */
 "RewardsInternalsTitle" = "Detalii recompense";
 
 /* No comment provided by engineer. */
@@ -2321,24 +2321,24 @@
 "searchSuggestionsSubtitle" = "Doriți să activezi sugestiile de Căutare?";
 
 /* Title of an action that allows user to perform a one-click web search for selected text */
-"SearchWithBrave" = "Caută cu Crux";
+"SearchWithBrave" = "Caută cu Brave";
 
 /* No comment provided by engineer. */
 "sendButtonTitle" = "Trimite";
 
 /* Message displayed in the crash dialog above the buttons used to select when sending reports */
-"SendCrashReportAlertMessage" = "Trimite un raport de crash astfel încât Crux să poată rezolva problema?";
+"SendCrashReportAlertMessage" = "Trimite un raport de crash astfel încât Brave să poată rezolva problema?";
 
 /* Title for prompt displayed to user after the app crashes */
-"SendCrashReportAlertTitle" = "Oops! Crux s-a blocat";
+"SendCrashReportAlertTitle" = "Oops! Brave s-a blocat";
 
 /* Used as a button label for crash dialog prompt */
 "SendReportButtonTitle" = "Trimite raportul";
 
-/* A callout that explains how to set Crux as the default browser. This is a markdown string, the ** is for bold. */
-"setDefaultBrowserCalloutTitle" = "**Setează Crux ca browser implicit și blochează reclamele pe fiecare site pe care îl vizitezi.** Atinge aici pentru a deschide Setările și a seta Crux ca implicit.";
+/* A callout that explains how to set Brave as the default browser. This is a markdown string, the ** is for bold. */
+"setDefaultBrowserCalloutTitle" = "**Setează Brave ca browser implicit și blochează reclamele pe fiecare site pe care îl vizitezi.** Atinge aici pentru a deschide Setările și a seta Brave ca implicit.";
 
-/* Settings item to set the Crux as a default browser on the iOS device. */
+/* Settings item to set the Brave as a default browser on the iOS device. */
 "setDefaultBrowserSettingsCell" = "Setează ca browser implicit";
 
 /* No comment provided by engineer. */
@@ -2360,7 +2360,7 @@
 "settings.autocloseTabsSetting" = "Închide filele";
 
 /* Description of autoclose tabs feature. */
-"settings.autocloseTabsSettingFooter" = "Permite ca Crux să închidă automat filele care nu au fost vizualizate recent.";
+"settings.autocloseTabsSettingFooter" = "Permite ca Brave să închidă automat filele care nu au fost vizualizate recent.";
 
 /* Description beside the toggle for blocking YouTube distracting elements */
 "settings.blockYouTubeDistractingElementsDesc" = "Blochează elementele care distrag atenția de pe YouTube";
@@ -2392,8 +2392,8 @@
 /* Setting title for 'Media' sections. Media section offerts various options to manipulate media playback */
 "settings.media.rootSetting" = "Media";
 
-/* A toggle label which lets the user always open YouTube urls in Crux */
-"settings.openYouTubeInBrave" = "Deschide link-urile YouTube în Crux";
+/* A toggle label which lets the user always open YouTube urls in Brave */
+"settings.openYouTubeInBrave" = "Deschide link-urile YouTube în Brave";
 
 /* No comment provided by engineer. */
 "settings.privacy.screenTimeSetting" = "Activează Screen Time";
@@ -2411,13 +2411,13 @@
 "settings.sendCrashReportsTitle" = "Trimiteți rapoarte de crash";
 
 /* Description to explain the daily usage ping toggle */
-"settings.sendUsagePingDescription" = "Acest ping confidențial permite lui Crux să estimeze numărul de utilizatori activi.";
+"settings.sendUsagePingDescription" = "Acest ping confidențial permite lui Brave să estimeze numărul de utilizatori activi.";
 
 /* Title to explain the daily usage ping toggle */
-"settings.sendUsagePingTitle" = "Trimite automat către Crux ping-ul de utilizare zilnică";
+"settings.sendUsagePingTitle" = "Trimite automat către Brave ping-ul de utilizare zilnică";
 
 /* Markdown formatted description under the settings toggle that enables Sponsored Ads. %@ is replaced by a URL and should not be localized. */
-"settings.sponsoredAdsEnabledDescription" = "Ajută la susținerea misiunii Crux de a construi un Web independent, centrat pe utilizator, cu Reclame sponsorizate. Măsurăm performanța reclamelor în mod privat, fără a te identifica. [Află mai multe](%@)";
+"settings.sponsoredAdsEnabledDescription" = "Ajută la susținerea misiunii Brave de a construi un Web independent, centrat pe utilizator, cu Reclame sponsorizate. Măsurăm performanța reclamelor în mod privat, fără a te identifica. [Află mai multe](%@)";
 
 /* Title of the settings toggle that enables Sponsored Ads */
 "settings.sponsoredAdsEnabledTitle" = "Activează Reclame sponsorizate";
@@ -2480,7 +2480,7 @@
 "shieldEducation.shareTheNewsTitle" = "Distribuie știrea";
 
 /* Subtitle for Shield Education Tracker Ad Warning */
-"shieldEducation.trackerAdWarningSubTitle" = "Crux Shields tocmai ți-a protejat confidențialitatea online.";
+"shieldEducation.trackerAdWarningSubTitle" = "Brave Shields tocmai ți-a protejat confidențialitatea online.";
 
 /* Subtitle for Shield Education Tracker Count Share */
 "shieldEducation.trackerCountShareSubtitle" = "Felicitări, ai atins performanțe remarcabile.";
@@ -2494,8 +2494,8 @@
 /* Title for Shield Education Tracker Video Ad Block */
 "shieldEducation.videoAdBlockTitle" = "Reclamele sunt blocate în timp ce vizionezi videoclipuri pe acest website.";
 
-/* Title for the Crux Wallet shortcut. Crux Wallet is the name of a product and should not be translated */
-"shortcut.braveWallet" = "Crux Wallet";
+/* Title for the Brave Wallet shortcut. Brave Wallet is the name of a product and should not be translated */
+"shortcut.braveWallet" = "Brave Wallet";
 
 /* Title for the private tab shortcut. */
 "shortcut.privateTab" = "Filă privată";
@@ -2516,7 +2516,7 @@
 "ShortcutItemTitleQRCode" = "Scanează codul QR";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeBraveNewsDescription" = "Deschide Crux News și verifică cele mai importante știri ale zilei";
+"shortcuts.activityTypeBraveNewsDescription" = "Deschide Brave News și verifică cele mai importante știri ale zilei";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeClearHistoryDescription" = "Deschide browser-ul într-o filă nouă și șterge toate datele istoricului de navigare privat.";
@@ -2525,7 +2525,7 @@
 "shortcuts.activityTypeClearHistorySuggestedPhrase" = "Șterge istoricul de browser";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeClearHistoryTitle" = "Șterge istoricul de navigare Crux";
+"shortcuts.activityTypeClearHistoryTitle" = "Șterge istoricul de navigare Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeEnableVPNDescription" = "Deschide browser-ul într-o filă nouă și activează VPN-ul";
@@ -2534,7 +2534,7 @@
 "shortcuts.activityTypeEnableVPNSuggestedPhrase" = "Activează VPN";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeEnableVPNTitle" = "Deschide Crux browser și activează VPN";
+"shortcuts.activityTypeEnableVPNTitle" = "Deschide Brave browser și activează VPN";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeNewPrivateTabSuggestedPhrase" = "Deschide o filă privată nouă";
@@ -2549,19 +2549,19 @@
 "shortcuts.activityTypeNewTabTitle" = "Deschide o filă nouă";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBookmarksDescription" = "Deschide ecranul de marcaje Crux browser";
+"shortcuts.activityTypeOpenBookmarksDescription" = "Deschide ecranul de marcaje Brave browser";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenBookmarksSuggestedPhrase" = "Deschide marcajele";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBookmarksTitle" = "Deschide marcajele Crux browser";
+"shortcuts.activityTypeOpenBookmarksTitle" = "Deschide marcajele Brave browser";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveNewsTitle" = "Deschide Crux News";
+"shortcuts.activityTypeOpenBraveNewsTitle" = "Deschide Brave News";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "Deschide Crux News";
+"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "Deschide Brave News";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenHistoryListDescription" = "Deschide ecranul de istoric al browser-ului";
@@ -2570,7 +2570,7 @@
 "shortcuts.activityTypeOpenHistoryListSuggestedPhrase" = "Deschide istoric browser";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenHistoryListTitle" = "Deschide istoricul Crux browser";
+"shortcuts.activityTypeOpenHistoryListTitle" = "Deschide istoricul Brave browser";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenPlaylistDescription" = "Începe să redai videoclipurile tale în Playlist";
@@ -2582,7 +2582,7 @@
 "shortcuts.activityTypeOpenPlaylistTitle" = "Deschide Playlist";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenSyncedTabsDescription" = "Deschide filele Crux deschise în alte dispozitive";
+"shortcuts.activityTypeOpenSyncedTabsDescription" = "Deschide filele Brave deschise în alte dispozitive";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenSyncedTabsSuggestedPhrase" = "File deschise pe alte dispozitive";
@@ -2591,7 +2591,7 @@
 "shortcuts.activityTypeOpenSyncedTabsTitle" = "File deschise pe alte dispozitive";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeTabDescription" = "Începe să cauți în siguranță pe web cu Crux";
+"shortcuts.activityTypeTabDescription" = "Începe să cauți în siguranță pe web cu Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenBookmarkSuggestedPhrase" = "Deschide site web din marcaje";
@@ -2602,8 +2602,8 @@
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenWebsiteSuggestedPhrase" = "Deschide site web";
 
-/* Description for opening Crux Settings for altering Siri shortcut. */
-"shortcuts.shortcutOpenApplicationSettingsDescription" = "Această opțiune va deschide setările Crux. Pentru a modifica diverse opțiuni Siri, selectează elementul de meniu „Siri și căutare” și personalizează-ți opțiunile.";
+/* Description for opening Brave Settings for altering Siri shortcut. */
+"shortcuts.shortcutOpenApplicationSettingsDescription" = "Această opțiune va deschide setările Brave. Pentru a modifica diverse opțiuni Siri, selectează elementul de meniu „Siri și căutare” și personalizează-ți opțiunile.";
 
 /* Button title that open application settings */
 "shortcuts.shortcutOpenApplicationSettingsTitle" = "Deschide Setările";
@@ -2615,7 +2615,7 @@
 "shortcuts.shortcutSettingsClearBrowserHistoryTitle" = "Șterge istoricul de browser";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsEnableVPNDescription" = "Utilizează comenzi rapide pentru a activa VPN-ul Crux prin Siri - asistent vocal";
+"shortcuts.shortcutSettingsEnableVPNDescription" = "Utilizează comenzi rapide pentru a activa VPN-ul Brave prin Siri - asistent vocal";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsEnableVPNTitle" = "Activează VPN";
@@ -2626,11 +2626,11 @@
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenBookmarksTitle" = "Deschide marcajele";
 
-/* Description of Open Crux News Siri Shortcut in Settings Screen */
-"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Utilizează comenzi rapide pentru a deschide o filă nouă și pentru a afișa fluxul Crux News prin Siri - asistent vocal";
+/* Description of Open Brave News Siri Shortcut in Settings Screen */
+"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Utilizează comenzi rapide pentru a deschide o filă nouă și pentru a afișa fluxul Brave News prin Siri - asistent vocal";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "Deschide Crux News";
+"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "Deschide Brave News";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenHistoryListDescription" = "Utilizează comenzi rapide pentru a deschide istoricul browser-ului prin Siri - asistent vocal";
@@ -2693,10 +2693,10 @@
 "SiteAndShieldsSettings" = "Setări Site și Shields";
 
 /* Title used when in warning pop-over when domain specific data save appears */
-"socialSharing.domainSpecificDataSavedTitle" = "În fiecare zi economisesc date folosind browserul Crux.";
+"socialSharing.domainSpecificDataSavedTitle" = "În fiecare zi economisesc date folosind browserul Brave.";
 
-/* Text used for social sharing together with Crux Shield values */
-"socialSharing.shareDescriptionTitle" = "În fiecare zi economisesc date folosind browserul Crux.";
+/* Text used for social sharing together with Brave Shield values */
+"socialSharing.shareDescriptionTitle" = "În fiecare zi economisesc date folosind browserul Brave.";
 
 /* Open search section of settings */
 "StandardTabSearch" = "Filă standard";
@@ -2813,7 +2813,7 @@
 "sync.deleteAccount" = "Șterge contul de sincronizare";
 
 /* Part 1 Description for Alert used action Delete Sync Account. */
-"sync.deleteAccountAlertDescriptionPart1" = "Ștergerea contului tău va elimina datele tale criptate de pe serverele Crux și va dezactiva Sync de pe toate dispozitivele conectate.";
+"sync.deleteAccountAlertDescriptionPart1" = "Ștergerea contului tău va elimina datele tale criptate de pe serverele Brave și va dezactiva Sync de pe toate dispozitivele conectate.";
 
 /* Part 2 Description for Alert used action Delete Sync Account. */
 "sync.deleteAccountAlertDescriptionPart2" = "În schimb, nu vor fi șterse datele stocate local pe dispozitivele respective.";
@@ -2822,13 +2822,13 @@
 "sync.deleteAccountAlertTitle" = "Șterge contul de sincronizare";
 
 /* Sync Error Description */
-"sync.deprecatedVersionError" = "Se pare că acest cod a fost creat pe un dispozitiv care rulează o versiune mai veche a lui Crux. Actualizează Crux la cea mai recentă versiune pe celălalt dispozitiv apoi generează un cod nou de sincronizare.";
+"sync.deprecatedVersionError" = "Se pare că acest cod a fost creat pe un dispozitiv care rulează o versiune mai veche a lui Brave. Actualizează Brave la cea mai recentă versiune pe celălalt dispozitiv apoi generează un cod nou de sincronizare.";
 
 /* The message displayed in alert when a there is a problem with fetching devices */
 "sync.deviceFetchErrorAlertDescription" = "Ceva nu a mers bine în timpul recuperării dispozitivelor din lanțul de sincronizare.";
 
 /* Message for alert when the user has restored their device from a backup */
-"sync.deviceRestoreDetectedMessage" = "Se pare că dispozitivul tău a fost restaurat din backup, care poate afecta Crux Sync. Pentru a continua să utilizezi Crux Sync, trebuie să resetezi și să te reconectezi în lanțul de sincronizare.";
+"sync.deviceRestoreDetectedMessage" = "Se pare că dispozitivul tău a fost restaurat din backup, care poate afecta Brave Sync. Pentru a continua să utilizezi Brave Sync, trebuie să resetezi și să te reconectezi în lanțul de sincronizare.";
 
 /* Title for alert when the user has restored their device from a backup */
 "sync.deviceRestoreDetectedTitle" = "Restaurare detectată";
@@ -2918,7 +2918,7 @@
 "sync.removeDeviceDefaultName" = "Dispozitiv";
 
 /* Message for removing last device from Sync */
-"sync.removeLastDeviceMessage" = "Datele sincronizate în prezent vor fi păstrate însă toate datele din cache-ul de sincronizare al lui Crux vor fi șterse. Va trebui să inițializezi un nou lanț de sincronizare pentru a putea sincroniza din nou datele dispozitivului.";
+"sync.removeLastDeviceMessage" = "Datele sincronizate în prezent vor fi păstrate însă toate datele din cache-ul de sincronizare al lui Brave vor fi șterse. Va trebui să inițializezi un nou lanț de sincronizare pentru a putea sincroniza din nou datele dispozitivului.";
 
 /* Button name for removing last device from Sync */
 "sync.removeLastDeviceRemoveButtonName" = "Șterge lanț de sincronizare";
@@ -2987,7 +2987,7 @@
 "sync.toDevice" = "Sincronizare la dispozitiv";
 
 /* Sync to existing device description */
-"sync.toDeviceDescription" = "Utilizând un dispozitiv sincronizat existent, deschide Setările Crux și mergi la Setări -> Sincronizare. Alege „Adaugă dispozitiv” și scanează codul afișat pe ecran.";
+"sync.toDeviceDescription" = "Utilizând un dispozitiv sincronizat existent, deschide Setările Brave și mergi la Setări -> Sincronizare. Alege „Adaugă dispozitiv” și scanează codul afișat pe ecran.";
 
 /* Description on popup when setting up a sync group fails */
 "sync.unableCreateGroup" = "Nu se poate sincroniza acest dispozitiv";
@@ -3002,7 +3002,7 @@
 "sync.validForTooLongError" = "Acest cod nu este corect. Verifică dacă ora și fusul orar sunt setate corect pe dispozitivul tău.";
 
 /* Sync settings welcome */
-"sync.welcome" = "Pentru a începe, trebuie să ai Crux instalat pe toate dispozitivele pe care vrei să le sincronizezi. Pentru a le sincroniza, pornește un lanț de sincronizare pe care îl vei utiliza pentru a conecta în siguranță toate dispozitivele tale.";
+"sync.welcome" = "Pentru a începe, trebuie să ai Brave instalat pe toate dispozitivele pe care vrei să le sincronizezi. Pentru a le sincroniza, pornește un lanț de sincronizare pe care îl vei utiliza pentru a conecta în siguranță toate dispozitivele tale.";
 
 /* Word count title */
 "sync.wordCount" = "Număr de cuvinte: %i";
@@ -3034,11 +3034,11 @@
 /* A bullet point explaining the benefits of private browsing */
 "tabGrid.privateBrowsingInfoBulletOneTitle" = "Nu lăsați nicio urmă pe dispozitivul dvs.";
 
-/* A bullet point explaining the benefits of Crux VPN */
-"tabGrid.privateBrowsingInfoBulletThreeBody" = "Crux VPN criptează și protejează tot ceea ce faceți online, chiar și în afara browserului Crux.";
+/* A bullet point explaining the benefits of Brave VPN */
+"tabGrid.privateBrowsingInfoBulletThreeBody" = "Brave VPN criptează și protejează tot ceea ce faceți online, chiar și în afara browserului Brave.";
 
-/* A bullet point explaining the benefits of Crux VPN */
-"tabGrid.privateBrowsingInfoBulletThreeTitle" = "VPN Crux";
+/* A bullet point explaining the benefits of Brave VPN */
+"tabGrid.privateBrowsingInfoBulletThreeTitle" = "VPN Brave";
 
 /* A bullet point explaining that your browsing data is still visible to the users ISP, network observers, or your employer */
 "tabGrid.privateBrowsingInfoBulletTwoBody" = "Reține că chiar și în ferestre private activitatea ta de navigare poate fi vizibilă pentru ISP, observatorii de rețea sau pentru angajatorul tău (dacă utilizezi un dispozitiv/rețea de lucru).";
@@ -3110,7 +3110,7 @@
 "tabs.settings.autoOpenKeyboardTitle" = "Deschide automat tastatura";
 
 /* The description of the toggle for user to turn on open link in quick view mode. */
-"tabs.settings.openLinkInQuickViewModeDescription" = "Deschide linkurile din Ask Crux și Crux Search în file de previzualizare";
+"tabs.settings.openLinkInQuickViewModeDescription" = "Deschide linkurile din Ask Brave și Brave Search în file de previzualizare";
 
 /* The title of the toggle for user to turn on open link in quick view mode. */
 "tabs.settings.openLinkInQuickViewModeTitle" = "Activează filele Quickview";
@@ -3232,14 +3232,14 @@
 /* No comment provided by engineer. */
 "TermsOfService" = "Termeni de Serviciu";
 
-/* Show Crux Browser TOS page from the Privacy section in the settings. */
+/* Show Brave Browser TOS page from the Privacy section in the settings. */
 "TermsOfUse" = "Termeni de Utilizare";
 
 /* Text for button to share referral's QR code. */
 "themeQRCodeShareButton" = "Trimite...";
 
 /* Title for QR popup encouraging users to share the code with their friends. */
-"themeQRCodeShareTitle" = "Împărtășește Crux cu prietenii tăi!";
+"themeQRCodeShareTitle" = "Împărtășește Brave cu prietenii tăi!";
 
 /* Selection to automatically color/style the user interface. */
 "ThemesAutomaticOption" = "Automat";
@@ -3278,13 +3278,13 @@
 "today.addSourceNoFeedsFoundMessage" = "Îmi pare rău, această adresă de feed nu are niciun conținut.";
 
 /* The action title displayed in the iOS share menu */
-"today.addSourceShareTitle" = "Adaugă sursa la Crux News";
+"today.addSourceShareTitle" = "Adaugă sursa la Brave News";
 
 /* A header title shown above a button that will allow the user to fetch RSS feeds for a website they have typed in */
 "today.availableRSSFeedsHeaderTitle" = "Fluxuri RSS disponibile";
 
 /* The name of the feature */
-"today.braveToday" = "Crux News";
+"today.braveToday" = "Brave News";
 
 /* The name of the feature in settings */
 "today.braveToday.title" = "Știri";
@@ -3307,13 +3307,13 @@
 /* No comment provided by engineer. */
 "today.deals" = "Oferte";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
-"today.disabledAlertBody" = "Crux News nu va mai afișa conținutul de la %@";
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
+"today.disabledAlertBody" = "Brave News nu va mai afișa conținutul de la %@";
 
 /* No comment provided by engineer. */
 "today.disabledAlertTitle" = "Dezactivat";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
 "today.disablePublisherContent" = "Ascunde conținutul de la %@";
 
 /* No comment provided by engineer. */
@@ -3322,11 +3322,11 @@
 /* No comment provided by engineer. */
 "today.emptyFeedTitle" = "Nu există articole de afișat";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
 "today.enablePublisherContent" = "Permite conținutul de la %@";
 
 /* No comment provided by engineer. */
-"today.errorGeneralBody" = "Crux News întâmpină unele probleme. Încearcă din nou.";
+"today.errorGeneralBody" = "Brave News întâmpină unele probleme. Încearcă din nou.";
 
 /* No comment provided by engineer. */
 "today.errorGeneralTitle" = "Hopa…";
@@ -3352,20 +3352,20 @@
 /* The header above the list of insecure sources */
 "today.insecureSourcesHeader" = "Surse nesigure - Adaugă pe propriul risc";
 
-/* Shown above a button that turns on the "Crux News" product in the app. by sources & feeds they mean websites & blogs. */
-"today.introCardBody" = "Urmărește-ți sursele preferate, într-un singur flux. Trebuie doar să deschizi o filă nouă în Crux, să derulezi în jos și... gata!\nBrave News este susținut de reclame anonimizate, ce respectă confidențialitatea.";
+/* Shown above a button that turns on the "Brave News" product in the app. by sources & feeds they mean websites & blogs. */
+"today.introCardBody" = "Urmărește-ți sursele preferate, într-un singur flux. Trebuie doar să deschizi o filă nouă în Brave, să derulezi în jos și... gata!\nBrave News este susținut de reclame anonimizate, ce respectă confidențialitatea.";
 
-/* Shown above a button that turns on the "Crux News" product in the app. */
-"today.introCardTitle" = "Activează Crux News și nu rata noutățile";
+/* Shown above a button that turns on the "Brave News" product in the app. */
+"today.introCardTitle" = "Activează Brave News și nu rata noutățile";
 
 /* No comment provided by engineer. */
-"today.isEnabledToggleLabel" = "Afișează Crux News";
+"today.isEnabledToggleLabel" = "Afișează Brave News";
 
 /* No comment provided by engineer. */
 "today.learnMoreTitle" = "Află mai multe despre datele tale";
 
-/* 'Crux Offers' is a product name */
-"today.moreBraveOffers" = "Mai multe oferte Crux";
+/* 'Brave Offers' is a product name */
+"today.moreBraveOffers" = "Mai multe oferte Brave";
 
 /* No comment provided by engineer. */
 "today.noInternet" = "Fără internet";
@@ -3389,19 +3389,19 @@
 "today.promoted" = "Promovat";
 
 /* Title for long press action sheet list which has item for rate / hide */
-"today.rateBraveCardActionSheetTitle" = "Evaluează Crux în App Store";
+"today.rateBraveCardActionSheetTitle" = "Evaluează Brave în App Store";
 
-/* Title for long press action that will hide Crux Rate Card */
+/* Title for long press action that will hide Brave Rate Card */
 "today.rateBraveCardHideActionTitle" = "Ascunde";
 
 /* Button title / Title for long press action that will perform an action which open AppStore Rate screen */
-"today.rateBraveCardRateActionTitle" = "Evaluează Crux";
+"today.rateBraveCardRateActionTitle" = "Evaluează Brave";
 
-/* Subtitle shown on the Rate Crux Card */
+/* Subtitle shown on the Rate Brave Card */
 "today.rateBraveCardSubtitle" = "Spune-ne părerea ta!";
 
-/* Title shown on the Rate Crux Card */
-"today.rateBraveCardTitle" = "Îți place Crux?";
+/* Title shown on the Rate Brave Card */
+"today.rateBraveCardTitle" = "Îți place Brave?";
 
 /* No comment provided by engineer. */
 "today.refresh" = "Actualizează";
@@ -3428,7 +3428,7 @@
 "today.suggestedTitle" = "Sugerate";
 
 /* No comment provided by engineer. */
-"today.turnOnBraveToday" = "Activează Crux News";
+"today.turnOnBraveToday" = "Activează Brave News";
 
 /* A toggle title shown next to a source or channel that the user can unfollow. When tapped switches to 'Follow' */
 "today.unfollowToggleTitle" = "Întrerupe urmărirea";
@@ -3478,20 +3478,20 @@
 /* Title for error alert when a VCard contact file cannot be parsed or opened */
 "VCard.unableToOpenContactErrorTitle" = "Imposibil de deschis contactul";
 
-/* Version number of Crux shown in settings */
+/* Version number of Brave shown in settings */
 "VersionTemplate" = "Versiune %1$@ (%2$@)";
 
 /* Label that says where to view an item. '%@' is a placeholder and will include things like 'Instagram', 'unsplash'. The full label will look like 'View  on Instagram'. */
 "ViewOn" = "Vezi pe %@";
 
 /* Explanation for warning alert why the microphone access required. */
-"voice.search.microphone.description.required" = "Te rog să permiți accesul lui Crux la microfon în setările de sistem iOS pentru a putea utiliza căutarea vocală anonimă.";
+"voice.search.microphone.description.required" = "Te rog să permiți accesul lui Brave la microfon în setările de sistem iOS pentru a putea utiliza căutarea vocală anonimă.";
 
 /* Title for warning alert microphone access is required. */
 "voice.search.microphone.title.required" = "Este necesar accesul la microfon";
 
 /* Disclaimer for screen to search using voice. */
-"voice.search.screen.disclaimer" = "Crux nu stochează și nu distribuie căutările tale vocale.";
+"voice.search.screen.disclaimer" = "Brave nu stochează și nu distribuie căutările tale vocale.";
 
 /* The date your wallet was created */
 "WalletCreationDate" = "Data creării portofelului";

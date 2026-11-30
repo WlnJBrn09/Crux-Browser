@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -445,7 +445,7 @@ IN_PROC_BROWSER_TEST_F(DebounceBrowserTest, IgnoreHostnameMismatch) {
   ASSERT_TRUE(InstallMockExtension());
   ToggleDebouncePref(true);
   // The destination decodes to http://evil.com\\@apps.apple.com
-  // If you paste that in Chrome or Crux, the backslashes are changed
+  // If you paste that in Chrome or Brave, the backslashes are changed
   // to slashes and you end up on http://evil.com//@apps.apple.com
   GURL original_url = embedded_test_server()->GetURL(
       "simple.a.com", "/?url=http%3A%2F%2Fevil.com%5C%5C%40apps.apple.com");

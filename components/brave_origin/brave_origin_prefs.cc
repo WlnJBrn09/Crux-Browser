@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -12,9 +12,9 @@
 namespace brave_origin {
 
 void RegisterLocalStatePrefs(PrefRegistrySimple* registry) {
-  // Register the dictionary preference that stores all Crux policy values
+  // Register the dictionary preference that stores all Brave policy values
   registry->RegisterDictionaryPref(kBraveOriginPolicies);
-  // Whether the user has validated their Crux Origin purchase at startup.
+  // Whether the user has validated their Brave Origin purchase at startup.
   registry->RegisterBooleanPref(kOriginPurchaseValidated, false);
   // Whether Origin policies were enforced in the previous session.
   registry->RegisterBooleanPref(kOriginPoliciesWereEnforced, false);

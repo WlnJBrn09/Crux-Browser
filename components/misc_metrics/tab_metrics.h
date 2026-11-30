@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -16,9 +16,9 @@ class PrefService;
 namespace misc_metrics {
 
 inline constexpr char kLocationNewEntriesHistogramName[] =
-    "Crux.Core.LocationNewEntries";
+    "Brave.Core.LocationNewEntries";
 inline constexpr char kNewTabMethodsHistogramName[] =
-    "Crux.Core.NewTabMethods";
+    "Brave.Core.NewTabMethods";
 
 class TabMetrics {
  public:

@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leo 是采用 AI 技术的智慧助理，内置于浏览器中。";
 
-/* The subtitle for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "将您在 App Store 的购买链接到您的 Crux 账户，以便在其他设备上使用 Leo。";
+/* The subtitle for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "将您在 App Store 的购买链接到您的 Brave 账户，以便在其他设备上使用 Leo。";
 
-/* The title for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "将购买交易连接至您的 Crux 账号";
+/* The title for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "将购买交易连接至您的 Brave 账号";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "启用快捷方式，从快速搜索引擎栏启动 Leo。";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "您尚未连接型号";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "将您自托管或第三方托管的 LLM 连接到 Leo，并在浏览器中使用它们。使用任何与 OpenAI Chat Protocol 兼容的框架，例如 Ollama。[了解更多](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
+"aichat.byomSectionHeaderDescription" = "将您自托管或第三方托管的 LLM 连接到 Leo，并在浏览器中使用它们。使用任何与 OpenAI Chat Protocol 兼容的框架，例如 Ollama。[了解更多](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "自备模型";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "标签";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "您输入的地址似乎来自私有网络（如您的路由器或本地服务器）。Crux 会自动阻止这些以保护您的安全，但如果您确信它是安全的，可以启用它们。\n\n要继续，请访问 brave://flags/，搜索";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "您输入的地址似乎来自私有网络（如您的路由器或本地服务器）。Brave 会自动阻止这些以保护您的安全，但如果您确信它是安全的，可以启用它们。\n\n要继续，请访问 brave://flags/，搜索";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "模型的名称应该出现在服务框架请求中，例如 phi-3（请注意，如果此名称与服务框架期望的名称不完全匹配，集成将不会正常工作）。";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "保存";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "您的服务框架正在侦听请求的 URL。如果您不确定，请检查服务框架文档。例如，对于 Ollama，它始终是 `http://localhost:11434/v1/chat/completions`。Crux 不会代理这些请求，请阅读所选提供商的隐私条款。";
+"aichat.customModelFormServerEndpointFieldFooter" = "您的服务框架正在侦听请求的 URL。如果您不确定，请检查服务框架文档。例如，对于 Ollama，它始终是 `http://localhost:11434/v1/chat/completions`。Brave 不会代理这些请求，请阅读所选提供商的隐私条款。";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "服务器终端";

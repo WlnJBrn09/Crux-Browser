@@ -1,4 +1,4 @@
-/* Copyright (c) 2018 The Crux Authors. All rights reserved.
+/* Copyright (c) 2018 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -58,7 +58,7 @@ TEST(InstallDetailsTest, GetClientStateKeyPath) {
   FakeInstallDetails details;
 #if defined(OFFICIAL_BUILD)
   EXPECT_THAT(details.GetClientStateKeyPath(),
-              StrEq(L"Software\\CruxBrowser\\Update\\ClientState\\testguid"));
+              StrEq(L"Software\\BraveSoftware\\Update\\ClientState\\testguid"));
 #else
     EXPECT_THAT(details.GetClientStateKeyPath(),
                 StrEq(std::wstring(L"Software\\").append(kProductPathName)));
@@ -70,7 +70,7 @@ TEST(InstallDetailsTest, GetClientStateMediumKeyPath) {
 #if defined(OFFICIAL_BUILD)
     EXPECT_THAT(
         details.GetClientStateMediumKeyPath(),
-        StrEq(L"Software\\CruxBrowser\\Update\\ClientStateMedium\\testguid"));
+        StrEq(L"Software\\BraveSoftware\\Update\\ClientStateMedium\\testguid"));
 #else
     EXPECT_THAT(details.GetClientStateKeyPath(),
                 StrEq(std::wstring(L"Software\\").append(kProductPathName)));

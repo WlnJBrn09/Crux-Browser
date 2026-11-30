@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -123,7 +123,7 @@ bool HasJoinedBraveRewardsAndConnectedWallet(PrefService& prefs) {
 
 bool AdsEnabled(PrefService& prefs) {
   return prefs.GetBoolean(brave_ads::prefs::kSponsoredEnabled) ||
-         // Notification ads only require joining Crux Rewards, not a connected
+         // Notification ads only require joining Brave Rewards, not a connected
          // wallet, so they can still produce non-reward confirmations.
          (prefs.GetBoolean(brave_rewards::prefs::kEnabled) &&
           prefs.GetBoolean(brave_ads::prefs::kNotificationsEnabled));

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,7 +15,7 @@ namespace syncer {
 
 namespace {
 
-// Crux's sync chain is always in encrypt-everything mode, so these are the
+// Brave's sync chain is always in encrypt-everything mode, so these are the
 // only types whose entities may leave the device with `specifics.encrypted`
 // unset.
 constexpr DataTypeSet kPlainTextCommitAllowedTypes = {
@@ -25,7 +25,7 @@ constexpr DataTypeSet kPlainTextCommitAllowedTypes = {
     // cannot be encrypted. go-sync does not apply the directives yet and only
     // stores and relays them; https://github.com/brave/go-sync/issues/178
     // tracks it. The payload is visit ids and a time range; UrlDirective, the
-    // only variant carrying a URL, is stubbed out in Crux's
+    // only variant carrying a URL, is stubbed out in Brave's
     // DeleteDirectiveHandler, at chromium_src/.../delete_directive_handler.cc.
     HISTORY_DELETE_DIRECTIVES,
     // Encrypted by its own scheme into its own specifics fields, so
@@ -35,7 +35,7 @@ constexpr DataTypeSet kPlainTextCommitAllowedTypes = {
 };
 
 // OUTGOING_PASSWORD_SHARING_INVITATION is deliberately absent. It is encrypted
-// the same way PASSWORDS is, but Crux can never produce an entity of it: the
+// the same way PASSWORDS is, but Brave can never produce an entity of it: the
 // share flow needs a recipient list from Google's PasswordSharingRecipients
 // endpoint. Should one ever be reported here, add it rather than assume a leak.
 

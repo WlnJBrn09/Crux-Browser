@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -13,7 +13,7 @@
 
 #include <ios/web/navigation/crw_wk_navigation_handler.mm>
 
-// Setup a CRWWKNavigationHandler subclass so that we may integrate Crux
+// Setup a CRWWKNavigationHandler subclass so that we may integrate Brave
 // features that Chrome does not support or expose access to (such as the
 // requiring the use of WKWebpagePreferences)
 @implementation BraveCRWWKNavigationHandler

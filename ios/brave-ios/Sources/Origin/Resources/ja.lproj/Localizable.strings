@@ -7,37 +7,37 @@
 /* A section header title for analytics-related settings */
 "analyticsHeader" = "アナリティクス";
 
-/* A button label to purchase Crux Origin */
+/* A button label to purchase Brave Origin */
 "buyNowButton" = "今すぐ購入";
 
-/* A message shown in a toast informing the user that enabling or disabling a Crux feature requires restarting the browser to take effect */
+/* A message shown in a toast informing the user that enabling or disabling a Brave feature requires restarting the browser to take effect */
 "featureEnabledToastMessage" = "Brave機能を有効または無効にするには、ブラウザを再起動して変更を適用する必要があります。Braveを閉じて（App Switcherで上にスワイプ）から、再度開いてください。";
 
-/* A title shown in a toast that appears after toggling a Crux feature on or off in Origin settings */
+/* A title shown in a toast that appears after toggling a Brave feature on or off in Origin settings */
 "featureEnabledToastTitle" = "Brave機能の変更";
 
-/* A footer text explaining Crux Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
+/* A footer text explaining Brave Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
 "featuresFooter" = "**Braveをサポートしながらブラウザをカスタマイズ**\n\nBrave Originは、Braveのビジネスをサポートするすべての機能が必要ないが、Braveのみが提供するプライバシーが必要なユーザー向けの有料版ブラウザです。Originユーザーは、業界トップクラスのプライバシー、広告ブロック、速度(Shields経由)に加えて、定期的なソフトウェアアップデート、Chromiumパッチ、セキュリティおよびプライバシーの改善の恩恵を受け続けます。Originは、ブラウザからほとんどの他の機能を削除します。";
 
-/* A section header title that is shown over a list of Crux specific features */
+/* A section header title that is shown over a list of Brave specific features */
 "featuresHeader" = "機能";
 
 /* A button label to get a login code for users who purchased on brave.com */
-"getLoginCodeButton" = "Crux Origin購入を確認";
+"getLoginCodeButton" = "Brave Origin購入を確認";
 
-/* A toggle label for Crux Leo AI feature */
+/* A toggle label for Brave Leo AI feature */
 "leoAILabel" = "Leo AI";
 
-/* A button title that when triggered will allow a user to link their App Store purchase with Crux Account */
+/* A button title that when triggered will allow a user to link their App Store purchase with Brave Account */
 "linkPurchase" = "購入情報をBraveアカウントにリンク";
 
-/* A toggle label for Crux News feature */
+/* A toggle label for Brave News feature */
 "newsLabel" = "ニュース";
 
 /* A label indicating this is a one-time purchase product */
 "oneTimePurchaseLabel" = "一度きりの購入";
 
-/* A toggle label for Crux Playlist feature */
+/* A toggle label for Brave Playlist feature */
 "playlistLabel" = "Playlist";
 
 /* A toggle label for privacy preserving analytics feature */
@@ -67,33 +67,33 @@
 /* A button label to restore previous purchases */
 "restoreButton" = "復元";
 
-/* A toggle label for Crux Rewards feature */
+/* A toggle label for Brave Rewards feature */
 "rewardsLabel" = "リワード";
 
 /* A toggle label for statistics reporting feature */
 "statisticsReportingLabel" = "統計報告";
 
-/* A toggle label for Crux Talk feature */
+/* A toggle label for Brave Talk feature */
 "talkLabel" = "Talk";
 
 /* An upsell point about maintaining core features like adblock, privacy, and speed */
 "upsellCoreFeatures" = "アドブロック、プライバシー、 & スピードを維持";
 
 /* An upsell point about minimal browser UI */
-"upsellMinimalUI" = "Crux Shields を中心とした最小限のブラウザUI";
+"upsellMinimalUI" = "Brave Shields を中心とした最小限のブラウザUI";
 
 /* An upsell point about the one-time purchase model */
 "upsellOneTimePurchase" = "一度きりの購入は、お使いのすべてのデバイスで複数回有効化できます";
 
-/* An upsell point about supporting Crux's mission and open-source work */
+/* An upsell point about supporting Brave's mission and open-source work */
 "upsellSupportMission" = "私たちのミッションと& オープンソースをサポートください";
 
 /* A button title that when triggered will allow a user to view their App Store receipt */
 "viewAppStoreReceipt" = "App Storeのレシートを見る";
 
-/* A toggle label for Crux VPN feature */
+/* A toggle label for Brave VPN feature */
 "vpnLabel" = "VPN";
 
-/* A toggle label for Crux Wallet feature */
+/* A toggle label for Brave Wallet feature */
 "walletLabel" = "ウォレット";
 

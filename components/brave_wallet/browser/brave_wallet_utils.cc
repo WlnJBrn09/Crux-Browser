@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -242,7 +242,7 @@ bool IsWalletCreated(PrefService* prefs) {
 
 bool IsEndpointUsingBraveWalletProxy(const GURL& url) {
   return url.DomainIs("wallet.brave.com") ||
-         url.DomainIs("wallet.crux.browser") ||
+         url.DomainIs("wallet.bravesoftware.com") ||
          url.DomainIs("wallet.s.brave.io") ||
          url.DomainIs("wallet.brave.software");
 }
@@ -1006,7 +1006,7 @@ std::string GenerateRandomHexString() {
 }
 
 // Returns a string used for web3_clientVersion in the form of
-// Crux/v[version]
+// Brave/v[version]
 std::string GetWeb3ClientVersion() {
   return base::StrCat(
       {"BraveWallet/v", version_info::GetBraveChromiumVersionNumber()});

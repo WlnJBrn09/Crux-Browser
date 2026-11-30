@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Crux Authors. All rights reserved.
+// Copyright (c) 2021 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at https://mozilla.org/MPL/2.0/.
@@ -134,7 +134,7 @@ const mockPolkadotAssetId = 1984
 const mockPolkadotAssetToken = {
   // DOT asset tokens are keyed by their (decimal) asset id.
   contractAddress: String(mockPolkadotAssetId),
-  name: 'Crux Bucks',
+  name: 'Brave Bucks',
   symbol: 'XBBC',
   // Deliberately different from the network's 10 decimals.
   decimals: 12,

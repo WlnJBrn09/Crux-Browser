@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -28,7 +28,7 @@ class BraveBrowserCommandControllerTest;
 
 namespace brave_vpn {
 
-// Base class for Crux VPN keyed service, which implements the basic mojo
+// Base class for Brave VPN keyed service, which implements the basic mojo
 // interface and observer management. It also declares virtual functions used by
 // external code. The implementation is in BraveVpnServiceImpl, which is
 // different for Architecture 1.0 and Architecture 2.0.

@@ -1,4 +1,4 @@
-# Copyright (c) 2018 The Crux Browser Authors. All rights reserved.
+# Copyright (c) 2018 The Brave Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -68,11 +68,11 @@ if (brave_exe == "") {
 
 brave_dist_dir = "$root_out_dir/dist"
 
-# Use different installer/product names for Origin channel builds.
+# Use different installer/product names for Brave Origin
 if (is_brave_origin_branded) {
   _product_brand = "Origin"
-  brave_dist_name = "crux-origin"
-  brave_linux_package_name = "crux-origin"
+  brave_dist_name = "brave-origin"
+  brave_linux_package_name = "brave-origin"
 } else {
   _product_brand = "Browser"
   brave_dist_name = "crux"
@@ -86,7 +86,7 @@ if (is_win) {
       "_$brave_version_minor" + "_$brave_version_build"
   _channel = ""
 
-  # Origin uses separate app GUIDs from Crux Browser to allow
+  # Brave Origin uses separate app GUIDs from Brave Browser to allow
   # side-by-side installation and independent update infrastructure.
   if (is_brave_origin_branded) {
     brave_app_guid = "{F1EF32DE-F987-4289-81D2-6C4780027F9B}"
@@ -132,20 +132,20 @@ if (is_win) {
     _arch = "32"
   }
 
-  brave_installer_exe = "crux_installer.exe"
-  brave_stub_installer_exe = "Crux$_product_brand$_channel" +
+  brave_installer_exe = "brave_installer.exe"
+  brave_stub_installer_exe = "Brave$_product_brand$_channel" +
                              "Setup$_arch$brave_underline_full_version.exe"
   brave_untagged_stub_installer_exe =
-      "Crux${_product_brand}Untagged$_channel" +
+      "Brave${_product_brand}Untagged$_channel" +
       "Setup$_arch$brave_underline_full_version.exe"
   brave_standalone_installer_exe =
-      "Crux${_product_brand}Standalone$_channel" +
+      "Brave${_product_brand}Standalone$_channel" +
       "Setup$_arch$brave_underline_full_version.exe"
   brave_silent_installer_exe =
-      "Crux${_product_brand}StandaloneSilent$_channel" +
+      "Brave${_product_brand}StandaloneSilent$_channel" +
       "Setup$_arch$brave_underline_full_version.exe"
   brave_untagged_installer_exe =
-      "Crux${_product_brand}StandaloneUntagged$_channel" +
+      "Brave${_product_brand}StandaloneUntagged$_channel" +
       "Setup$_arch$brave_underline_full_version.exe"
 } else if (is_mac) {
   brave_exe = "$chrome_product_full_name.app"
@@ -168,11 +168,11 @@ if (is_win) {
   }
 
   brave_product_dir_name =
-      "CruxBrowser/Crux-$_product_brand$brave_product_dir_name_suffix"
+      "BraveSoftware/Brave-$_product_brand$brave_product_dir_name_suffix"
 
   if (base_sparkle_update_url == "") {
     base_sparkle_update_url =
-        "https://updates.crux.browser/sparkle/Crux-$_product_brand"
+        "https://updates.bravesoftware.com/sparkle/Brave-$_product_brand"
   }
 }
 
@@ -189,7 +189,7 @@ is_release_channel = brave_channel == ""
 
 brave_android_output = ""
 if (is_android) {
-  brave_android_output += "$root_out_dir/apks/Crux"
+  brave_android_output += "$root_out_dir/apks/Brave"
 
   # TODO(https://github.com/brave/brave-browser/issues/51200)
   # Cleanup Mono once cr144 reaches stable channel, CI also needs to be updated

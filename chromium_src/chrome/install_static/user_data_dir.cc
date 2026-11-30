@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -29,13 +29,13 @@ std::wstring& BraveAppendChromeInstallSubDirectory(const InstallConstants& mode,
                                                    bool include_suffix,
                                                    std::wstring* path) {
   AppendChromeInstallSubDirectory(mode, include_suffix, path);
-  // Special case to handle the Policy version of the path for Crux.
-  // Crux uses `SOFTWARE\Policies\CruxBrowser\Crux`
-  // instead of `SOFTWARE\Policies\CruxBrowser\Crux-Browser`
+  // Special case to handle the Policy version of the path for Brave.
+  // Brave uses `SOFTWARE\Policies\BraveSoftware\Brave`
+  // instead of `SOFTWARE\Policies\BraveSoftware\Brave-Browser`
   if (!include_suffix && path->starts_with(L"SOFTWARE\\Policies\\") &&
       path->ends_with(kProductPathName)) {
     *path = path->substr(0, (path->length() - kProductPathNameLength));
-    path->append(L"Crux");
+    path->append(L"Brave");
   }
 
   return *path;

@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -26,7 +26,7 @@ inline constexpr char kIPFSAutoFallbackToGateway[] =
 
 // Deprecated, use kIPFSAutoRedirectToConfiguredGateway instead
 // Used to automatically redirect Gateway resources with x-ipfs-path
-// header to the configured Crux IPFS gateway.
+// header to the configured Brave IPFS gateway.
 inline constexpr char kIPFSAutoRedirectGateway[] =
     "brave.ipfs.auto_redirect_gateway";
 
@@ -65,7 +65,7 @@ inline constexpr char kIPFSAutoRedirectToConfiguredGateway[] =
     "brave.ipfs.auto_redirect_to_configured_gateway";
 
 // Used to determine whether to start IPFS daemon
-// at the same moment when Crux starts.
+// at the same moment when Brave starts.
 inline constexpr char kIPFSAlwaysStartMode[] = "brave.ipfs.always_start_mode";
 
 // Used to determine if  IPFS always start infobar was ever shown

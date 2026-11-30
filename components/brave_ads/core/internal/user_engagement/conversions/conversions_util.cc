@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -24,7 +24,7 @@ bool IsAllowedToConvertAdEvent(const AdEventInfo& ad_event) {
   switch (ad_event.type) {
     case mojom::AdType::kNewTabPageAd: {
       // Only if:
-      // - New tab page ads are enabled and the user has joined Crux
+      // - New tab page ads are enabled and the user has joined Brave
       //   Rewards.
       return IsNewTabPageAdsEnabled() && UserHasJoinedBraveRewards();
     }
@@ -32,7 +32,7 @@ bool IsAllowedToConvertAdEvent(const AdEventInfo& ad_event) {
     case mojom::AdType::kNotificationAd: {
       // Only if:
       // - Notification ads are enabled. Notification ads cannot be enabled
-      //   without joining Crux Rewards.
+      //   without joining Brave Rewards.
       return IsNotificationAdsEnabled();
     }
 

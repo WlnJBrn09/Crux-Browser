@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -151,7 +151,7 @@ function clearSettingsMenuHighlight(this: SettingsUiElement) {
   })
 }
 
-// In Crux we scroll the settings-main element, not the container.
+// In Brave we scroll the settings-main element, not the container.
 function useMainAsScrollTarget(this: SettingsUiElement) {
   // Note: We abuse resetGlobalScrollTargetForTesting() to clear the global
   // scroll target, as the promise it uses can only be resolved once.

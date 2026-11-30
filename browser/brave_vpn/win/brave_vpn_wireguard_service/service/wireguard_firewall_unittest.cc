@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -78,7 +78,7 @@ TEST_F(WireguardFirewallWinTest, RequestTunnelShutdown) {
   // NOTE: This talks to the real SCM and the real service name from
   // GetBraveVpnWireguardTunnelServiceName(). On a normal dev/CI machine
   // that service isn't installed so this reliably returns false. However,
-  // running this elevated on a machine with the Crux VPN Wireguard tunnel
+  // running this elevated on a machine with the Brave VPN Wireguard tunnel
   // installed would send a real SERVICE_CONTROL_STOP to it.
   bool result = RequestTunnelShutdown();
   // Unless the test is run as SYSTEM with the service installed, this should

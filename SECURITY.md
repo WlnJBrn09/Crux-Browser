@@ -3,7 +3,7 @@
 ## Supported Versions
 
 All versions including and above the current stable release version number (the
-version downloadable on https://crux.browser/download).
+version downloadable on https://brave.com/download).
 
 ## Reporting a Vulnerability
 

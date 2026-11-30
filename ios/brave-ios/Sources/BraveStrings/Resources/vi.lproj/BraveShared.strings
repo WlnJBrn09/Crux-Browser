@@ -5,7 +5,7 @@
 "AccessPhotoDeniedAlertMessage" = "Điều này cho phép bạn lưu ảnh vào Cuộn camera.";
 
 /* See http://mzl.la/1G7uHo7 */
-"AccessPhotoDeniedAlertTitle" = "Crux muốn truy cập Ảnh của bạn";
+"AccessPhotoDeniedAlertTitle" = "Brave muốn truy cập Ảnh của bạn";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "addBookmarkTitle" = "Thêm Dấu trang";
@@ -19,7 +19,7 @@
 /* Cell title for add folder action */
 "AddFolderActionCellTitle" = "Thư mục mới";
 
-/* Settings item that opens instructions for adding Crux to the iOS dock. */
+/* Settings item that opens instructions for adding Brave to the iOS dock. */
 "addToDockSettingsCell" = "Thêm vào Dock";
 
 /* Add to favorites share action. */
@@ -28,8 +28,8 @@
 /* Title for the button to add a new website bookmark. */
 "AddToMenuItem" = "Thêm Dấu trang";
 
-/* Text for the toggle switch to clear 'Crux Ads' data in settings */
-"ads.braveAdsDataToggleOption" = "Dữ liệu Quảng cáo Crux";
+/* Text for the toggle switch to clear 'Brave Ads' data in settings */
+"ads.braveAdsDataToggleOption" = "Dữ liệu Quảng cáo Brave";
 
 /* Setting to always request the desktop version of a website. */
 "AlwaysRequestDesktopSite" = "Luôn yêu cầu trang web cho máy tính";
@@ -40,11 +40,11 @@
 /* Setting preference to always show the browser tabs bar. */
 "AlwaysShow" = "Bật";
 
-/* Title for Ask Crux menu item. Crux is the company name and should not be translated */
-"AskBraveMenuItem" = "Hỏi Crux";
+/* Title for Ask Brave menu item. Brave is the company name and should not be translated */
+"AskBraveMenuItem" = "Hỏi Brave";
 
-/* Touch ID or PIN entry prompt subtitle when accessing Crux with the Browser Lock feature enabled */
-"AuthenticationLoginsTouchReason" = "Điều này xác thực quyền truy cập của bạn đối với Crux";
+/* Touch ID or PIN entry prompt subtitle when accessing Brave with the Browser Lock feature enabled */
+"AuthenticationLoginsTouchReason" = "Điều này xác thực quyền truy cập của bạn đối với Brave";
 
 /* Label for Cancel button */
 "AuthPromptAlertCancelButtonTitle" = "Hủy";
@@ -121,16 +121,16 @@
 /* Settings autofill section title */
 "autofill.settings.title" = "Tự động điền";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
+/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with the current downloaded amount (e.g. '20MB') */
 "backgroundDownloadingSubtitle" = "%@";
 
-/* A subtitle that appears in the dynamic island when a download is continuing while Crux is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
+/* A subtitle that appears in the dynamic island when a download is continuing while Brave is backgrounded. The %@'s are replaced with a progress and a file size. E.g. '1MB of 20MB' */
 "backgroundDownloadingSubtitleWithExpectedSize" = "%1$@ trên tổng số %2$@";
 
-/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %lld is replaced with the number of active downloads */
+/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %lld is replaced with the number of active downloads */
 "backgroundDownloadingTitleMultiDownload" = "Đang tải %lld tệp";
 
-/* A title that appears in the dynamic island when a download is continuing while Crux is backgrounded. %@ is replaced with a file name */
+/* A title that appears in the dynamic island when a download is continuing while Brave is backgrounded. %@ is replaced with a file name */
 "backgroundDownloadingTitleSingleDownload" = "Đang tải xuống \"%@\"";
 
 /* cookie settings option */
@@ -188,46 +188,46 @@
 "BookmarkUrlPlaceholderText" = "Địa chỉ";
 
 /* Button to show the brave panel */
-"BravePanel" = "Bảng điều khiển Crux";
+"BravePanel" = "Bảng điều khiển Brave";
 
 /* No comment provided by engineer. */
-"BraveRewardsAdNotificationTitle" = "Phần thưởng Crux";
+"BraveRewardsAdNotificationTitle" = "Phần thưởng Brave";
 
 /* No comment provided by engineer. */
 "BraveRewardsOpen" = "Mở";
 
-/* Crux Rewards title in settings */
+/* Brave Rewards title in settings */
 "BraveRewardsSettingsTitle" = "Phần thưởng";
 
-/* Crux Rewards title */
-"BraveRewardsTitle" = "Phần thưởng Crux";
+/* Brave Rewards title */
+"BraveRewardsTitle" = "Phần thưởng Brave";
 
-/* Crux Search Banner Promotion description content in Search Suggestions */
-"braveSearchPromotion.bannerDescription" = "Tìm kiếm Crux không thu thập thông tin về bạn.";
+/* Brave Search Banner Promotion description content in Search Suggestions */
+"braveSearchPromotion.bannerDescription" = "Tìm kiếm Brave không thu thập thông tin về bạn.";
 
-/* Crux Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
+/* Brave Search Banner Promotion title for maybe later button to activate promotion later in Search Suggestions */
 "braveSearchPromotion.bannerMaybeLaterButtonTitle" = "Có lẽ để sau";
 
-/* Crux Search Banner Promotion title in Search Suggestions */
+/* Brave Search Banner Promotion title in Search Suggestions */
 "braveSearchPromotion.bannerTitle" = "Hỗ trợ tìm kiếm độc lập với quyền riêng tư tốt hơn";
 
-/* Crux Search Banner Promotion title for try button in Search Suggestions */
-"braveSearchPromotion.bannerTryButtonTitle" = "Dùng thử Tìm kiếm Crux";
+/* Brave Search Banner Promotion title for try button in Search Suggestions */
+"braveSearchPromotion.bannerTryButtonTitle" = "Dùng thử Tìm kiếm Brave";
 
 /* Button title for Bottom Bar Callout View for action later */
 "braveSearchPromotion.bottomBarCalloutDismissButtonTitle" = "Có lẽ để sau";
 
-/* Crux Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
+/* Brave Search Banner Promotion title for dismiss button to remove promotion in Search Suggestions */
 "braveSearchPromotion.braveSearchPromotionBannerDismissButtonTitle" = "Bỏ qua";
 
 /* No comment provided by engineer. */
-"BraveShieldsAndPrivacy" = "Lá chắn Crux & Quyền riêng tư";
+"BraveShieldsAndPrivacy" = "Lá chắn Brave & Quyền riêng tư";
 
 /* No comment provided by engineer. */
 "BraveShieldsAndPrivacyTitle" = "Lá chắn & Quyền riêng tư";
 
 /* The name of the feature */
-"bravetalk.braveTalkTitle" = "Trò chuyện Crux";
+"bravetalk.braveTalkTitle" = "Trò chuyện Brave";
 
 /* Title for the button that allows you go to the language selection screen, to select a language you want to translate to/from. */
 "BraveTranslate.languageSelectionButtonTitle" = "Chọn ngôn ngữ";
@@ -238,14 +238,14 @@
 /* Title for the search field in the navigation bar for the translate language selection page. The user can search for a language to translate to or from. */
 "BraveTranslate.searchInputTitle" = "Tìm kiếm";
 
-/* This text is for the settings menu for all Crux-Translate options. */
-"BraveTranslate.settingsMenuTitle" = "Crux Dịch";
+/* This text is for the settings menu for all Brave-Translate options. */
+"BraveTranslate.settingsMenuTitle" = "Brave Dịch";
 
 /* This text is for the translate settings screen. It's the title of the settings menu. */
-"BraveTranslate.settingsScreenTitle" = "Crux Dịch";
+"BraveTranslate.settingsScreenTitle" = "Brave Dịch";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
-"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Khi được bật, Crux Dịch sẽ tự động phát hiện ngôn ngữ hiện tại của trang và hiển thị nút dịch trên thanh URL.";
+"BraveTranslate.settingsTranslateEnabledOptionDescription" = "Khi được bật, Brave Dịch sẽ tự động phát hiện ngôn ngữ hiện tại của trang và hiển thị nút dịch trên thanh URL.";
 
 /* This text is for a Toggle that allows the user to enable or disable page translation. */
 "BraveTranslate.settingsTranslateEnabledOptionTitle" = "Đã bật Dịch";
@@ -260,7 +260,7 @@
 "BrowserLock" = "Khóa trình duyệt";
 
 /* Description for setting to enable the browser lock privacy feature */
-"BrowserLockDescription" = "Mở khóa Crux với Touch ID, Face ID hoặc mật mã của hệ thống.";
+"BrowserLockDescription" = "Mở khóa Brave với Touch ID, Face ID hoặc mật mã của hệ thống.";
 
 /* Settings item for clearing browsing history */
 "BrowsingHistory" = "Lịch sử duyệt web";
@@ -275,10 +275,10 @@
 "callout.bottomBarCalloutDescription" = "Chuyển thanh địa chỉ, thẻ, dấu trang và các công cụ khác xuống phía dưới trình duyệt.";
 
 /* Title for Bottom Bar Callout View */
-"callout.bottomBarCalloutTitle" = "Tùy chỉnh thanh thẻ của Crux";
+"callout.bottomBarCalloutTitle" = "Tùy chỉnh thanh thẻ của Brave";
 
 /* Subtitle - Description for Privacy Everywhere Full Screen Callout */
-"callout.privacyEverywhereCalloutDescription" = "Trải nghiệm sự riêng tư Crux mang lại trên máy tính hoặc máy tính bảng của bạn, và đồng bộ hóa dấu trang & tiện ích giữa các thiết bị.";
+"callout.privacyEverywhereCalloutDescription" = "Trải nghiệm sự riêng tư Brave mang lại trên máy tính hoặc máy tính bảng của bạn, và đồng bộ hóa dấu trang & tiện ích giữa các thiết bị.";
 
 /* Title for button in Default Browser Full Screen Callout */
 "callout.privacyEverywhereCalloutPrimaryButtonTitle" = "Đồng bộ hóa ngay";
@@ -358,7 +358,7 @@
 /* Title of the section for Department of the Company. Example: Human Resources. */
 "certificateViewer.organizationalUnitTitle" = "Bộ phận trong tổ chức";
 
-/* Title of the section for Name of the Company. Example: Crux Inc. */
+/* Title of the section for Name of the Company. Example: Brave Inc. */
 "certificateViewer.organizationTitle" = "Tổ chức";
 
 /* Title indicating 'Parameters' or Input passed to a function/algorithm. */
@@ -523,19 +523,19 @@
 /* A placeholder in the text filed for user to input the custom search engine name. */
 "customSearchEngine.engineTitlePlaceholder" = "Nhập tên công cụ tìm kiếm";
 
-/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Crux Search, Crux Search is a search engineand on a new seperate line */
+/* A description explaining that search template url is insecure, it is used for instance - Insecure Custom Search Template for Brave Search, Brave Search is a search engineand on a new seperate line */
 "customSearchEngine.insecureSearchTemplateURLErrorDescription" = "Mẫu tìm kiếm tùy chỉnh không bảo mật cho";
 
-/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Crux Search, Crux Search is name of search engine on a new seperate line */
+/* A description explaining that suggestion template url is insecure, it is used for instance - Insecure Custom Suggestion Template for Brave Search, Brave Search is name of search engine on a new seperate line */
 "customSearchEngine.insecureSuggestionTemplateURLErrorDescription" = "Mẫu gợi ý tùy chỉnh không bảo mật cho";
 
 /* Navigation Bar title */
 "customSearchEngine.navigationTitle" = "Thêm công cụ tìm kiếm";
 
-/* Search Template title - for instance it will be used Search Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
+/* Search Template title - for instance it will be used Search Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
 "customSearchEngine.searchTemplateTitle" = "Mẫu tìm kiếm:";
 
-/* Suggestion Template title - for instance it will be used Suggestion Template: Crux Search - Crux Search is the name of Search Engine on  seperate line */
+/* Suggestion Template title - for instance it will be used Suggestion Template: Brave Search - Brave Search is the name of Search Engine on  seperate line */
 "customSearchEngine.suggestionTemplateTitle" = "Mẫu gợi ý:";
 
 /* The message that asks the user to Add the search provider explaining where the search engine will appear */
@@ -575,25 +575,25 @@
 "defaultBrowserCallout.introOpenSettingsButtonText" = "Mở Cài đặt";
 
 /* Primary text on default browser popup screen */
-"defaultBrowserCallout.introPrimaryText" = "Mở tất cả các đường liên kết bằng Crux để bảo vệ quyền riêng tư của bạn";
+"defaultBrowserCallout.introPrimaryText" = "Mở tất cả các đường liên kết bằng Brave để bảo vệ quyền riêng tư của bạn";
 
 /* Secondary text on default browser popup. */
-"defaultBrowserCallout.introSecondaryText" = "Lá chắn Crux chặn trình theo dõi và quảng cáo, tiết kiệm dữ liệu và giúp bạn tiết kiệm thời gian trên mọi trang web bạn truy cập";
+"defaultBrowserCallout.introSecondaryText" = "Lá chắn Brave chặn trình theo dõi và quảng cáo, tiết kiệm dữ liệu và giúp bạn tiết kiệm thời gian trên mọi trang web bạn truy cập";
 
 /* Tertiary text on default browser popup screen */
-"defaultBrowserCallout.introTertiaryText" = "Mở Cài đặt, nhấn vào Ứng dụng trình duyệt mặc định và chọn Crux.";
+"defaultBrowserCallout.introTertiaryText" = "Mở Cài đặt, nhấn vào Ứng dụng trình duyệt mặc định và chọn Brave.";
 
-/* Notification body to promote setting Crux app as default browser */
-"defaultBrowserCallout.notificationBody" = "Đặt Crux là trình duyệt mặc định của bạn";
+/* Notification body to promote setting Brave app as default browser */
+"defaultBrowserCallout.notificationBody" = "Đặt Brave là trình duyệt mặc định của bạn";
 
-/* Notification title to promote setting Crux app as default browser */
-"defaultBrowserCallout.notificationTitle" = "Được Crux bảo vệ, với mọi liên kết";
+/* Notification title to promote setting Brave app as default browser */
+"defaultBrowserCallout.notificationTitle" = "Được Brave bảo vệ, với mọi liên kết";
 
 /* No comment provided by engineer. */
 "defaultBrowserCalloutCloseAccesabilityLabel" = "Đóng hộp thông tin về trình duyệt mặc định";
 
-/* Name for default Crux theme. */
-"defaultThemeName" = "Crux mặc định";
+/* Name for default Brave theme. */
+"defaultThemeName" = "Brave mặc định";
 
 /* No comment provided by engineer. */
 "Delete" = "Xóa";
@@ -683,7 +683,7 @@
 "EditQuickSearchEnginesAccessibilityTitle" = "Sửa công cụ tìm kiếm nhanh";
 
 /* The message on an alert presented to the user after the app crashes */
-"EnableCrashReporterAlertMessage" = "Nếu bạn gặp sự cố hoặc treo máy, Crux có thể tự động gửi các báo cáo chẩn đoán ẩn danh để khắc phục vấn đề. Bạn luôn có thể tắt tính năng này trong Cài đặt sau này.";
+"EnableCrashReporterAlertMessage" = "Nếu bạn gặp sự cố hoặc treo máy, Brave có thể tự động gửi các báo cáo chẩn đoán ẩn danh để khắc phục vấn đề. Bạn luôn có thể tắt tính năng này trong Cài đặt sau này.";
 
 /* The title on an alert presented to the user after the app crashes */
 "EnableCrashReporterAlertTitle" = "Bật báo cáo sự cố tự động";
@@ -701,7 +701,7 @@
 "EnterFolderName" = "Nhập tên thư mục";
 
 /* Additional warning text when clicking the Advanced button on error pages. %@ is a placeholder, do not localize it. Do not localize <br />. */
-"ErrorPagesAdvancedErrorPinningDetails" = "%1$@ thường sử dụng mã hóa để bảo vệ thông tin của bạn. Khi Crux cố gắng kết nối với %2$@ lần này, trang web đã gửi lại thông tin đăng nhập bất thường và không chính xác. Điều này có thể xảy ra khi kẻ tấn công cố gắng giả mạo là %3$@ hoặc màn hình đăng nhập Wi-Fi đã làm gián đoạn kết nối. Thông tin của bạn vẫn an toàn vì Crux đã dừng kết nối trước khi bất kỳ dữ liệu nào được trao đổi.<br />Bạn không thể truy cập %4$@ ngay thời điểm này vì trang web sử dụng cơ chế ghim chứng chỉ. Lỗi mạng và các cuộc tấn công thường là tạm thời, vì vậy trang này có thể sẽ hoạt động sau.";
+"ErrorPagesAdvancedErrorPinningDetails" = "%1$@ thường sử dụng mã hóa để bảo vệ thông tin của bạn. Khi Brave cố gắng kết nối với %2$@ lần này, trang web đã gửi lại thông tin đăng nhập bất thường và không chính xác. Điều này có thể xảy ra khi kẻ tấn công cố gắng giả mạo là %3$@ hoặc màn hình đăng nhập Wi-Fi đã làm gián đoạn kết nối. Thông tin của bạn vẫn an toàn vì Brave đã dừng kết nối trước khi bất kỳ dữ liệu nào được trao đổi.<br />Bạn không thể truy cập %4$@ ngay thời điểm này vì trang web sử dụng cơ chế ghim chứng chỉ. Lỗi mạng và các cuộc tấn công thường là tạm thời, vì vậy trang này có thể sẽ hoạt động sau.";
 
 /* Additional warning text when clicking the Advanced button on error pages */
 "ErrorPagesAdvancedWarningDetails" = "Máy chủ này không thể chứng minh rằng đó là %@; chứng chỉ bảo mật không được hệ điều hành của thiết bị của bạn tin tưởng. Điều này có thể do cấu hình sai hoặc có kẻ tấn công cố gắng chặn kết nối của bạn.";
@@ -757,10 +757,10 @@
 /* Allow link to switch apps? */
 "ExternalAppURLAlertTitle" = "Cho phép liên kết chuyển đổi ứng dụng?";
 
-/* Allow Crux to open the external app URL */
+/* Allow Brave to open the external app URL */
 "ExternalAppURLAllow" = "Cho phép";
 
-/* Don't allow Crux to open the external app URL */
+/* Don't allow Brave to open the external app URL */
 "ExternalAppURLDontAllow" = "Không cho phép";
 
 /* Footer text when user selects to save to favorites when editing a bookmark */
@@ -821,10 +821,10 @@
 "HideLinkPreviewsActionTitle" = "Ẩn xem trước liên kết";
 
 /* Hides the rewards icon */
-"HideRewardsIcon" = "Ẩn biểu tượng Phần thưởng Crux";
+"HideRewardsIcon" = "Ẩn biểu tượng Phần thưởng Brave";
 
 /* Hide the rewards icon explination. */
-"HideRewardsIconSubtitle" = "Ẩn biểu tượng Phần thưởng Crux khi tính năng này không được bật";
+"HideRewardsIconSubtitle" = "Ẩn biểu tượng Phần thưởng Brave khi tính năng này không được bật";
 
 /* Title for history menu item */
 "HistortMenuItem" = "Lịch sử";
@@ -886,10 +886,10 @@
 /* No comment provided by engineer. */
 "learnMore" = "Tìm hiểu thêm";
 
-/* Title for Crux Leo menu item. Crux Leo is the name of a product and should not be translated */
+/* Title for Brave Leo menu item. Brave Leo is the name of a product and should not be translated */
 "LeoMenuItem" = "Leo";
 
-/* Title for Crux Leo voice input menu item. Crux Leo is the name of a product and should not be translated */
+/* Title for Brave Leo voice input menu item. Brave Leo is the name of a product and should not be translated */
 "LeoVoiceInputMenuItem" = "Nhập giọng nói Leo";
 
 /* The message displayed in alert when a login entry deleted */
@@ -1024,14 +1024,14 @@
 /* Setting title for option to automatically redirect a url to another url */
 "nprRedirectFooter" = "Tự động chuyển hướng các liên kết NPR đến phiên bản dạng văn bản (tại text.npr.org).";
 
-/* Bookmark title for Crux Support */
-"ntp.braveSupportFavoriteTitle" = "Hỗ trợ Crux";
+/* Bookmark title for Brave Support */
+"ntp.braveSupportFavoriteTitle" = "Hỗ trợ Brave";
 
 /* No comment provided by engineer. */
 "ntp.claimRewards" = "Nhận token";
 
-/* Placeholder example: 'You earned 42 BAT by browsing with Crux.' */
-"ntp.earningsReport" = "Bạn đã kiếm được %@ khi duyệt web bằng Crux.";
+/* Placeholder example: 'You earned 42 BAT by browsing with Brave.' */
+"ntp.earningsReport" = "Bạn đã kiếm được %@ khi duyệt web bằng Brave.";
 
 /* The context is to praise the user that they did a good job, to keep it up. It is used in full sentence like: 'Way to go! You earned 40 BAT last month.' */
 "ntp.goodJob" = "Xuất sắc!";
@@ -1040,10 +1040,10 @@
 "ntp.hideSponsoredImages" = "Ẩn hình được tài trợ";
 
 /* The text description of image type which is being used NTP. The text inside the square brackets should be translated and is a link */
-"ntp.imageTypeSelectionDescription" = "Hình ảnh được tài trợ là hình nền có thương hiệu xuất hiện trong các thẻ mới mở trong trình duyệt. Bật Hình ảnh được tài trợ hỗ trợ sứ mệnh của Crux. [Tìm hiểu thêm](#learn-more)";
+"ntp.imageTypeSelectionDescription" = "Hình ảnh được tài trợ là hình nền có thương hiệu xuất hiện trong các thẻ mới mở trong trình duyệt. Bật Hình ảnh được tài trợ hỗ trợ sứ mệnh của Brave. [Tìm hiểu thêm](#learn-more)";
 
 /* No comment provided by engineer. */
-"ntp.learnMoreAboutRewards" = "Tìm hiểu thêm về Phần thưởng Crux";
+"ntp.learnMoreAboutRewards" = "Tìm hiểu thêm về Phần thưởng Brave";
 
 /* No comment provided by engineer. */
 "ntp.learnMoreAboutSI" = "Tìm hiểu thêm về hình ảnh được tài trợ";
@@ -1094,10 +1094,10 @@
 "OBAdsOptInMessageJapan" = "Thu thập điểm và thưởng cho các nhà sáng tạo có nội dung tuyệt vời khi bạn duyệt web.";
 
 /* Title when opting into brave Ads when region becomes available */
-"OBAdsOptInTitle" = "Xin giới thiệu Quảng cáo Crux!";
+"OBAdsOptInTitle" = "Xin giới thiệu Quảng cáo Brave!";
 
 /* Title for ads onboarding screen */
-"OBAdsTitle" = "Crux sẽ hiển thị quảng cáo đầu tiên của bạn trong";
+"OBAdsTitle" = "Brave sẽ hiển thị quảng cáo đầu tiên của bạn trong";
 
 /* Title for when the user completes onboarding */
 "OBCompleteTitle" = "Bạn đã sẵn sàng.";
@@ -1117,14 +1117,14 @@
 /* Button to finish onboarding and start using the app. */
 "OBFinishButton" = "Bắt đầu duyệt";
 
-/* Button to join Crux Rewards. */
+/* Button to join Brave Rewards. */
 "OBJoinButton" = "Tham gia";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentClipboardPermission" = "Cho phép Crux kiểm tra clipboard của tôi để tìm mã giới thiệu phù hợp";
+"OBPrivacyConsentClipboardPermission" = "Cho phép Brave kiểm tra clipboard của tôi để tìm mã giới thiệu phù hợp";
 
 /* No comment provided by engineer. */
-"OBPrivacyConsentDetail" = "Bạn có thể đã tải xuống Crux để hỗ trợ người giới thiệu của bạn. Để biết ai là người giới thiệu bạn, Crux sẽ thực hiện kiểm tra một lần clipboard của bạn để tìm mã giới thiệu trùng khớp. Việc kiểm tra này chỉ giới hạn ở nội dung mã và không có dữ liệu cá nhân nào khác được truyền đi. Nếu bạn chọn từ chối, người giới thiệu của bạn sẽ không nhận được phần thưởng từ Crux.";
+"OBPrivacyConsentDetail" = "Bạn có thể đã tải xuống Brave để hỗ trợ người giới thiệu của bạn. Để biết ai là người giới thiệu bạn, Brave sẽ thực hiện kiểm tra một lần clipboard của bạn để tìm mã giới thiệu trùng khớp. Việc kiểm tra này chỉ giới hạn ở nội dung mã và không có dữ liệu cá nhân nào khác được truyền đi. Nếu bạn chọn từ chối, người giới thiệu của bạn sẽ không nhận được phần thưởng từ Brave.";
 
 /* No comment provided by engineer. */
 "OBPrivacyConsentNoButton" = "Không cho phép bước kiểm tra này";
@@ -1145,10 +1145,10 @@
 "OBRewardsAgreementDetailsAnd" = "và";
 
 /* Title for rewards agreement onboarding screen */
-"OBRewardsAgreementTitle" = "Phần thưởng Crux";
+"OBRewardsAgreementTitle" = "Phần thưởng Brave";
 
 /* Detail text for rewards onboarding screen */
-"OBRewardsDetail" = "Chọn hiển thị Quảng cáo riêng tư Crux góp phần hỗ trợ các nhà xuất bản và nhà sáng tạo nội dung khi quảng cáo được xem.";
+"OBRewardsDetail" = "Chọn hiển thị Quảng cáo riêng tư Brave góp phần hỗ trợ các nhà xuất bản và nhà sáng tạo nội dung khi quảng cáo được xem.";
 
 /* Detail text for rewards onboarding screen */
 "OBRewardsDetailInAdRegion" = "Nhận được mã thông báo và thưởng cho người sáng tạo có nội dung tuyệt vời khi bạn duyệt web.";
@@ -1157,7 +1157,7 @@
 "OBRewardsPrivacyPolicyDetailLink" = "Chính sách quyền riêng tư";
 
 /* Title for rewards onboarding screen */
-"OBRewardsTitle" = "Phần thưởng Crux";
+"OBRewardsTitle" = "Phần thưởng Brave";
 
 /* Save button to save current selection */
 "OBSaveButton" = "Lưu";
@@ -1166,34 +1166,34 @@
 "OBSearchEngineDetail" = "Chọn công cụ tìm kiếm mặc định của bạn";
 
 /* Title for search engine onboarding screen */
-"OBSearchEngineTitle" = "Chào mừng bạn đến với Trình duyệt Crux";
+"OBSearchEngineTitle" = "Chào mừng bạn đến với Trình duyệt Brave";
 
 /* Detail text for shields onboarding screen */
 "OBShieldsDetail" = "Chặn các trình theo dõi xâm phạm quyền riêng tư để bạn có thể duyệt web mà không bị theo dõi";
 
 /* Title for shields onboarding screen */
-"OBShieldsTitle" = "Lá chắn Crux";
+"OBShieldsTitle" = "Lá chắn Brave";
 
-/* Button to show the Crux Rewards Ads. */
+/* Button to show the Brave Rewards Ads. */
 "OBShowMeButton" = "Hiển thị cho tôi";
 
-/* Button to show Crux Rewards. */
+/* Button to show Brave Rewards. */
 "OBTurnOnButton" = "Bắt đầu";
 
 /* Button text to let users know they can use the vpn on all their devices */
 "onboarding.linkReceiptButton" = "Liên kết gói đăng ký VPN của bạn";
 
 /* Popup description to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptDescription" = "Gói đăng ký Crux VPN của bạn có thể bảo vệ tối đa 10 thiết bị, trên Android, iOS và máy tính. Chỉ cần liên kết gói đăng ký App Store với tài khoản Crux của bạn.";
+"onboarding.linkReceiptDescription" = "Gói đăng ký Brave VPN của bạn có thể bảo vệ tối đa 10 thiết bị, trên Android, iOS và máy tính. Chỉ cần liên kết gói đăng ký App Store với tài khoản Brave của bạn.";
 
 /* Popup title to let users know they can use the vpn on all their devices */
-"onboarding.linkReceiptTitle" = "Mở rộng bảo vệ Tường lửa Crux + VPN của bạn";
+"onboarding.linkReceiptTitle" = "Mở rộng bảo vệ Tường lửa Brave + VPN của bạn";
 
 /* Description for the NTP pop-over that describes the tracking information on NTP */
 "onboarding.ntpOnboardingPopOverTrackerDescription" = "Khi chặn trình theo dõi & quảng cáo, các trang web sử dụng ít dữ liệu hơn và tải nhanh hơn nhiều.";
 
 /* Description for the Omnibox (URL Bar) pop-over that describes faster load times. */
-"onboarding.omniboxOnboardingPopOverDescription" = "Sự khác biệt Crux mang lại:\nKhông quảng cáo. Không trình theo dõi. Tải trang nhanh hơn nhiều.";
+"onboarding.omniboxOnboardingPopOverDescription" = "Sự khác biệt Brave mang lại:\nKhông quảng cáo. Không trình theo dõi. Tải trang nhanh hơn nhiều.";
 
 /* Title for the Omnibox (URL Bar) pop-over that describes faster load times. */
 "onboarding.omniboxOnboardingPopOverTitle" = "Nhập tên trang web hoặc URL";
@@ -1210,8 +1210,8 @@
 /* Context menu item for opening all folder bookmarks */
 "OpenAllBookmarks" = "Mở tất cả (%i)";
 
-/* Button title for opening the Crux Rewards panel to settings */
-"OpenBraveRewardsSettings" = "Mở cài đặt Phần thưởng Crux";
+/* Button title for opening the Brave Rewards panel to settings */
+"OpenBraveRewardsSettings" = "Mở cài đặt Phần thưởng Brave";
 
 /* Error description when there is an error while navigating to Files App */
 "OpenDownloadsFolderErrorDescription" = "Đã xảy ra lỗi không xác định khi mở thư mục Tải xuống trong ứng dụng Tệp.";
@@ -1274,13 +1274,13 @@
 "opentabs.noSyncChainPlaceHolderViewDescription" = "Để bắt đầu, hãy thiết lập chuỗi đồng bộ hóa và bật tùy chọn \"Thẻ đang mở\" trong phần Cài đặt đồng bộ hóa.";
 
 /* The additional description of the view describing tab syncing should be enabled. */
-"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "Quản lý nội dung Crux đồng bộ hóa trong phần Cài đặt.";
+"opentabs.noSyncSessionPlaceHolderViewAdditionalDescription" = "Quản lý nội dung Brave đồng bộ hóa trong phần Cài đặt.";
 
 /* The description of the view describing no other sessions are active in sync. */
 "opentabs.noSyncSessionPlaceHolderViewDescription" = "Không có phiên hoạt động nào từ các thiết bị khác của bạn để hiển thị.";
 
 /* The title of the view showing no synced sessions */
-"opentabs.noSyncSessionPlaceHolderViewTitle" = "Không gian này hiển thị các thẻ Crux mở trên các thiết bị khác";
+"opentabs.noSyncSessionPlaceHolderViewTitle" = "Không gian này hiển thị các thẻ Brave mở trên các thiết bị khác";
 
 /* The title for the action to hide open session with all tabs */
 "opentabs.openSessionHideAllActionTitle" = "Ẩn ngay bây giờ";
@@ -1351,10 +1351,10 @@
 /* Button title to open a website. */
 "OpenWebsite" = "Mở trang web";
 
-/* Crux News Item Menu title */
+/* Brave News Item Menu title */
 "optionsMenu.braveNewsItemTitle" = "Tin tức";
 
-/* Crux News Item Menu title */
+/* Brave News Item Menu title */
 "optionsMenu.bravePlaylistItemTitle" = "Danh sách phát";
 
 /* Section name for other privacy settings */
@@ -1366,10 +1366,10 @@
 /* A button to proceed with the rest of the user onboarding after they see the P3A introduction. It means to continue browsing or continue with the rest of the onboarding */
 "p3a.continue" = "Tiếp tục";
 
-/* A subtitle shown on the setting that toggles analytics on Crux. */
-"p3a.settingSubtitle" = "Những phản hồi riêng tư này giúp Crux ước tính mức sử dụng tổng thể của một số tính năng nhất định và cải thiện các tính năng này cho bạn.";
+/* A subtitle shown on the setting that toggles analytics on Brave. */
+"p3a.settingSubtitle" = "Những phản hồi riêng tư này giúp Brave ước tính mức sử dụng tổng thể của một số tính năng nhất định và cải thiện các tính năng này cho bạn.";
 
-/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Crux. */
+/* The title for the setting that will allow a user to toggle sending privacy preserving analytics to Brave. */
 "p3a.settingTitle" = "Cho phép Phân tích Sản phẩm bảo vệ quyền riêng tư (P3A)";
 
 /* No comment provided by engineer. */
@@ -1427,7 +1427,7 @@
 "PersistentPrivateBrowsing" = "Duyệt web riêng tư xuyên suốt";
 
 /* Persistent private browsing alert message to existing users */
-"PersistentPrivateBrowsingAlertMessage" = "Cho phép Crux khôi phục các thẻ duyệt riêng tư, ngay cả khi bạn đóng / mở lại ứng dụng";
+"PersistentPrivateBrowsingAlertMessage" = "Cho phép Brave khôi phục các thẻ duyệt riêng tư, ngay cả khi bạn đóng / mở lại ứng dụng";
 
 /* Persistent private browsing alert title to existing users */
 "PersistentPrivateBrowsingAlertTitle" = "Khôi phục Thẻ riêng tư";
@@ -1442,7 +1442,7 @@
 "playList.addToPlayListAlertDescription" = "Bạn có muốn thêm video này vào danh sách phát của mình?";
 
 /* Alert Title for adding videos to playlist */
-"playList.addToPlayListAlertTitle" = "Thêm vào Danh sách phát Crux";
+"playList.addToPlayListAlertTitle" = "Thêm vào Danh sách phát Brave";
 
 /* The title of the screen in CarPlay that contains all the audio/playback options */
 "playlist.carplayOptionsScreenTitle" = "Tùy chọn phát";
@@ -1463,7 +1463,7 @@
 "playlist.carplaySettingsSectionTitle" = "Cài đặt";
 
 /* The title of the playlist when in Carplay mode */
-"playlist.carplayTitle" = "Danh sách phát Crux";
+"playlist.carplayTitle" = "Danh sách phát Brave";
 
 /* Title for changing the folder of the current media playlist item */
 "playList.changeFoldersButtonTitle" = "Đổi Danh sách phát";
@@ -1478,7 +1478,7 @@
 "playList.loadResourcesErrorAlertDescription" = "Có vấn đề khi tải tài nguyên!";
 
 /* Detail Text when there are no items in the playlist */
-"playList.noItemLabelDetailLabel" = "Bạn có thể thêm các mục vào Danh sách phát Crux của mình bên trong trình duyệt";
+"playList.noItemLabelDetailLabel" = "Bạn có thể thêm các mục vào Danh sách phát Brave của mình bên trong trình duyệt";
 
 /* Text when there are no items in the playlist */
 "playList.noItemLabelTitle" = "Không có mục nào";
@@ -1583,7 +1583,7 @@
 "playList.undoRemoveButtonTitle" = "Hoàn tác";
 
 /* Footer for option to disable URL-Bar button */
-"playlist.urlBarButtonOptionFooter" = "Thêm nút danh sách phát bên cạnh thanh địa chỉ trong trình duyệt Crux. Nút này cho phép bạn nhanh chóng mở Danh sách phát hay thêm hoặc xóa tệp đa phương tiện.";
+"playlist.urlBarButtonOptionFooter" = "Thêm nút danh sách phát bên cạnh thanh địa chỉ trong trình duyệt Brave. Nút này cho phép bạn nhanh chóng mở Danh sách phát hay thêm hoặc xóa tệp đa phương tiện.";
 
 /* Title for option to disable URL-Bar button */
 "playlist.urlBarButtonOptionTitle" = "Bật nút truy cập nhanh";
@@ -1621,7 +1621,7 @@
 /* Header text, under it we show items blocked by our ad blocker. 'All  time' sentence context is like 'All time items blocked by our ad blocker. */
 "privacyHub.allTimeListsHeader" = "Từ trước đến nay";
 
-/* Title of a section to show total count of trackers blocked by Crux */
+/* Title of a section to show total count of trackers blocked by Brave */
 "privacyHub.allTimeListsTrackersView" = "Trình theo dõi & quảng cáo";
 
 /* Title of a section to show websites containing highest amount of trackers */
@@ -1645,10 +1645,10 @@
 /* Title under which we display a website on which there's the highest number of trackers or ads. */
 "privacyHub.allTimeWebsiteTitle" = "Trang web";
 
-/* Text for a button to display a list of all alerts caught by the Crux VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
+/* Text for a button to display a list of all alerts caught by the Brave VPN. VPN alert is a notificaion of what item has been blocked by the vpn, similar to a regular adblocker */
 "privacyHub.allVPNAlertsButtonText" = "Tất cả cảnh báo";
 
-/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Crux Shields', 'Blocked by BraveVPN */
+/* Text which explain by what type of ad blocker a given resource was blocked. Context is like: 'Blocked by Brave Shields', 'Blocked by BraveVPN */
 "privacyHub.blockedBy" = "Đã chặn bởi";
 
 /* It says that a ad or tracker was blocked. Think of it in context of 'A tracker X was blocked' */
@@ -1672,8 +1672,8 @@
 /* Header text, under it we display blocked items from last week */
 "privacyHub.lastWeekHeader" = "Tuần trước";
 
-/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Crux Shields on 42 sites' */
-"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** đã bị chặn bởi Lá chắn Crux trên **%2$lld** trang web";
+/* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which tracker was blocked on how many websites, example usage: 'Google Analytics was blocked by Brave Shields on 42 sites' */
+"privacyHub.mostFrequentTrackerAndAdBody" = "**%1$@** đã bị chặn bởi Lá chắn Brave trên **%2$lld** trang web";
 
 /* Title under which we display a tracker which was most frequently detected by our ad blocking mechanism. */
 "privacyHub.mostFrequentTrackerAndAdTitle" = "Trình theo dõi & Quảng cáo thường gặp nhất";
@@ -1691,7 +1691,7 @@
 "privacyHub.notificationCalloutButtonText" = "Bật thông báo";
 
 /* Message of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
-"privacyHub.notificationMessage" = "Thông tin về việc Crux đã bảo vệ khi bạn trực tuyến thế nào trong tuần này.";
+"privacyHub.notificationMessage" = "Thông tin về việc Brave đã bảo vệ khi bạn trực tuyến thế nào trong tuần này.";
 
 /* Title of a notification we show to the user, on tapping it, the Privacy Hub screen will open. */
 "privacyHub.notificationTitle" = "Báo cáo Quyền riêng tư hằng tuần";
@@ -1705,7 +1705,7 @@
 /* Text of a disclaimer that explains how the data for generating privacy reprots is stored. */
 "privacyHub.privacyReportsDisclaimer" = "Dữ liệu của Trung tâm Quyền riêng tư được lưu cục bộ và không được gửi đi bất kỳ đâu.";
 
-/* Title of main privacy hub screen. This screen shows various stats caught by Crux's ad blockers. */
+/* Title of main privacy hub screen. This screen shows various stats caught by Brave's ad blockers. */
 "privacyHub.privacyReportsTitle" = "Trung tâm Quyền riêng tư";
 
 /* Do NOT localize asterisk('*') characters, they are used to make the text bold in the app. It says which website had the most tracker per visit, example usage: 'example.com had an average of 10 trackers & ads blocked per visit ' */
@@ -1714,22 +1714,22 @@
 /* Title of a website that contained the most trackers per visit. */
 "privacyHub.riskiestWebsiteTitle" = "Trang web có nhiều trình theo dõi nhất";
 
-/* This text explains a setting that lets Crux monitor blocked network requests */
+/* This text explains a setting that lets Brave monitor blocked network requests */
 "privacyHub.settingsEnableShieldsFooter" = "Trung tâm Quyền riêng tư hiển thị số lượng những gì Lá chắn đã chặn. Cài đặt sẽ không ảnh hưởng đến bộ đếm Lá chắn trên thẻ mới. Dữ liệu Lá chắn không được tính trong cửa sổ riêng tư.";
 
-/* Title of a setting that lets Crux monitor blocked network requests */
+/* Title of a setting that lets Brave monitor blocked network requests */
 "privacyHub.settingsEnableShieldsTitle" = "Hiển thị dữ liệu Lá chắn";
 
-/* This text explains a setting that lets Crux monitor blocked network requests captured by Crux VPN */
+/* This text explains a setting that lets Brave monitor blocked network requests captured by Brave VPN */
 "privacyHub.settingsEnableVPNAlertsFooter" = "Cài đặt chỉ áp dụng nếu bạn đã mua gói đăng ký VPN.";
 
-/* Title of a setting that lets Crux monitor blocked network requests captured by Crux VPN */
+/* Title of a setting that lets Brave monitor blocked network requests captured by Brave VPN */
 "privacyHub.settingsEnableVPNAlertsTitle" = "Hiển thị cảnh báo VPN";
 
 /* This text explains what the button to clear datain the Privacy Hub is for. */
 "privacyHub.settingsSlearDataFooter" = "Đặt lại số lượng mọi thứ Lá chắn đã chặn.";
 
-/* Button that lets user clear all blocked requests and vpn alerts data that Crux captured for them. */
+/* Button that lets user clear all blocked requests and vpn alerts data that Brave captured for them. */
 "privacyHub.settingsSlearDataTitle" = "Xóa dữ liệu Lá chắn";
 
 /* This label says shields, as a source of by what a resource was blocked. Think of it in context of 'Blocked by Shields' */
@@ -1757,15 +1757,15 @@
 "privacyHub.vpnAlertRegularTrackerTypeSingular" = "Trình theo dõi hoặc quảng cáo";
 
 /* Section title, this section displays vpn alerts: items which the vpn managed to block on users behalf. */
-"privacyHub.vpnAlertsHeader" = "Tường lửa Crux + Cảnh báo VPN";
+"privacyHub.vpnAlertsHeader" = "Tường lửa Brave + Cảnh báo VPN";
 
-/* This label says about Crux VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
+/* This label says about Brave VPN, as a source of by what the resource was blocked by. Think of it in context of 'Blocked by VPN' */
 "privacyHub.vpnLabel" = "Tường lửa + VPN";
 
 /* It shows a total count of items blocked by our VPN shields */
 "privacyHub.vpvnAlertsTotalCount" = "Tổng số";
 
-/* Show Crux Browser Privacy Policy page from the Privacy section in the settings. */
+/* Show Brave Browser Privacy Policy page from the Privacy section in the settings. */
 "PrivacyPolicy" = "Chính sách quyền riêng tư";
 
 /* Private button title */
@@ -1781,10 +1781,10 @@
 "PrivateBrowsingOnlyWarning" = "Chế độ Chỉ duyệt riêng tư sẽ đóng tất cả thẻ hiện tại của bạn và đăng xuất bạn ra khỏi tất cả các trang web.";
 
 /* Private tab details */
-"PrivateTabBody" = "Các Thẻ riêng tư không được lưu trong Crux, nhưng điều đó không đồng nghĩa với việc làm bạn ẩn danh trong môi trường trực tuyến. Các trang web bạn truy cập trong thẻ riêng tư sẽ không hiển thị trong lịch sử của bạn và cookie của chúng luôn biến mất khi bạn đóng trang — không có dấu vết nào của chúng còn sót lại trong Crux. Tuy nhiên, thông tin tải xuống sẽ được lưu.\nNhà mạng di động của bạn (hoặc chủ sở hữu mạng Wi-Fi hoặc VPN mà bạn kết nối) có thể xem bạn truy cập trang web nào và các trang web đó sẽ biết địa chỉ IP công khai của bạn, ngay cả trong các Thẻ riêng tư.";
+"PrivateTabBody" = "Các Thẻ riêng tư không được lưu trong Brave, nhưng điều đó không đồng nghĩa với việc làm bạn ẩn danh trong môi trường trực tuyến. Các trang web bạn truy cập trong thẻ riêng tư sẽ không hiển thị trong lịch sử của bạn và cookie của chúng luôn biến mất khi bạn đóng trang — không có dấu vết nào của chúng còn sót lại trong Brave. Tuy nhiên, thông tin tải xuống sẽ được lưu.\nNhà mạng di động của bạn (hoặc chủ sở hữu mạng Wi-Fi hoặc VPN mà bạn kết nối) có thể xem bạn truy cập trang web nào và các trang web đó sẽ biết địa chỉ IP công khai của bạn, ngay cả trong các Thẻ riêng tư.";
 
 /* Private tab detail text */
-"PrivateTabDetails" = "Sử dụng Thẻ riêng tư chỉ thay đổi những gì Crux thực hiện trên thiết bị của bạn, không thay đổi hành vi của bất kỳ ai khác.\n\nCác trang web luôn biết địa chỉ IP của bạn khi bạn truy cập. Từ đó, họ thường có thể đoán sơ bộ vị trí của bạn — thường là thành phố của bạn. Đôi khi, thông tin vị trí đó có thể cụ thể hơn nhiều. Các trang web cũng biết mọi thứ bạn chia sẻ với họ, chẳng hạn như các cụm từ tìm kiếm. Nếu bạn đăng nhập vào một trang web, họ sẽ biết bạn là chủ sở hữu của tài khoản đó. Bạn vẫn sẽ bị đăng xuất khi đóng Thẻ riêng tư vì Crux sẽ xóa cookie có tác dụng giúp bạn duy trì trạng thái đăng nhập.\n\nBất kỳ ai kết nối bạn với Internet (ISP của bạn) đều có thể thấy mọi hoạt động mạng của bạn. Thông thường, đó sẽ là nhà mạng di động của bạn. Nếu bạn kết nối với mạng Wi-Fi, đó là chủ sở hữu của mạng đó và nếu bạn đang sử dụng VPN, thì đó là bên điều hành VPN đó. ISP của bạn có thể thấy những đó là trang web nào ngay khi bạn truy cập. Nếu các trang web đó sử dụng HTTPS, họ chỉ có thể phỏng đoán có căn cứ về những gì bạn làm trên các trang web đó. Nhưng nếu một trang web chỉ sử dụng HTTP thì ISP của bạn có thể thấy mọi thứ: các cụm từ tìm kiếm của bạn, những trang bạn đọc và những liên kết bạn theo dõi.\n\nNếu một nhà tuyển dụng quản lý thiết bị của bạn, họ cũng có thể theo dõi những gì bạn làm với thiết bị đó. Sử dụng Thẻ riêng tư có lẽ sẽ không ngăn họ biết những trang web bạn đã truy cập. Một người khác có quyền truy cập vào thiết bị của bạn cũng có thể đã cài đặt phần mềm theo dõi hoạt động của bạn và Thẻ riêng tư cũng sẽ không bảo vệ bạn khỏi điều này.";
+"PrivateTabDetails" = "Sử dụng Thẻ riêng tư chỉ thay đổi những gì Brave thực hiện trên thiết bị của bạn, không thay đổi hành vi của bất kỳ ai khác.\n\nCác trang web luôn biết địa chỉ IP của bạn khi bạn truy cập. Từ đó, họ thường có thể đoán sơ bộ vị trí của bạn — thường là thành phố của bạn. Đôi khi, thông tin vị trí đó có thể cụ thể hơn nhiều. Các trang web cũng biết mọi thứ bạn chia sẻ với họ, chẳng hạn như các cụm từ tìm kiếm. Nếu bạn đăng nhập vào một trang web, họ sẽ biết bạn là chủ sở hữu của tài khoản đó. Bạn vẫn sẽ bị đăng xuất khi đóng Thẻ riêng tư vì Brave sẽ xóa cookie có tác dụng giúp bạn duy trì trạng thái đăng nhập.\n\nBất kỳ ai kết nối bạn với Internet (ISP của bạn) đều có thể thấy mọi hoạt động mạng của bạn. Thông thường, đó sẽ là nhà mạng di động của bạn. Nếu bạn kết nối với mạng Wi-Fi, đó là chủ sở hữu của mạng đó và nếu bạn đang sử dụng VPN, thì đó là bên điều hành VPN đó. ISP của bạn có thể thấy những đó là trang web nào ngay khi bạn truy cập. Nếu các trang web đó sử dụng HTTPS, họ chỉ có thể phỏng đoán có căn cứ về những gì bạn làm trên các trang web đó. Nhưng nếu một trang web chỉ sử dụng HTTP thì ISP của bạn có thể thấy mọi thứ: các cụm từ tìm kiếm của bạn, những trang bạn đọc và những liên kết bạn theo dõi.\n\nNếu một nhà tuyển dụng quản lý thiết bị của bạn, họ cũng có thể theo dõi những gì bạn làm với thiết bị đó. Sử dụng Thẻ riêng tư có lẽ sẽ không ngăn họ biết những trang web bạn đã truy cập. Một người khác có quyền truy cập vào thiết bị của bạn cũng có thể đã cài đặt phần mềm theo dõi hoạt động của bạn và Thẻ riêng tư cũng sẽ không bảo vệ bạn khỏi điều này.";
 
 /* Private tab information link */
 "PrivateTabLink" = "Tìm hiểu về Thẻ riêng tư.";
@@ -1834,8 +1834,8 @@
 /* Accessibility text for an icon button which will translate the current page in QuickView mode. */
 "quickview.translate.accessibility.label" = "Bật tính năng Dịch";
 
-/* Open the App Store to rate Crux. */
-"RateBrave" = "Đánh giá Crux";
+/* Open the App Store to rate Brave. */
+"RateBrave" = "Đánh giá Brave";
 
 /* Accessibility label for button increasing font size in display settings of reader mode */
 "ReaderModeBiggerFontButtonAccessibilityLabel" = "Tăng kích thước chữ";
@@ -1864,13 +1864,13 @@
 /* Accessibility hint for the font type buttons in reader mode display settings */
 "ReaderModeFontTypeButtonAccessibilityHint" = "Đổi loại phông chữ.";
 
-/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Crux reader mode from another app. */
+/* Message displayed when the reader mode page is loading. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModeLoadingContentDisplayText" = "Đang tải nội dung…";
 
-/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
+/* Link for going to the non-reader page when the reader view could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModeLoadOriginalLinkText" = "Tải trang gốc";
 
-/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Crux reader mode from another app. */
+/* Message displayed when the reader mode page could not be loaded. This message will appear only when sharing to Brave reader mode from another app. */
 "ReaderModePageCantShowDisplayText" = "Không thể hiển thị trang ở Giao diện chế độ đọc.";
 
 /* Title of a bar that show up when you enter reader mode. */
@@ -2000,40 +2000,40 @@
 "RestoreTabNegativeButtonTitle" = "No";
 
 /* Restore Tabs Prompt Description */
-"RestoreTabOnCrashAlertMessage" = "Thật không may, Crux bị lỗi đóng đột ngột hoặc không được đóng đúng cách.\nKhôi phục các thẻ?";
+"RestoreTabOnCrashAlertMessage" = "Thật không may, Brave bị lỗi đóng đột ngột hoặc không được đóng đúng cách.\nKhôi phục các thẻ?";
 
 /* Restore Tabs Prompt Title */
-"RestoreTabOnCrashAlertTitle" = "Crux đóng đột ngột.";
+"RestoreTabOnCrashAlertTitle" = "Brave đóng đột ngột.";
 
-/* Displayed when Crux Rewards is disabled */
-"rewards.disabledBody" = "Bật để góp phần hỗ trợ Crux và cộng đồng BAT.";
+/* Displayed when Brave Rewards is disabled */
+"rewards.disabledBody" = "Bật để góp phần hỗ trợ Brave và cộng đồng BAT.";
 
 /* Displayed in the status container when rewards is disabled */
-"rewards.disabledStatusBody" = "Sử dụng Phần thưởng Crux góp phần hỗ trợ Crux và cộng đồng BAT.";
+"rewards.disabledStatusBody" = "Sử dụng Phần thưởng Brave góp phần hỗ trợ Brave và cộng đồng BAT.";
 
-/* Displayed when Crux Rewards is enabled */
-"rewards.enabledBody" = "Bạn đang góp phần hỗ trợ Crux và cộng đồng BAT.";
+/* Displayed when Brave Rewards is enabled */
+"rewards.enabledBody" = "Bạn đang góp phần hỗ trợ Brave và cộng đồng BAT.";
 
 /* Displayed in the status container when rewards is enabled but you're not currently supporting any publishers (0 AC count) */
-"rewards.enabledStatusBody" = "Cảm ơn bạn vì đã góp phần hỗ trợ Crux và cộng đồng BAT!";
+"rewards.enabledStatusBody" = "Cảm ơn bạn vì đã góp phần hỗ trợ Brave và cộng đồng BAT!";
 
-/* Message of a confirmation dialog shown before resetting Crux Rewards */
-"rewards.settingsResetConfirmationMessage" = "Bằng cách đặt lại, hồ sơ Phần thưởng Crux hiện tại của bạn sẽ bị xóa và Phần thưởng Crux sẽ không còn được bật nữa.";
+/* Message of a confirmation dialog shown before resetting Brave Rewards */
+"rewards.settingsResetConfirmationMessage" = "Bằng cách đặt lại, hồ sơ Phần thưởng Brave hiện tại của bạn sẽ bị xóa và Phần thưởng Brave sẽ không còn được bật nữa.";
 
-/* Title of a confirmation dialog shown before resetting Crux Rewards */
-"rewards.settingsResetConfirmationTitle" = "Đặt lại Phần thưởng Crux";
+/* Title of a confirmation dialog shown before resetting Brave Rewards */
+"rewards.settingsResetConfirmationTitle" = "Đặt lại Phần thưởng Brave";
 
-/* Title of a button that resets the user's Crux Rewards profile */
+/* Title of a button that resets the user's Brave Rewards profile */
 "rewards.settingsResetTitle" = "Đặt lại";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleMessage" = "Góp phần hỗ trợ Crux và cộng đồng BAT bằng cách bật Phần thưởng Crux và xem Quảng cáo Crux.";
+"rewards.settingsToggleMessage" = "Góp phần hỗ trợ Brave và cộng đồng BAT bằng cách bật Phần thưởng Brave và xem Quảng cáo Brave.";
 
 /* No comment provided by engineer. */
-"rewards.settingsToggleTitle" = "Kích hoạt Phần thưởng của Crux";
+"rewards.settingsToggleTitle" = "Kích hoạt Phần thưởng của Brave";
 
 /* Displayed under verified publishers */
-"rewards.supportingPublisher" = "Nhà sáng tạo nội dung này đã được xác minh với Nhà sáng tạo Crux";
+"rewards.supportingPublisher" = "Nhà sáng tạo nội dung này đã được xác minh với Nhà sáng tạo Brave";
 
 /* Displayed next to a number representing the total number of publishers supported */
 "rewards.totalSupportedCount" = "Số nhà sáng tạo nội dung bạn góp phần hỗ trợ tháng này.";
@@ -2060,7 +2060,7 @@
 "RewardsInternalsContributionAmount" = "Khoản tiền đóng góp";
 
 /* No comment provided by engineer. */
-"RewardsInternalsContributionProcessorBraveTokens" = "Mã thông báo Crux";
+"RewardsInternalsContributionProcessorBraveTokens" = "Mã thông báo Brave";
 
 /* No comment provided by engineer. */
 "RewardsInternalsContributionProcessorNone" = "Không";
@@ -2182,7 +2182,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsShare" = "Chia sẻ";
 
-/* 'Rewards' as in 'Crux Rewards' */
+/* 'Rewards' as in 'Brave Rewards' */
 "RewardsInternalsShareInternalsTitle" = "Chia sẻ thông tin Phần thưởng";
 
 /* No comment provided by engineer. */
@@ -2200,7 +2200,7 @@
 /* No comment provided by engineer. */
 "RewardsInternalsSupported" = "Hỗ trợ";
 
-/* 'Rewards' as in 'Crux Rewards' */
+/* 'Rewards' as in 'Brave Rewards' */
 "RewardsInternalsTitle" = "Thông tin Phần thưởng";
 
 /* No comment provided by engineer. */
@@ -2321,24 +2321,24 @@
 "searchSuggestionsSubtitle" = "Bạn có muốn bật Gợi ý tìm kiếm?";
 
 /* Title of an action that allows user to perform a one-click web search for selected text */
-"SearchWithBrave" = "Tìm kiếm với Crux";
+"SearchWithBrave" = "Tìm kiếm với Brave";
 
 /* No comment provided by engineer. */
 "sendButtonTitle" = "Gửi";
 
 /* Message displayed in the crash dialog above the buttons used to select when sending reports */
-"SendCrashReportAlertMessage" = "Gửi báo cáo lỗi đóng đột ngột để Crux khắc phục?";
+"SendCrashReportAlertMessage" = "Gửi báo cáo lỗi đóng đột ngột để Brave khắc phục?";
 
 /* Title for prompt displayed to user after the app crashes */
-"SendCrashReportAlertTitle" = "Ôi! Crux đã bị lỗi đóng đột ngột";
+"SendCrashReportAlertTitle" = "Ôi! Brave đã bị lỗi đóng đột ngột";
 
 /* Used as a button label for crash dialog prompt */
 "SendReportButtonTitle" = "Gửi báo cáo";
 
-/* A callout that explains how to set Crux as the default browser. This is a markdown string, the ** is for bold. */
-"setDefaultBrowserCalloutTitle" = "**Đặt Crux làm trình duyệt mặc định của bạn và chặn quảng cáo trên mọi trang web bạn truy cập.** Nhấn vào đây để mở Cài đặt và đặt Crux làm mặc định.";
+/* A callout that explains how to set Brave as the default browser. This is a markdown string, the ** is for bold. */
+"setDefaultBrowserCalloutTitle" = "**Đặt Brave làm trình duyệt mặc định của bạn và chặn quảng cáo trên mọi trang web bạn truy cập.** Nhấn vào đây để mở Cài đặt và đặt Brave làm mặc định.";
 
-/* Settings item to set the Crux as a default browser on the iOS device. */
+/* Settings item to set the Brave as a default browser on the iOS device. */
 "setDefaultBrowserSettingsCell" = "Đặt làm Trình duyệt mặc định";
 
 /* No comment provided by engineer. */
@@ -2360,7 +2360,7 @@
 "settings.autocloseTabsSetting" = "Đóng thẻ";
 
 /* Description of autoclose tabs feature. */
-"settings.autocloseTabsSettingFooter" = "Cho phép Crux tự động đóng thẻ không được xem gần đây.";
+"settings.autocloseTabsSettingFooter" = "Cho phép Brave tự động đóng thẻ không được xem gần đây.";
 
 /* Description beside the toggle for blocking YouTube distracting elements */
 "settings.blockYouTubeDistractingElementsDesc" = "Chặn các yếu tố gây mất tập trung trên YouTube";
@@ -2392,8 +2392,8 @@
 /* Setting title for 'Media' sections. Media section offerts various options to manipulate media playback */
 "settings.media.rootSetting" = "Truyền thông";
 
-/* A toggle label which lets the user always open YouTube urls in Crux */
-"settings.openYouTubeInBrave" = "Mở liên kết YouTube trong Crux";
+/* A toggle label which lets the user always open YouTube urls in Brave */
+"settings.openYouTubeInBrave" = "Mở liên kết YouTube trong Brave";
 
 /* No comment provided by engineer. */
 "settings.privacy.screenTimeSetting" = "Bật Thống kê thời gian";
@@ -2411,13 +2411,13 @@
 "settings.sendCrashReportsTitle" = "Gửi báo cáo sự cố";
 
 /* Description to explain the daily usage ping toggle */
-"settings.sendUsagePingDescription" = "Ping riêng tư này cho phép Crux ước tính người dùng đang hoạt động.";
+"settings.sendUsagePingDescription" = "Ping riêng tư này cho phép Brave ước tính người dùng đang hoạt động.";
 
 /* Title to explain the daily usage ping toggle */
-"settings.sendUsagePingTitle" = "Tự động gửi ping sử dụng hằng ngày đến Crux";
+"settings.sendUsagePingTitle" = "Tự động gửi ping sử dụng hằng ngày đến Brave";
 
 /* Markdown formatted description under the settings toggle that enables Sponsored Ads. %@ is replaced by a URL and should not be localized. */
-"settings.sponsoredAdsEnabledDescription" = "Hãy giúp hỗ trợ sứ mệnh của Crux trong việc xây dựng một Web độc lập, ưu tiên người dùng bằng Quảng cáo được tài trợ. Chúng tôi đo lường hiệu suất quảng cáo một cách riêng tư, không nhận dạng bạn. [Tìm hiểu thêm](%@)";
+"settings.sponsoredAdsEnabledDescription" = "Hãy giúp hỗ trợ sứ mệnh của Brave trong việc xây dựng một Web độc lập, ưu tiên người dùng bằng Quảng cáo được tài trợ. Chúng tôi đo lường hiệu suất quảng cáo một cách riêng tư, không nhận dạng bạn. [Tìm hiểu thêm](%@)";
 
 /* Title of the settings toggle that enables Sponsored Ads */
 "settings.sponsoredAdsEnabledTitle" = "Bật Quảng cáo được tài trợ";
@@ -2480,7 +2480,7 @@
 "shieldEducation.shareTheNewsTitle" = "Chia sẻ tin tức";
 
 /* Subtitle for Shield Education Tracker Ad Warning */
-"shieldEducation.trackerAdWarningSubTitle" = "Lá chắn Crux vừa bảo vệ quyền riêng tư trực tuyến của bạn.";
+"shieldEducation.trackerAdWarningSubTitle" = "Lá chắn Brave vừa bảo vệ quyền riêng tư trực tuyến của bạn.";
 
 /* Subtitle for Shield Education Tracker Count Share */
 "shieldEducation.trackerCountShareSubtitle" = "Xin chúc mừng. Người đặc biệt.";
@@ -2494,8 +2494,8 @@
 /* Title for Shield Education Tracker Video Ad Block */
 "shieldEducation.videoAdBlockTitle" = "Các quảng cáo đã bị chặn trong khi bạn xem video trên trang web này.";
 
-/* Title for the Crux Wallet shortcut. Crux Wallet is the name of a product and should not be translated */
-"shortcut.braveWallet" = "Ví Crux";
+/* Title for the Brave Wallet shortcut. Brave Wallet is the name of a product and should not be translated */
+"shortcut.braveWallet" = "Ví Brave";
 
 /* Title for the private tab shortcut. */
 "shortcut.privateTab" = "Thẻ Riêng tư";
@@ -2516,7 +2516,7 @@
 "ShortcutItemTitleQRCode" = "Quét mã QR";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeBraveNewsDescription" = "Mở Tin tức Crux và xem các tin tức hàng đầu của hôm nay";
+"shortcuts.activityTypeBraveNewsDescription" = "Mở Tin tức Brave và xem các tin tức hàng đầu của hôm nay";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeClearHistoryDescription" = "Mở trình duyệt trong thẻ mới và xóa tất cả dữ liệu lịch sử của trình duyệt riêng tư";
@@ -2525,7 +2525,7 @@
 "shortcuts.activityTypeClearHistorySuggestedPhrase" = "Xóa lịch sử trình duyệt";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeClearHistoryTitle" = "Xóa lịch sử duyệt Crux";
+"shortcuts.activityTypeClearHistoryTitle" = "Xóa lịch sử duyệt Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeEnableVPNDescription" = "Mở trình duyệt trong thẻ mới và bật VPN";
@@ -2534,7 +2534,7 @@
 "shortcuts.activityTypeEnableVPNSuggestedPhrase" = "Bật VPN";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeEnableVPNTitle" = "Mở trình duyệt Crux và bật VPN";
+"shortcuts.activityTypeEnableVPNTitle" = "Mở trình duyệt Brave và bật VPN";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeNewPrivateTabSuggestedPhrase" = "Mở thẻ riêng tư mới";
@@ -2555,13 +2555,13 @@
 "shortcuts.activityTypeOpenBookmarksSuggestedPhrase" = "Mở dấu trang";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBookmarksTitle" = "Mở Dấu trang của trình duyệt Crux";
+"shortcuts.activityTypeOpenBookmarksTitle" = "Mở Dấu trang của trình duyệt Brave";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveNewsTitle" = "Mở Tin tức Crux";
+"shortcuts.activityTypeOpenBraveNewsTitle" = "Mở Tin tức Brave";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "Mở Tin tức Crux";
+"shortcuts.activityTypeOpenBraveTodaySuggestedPhrase" = "Mở Tin tức Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenHistoryListDescription" = "Mở màn hình Lịch sử trình duyệt";
@@ -2570,7 +2570,7 @@
 "shortcuts.activityTypeOpenHistoryListSuggestedPhrase" = "Mở lịch sử trình duyệt";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenHistoryListTitle" = "Mở lịch sử trình duyệt Crux";
+"shortcuts.activityTypeOpenHistoryListTitle" = "Mở lịch sử trình duyệt Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenPlaylistDescription" = "Bắt đầu phát video của bạn trong Danh sách phát";
@@ -2582,7 +2582,7 @@
 "shortcuts.activityTypeOpenPlaylistTitle" = "Mở Danh sách phát";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeOpenSyncedTabsDescription" = "Mở các thẻ Crux đang mở trên các thiết bị khác";
+"shortcuts.activityTypeOpenSyncedTabsDescription" = "Mở các thẻ Brave đang mở trên các thiết bị khác";
 
 /* No comment provided by engineer. */
 "shortcuts.activityTypeOpenSyncedTabsSuggestedPhrase" = "Mở thẻ từ các thiết bị khác";
@@ -2591,7 +2591,7 @@
 "shortcuts.activityTypeOpenSyncedTabsTitle" = "Mở thẻ từ các thiết bị khác";
 
 /* No comment provided by engineer. */
-"shortcuts.activityTypeTabDescription" = "Bắt đầu tìm kiếm an toàn trên web với Crux";
+"shortcuts.activityTypeTabDescription" = "Bắt đầu tìm kiếm an toàn trên web với Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenBookmarkSuggestedPhrase" = "Mở trang web dấu trang";
@@ -2602,8 +2602,8 @@
 /* No comment provided by engineer. */
 "shortcuts.customIntentOpenWebsiteSuggestedPhrase" = "Mở trang web";
 
-/* Description for opening Crux Settings for altering Siri shortcut. */
-"shortcuts.shortcutOpenApplicationSettingsDescription" = "Tùy chọn này sẽ mở Cài đặt Crux. Để thay đổi nhiều tùy chọn Siri khác nhau, vui lòng chọn mục \"Siri & Tìm kiếm\" trên menu và tùy chỉnh các lựa chọn của bạn.";
+/* Description for opening Brave Settings for altering Siri shortcut. */
+"shortcuts.shortcutOpenApplicationSettingsDescription" = "Tùy chọn này sẽ mở Cài đặt Brave. Để thay đổi nhiều tùy chọn Siri khác nhau, vui lòng chọn mục \"Siri & Tìm kiếm\" trên menu và tùy chỉnh các lựa chọn của bạn.";
 
 /* Button title that open application settings */
 "shortcuts.shortcutOpenApplicationSettingsTitle" = "Mở Cài đặt";
@@ -2615,7 +2615,7 @@
 "shortcuts.shortcutSettingsClearBrowserHistoryTitle" = "Xóa lịch sử trình duyệt";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsEnableVPNDescription" = "Sử dụng Phím tắt để bật Crux VPN qua Siri - Trợ lý giọng nói";
+"shortcuts.shortcutSettingsEnableVPNDescription" = "Sử dụng Phím tắt để bật Brave VPN qua Siri - Trợ lý giọng nói";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsEnableVPNTitle" = "Bật VPN";
@@ -2626,11 +2626,11 @@
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenBookmarksTitle" = "Mở dấu trang";
 
-/* Description of Open Crux News Siri Shortcut in Settings Screen */
-"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Sử dụng Phím tắt để mở thẻ mới & hiển thị bảng tin Tin tức Crux qua Siri - Trợ lý giọng nói";
+/* Description of Open Brave News Siri Shortcut in Settings Screen */
+"shortcuts.shortcutSettingsOpenBraveNewsDescription" = "Sử dụng Phím tắt để mở thẻ mới & hiển thị bảng tin Tin tức Brave qua Siri - Trợ lý giọng nói";
 
 /* No comment provided by engineer. */
-"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "Mở Tin tức Crux";
+"shortcuts.shortcutSettingsOpenBraveNewsTitle" = "Mở Tin tức Brave";
 
 /* No comment provided by engineer. */
 "shortcuts.shortcutSettingsOpenHistoryListDescription" = "Sử dụng Phím tắt để mở màn hình lịch sử của trình duyệt qua Siri - Trợ lý giọng nói";
@@ -2693,10 +2693,10 @@
 "SiteAndShieldsSettings" = "Cài đặt Trang và Khiên";
 
 /* Title used when in warning pop-over when domain specific data save appears */
-"socialSharing.domainSpecificDataSavedTitle" = "Tôi tiết kiệm được dữ liệu mỗi ngày bằng cách duyệt web với Crux";
+"socialSharing.domainSpecificDataSavedTitle" = "Tôi tiết kiệm được dữ liệu mỗi ngày bằng cách duyệt web với Brave";
 
-/* Text used for social sharing together with Crux Shield values */
-"socialSharing.shareDescriptionTitle" = "Tôi tiết kiệm được dữ liệu mỗi ngày bằng cách duyệt web với Crux";
+/* Text used for social sharing together with Brave Shield values */
+"socialSharing.shareDescriptionTitle" = "Tôi tiết kiệm được dữ liệu mỗi ngày bằng cách duyệt web với Brave";
 
 /* Open search section of settings */
 "StandardTabSearch" = "Thẻ tiêu chuẩn";
@@ -2813,7 +2813,7 @@
 "sync.deleteAccount" = "Xóa tài khoản đồng bộ hóa";
 
 /* Part 1 Description for Alert used action Delete Sync Account. */
-"sync.deleteAccountAlertDescriptionPart1" = "Việc xóa tài khoản của bạn sẽ xóa dữ liệu được mã hóa của bạn khỏi máy chủ Crux và tắt Đồng bộ hóa trên tất cả các thiết bị được kết nối của bạn.";
+"sync.deleteAccountAlertDescriptionPart1" = "Việc xóa tài khoản của bạn sẽ xóa dữ liệu được mã hóa của bạn khỏi máy chủ Brave và tắt Đồng bộ hóa trên tất cả các thiết bị được kết nối của bạn.";
 
 /* Part 2 Description for Alert used action Delete Sync Account. */
 "sync.deleteAccountAlertDescriptionPart2" = "Tuy nhiên, việc xóa tài khoản Đồng bộ sẽ không xóa dữ liệu được lưu trữ cục bộ trên các thiết bị đó.";
@@ -2822,13 +2822,13 @@
 "sync.deleteAccountAlertTitle" = "Xóa tài khoản đồng bộ hóa";
 
 /* Sync Error Description */
-"sync.deprecatedVersionError" = "Có vẻ mã này được tạo trên thiết bị chạy phiên bản Crux cũ. Vui lòng cập nhật lên phiên bản Crux mới nhất trên thiết bị khác của bạn, sau đó tạo mã đồng bộ hóa mới.";
+"sync.deprecatedVersionError" = "Có vẻ mã này được tạo trên thiết bị chạy phiên bản Brave cũ. Vui lòng cập nhật lên phiên bản Brave mới nhất trên thiết bị khác của bạn, sau đó tạo mã đồng bộ hóa mới.";
 
 /* The message displayed in alert when a there is a problem with fetching devices */
 "sync.deviceFetchErrorAlertDescription" = "Đã xảy ra sự cố khi truy xuất thiết bị trong chuỗi đồng bộ hóa.";
 
 /* Message for alert when the user has restored their device from a backup */
-"sync.deviceRestoreDetectedMessage" = "Có vẻ như thiết bị của bạn đã được khôi phục từ bản sao lưu, điều này có thể ảnh hưởng đến Crux Sync. Để tiếp tục sử dụng Crux Sync, bạn nên đặt lại và tham gia lại chuỗi đồng bộ.";
+"sync.deviceRestoreDetectedMessage" = "Có vẻ như thiết bị của bạn đã được khôi phục từ bản sao lưu, điều này có thể ảnh hưởng đến Brave Sync. Để tiếp tục sử dụng Brave Sync, bạn nên đặt lại và tham gia lại chuỗi đồng bộ.";
 
 /* Title for alert when the user has restored their device from a backup */
 "sync.deviceRestoreDetectedTitle" = "Phát hiện khôi phục";
@@ -2918,7 +2918,7 @@
 "sync.removeDeviceDefaultName" = "Thiết bị";
 
 /* Message for removing last device from Sync */
-"sync.removeLastDeviceMessage" = "Dữ liệu hiện được đồng bộ hóa sẽ được giữ lại nhưng tất cả dữ liệu trong bộ nhớ đệm của tính năng đồng bộ hóa của Crux sẽ bị xóa. Bạn sẽ cần bắt đầu một chuỗi đồng bộ hóa mới để đồng bộ hóa lại dữ liệu thiết bị.";
+"sync.removeLastDeviceMessage" = "Dữ liệu hiện được đồng bộ hóa sẽ được giữ lại nhưng tất cả dữ liệu trong bộ nhớ đệm của tính năng đồng bộ hóa của Brave sẽ bị xóa. Bạn sẽ cần bắt đầu một chuỗi đồng bộ hóa mới để đồng bộ hóa lại dữ liệu thiết bị.";
 
 /* Button name for removing last device from Sync */
 "sync.removeLastDeviceRemoveButtonName" = "Xóa chuỗi đồng bộ hóa";
@@ -2987,7 +2987,7 @@
 "sync.toDevice" = "Đồng bộ hóa thiết bị";
 
 /* Sync to existing device description */
-"sync.toDeviceDescription" = "Sử dụng thiết bị đã đồng bộ hóa hiện có, mở Cài đặt Crux và đi đến mục Cài đặt -> Đồng bộ hóa. Chọn \"Thêm thiết bị\" rồi quét mã hiển thị trên màn hình.";
+"sync.toDeviceDescription" = "Sử dụng thiết bị đã đồng bộ hóa hiện có, mở Cài đặt Brave và đi đến mục Cài đặt -> Đồng bộ hóa. Chọn \"Thêm thiết bị\" rồi quét mã hiển thị trên màn hình.";
 
 /* Description on popup when setting up a sync group fails */
 "sync.unableCreateGroup" = "Không thể đồng bộ hóa thiết bị này";
@@ -3002,7 +3002,7 @@
 "sync.validForTooLongError" = "Mã này không hợp lệ. Vui lòng kiểm tra xem thời gian và múi giờ có được đặt chính xác trên thiết bị của bạn không.";
 
 /* Sync settings welcome */
-"sync.welcome" = "Để bắt đầu, bạn sẽ cần cài đặt Crux trên tất cả các thiết bị bạn dự định đồng bộ hóa. Để liên kết các thiết bị này lại với nhau, hãy bắt đầu chuỗi đồng bộ hóa mà bạn sẽ sử dụng để liên kết bảo mật tất cả các thiết bị của bạn lại với nhau.";
+"sync.welcome" = "Để bắt đầu, bạn sẽ cần cài đặt Brave trên tất cả các thiết bị bạn dự định đồng bộ hóa. Để liên kết các thiết bị này lại với nhau, hãy bắt đầu chuỗi đồng bộ hóa mà bạn sẽ sử dụng để liên kết bảo mật tất cả các thiết bị của bạn lại với nhau.";
 
 /* Word count title */
 "sync.wordCount" = "Số từ: %i";
@@ -3034,11 +3034,11 @@
 /* A bullet point explaining the benefits of private browsing */
 "tabGrid.privateBrowsingInfoBulletOneTitle" = "Không để lại dấu vết trên thiết bị của bạn";
 
-/* A bullet point explaining the benefits of Crux VPN */
-"tabGrid.privateBrowsingInfoBulletThreeBody" = "Crux VPN mã hóa và bảo vệ mọi hoạt động trực tuyến của bạn, ngay cả khi không sử dụng trình duyệt Crux.";
+/* A bullet point explaining the benefits of Brave VPN */
+"tabGrid.privateBrowsingInfoBulletThreeBody" = "Brave VPN mã hóa và bảo vệ mọi hoạt động trực tuyến của bạn, ngay cả khi không sử dụng trình duyệt Brave.";
 
-/* A bullet point explaining the benefits of Crux VPN */
-"tabGrid.privateBrowsingInfoBulletThreeTitle" = "Crux VPN";
+/* A bullet point explaining the benefits of Brave VPN */
+"tabGrid.privateBrowsingInfoBulletThreeTitle" = "Brave VPN";
 
 /* A bullet point explaining that your browsing data is still visible to the users ISP, network observers, or your employer */
 "tabGrid.privateBrowsingInfoBulletTwoBody" = "Lưu ý rằng, ngay cả trong cửa sổ riêng tư, hoạt động duyệt web của bạn vẫn có thể bị ISP, người quan sát hệ thống mạng hoặc người thuê bạn làm việc (nếu bạn đang sử dụng máy/mạng công ty) nhìn thấy.";
@@ -3110,7 +3110,7 @@
 "tabs.settings.autoOpenKeyboardTitle" = "Tự động mở bàn phím";
 
 /* The description of the toggle for user to turn on open link in quick view mode. */
-"tabs.settings.openLinkInQuickViewModeDescription" = "Mở liên kết từ Ask Crux và Crux Tìm kiếm trong các tab xem trước";
+"tabs.settings.openLinkInQuickViewModeDescription" = "Mở liên kết từ Ask Brave và Brave Tìm kiếm trong các tab xem trước";
 
 /* The title of the toggle for user to turn on open link in quick view mode. */
 "tabs.settings.openLinkInQuickViewModeTitle" = "Bật tab Xem nhanh";
@@ -3232,14 +3232,14 @@
 /* No comment provided by engineer. */
 "TermsOfService" = "Điều khoản Dịch vụ";
 
-/* Show Crux Browser TOS page from the Privacy section in the settings. */
+/* Show Brave Browser TOS page from the Privacy section in the settings. */
 "TermsOfUse" = "Điều khoản Sử dụng";
 
 /* Text for button to share referral's QR code. */
 "themeQRCodeShareButton" = "Chia sẻ...";
 
 /* Title for QR popup encouraging users to share the code with their friends. */
-"themeQRCodeShareTitle" = "Chia sẻ Crux với bạn bè của bạn!";
+"themeQRCodeShareTitle" = "Chia sẻ Brave với bạn bè của bạn!";
 
 /* Selection to automatically color/style the user interface. */
 "ThemesAutomaticOption" = "Tự động";
@@ -3278,13 +3278,13 @@
 "today.addSourceNoFeedsFoundMessage" = "Xin lỗi, địa chỉ nguồn dữ liệu đó không có nội dung nào.";
 
 /* The action title displayed in the iOS share menu */
-"today.addSourceShareTitle" = "Thêm nguồn vào Tin tức Crux";
+"today.addSourceShareTitle" = "Thêm nguồn vào Tin tức Brave";
 
 /* A header title shown above a button that will allow the user to fetch RSS feeds for a website they have typed in */
 "today.availableRSSFeedsHeaderTitle" = "Nguồn cấp RSS khả dụng";
 
 /* The name of the feature */
-"today.braveToday" = "Tin tức Crux";
+"today.braveToday" = "Tin tức Brave";
 
 /* The name of the feature in settings */
 "today.braveToday.title" = "Tin tức";
@@ -3307,13 +3307,13 @@
 /* No comment provided by engineer. */
 "today.deals" = "Ưu đãi";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
-"today.disabledAlertBody" = "Tin tức Crux sẽ ngừng hiển thị nội dung từ %@";
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
+"today.disabledAlertBody" = "Tin tức Brave sẽ ngừng hiển thị nội dung từ %@";
 
 /* No comment provided by engineer. */
 "today.disabledAlertTitle" = "Đã tắt";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
 "today.disablePublisherContent" = "Ẩn nội dung khỏi %@";
 
 /* No comment provided by engineer. */
@@ -3322,11 +3322,11 @@
 /* No comment provided by engineer. */
 "today.emptyFeedTitle" = "Không có bài viết nào để hiển thị";
 
-/* '%@' will turn into the name of a publisher (verbatim), for example: Crux Blog */
+/* '%@' will turn into the name of a publisher (verbatim), for example: Brave Blog */
 "today.enablePublisherContent" = "Cho phép nội dung từ %@";
 
 /* No comment provided by engineer. */
-"today.errorGeneralBody" = "Tin tức Crux đang gặp một số vấn đề. Hãy thử lại.";
+"today.errorGeneralBody" = "Tin tức Brave đang gặp một số vấn đề. Hãy thử lại.";
 
 /* No comment provided by engineer. */
 "today.errorGeneralTitle" = "Ôi...";
@@ -3352,20 +3352,20 @@
 /* The header above the list of insecure sources */
 "today.insecureSourcesHeader" = "Nguồn không bảo mật - Chấp nhận rủi ro khi thêm";
 
-/* Shown above a button that turns on the "Crux News" product in the app. by sources & feeds they mean websites & blogs. */
-"today.introCardBody" = "Theo dõi các nguồn tin yêu thích của bạn, chỉ trong một trang tổng hợp. Chỉ cần mở một thẻ trong Crux, cuộn xuống và… ta-da!\nTin tức Crux có hiển thị quảng cáo riêng tư, ẩn danh.";
+/* Shown above a button that turns on the "Brave News" product in the app. by sources & feeds they mean websites & blogs. */
+"today.introCardBody" = "Theo dõi các nguồn tin yêu thích của bạn, chỉ trong một trang tổng hợp. Chỉ cần mở một thẻ trong Brave, cuộn xuống và… ta-da!\nTin tức Brave có hiển thị quảng cáo riêng tư, ẩn danh.";
 
-/* Shown above a button that turns on the "Crux News" product in the app. */
-"today.introCardTitle" = "Bật Tin tức Crux để không bỏ lỡ câu chuyện nào";
+/* Shown above a button that turns on the "Brave News" product in the app. */
+"today.introCardTitle" = "Bật Tin tức Brave để không bỏ lỡ câu chuyện nào";
 
 /* No comment provided by engineer. */
-"today.isEnabledToggleLabel" = "Hiển thị Tin tức Crux";
+"today.isEnabledToggleLabel" = "Hiển thị Tin tức Brave";
 
 /* No comment provided by engineer. */
 "today.learnMoreTitle" = "Tìm hiểu thêm về dữ liệu của bạn";
 
-/* 'Crux Offers' is a product name */
-"today.moreBraveOffers" = "Thêm ưu đãi Crux";
+/* 'Brave Offers' is a product name */
+"today.moreBraveOffers" = "Thêm ưu đãi Brave";
 
 /* No comment provided by engineer. */
 "today.noInternet" = "Không có internet";
@@ -3389,19 +3389,19 @@
 "today.promoted" = "Được quảng bá";
 
 /* Title for long press action sheet list which has item for rate / hide */
-"today.rateBraveCardActionSheetTitle" = "Đánh giá Crux trên App Store";
+"today.rateBraveCardActionSheetTitle" = "Đánh giá Brave trên App Store";
 
-/* Title for long press action that will hide Crux Rate Card */
+/* Title for long press action that will hide Brave Rate Card */
 "today.rateBraveCardHideActionTitle" = "Ẩn";
 
 /* Button title / Title for long press action that will perform an action which open AppStore Rate screen */
-"today.rateBraveCardRateActionTitle" = "Đánh giá Crux";
+"today.rateBraveCardRateActionTitle" = "Đánh giá Brave";
 
-/* Subtitle shown on the Rate Crux Card */
+/* Subtitle shown on the Rate Brave Card */
 "today.rateBraveCardSubtitle" = "Hãy cho chúng tôi biết bạn nghĩ gì!";
 
-/* Title shown on the Rate Crux Card */
-"today.rateBraveCardTitle" = "Thích Crux?";
+/* Title shown on the Rate Brave Card */
+"today.rateBraveCardTitle" = "Thích Brave?";
 
 /* No comment provided by engineer. */
 "today.refresh" = "Làm mới";
@@ -3428,7 +3428,7 @@
 "today.suggestedTitle" = "Đã đề xuất";
 
 /* No comment provided by engineer. */
-"today.turnOnBraveToday" = "Bật Tin tức Crux";
+"today.turnOnBraveToday" = "Bật Tin tức Brave";
 
 /* A toggle title shown next to a source or channel that the user can unfollow. When tapped switches to 'Follow' */
 "today.unfollowToggleTitle" = "Hủy theo dõi";
@@ -3478,20 +3478,20 @@
 /* Title for error alert when a VCard contact file cannot be parsed or opened */
 "VCard.unableToOpenContactErrorTitle" = "Không thể Mở Liên hệ";
 
-/* Version number of Crux shown in settings */
+/* Version number of Brave shown in settings */
 "VersionTemplate" = "Phiên bản %1$@ (%2$@)";
 
 /* Label that says where to view an item. '%@' is a placeholder and will include things like 'Instagram', 'unsplash'. The full label will look like 'View  on Instagram'. */
 "ViewOn" = "Xem trên %@";
 
 /* Explanation for warning alert why the microphone access required. */
-"voice.search.microphone.description.required" = "Vui lòng cho phép truy cập micrô trong Cài đặt hệ thống iOS để Crux sử dụng tìm kiếm bằng giọng nói ẩn danh.";
+"voice.search.microphone.description.required" = "Vui lòng cho phép truy cập micrô trong Cài đặt hệ thống iOS để Brave sử dụng tìm kiếm bằng giọng nói ẩn danh.";
 
 /* Title for warning alert microphone access is required. */
 "voice.search.microphone.title.required" = "Cần có quyền truy cập micrô";
 
 /* Disclaimer for screen to search using voice. */
-"voice.search.screen.disclaimer" = "Crux không lưu trữ hoặc chia sẻ tìm kiếm bằng giọng nói của bạn.";
+"voice.search.screen.disclaimer" = "Brave không lưu trữ hoặc chia sẻ tìm kiếm bằng giọng nói của bạn.";
 
 /* The date your wallet was created */
 "WalletCreationDate" = "Ngày tạo Ví";

@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -93,7 +93,7 @@ RegisterPolymerTemplateModifications({
         const braveAIChatSettings = templateContent.querySelector(
           `div.list-frame > site-details-permission:nth-child(${curChild})`)
         if (!braveAIChatSettings) {
-          console.error('[Settings] Couldn\'t find Crux AI chat settings')
+          console.error('[Settings] Couldn\'t find Brave AI chat settings')
         } else {
           braveAIChatSettings.setAttribute(
             'label', loadTimeData.getString('siteSettingsBraveOpenAIChat'))

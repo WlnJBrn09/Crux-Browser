@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -12,7 +12,7 @@ namespace {
 
 constexpr char kLogStorageDisabledMsg[] = "WebRtc text log storage is disabled";
 
-// Crux drops the logs it is handed, so it is also responsible for disposing
+// Brave drops the logs it is handed, so it is also responsible for disposing
 // of the RTP dump files that come with them. Must be called on the background
 // sequence.
 void DeleteRtpDumps(const WebRtcLogPaths& paths) {

@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -25,7 +25,7 @@ void AttachTabHelpers(web::WebState* web_state, TabHelperFilter filter_flags) {
   security_interstitials::IOSBlockingPageTabHelper::CreateForWebState(
       web_state);
 
-  // Create Crux's version instead of Chromes as we replace its usage in
+  // Create Brave's version instead of Chromes as we replace its usage in
   // ios_captive_portal_blocking_page.mm
   BraveCaptivePortalTabHelper::CreateForWebState(web_state);
 

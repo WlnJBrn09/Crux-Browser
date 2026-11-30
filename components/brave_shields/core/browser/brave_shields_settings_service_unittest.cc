@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -108,7 +108,7 @@ TEST_F(BraveShieldsSettingsServiceTest, IsQueryFilteringEnabled) {
   const GURL other_url("https://example.com");
   EXPECT_TRUE(brave_shields_settings()->IsQueryFilteringEnabled(kTestUrl));
 
-  // Disabling Crux Shields for a site only affects that site.
+  // Disabling Brave Shields for a site only affects that site.
   brave_shields_settings()->SetBraveShieldsEnabled(false, kTestUrl);
   EXPECT_FALSE(brave_shields_settings()->IsQueryFilteringEnabled(kTestUrl));
   EXPECT_TRUE(brave_shields_settings()->IsQueryFilteringEnabled(other_url));

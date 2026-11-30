@@ -7,37 +7,37 @@
 /* A section header title for analytics-related settings */
 "analyticsHeader" = "Analys";
 
-/* A button label to purchase Crux Origin */
+/* A button label to purchase Brave Origin */
 "buyNowButton" = "Köp nu";
 
-/* A message shown in a toast informing the user that enabling or disabling a Crux feature requires restarting the browser to take effect */
-"featureEnabledToastMessage" = "Aktivering eller inaktivering av en Crux-funktion kräver att webbläsaren startas om för att ändringar ska tillämpas. Stäng (svep uppåt i appväxlaren) och öppna sedan Crux igen.";
+/* A message shown in a toast informing the user that enabling or disabling a Brave feature requires restarting the browser to take effect */
+"featureEnabledToastMessage" = "Aktivering eller inaktivering av en Brave-funktion kräver att webbläsaren startas om för att ändringar ska tillämpas. Stäng (svep uppåt i appväxlaren) och öppna sedan Brave igen.";
 
-/* A title shown in a toast that appears after toggling a Crux feature on or off in Origin settings */
-"featureEnabledToastTitle" = "Ändra Crux-funktioner";
+/* A title shown in a toast that appears after toggling a Brave feature on or off in Origin settings */
+"featureEnabledToastTitle" = "Ändra Brave-funktioner";
 
-/* A footer text explaining Crux Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
-"featuresFooter" = "**Anpassa din webbläsare och stöd samtidigt Crux**\n\nBrave Origin är en betald version av webbläsaren för användare som inte behöver alla funktioner som stöder Crux som en verksamhet, men som fortfarande vill ha den sekretess som bara Crux erbjuder. Origin-användare kommer att fortsätta att dra nytta av vår branschledande sekretess, annonsblockering och hastighet (via Skydd), samt regelbundna programuppdateringar, Chromium-patchar och säkerhets- och sekretessförbättringar. Origin tar bort de flesta andra funktioner från webbläsaren.";
+/* A footer text explaining Brave Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
+"featuresFooter" = "**Anpassa din webbläsare och stöd samtidigt Brave**\n\nBrave Origin är en betald version av webbläsaren för användare som inte behöver alla funktioner som stöder Brave som en verksamhet, men som fortfarande vill ha den sekretess som bara Brave erbjuder. Origin-användare kommer att fortsätta att dra nytta av vår branschledande sekretess, annonsblockering och hastighet (via Skydd), samt regelbundna programuppdateringar, Chromium-patchar och säkerhets- och sekretessförbättringar. Origin tar bort de flesta andra funktioner från webbläsaren.";
 
-/* A section header title that is shown over a list of Crux specific features */
+/* A section header title that is shown over a list of Brave specific features */
 "featuresHeader" = "Funktioner";
 
 /* A button label to get a login code for users who purchased on brave.com */
-"getLoginCodeButton" = "Verifiera Crux Origin-köp";
+"getLoginCodeButton" = "Verifiera Brave Origin-köp";
 
-/* A toggle label for Crux Leo AI feature */
+/* A toggle label for Brave Leo AI feature */
 "leoAILabel" = "Leo AI";
 
-/* A button title that when triggered will allow a user to link their App Store purchase with Crux Account */
-"linkPurchase" = "Länka köp till ditt Crux-konto";
+/* A button title that when triggered will allow a user to link their App Store purchase with Brave Account */
+"linkPurchase" = "Länka köp till ditt Brave-konto";
 
-/* A toggle label for Crux News feature */
+/* A toggle label for Brave News feature */
 "newsLabel" = "Nyheter";
 
 /* A label indicating this is a one-time purchase product */
 "oneTimePurchaseLabel" = "Engångsköp";
 
-/* A toggle label for Crux Playlist feature */
+/* A toggle label for Brave Playlist feature */
 "playlistLabel" = "Playlist";
 
 /* A toggle label for privacy preserving analytics feature */
@@ -53,7 +53,7 @@
 "purchaseErrorMessage" = "Kunde inte slutföra köp. Vänligen försök igen eller kontrollera din betalningsinformation på Apple och försök igen.";
 
 /* The footer shown below the Purchase section of the settings page */
-"purchaseSectionFooter" = "Länka ditt App Store-köp till ditt Crux-konto för att använda Crux Origin på andra enheter";
+"purchaseSectionFooter" = "Länka ditt App Store-köp till ditt Brave-konto för att använda Brave Origin på andra enheter";
 
 /* The header shown below the Purchase section of the settings page */
 "purchaseSectionHeader" = "Köp";
@@ -67,33 +67,33 @@
 /* A button label to restore previous purchases */
 "restoreButton" = "Återställ";
 
-/* A toggle label for Crux Rewards feature */
+/* A toggle label for Brave Rewards feature */
 "rewardsLabel" = "Rewards";
 
 /* A toggle label for statistics reporting feature */
 "statisticsReportingLabel" = "Rapportering av statistik";
 
-/* A toggle label for Crux Talk feature */
+/* A toggle label for Brave Talk feature */
 "talkLabel" = "Samtal";
 
 /* An upsell point about maintaining core features like adblock, privacy, and speed */
 "upsellCoreFeatures" = "Behåll kärnan adblock, integritet, & hastighet";
 
 /* An upsell point about minimal browser UI */
-"upsellMinimalUI" = "Minimalistiskt webbläsargränssnitt med fokus på Crux Skydd";
+"upsellMinimalUI" = "Minimalistiskt webbläsargränssnitt med fokus på Brave Skydd";
 
 /* An upsell point about the one-time purchase model */
 "upsellOneTimePurchase" = "Engångsköp kan aktiveras flera gånger på alla dina enheter";
 
-/* An upsell point about supporting Crux's mission and open-source work */
+/* An upsell point about supporting Brave's mission and open-source work */
 "upsellSupportMission" = "Stödja vårt uppdrag & arbete med öppen källkod";
 
 /* A button title that when triggered will allow a user to view their App Store receipt */
 "viewAppStoreReceipt" = "Visa App Store kvitto";
 
-/* A toggle label for Crux VPN feature */
+/* A toggle label for Brave VPN feature */
 "vpnLabel" = "VPN";
 
-/* A toggle label for Crux Wallet feature */
+/* A toggle label for Brave Wallet feature */
 "walletLabel" = "Plånbok";
 

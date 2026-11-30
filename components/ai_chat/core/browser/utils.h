@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -36,7 +36,7 @@ void SetUserOptedIn(PrefService* prefs, bool opted_in);
 
 bool IsBraveSearchSERP(const GURL& url);
 
-// Check if tool_name is a Crux server-side search tool
+// Check if tool_name is a Brave server-side search tool
 bool IsBraveSearchTool(std::string_view tool_name);
 
 bool IsPremiumStatus(mojom::PremiumStatus status);
@@ -53,7 +53,7 @@ EngineConsumer::GenerationDataCallback BindParseRewriteReceivedData(
 
 GURL GetEndpointUrl(bool premium, const std::string& path);
 
-// Builds the standard Crux AI Chat relay request headers: the Leo premium SKU
+// Builds the standard Brave AI Chat relay request headers: the Leo premium SKU
 // Cookie header (when |credential| is provided) and the x-brave-key header.
 base::flat_map<std::string, std::string> GetBraveHeaders(
     std::optional<CredentialCacheEntry> credential);

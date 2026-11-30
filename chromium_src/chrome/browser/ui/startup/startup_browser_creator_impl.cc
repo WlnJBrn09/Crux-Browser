@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -23,7 +23,7 @@
 // cleanup, in which case |url| is skipped when opening startup tabs.
 // Defined in
 // browser/ephemeral_storage/ephemeral_storage_session_restore_helpers.cc so the
-// startup target does not depend on Crux ephemeral storage.
+// startup target does not depend on Brave ephemeral storage.
 bool BraveIsScheduledForCleanup(const GURL& url, Profile* profile);
 
 namespace {

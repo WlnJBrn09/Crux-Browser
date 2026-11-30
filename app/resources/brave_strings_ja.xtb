@@ -3,585 +3,585 @@
 <translationbundle lang="ja">
 <translation id="1026101648481255140">インストールを再開</translation>
 <translation id="7099479769133613710">再起動して Chrome OS を更新</translation>
-<translation id="2479110114759182442">この拡張機能を確認することをおすすめします</translation>
-<translation id="3814674848168165531">ページのリンクを非公開でプリロードするようサイトから求められた場合、Crux は Crux サーバーを使用します。これによりプリロードしたサイトにユーザーの情報が知られることはありませんが、Crux はどのようなサイトがプリロードされたかを学習します。</translation>
+<translation id="927927138331879799">この拡張機能を確認することをおすすめします</translation>
+<translation id="5980195582422109325">ページのリンクを非公開でプリロードするようサイトから求められた場合、Crux は Crux サーバーを使用します。これによりプリロードしたサイトにユーザーの情報が知られることはありませんが、Crux はどのようなサイトがプリロードされたかを学習します。</translation>
 <translation id="1065672644894730302">ユーザー設定ファイルを読み込むことができません。一部の機能が利用できない可能性があります。また、設定への変更は保存されません。</translation>
-<translation id="7577672138294294152">保護者が Crux の「サイト、アプリ、拡張機能の権限」をオフにしました</translation>
-<translation id="446816247111620025">付近のデバイスを検出して使用するには、Crux にローカル ネットワークへのアクセスを許可する必要があります</translation>
-<translation id="4408482856437790071">Crux の特定の機能や拡張機能を検索するには、アドレスバーに該当のショートカットを入力して、選択したキーボードキーを押します</translation>
-<translation id="3257316091303113323">システムトレイに「Crux で検索」を表示して、キーボード ショートカットをオンにする</translation>
-<translation id="5918095577778020936">Crux からパスワードをエクスポートするための許可を求められています。許可するには Windows のパスワードを入力してください。</translation>
+<translation id="4372385308332345686">保護者が Crux の「サイト、アプリ、拡張機能の権限」をオフにしました</translation>
+<translation id="3385591666211264678">付近のデバイスを検出して使用するには、Crux にローカル ネットワークへのアクセスを許可する必要があります</translation>
+<translation id="8748788836467712276">Crux の特定の機能や拡張機能を検索するには、アドレスバーに該当のショートカットを入力して、選択したキーボードキーを押します</translation>
+<translation id="6425875260927927303">システムトレイに「Crux で検索」を表示して、キーボード ショートカットをオンにする</translation>
+<translation id="7400119398225202793">Crux からパスワードをエクスポートするための許可を求められています。許可するには Windows のパスワードを入力してください。</translation>
 <translation id="112640046208448578">ものや場所を特定したり、テキストをコピーまたは翻訳したりできます。画像検索を使用すると、ページのスクリーンショットがサーバーに送信されます。<ph name="LEARN_MORE"/></translation>
-<translation id="5468853758063275923">既定のブラウザは Crux です</translation>
-<translation id="8522292744959221145">パスワードにデータ侵害などセキュリティに関する問題がないかどうかを確認するには、<ph name="BEGIN_LINK"/>Crux にログイン<ph name="END_LINK"/>してください。</translation>
-<translation id="2902908574161502420">ツールバーの [Crux 検索サイドパネル] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中に Crux 検索サイドパネルで質問できます。</translation>
-<translation id="2627788872035182013">Crux メニューをクリックする</translation>
-<translation id="3265387852639842086">Crux 検索のサイドパネルを閉じる</translation>
+<translation id="1760820139517580881">既定のブラウザは Crux です</translation>
+<translation id="445496925778466439">パスワードにデータ侵害などセキュリティに関する問題がないかどうかを確認するには、<ph name="BEGIN_LINK"/>Crux にログイン<ph name="END_LINK"/>してください。</translation>
+<translation id="2902908574161502420">ツールバーの [Brave 検索サイドパネル] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中に Brave 検索サイドパネルで質問できます。</translation>
+<translation id="3414942400265732842">Crux メニューをクリックする</translation>
+<translation id="3265387852639842086">Brave 検索のサイドパネルを閉じる</translation>
 <translation id="1157985233335035034">最近使用した言語</translation>
 <translation id="1184145431117212167">Windows のバージョンがサポートされていないためインストールできませんでした。</translation>
-<translation id="8541922081612557424">Crux について</translation>
-<translation id="987734326276404793">スマートフォンの Crux で価格トラッキングのアラートを受け取る</translation>
+<translation id="8534939204224039801">Crux について</translation>
+<translation id="7300211300641425187">スマートフォンの Crux で価格トラッキングのアラートを受け取る</translation>
 <translation id="1203500561924088507">インストールいただきありがとうございます。<ph name="BUNDLE_NAME"/> を使用するにはブラウザを再起動してください。</translation>
 <translation id="1232234696885483911">画像検索を開くと、ページのタイトル、URL、コンテンツ（PDF を含む）が自動的にサーバーに送信されます。<ph name="LEARN_MORE"/></translation>
-<translation id="1934377710648094656">Crux にログイン中は、Crux アカウントのパスワードやその他の設定を使用できます。この設定を変更するには、[Crux のアカウント設定] に移動してください。</translation>
-<translation id="583633806828413086">Mac のメニューバーに Gemini in Crux を表示する</translation>
-<translation id="1631493536097460865">Gemini in Crux で画面の一部を選択するときに、キーボード ショートカットを使用します。</translation>
-<translation id="8799570501820813406">Crux を高速に保つため、このタブがアクティブでないときにメモリを解放しました。このサイトを常にアクティブにするよう選択できます。</translation>
-<translation id="8767381092474532098">危険なファイルであるため、このダウンロードは Crux でブロックされました</translation>
-<translation id="3256289531845594061"><ph name="USER_EMAIL"/> で Gmail や YouTube などの Crux サービスにログインするときに、同じアカウントで Crux に自動的にログインできます</translation>
-<translation id="8508169558526580571">スマートフォンで Crux を活用</translation>
+<translation id="4991721305460656589">Crux にログイン中は、Crux アカウントのパスワードやその他の設定を使用できます。この設定を変更するには、[Crux のアカウント設定] に移動してください。</translation>
+<translation id="583633806828413086">Mac のメニューバーに Gemini in Brave を表示する</translation>
+<translation id="2890989142882076585">Gemini in Crux で画面の一部を選択するときに、キーボード ショートカットを使用します。</translation>
+<translation id="8535395645476766992">Crux を高速に保つため、このタブがアクティブでないときにメモリを解放しました。このサイトを常にアクティブにするよう選択できます。</translation>
+<translation id="3238084502904934065">危険なファイルであるため、このダウンロードは Crux でブロックされました</translation>
+<translation id="2662867211795143819"><ph name="USER_EMAIL"/> で Gmail や YouTube などの Crux サービスにログインするときに、同じアカウントで Crux に自動的にログインできます</translation>
+<translation id="2361010885606704231">スマートフォンで Crux を活用</translation>
 <translation id="1290883685122687410">設定エラー: <ph name="METAINSTALLER_EXIT_CODE"/>。<ph name="WINDOWS_ERROR"/></translation>
-<translation id="4798342026247191171">新しい Crux プロファイルの設定</translation>
-<translation id="4291722755910963157">Gemini in Crux を使ってみる</translation>
-<translation id="878572309106296578">Bluetooth デバイスを検出するには、Crux に Bluetooth へのアクセスを許可する必要があります。<ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="7562683844189283122">スマートフォンで Crux にログイン</translation>
+<translation id="5715584999096051551">新しい Crux プロファイルの設定</translation>
+<translation id="736016619417394618">Gemini in Crux を使ってみる</translation>
+<translation id="5790373257610503221">Bluetooth デバイスを検出するには、Crux に Bluetooth へのアクセスを許可する必要があります。<ph name="IDS_SERIAL_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
+<translation id="6502647272235385305">スマートフォンで Crux にログイン</translation>
 <translation id="1330562121671411446">検出言語</translation>
-<translation id="108284536240904209">Crux（<ph name="URL"/>）からもデータを削除する</translation>
+<translation id="1594861192456330921">Crux（<ph name="URL"/>）からもデータを削除する</translation>
 <translation id="1345251407431278948">固定しました。ツールバーの新しいボタンから、画像検索にアクセスできます</translation>
 <translation id="1383876407941801731">検索</translation>
-<translation id="3535301204632475895">Crux アプリで、ブラウジングを外出先でも続けられます</translation>
+<translation id="146602677552717416">Crux アプリで、ブラウジングを外出先でも続けられます</translation>
 <translation id="141901961143729572">ご意見をお聞かせください</translation>
-<translation id="5198974252529555570">サイドパネルで Crux 検索を再度開いて、ブラウジング中に質問できます</translation>
-<translation id="3880714039086599943">ウィンドウを共有するには、[システム設定] で Crux に画面の録画を許可してください。</translation>
-<translation id="9205485849822107840">Crux で Crux 検索を再度開いて、ブラウジング中に質問できます</translation>
-<translation id="1586284627848250203">Crux for Testing のヘルプを見る</translation>
-<translation id="6741861636851880121"><ph name="DEVICE"/> で保存した情報などを使用するには、Crux にログインしてください</translation>
+<translation id="5198974252529555570">サイドパネルで Brave 検索を再度開いて、ブラウジング中に質問できます</translation>
+<translation id="3999893175265527611">ウィンドウを共有するには、[システム設定] で Crux に画面の録画を許可してください。</translation>
+<translation id="9205485849822107840">Brave で Brave 検索を再度開いて、ブラウジング中に質問できます</translation>
+<translation id="1586284627848250203">Brave for Testing のヘルプを見る</translation>
+<translation id="8525943359399335114"><ph name="DEVICE"/> で保存した情報などを使用するには、Crux にログインしてください</translation>
 <translation id="1497802159252041924">インストール エラー: <ph name="INSTALL_ERROR"/></translation>
 <translation id="1518627427551567882">このページは保護されています</translation>
-<translation id="5147525139567260139">Crux タブの共有</translation>
-<translation id="8434734357425638777">Crux で Crux 検索を再度開く</translation>
-<translation id="721261350616678948">Crux にログイン</translation>
+<translation id="5128994504786722809">Crux タブの共有</translation>
+<translation id="8434734357425638777">Brave で Brave 検索を再度開く</translation>
+<translation id="4913931860675793775">Crux にログイン</translation>
 <translation id="1547469039832541117">ハイライト表示されているタスクを終了します。</translation>
-<translation id="51545890371361355">Crux を固定</translation>
-<translation id="6570689355868013775">Crux の安全性ツール</translation>
-<translation id="1902837727299679178">Crux がパスワード マネージャーのデータの削除をリクエストしています。続行するには、Windows のパスワードを入力してください。</translation>
-<translation id="1655849915812740665">スマートフォンの Crux アプリで Crux を最大限に活用できます</translation>
-<translation id="4449148723378534338">Crux のプライバシーとセキュリティに関する重要な設定を確認します</translation>
+<translation id="2715794585281207974">Crux を固定</translation>
+<translation id="5353876266893708293">Crux の安全性ツール</translation>
+<translation id="7025819286984175903">Crux がパスワード マネージャーのデータの削除をリクエストしています。続行するには、Windows のパスワードを入力してください。</translation>
+<translation id="4070997918496081439">スマートフォンの Crux アプリで Crux を最大限に活用できます</translation>
+<translation id="8586355657552235185">Crux のプライバシーとセキュリティに関する重要な設定を確認します</translation>
 <translation id="1640672724030957280">ダウンロードしています...</translation>
 <translation id="1648201623125974721">新しいアイコン、同じショートカット: クリックすると、ブラウジング中にコンテキスト タスクで質問できます。</translation>
 <translation id="1665602916345474427"><ph name="USER_NAME"/>、<ph name="USER_EMAIL"/>（メンバーシップ）としてログインしています。アカウント メニューを開く</translation>
-<translation id="509363484780540563">メッセージ、ドキュメント、他のアプリのリンクをクリックしたときに、常に Crux で開くことができます。タスクバーにも固定されます。</translation>
+<translation id="1627699991702262702">メッセージ、ドキュメント、他のアプリのリンクをクリックしたときに、常に Crux で開くことができます。タスクバーにも固定されます。</translation>
 <translation id="1709772298389099340"><ph name="BROWSER_NAME"/> に権限昇格を提供します。</translation>
-<translation id="8004287232784878841">Crux でまもなく閲覧データが削除されます</translation>
-<translation id="4197839351786449392">Crux で移動先の HTTPS へのアップグレードを試行します</translation>
-<translation id="7814200940910057384">Crux データを削除しました</translation>
-<translation id="9048361966237194186">Crux は <ph name="REMAINING_TIME"/> 後に再起動します</translation>
-<translation id="5524150602137990006">HTTPS を使用できない場合、Crux で警告を表示せずに安全でない接続を使用します</translation>
-<translation id="6867246956836366047">Crux 検索パネルを再度開いて、ブラウジング中に質問できます</translation>
-<translation id="6797402139308059782">Crux をバックグラウンドで実行する</translation>
-<translation id="5994491947936308173">Windows の通知で [<ph name="BEGIN_BOLD"/>はい<ph name="END_BOLD"/>] をクリックすると、Crux がタスクバーに固定され、すばやくアクセスできるようになります。</translation>
-<translation id="5875673934455379806">Crux を再インストール</translation>
-<translation id="4529028207655448215">Crux が <ph name="AUTHENTICATION_PURPOSE"/></translation>
-<translation id="6387107728249269341"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。<ph name="DEVICE"/> の拡張機能などを使用できます。</translation>
-<translation id="7362761326208547489">次回 <ph name="DEVICE_TYPE"/> で Crux を開いたときに、Crux パスワード マネージャーを使用するよう求めるメッセージが表示されます。</translation>
+<translation id="9208990226412016608">Crux でまもなく閲覧データが削除されます</translation>
+<translation id="3899800932266388812">Crux で移動先の HTTPS へのアップグレードを試行します</translation>
+<translation id="6353867001966266354">Crux データを削除しました</translation>
+<translation id="3615960358336436637">Crux は <ph name="REMAINING_TIME"/> 後に再起動します</translation>
+<translation id="7892315911322540346">HTTPS を使用できない場合、Crux で警告を表示せずに安全でない接続を使用します</translation>
+<translation id="6867246956836366047">Brave 検索パネルを再度開いて、ブラウジング中に質問できます</translation>
+<translation id="1751162872657063370">Crux をバックグラウンドで実行する</translation>
+<translation id="3530000375586828097">Windows の通知で [<ph name="BEGIN_BOLD"/>はい<ph name="END_BOLD"/>] をクリックすると、Crux がタスクバーに固定され、すばやくアクセスできるようになります。</translation>
+<translation id="1119037129382418653">Crux を再インストール</translation>
+<translation id="250518149224028031">Crux が <ph name="AUTHENTICATION_PURPOSE"/></translation>
+<translation id="2933280644695628708"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。<ph name="DEVICE"/> の拡張機能などを使用できます。</translation>
+<translation id="348627807205706918">次回 <ph name="DEVICE_TYPE"/> で Crux を開いたときに、Crux パスワード マネージャーを使用するよう求めるメッセージが表示されます。</translation>
 <translation id="1838374766361614909">検索をクリア</translation>
-<translation id="3541642064306182066">閲覧履歴データをこのデバイスからのみ削除して、Crux アカウントに残すには、<ph name="BEGIN_LINK"/>Crux からログアウト<ph name="END_LINK"/>します。</translation>
-<translation id="5679816001365584346">スマートフォンに Crux をダウンロードして、外出先でタブグループを開いたり、新しいタブグループを作成したりできます。</translation>
-<translation id="4559627161887338743">ログインする Crux アカウントを管理できます。Crux アカウントは、Crux ブラウザ、Play ストア、Gmail などで使用されます。家族など、あなた以外の人のアカウントを追加する場合は、<ph name="DEVICE_TYPE"/> に新しいユーザーを追加してください。<ph name="LINK_BEGIN"/>詳細<ph name="LINK_END"/></translation>
+<translation id="268406316847336049">閲覧履歴データをこのデバイスからのみ削除して、Crux アカウントに残すには、<ph name="BEGIN_LINK"/>Crux からログアウト<ph name="END_LINK"/>します。</translation>
+<translation id="9001503574808234091">スマートフォンに Crux をダウンロードして、外出先でタブグループを開いたり、新しいタブグループを作成したりできます。</translation>
+<translation id="1560128069653260930">ログインする Crux アカウントを管理できます。Crux アカウントは、Crux ブラウザ、Play ストア、Gmail などで使用されます。家族など、あなた以外の人のアカウントを追加する場合は、<ph name="DEVICE_TYPE"/> に新しいユーザーを追加してください。<ph name="LINK_BEGIN"/>詳細<ph name="LINK_END"/></translation>
 <translation id="1862852878885210965">画像検索で検索</translation>
-<translation id="2963742289915075304"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。<ph name="DEVICE"/> のブックマークなどの設定を使用できます。</translation>
+<translation id="5143455082214363805"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。<ph name="DEVICE"/> のブックマークなどの設定を使用できます。</translation>
 <translation id="1880677175115548835">テキストを選択</translation>
-<translation id="4528406859989804913">現在、管理対象アカウントでログインしており、あなたの Crux プロフィールを管理者が制御できる状態になっています。あなたの Crux データ（アプリ、ブックマーク、履歴、パスワードなどの設定）は永続的に <ph name="USER_NAME"/> に関連付けられます。このデータは Crux アカウントのダッシュボードを介して削除できますが、このデータを別のアカウントに関連付けることはできなくなります。新しいプロフィールを作成して、既存の Crux データを別に保管することができます。<ph name="LEARN_MORE"/></translation>
-<translation id="2207454583030080759">バックグラウンド アクティビティと視覚効果（スムーズ スクロールや動画フレームレートなど）を制限することで、バッテリーを節約します。<ph name="BEGIN_LINK"/>省エネモードの詳細<ph name="END_LINK"/></translation>
-<translation id="8643267611122541711">Crux Updater サービス</translation>
-<translation id="1649714546770135458">この設定を無効にすると、Crux にログインすることなく Gmail などの Crux サイトにログインできます</translation>
-<translation id="189297655255130768">Crux が応答しません。今すぐ再起動しますか？</translation>
-<translation id="8422047647688939115">組織（<ph name="MANAGER"/>）が Crux にログインするよう求めています</translation>
+<translation id="1455573410507840697">現在、管理対象アカウントでログインしており、あなたの Crux プロフィールを管理者が制御できる状態になっています。あなたの Crux データ（アプリ、ブックマーク、履歴、パスワードなどの設定）は永続的に <ph name="USER_NAME"/> に関連付けられます。このデータは Crux アカウントのダッシュボードを介して削除できますが、このデータを別のアカウントに関連付けることはできなくなります。新しいプロフィールを作成して、既存の Crux データを別に保管することができます。<ph name="LEARN_MORE"/></translation>
+<translation id="1216581668748007287">バックグラウンド アクティビティと視覚効果（スムーズ スクロールや動画フレームレートなど）を制限することで、バッテリーを節約します。<ph name="BEGIN_LINK"/>省エネモードの詳細<ph name="END_LINK"/></translation>
+<translation id="1248002810312450202">Crux Updater サービス</translation>
+<translation id="1285218227993861876">この設定を無効にすると、Crux にログインすることなく Gmail などの Crux サイトにログインできます</translation>
+<translation id="5409527476169217363">Crux が応答しません。今すぐ再起動しますか？</translation>
+<translation id="2309208960324789675">組織（<ph name="MANAGER"/>）が Crux にログインするよう求めています</translation>
 <translation id="4035053306113201399">更新を適用するには、Chrome OS を再起動する必要があります。</translation>
-<translation id="9048754176089806686">このダウンロードは Crux でブロックされました。ファイル形式が一般的にダウンロードされるものではなく、危害を及ぼす可能性があります</translation>
+<translation id="1767440167834058283">このダウンロードは Crux でブロックされました。ファイル形式が一般的にダウンロードされるものではなく、危害を及ぼす可能性があります</translation>
 <translation id="1953553007165777902">ダウンロードしています... 残り <ph name="MINUTE"/> 分です</translation>
-<translation id="1775322105159056176">Crux では既定のブラウザを判定または設定できません</translation>
+<translation id="7940165840954128122">Crux では既定のブラウザを判定または設定できません</translation>
 <translation id="197326043290947695">画像検索でスマートにブラウジング</translation>
-<translation id="4372901050442507812">新しいタブを開いて、Crux で一部のファイルがブロックされる理由を確認します</translation>
-<translation id="2703425183860615504">Crux ソフトウェアを最新の状態に保ちます。このサービスを無効にしたり停止したりすると、Crux ソフトウェアが最新の状態に保たれなくなります。その結果、セキュリティ上の脆弱性が見つかっても修正できず、機能が動作しなくなる可能性があります。このサービスを使用する Crux ソフトウェアがなくなると、このサービスは自動的にアンインストールされます。</translation>
-<translation id="9220324636239049437">このデバイスから 1 件の項目を削除します。後でデータを取得するには、<ph name="USER_EMAIL"/> として Crux にログインしてください。</translation>
+<translation id="8984968463096262381">新しいタブを開いて、Crux で一部のファイルがブロックされる理由を確認します</translation>
+<translation id="1201268939872274810">Crux ソフトウェアを最新の状態に保ちます。このサービスを無効にしたり停止したりすると、Crux ソフトウェアが最新の状態に保たれなくなります。その結果、セキュリティ上の脆弱性が見つかっても修正できず、機能が動作しなくなる可能性があります。このサービスを使用する Crux ソフトウェアがなくなると、このサービスは自動的にアンインストールされます。</translation>
+<translation id="1131901124965381205">このデバイスから 1 件の項目を削除します。後でデータを取得するには、<ph name="USER_EMAIL"/> として Crux にログインしてください。</translation>
 <translation id="2018879682492276940">インストールできませんでした。もう一度お試しください。</translation>
 <translation id="2039417478970545937">設定に移動。</translation>
-<translation id="5499149312981370855">Crux の履歴を含めて、Crux サービスのパーソナライズに使用するかどうかを選択してください</translation>
-<translation id="5152523902653128156">Crux に組み込まれており、安全なパスワードを作成、保存、自動入力できます。ショートカットを追加すると、簡単にアクセスできます。</translation>
-<translation id="6449015369770364079">完了しました。ブラウジング中に Crux で Crux 検索を使用して、簡単に質問できるようになりました</translation>
-<translation id="6959434860418352144">新しいタブページで [Crux をカスタマイズ] ボタンをクリックして、Crux のレイアウトを変更できます</translation>
-<translation id="2472891440303445472">このダウンロードは Crux でブロックされました。ファイルが虚偽のもので、デバイスに予期しない変更を加える可能性があります</translation>
-<translation id="2054358978145431867">次回 Crux iOS を開いたときに、<ph name="FEATURE_NAME"/> を試すよう求めるメッセージが表示されます。</translation>
-<translation id="2726948994393234543">Crux アカウントに保存したパスワードなどの Crux データは、このデバイスから削除されます。Crux でこれらのデータを再度使用するには、もう一度ログインしてください。</translation>
-<translation id="4375530476448642348">{COUNT,plural, =1{1 分間使用しなかった場合、組織は Crux の閲覧データを自動的に削除します。これには、履歴、自動入力、ダウンロードが含まれます。タブは開いたままになります。}other{# 分間使用しなかった場合、組織は Crux の閲覧データを自動的に削除します。これには、履歴、自動入力、ダウンロードが含まれます。タブは開いたままになります。}}</translation>
+<translation id="7141531920531861026">Crux の履歴を含めて、Crux サービスのパーソナライズに使用するかどうかを選択してください</translation>
+<translation id="6449918911334528839">Crux に組み込まれており、安全なパスワードを作成、保存、自動入力できます。ショートカットを追加すると、簡単にアクセスできます。</translation>
+<translation id="6449015369770364079">完了しました。ブラウジング中に Brave で Brave 検索を使用して、簡単に質問できるようになりました</translation>
+<translation id="7920176500909212498">新しいタブページで [Crux をカスタマイズ] ボタンをクリックして、Crux のレイアウトを変更できます</translation>
+<translation id="7525876399994471785">このダウンロードは Crux でブロックされました。ファイルが虚偽のもので、デバイスに予期しない変更を加える可能性があります</translation>
+<translation id="5481389795708589304">次回 Crux iOS を開いたときに、<ph name="FEATURE_NAME"/> を試すよう求めるメッセージが表示されます。</translation>
+<translation id="473888036594410710">Crux アカウントに保存したパスワードなどの Crux データは、このデバイスから削除されます。Crux でこれらのデータを再度使用するには、もう一度ログインしてください。</translation>
+<translation id="4788895489207835036">{COUNT,plural, =1{1 分間使用しなかった場合、組織は Crux の閲覧データを自動的に削除します。これには、履歴、自動入力、ダウンロードが含まれます。タブは開いたままになります。}other{# 分間使用しなかった場合、組織は Crux の閲覧データを自動的に削除します。これには、履歴、自動入力、ダウンロードが含まれます。タブは開いたままになります。}}</translation>
 <translation id="2125838419757773031">画面の領域を選択して検索</translation>
 <translation id="2126108037660393668">ダウンロードしたファイルの検証で不合格でした。</translation>
 <translation id="2135919691573380097">このサイトを報告する</translation>
 <translation id="2137162749895930932">翻訳画面を閉じる</translation>
 <translation id="2147218225094845757">サイドパネルを非表示</translation>
-<translation id="5789330946301045610">このダウンロードは Crux でブロックされました。サイトで安全な接続が使用されておらず、ファイルが改ざんされている可能性があります</translation>
+<translation id="7828649152847867638">このダウンロードは Crux でブロックされました。サイトで安全な接続が使用されておらず、ファイルが改ざんされている可能性があります</translation>
 <translation id="2170098639895543546">ページ上のコンテンツを選択</translation>
-<translation id="142389341645668510">Crux をカスタマイズ</translation>
+<translation id="8526687273774240300">Crux をカスタマイズ</translation>
 <translation id="2174917724755363426">インストールは完了していません。キャンセルしてもよろしいですか？</translation>
-<translation id="8745514854244955877">Crux - ネットワークにログイン - <ph name="PAGE_TITLE"/></translation>
+<translation id="8745514854244955877">Brave - ネットワークにログイン - <ph name="PAGE_TITLE"/></translation>
 <translation id="2190166659037789668">更新確認エラー: <ph name="UPDATE_CHECK_ERROR"/>。</translation>
-<translation id="2058539073923004395">Crux からアカウントを削除</translation>
-<translation id="4022045673362955204">Crux アプリで、便利なショッピング ツールを外出先でも利用できます</translation>
-<translation id="2762169539198217373">Crux を他のアプリから分離する</translation>
-<translation id="5550942974310218641">iOS 版 Crux のセーフ ブラウジング保護強化機能により、外出先で安全に使用できます</translation>
-<translation id="6677253423995557759">危険なサイトのため、Crux で通知の権限を削除しました。</translation>
+<translation id="2058539073923004395">Brave からアカウントを削除</translation>
+<translation id="5124014242129553531">Crux アプリで、便利なショッピング ツールを外出先でも利用できます</translation>
+<translation id="7683580941289807852">Crux を他のアプリから分離する</translation>
+<translation id="991520664944821609">iOS 版 Crux のセーフ ブラウジング保護強化機能により、外出先で安全に使用できます</translation>
+<translation id="8194830051394644462">危険なサイトのため、Crux で通知の権限を削除しました。</translation>
 <translation id="2236949375853147973">マイ アクティビティ</translation>
-<translation id="457168681575748148">すべてのデバイスでアドレスやその他の設定を使用するには、Crux にログインしてください。このアドレスは、ログイン後に Crux アカウントに保存されます。</translation>
-<translation id="5659384504794665581">パソコンを共有している場合、友だちや家族はそれぞれ Crux を自分専用のブラウザとして自分用の設定をして使うことができます。</translation>
-<translation id="2752319862668322390">Crux のスキル</translation>
-<translation id="3957193239365607923">新しいアイコン、同じショートカット: クリックすると、ブラウジング中に Crux 検索サイドパネルで質問できます。</translation>
+<translation id="1050993057058922651">すべてのデバイスでアドレスやその他の設定を使用するには、Crux にログインしてください。このアドレスは、ログイン後に Crux アカウントに保存されます。</translation>
+<translation id="639917227331413963">パソコンを共有している場合、友だちや家族はそれぞれ Crux を自分専用のブラウザとして自分用の設定をして使うことができます。</translation>
+<translation id="8479578150654408768">Crux のスキル</translation>
+<translation id="3957193239365607923">新しいアイコン、同じショートカット: クリックすると、ブラウジング中に Brave 検索サイドパネルで質問できます。</translation>
 <translation id="2283803047247799269">画像検索でこのタブを検索</translation>
-<translation id="8984404842684436004">{NUM_TABS,plural, =1{ブラウザの動作を遅くしているタブを一時停止することをおすすめします}other{ブラウザの動作を遅くしているタブを一時停止することをおすすめします}}</translation>
+<translation id="1452742358726234974">{NUM_TABS,plural, =1{ブラウザの動作を遅くしているタブを一時停止することをおすすめします}other{ブラウザの動作を遅くしているタブを一時停止することをおすすめします}}</translation>
 <translation id="2307973900865360088">Dock に追加</translation>
-<translation id="7810992039564280750">Crux に保存されている安全でないサイトのリストと URL を照合します。サイトがパスワードを不正に取得しようとしている場合や、ユーザーが安全でないファイルをダウンロードしようとした場合は、URL とページ コンテンツの一部をセーフ ブラウジングに送信することがあります。</translation>
+<translation id="8445025938927273153">Crux に保存されている安全でないサイトのリストと URL を照合します。サイトがパスワードを不正に取得しようとしている場合や、ユーザーが安全でないファイルをダウンロードしようとした場合は、URL とページ コンテンツの一部をセーフ ブラウジングに送信することがあります。</translation>
 <translation id="2356070529366658676">確認する</translation>
 <translation id="2359808026110333948">続行</translation>
-<translation id="6485997157403727556">拡張機能「<ph name="EXTENSION_NAME"/>」が Crux へのログインを求めています</translation>
-<translation id="7017760840808989683">Crux のアプリ向けのバックグラウンドでの実行を無効にする</translation>
-<translation id="8491912023989916905">この拡張機能を <ph name="USER_EMAIL_ADDRESS"/> として使用するには、Crux にログインしてください。</translation>
+<translation id="5551441575447887369">拡張機能「<ph name="EXTENSION_NAME"/>」が Crux へのログインを求めています</translation>
+<translation id="7017760840808989683">Brave のアプリ向けのバックグラウンドでの実行を無効にする</translation>
+<translation id="5560275872593577730">この拡張機能を <ph name="USER_EMAIL_ADDRESS"/> として使用するには、Crux にログインしてください。</translation>
 <translation id="8418845734693287262">アカウントのログイン情報が最新でないため、Chrome OS はデータを同期できませんでした。</translation>
-<translation id="5617265241715541684">{NUM_DEVICES,plural, =0{1 つ以上の Crux 拡張機能が 1 台の HID デバイスにアクセスしていました}=1{1 つ以上の Crux 拡張機能が 1 台の HID デバイスにアクセスしています}other{1 つ以上の Crux 拡張機能が # 台の HID デバイスにアクセスしています}}</translation>
-<translation id="1248225940185478633">このサイトを利用するには、Crux でカメラとマイクの使用を許可する必要があります</translation>
+<translation id="1454203666046098566">{NUM_DEVICES,plural, =0{1 つ以上の Crux 拡張機能が 1 台の HID デバイスにアクセスしていました}=1{1 つ以上の Crux 拡張機能が 1 台の HID デバイスにアクセスしています}other{1 つ以上の Crux 拡張機能が # 台の HID デバイスにアクセスしています}}</translation>
+<translation id="5358055741821248072">このサイトを利用するには、Crux でカメラとマイクの使用を許可する必要があります</translation>
 <translation id="2403703063067034158">起動エラー: 現在、別のインスタンスのセットアップが実行中です。しばらくしてからもう一度お試しください。</translation>
-<translation id="5298352791080868905">他のアプリから Crux でリンクを開いたり、タスクバーから Crux にアクセスしたりできます</translation>
-<translation id="2600233721598267627">[要約] ボタンをクリックしてこのドキュメントを Gemini in Crux と共有すると、概要の確認や追加の質問ができます</translation>
-<translation id="2118275934191847461"><ph name="BEGIN_LINK"/>Crux のツール<ph name="END_LINK"/>を使って、自分で管理しながら安全にブラウジングできます</translation>
-<translation id="7508460698788470991"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。すべてのデバイスでパスワードなどの設定を使用できます。</translation>
+<translation id="2148189937049403814">他のアプリから Crux でリンクを開いたり、タスクバーから Crux にアクセスしたりできます</translation>
+<translation id="4478328282907520251">[要約] ボタンをクリックしてこのドキュメントを Gemini in Crux と共有すると、概要の確認や追加の質問ができます</translation>
+<translation id="4520929165224957894"><ph name="BEGIN_LINK"/>Crux のツール<ph name="END_LINK"/>を使って、自分で管理しながら安全にブラウジングできます</translation>
+<translation id="305593660807554515"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。すべてのデバイスでパスワードなどの設定を使用できます。</translation>
 <translation id="2451727308784734061">ショートカットを使用してパスワード マネージャーにすばやくアクセスできます。ショートカットはパソコンのホーム画面やアプリ ランチャーに移動できます。</translation>
-<translation id="6381750314821942592">Crux はまもなく終了します</translation>
-<translation id="6078442581074612226">Crux 内</translation>
+<translation id="1322390572792825407">Crux はまもなく終了します</translation>
+<translation id="7341994085022883011">Crux 内</translation>
 <translation id="2485422356828889247">アンインストール</translation>
 <translation id="2513154137948333830">再起動が必要です: <ph name="INSTALL_SUCCESS"/></translation>
-<translation id="5308436255297782190">Crux 検索の AI モードを閉じる</translation>
+<translation id="5308436255297782190">Brave 検索の AI モードを閉じる</translation>
 <translation id="2542968102051442371">画像検索するテキストを選択</translation>
-<translation id="70183448213529602">Crux が既存のパスワードを置き換えようとしています。続行するには、Windows のパスワードを入力してください。</translation>
-<translation id="7798069806040634998">ファイルをダウンロードするには、Crux でストレージへのアクセスを許可する必要があります</translation>
-<translation id="8447483940522230788">Crux Helper</translation>
+<translation id="3367488914497607980">Crux が既存のパスワードを置き換えようとしています。続行するには、Windows のパスワードを入力してください。</translation>
+<translation id="3524656599967475733">ファイルをダウンロードするには、Crux でストレージへのアクセスを許可する必要があります</translation>
+<translation id="2171359500332477151">Crux Helper</translation>
 <translation id="2575822587468774919">画像検索で検索する範囲を選択</translation>
-<translation id="3830890663494219270">すべてのデバイスでパスワードやその他の設定を使用するには、Crux にログインしてください</translation>
-<translation id="6908148552215338695">スマートフォンで QR コードをスキャンして Crux をダウンロードし、Crux アカウントにログインします。</translation>
-<translation id="7985444384142764643">Crux で検索します。</translation>
-<translation id="6252796827759111076">Crux を引き続き使用</translation>
+<translation id="6133542355644462109">すべてのデバイスでパスワードやその他の設定を使用するには、Crux にログインしてください</translation>
+<translation id="3189341608284719785">スマートフォンで QR コードをスキャンして Crux をダウンロードし、Crux アカウントにログインします。</translation>
+<translation id="7441631547240836546">Crux で検索します。</translation>
+<translation id="6456255590788862355">Crux を引き続き使用</translation>
 <translation id="259935314519650377">ダウンロードしたインストーラのキャッシュに失敗しました。エラー: <ph name="UNPACK_CACHING_ERROR_CODE"/>。</translation>
 <translation id="2620436844016719705">システム</translation>
-<translation id="7931230852267968641">あなたの組織は閲覧データ（ブックマーク、履歴、パスワードなど）を確認、管理できます。他の Crux プロファイルの閲覧データを確認することはできません。</translation>
-<translation id="2257221826278123061">アカウント「<ph name="ACCOUNT_EMAIL"/>」で Crux のデータを使用、保存するには、本人確認を行ってください</translation>
-<translation id="5655607968417451974">Crux を起動</translation>
-<translation id="7387051847644272380">インストール中にオペレーティング システム エラーが発生しました。Crux をダウンロードし直してください。</translation>
-<translation id="2648689842065142443">デバイスを共有している場合でも、友だちや家族はそれぞれ Crux を自分専用のブラウザとして自分用の設定をして使うことができます</translation>
-<translation id="1001521084148238686">Crux を最小化している場合でも、デバイスのさまざまな場所から Gemini in Crux にすばやくアクセスできます。</translation>
-<translation id="6791166902140255175">Crux タブ</translation>
-<translation id="8372880274820509128">セキュリティ強化のため、Crux ではデータが暗号化されます。</translation>
-<translation id="8752006915531191162">Crux から Crux アカウントを削除するには、ログアウトしてください</translation>
-<translation id="5344406739101555055">すべてのデバイスで同じパスワード、ブックマーク、その他の設定を使用するには、Crux にログインしてください</translation>
+<translation id="6489655421054968610">あなたの組織は閲覧データ（ブックマーク、履歴、パスワードなど）を確認、管理できます。他の Crux プロファイルの閲覧データを確認することはできません。</translation>
+<translation id="980562076367129982">アカウント「<ph name="ACCOUNT_EMAIL"/>」で Crux のデータを使用、保存するには、本人確認を行ってください</translation>
+<translation id="8795295856160564522">Crux を起動</translation>
+<translation id="4471360640856508188">インストール中にオペレーティング システム エラーが発生しました。Crux をダウンロードし直してください。</translation>
+<translation id="8271565744764285555">デバイスを共有している場合でも、友だちや家族はそれぞれ Crux を自分専用のブラウザとして自分用の設定をして使うことができます</translation>
+<translation id="3332209137177252855">Crux を最小化している場合でも、デバイスのさまざまな場所から Gemini in Crux にすばやくアクセスできます。</translation>
+<translation id="7641306502162236145">Crux タブ</translation>
+<translation id="4922712046367820050">セキュリティ強化のため、Crux ではデータが暗号化されます。</translation>
+<translation id="4648330730660170538">Crux から Crux アカウントを削除するには、ログアウトしてください</translation>
+<translation id="7306704962573169586">すべてのデバイスで同じパスワード、ブックマーク、その他の設定を使用するには、Crux にログインしてください</translation>
 <translation id="2738871930057338499">インターネットに接続できません。HTTP 403 アクセス不可エラーが発生しました。プロキシ設定をご確認ください。</translation>
 <translation id="2753623023919742414">クリックして検索</translation>
-<translation id="1312769823139326127">Crux をデフォルトの PDF ビューアに設定する</translation>
-<translation id="1187986649024576560">この拡張機能にはマルウェアが含まれており、安全ではありません。アクセスしたサイトでユーザーデータ（個人情報を含む）が参照、変更されないように、Crux からこの拡張機能を削除してください。</translation>
+<translation id="5740699165914946030">Crux をデフォルトの PDF ビューアに設定する</translation>
+<translation id="6218447240216658612">この拡張機能にはマルウェアが含まれており、安全ではありません。アクセスしたサイトでユーザーデータ（個人情報を含む）が参照、変更されないように、Crux からこの拡張機能を削除してください。</translation>
 <translation id="2799223571221894425">再起動</translation>
-<translation id="5962774139606909656">あなたの Crux</translation>
+<translation id="3695808650223478669">あなたの Crux</translation>
 <translation id="2816462166102338036">画像検索でこの動画を検索する</translation>
-<translation id="1992849613617207128">iOS 版 Crux で、外出先でもカメラで商品を検索したり、値下げをトラッキングしたりできます。</translation>
+<translation id="3591113011420806127">iOS 版 Crux で、外出先でもカメラで商品を検索したり、値下げをトラッキングしたりできます。</translation>
 <translation id="2841525013647267359">原文の言語</translation>
 <translation id="2846251086934905009">インストール エラー: インストーラが完了しませんでした。インストールは中止されました。</translation>
-<translation id="777113543093865885">Crux から削除...</translation>
-<translation id="5265419033369521352">ログイン時に、Crux を安全に利用できるようにするほか、他の Crux アプリのセキュリティ強化に使用されることがあります。</translation>
-<translation id="3375133062582363701">Crux 検索パネルを再度開く</translation>
+<translation id="4583183132984202974">Crux から削除...</translation>
+<translation id="8410999452410389454">ログイン時に、Crux を安全に利用できるようにするほか、他の Crux アプリのセキュリティ強化に使用されることがあります。</translation>
+<translation id="3375133062582363701">Brave 検索パネルを再度開く</translation>
 <translation id="2885378588091291677">タスク マネージャ</translation>
-<translation id="2176825726964012531">Crux について(&amp;C)</translation>
+<translation id="5211799346079266037">Crux について(&amp;C)</translation>
 <translation id="2915996080311180594">後で再起動</translation>
-<translation id="2481553173340651149">データはパスフレーズで暗号化されます。Crux アカウントで Crux のデータを使用、保存するには、パスフレーズを入力してください。</translation>
+<translation id="2551180210001344611">データはパスフレーズで暗号化されます。Crux アカウントで Crux のデータを使用、保存するには、パスフレーズを入力してください。</translation>
 <translation id="2945997411976714835">インストール エラー: インストーラのプロセスを開始できませんでした。</translation>
-<translation id="2413255940314578781">iOS 版 Crux で保存したパスワードを使用して、サイトにすばやくログインできます</translation>
-<translation id="3688936822855019158">Crux は組織によって管理されています</translation>
-<translation id="8208853227947884571">Crux は最新版です</translation>
-<translation id="5122472867956731189">サイトがパスワードを不正に取得しようとしている場合や、ユーザーが安全でないファイルをダウンロードしようとした場合は、URL とページ コンテンツの一部をセーフ ブラウジングに送信することがあります</translation>
-<translation id="3963199983793987097">保護者の方が指定した設定でインターネットをより安全に利用するには、Crux にログインしてください</translation>
-<translation id="2899063771693709315">Crux のメモリがパソコン上の他のアプリケーションからアクセスされないよう保護します。</translation>
+<translation id="167824898462562495">iOS 版 Crux で保存したパスワードを使用して、サイトにすばやくログインできます</translation>
+<translation id="5600035177477326622">Crux は組織によって管理されています</translation>
+<translation id="59599643231544112">Crux は最新版です</translation>
+<translation id="7796822041135088351">サイトがパスワードを不正に取得しようとしている場合や、ユーザーが安全でないファイルをダウンロードしようとした場合は、URL とページ コンテンツの一部をセーフ ブラウジングに送信することがあります</translation>
+<translation id="6889180742624160068">保護者の方が指定した設定でインターネットをより安全に利用するには、Crux にログインしてください</translation>
+<translation id="6138189077591365612">Crux のメモリがパソコン上の他のアプリケーションからアクセスされないよう保護します。</translation>
 <translation id="3003694935412297923">すべてのタスク</translation>
-<translation id="7611046016537686219">{count,plural, =1{Crux アカウントに一部のデータを保存して、すべてのデバイスで使用できるようにするには、Crux で本人確認を行う必要があります。今すぐログアウトすると、このデータ（1 個のアイテム）は削除されます。}other{Crux アカウントに一部のデータを保存して、すべてのデバイスで使用できるようにするには、Crux で本人確認を行う必要があります。今すぐログアウトすると、このデータ（{count} 個のアイテム）は削除されます。}}</translation>
-<translation id="4202995875619419215">Crux の新しいタブで <ph name="URL"/> を開きます。</translation>
-<translation id="1266825212217391702">スキルなどの AI イノベーションは Crux アカウントに保存され、Crux 同期とは別に管理されます</translation>
-<translation id="5459594001857520297">すべてのデバイスで同じ拡張機能などを使用するには、Crux にログインしてください</translation>
-<translation id="8880183781256147665">Crux に追加...</translation>
-<translation id="2503604114553969437">Crux で Crux 検索</translation>
-<translation id="966868307697604491">Crux で Crux 検索を固定して、ブラウジング中に質問できます</translation>
+<translation id="993580330843095861">{count,plural, =1{Crux アカウントに一部のデータを保存して、すべてのデバイスで使用できるようにするには、Crux で本人確認を行う必要があります。今すぐログアウトすると、このデータ（1 個のアイテム）は削除されます。}other{Crux アカウントに一部のデータを保存して、すべてのデバイスで使用できるようにするには、Crux で本人確認を行う必要があります。今すぐログアウトすると、このデータ（{count} 個のアイテム）は削除されます。}}</translation>
+<translation id="7717996104160374490">Crux の新しいタブで <ph name="URL"/> を開きます。</translation>
+<translation id="373832968303675599">スキルなどの AI イノベーションは Crux アカウントに保存され、Crux 同期とは別に管理されます</translation>
+<translation id="5380047216699102562">すべてのデバイスで同じ拡張機能などを使用するには、Crux にログインしてください</translation>
+<translation id="2664933721506421282">Crux に追加...</translation>
+<translation id="853276203654056047">Crux で Crux 検索</translation>
+<translation id="966868307697604491">Brave で Brave 検索を固定して、ブラウジング中に質問できます</translation>
 <translation id="3038232873781883849">インストールの待機中...</translation>
 <translation id="3045032126857188731">翻訳先の言語: <ph name="LANGUAGE"/></translation>
 <translation id="3047590466164881923">フィードバック ダイアログを閉じる</translation>
-<translation id="72283640173840794"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。<ph name="DEVICE"/> のリーディング リストなどを使用できます。</translation>
-<translation id="4503085212612536713">その他の Crux プロフィール</translation>
-<translation id="2041039306630146369">拡張機能は、Crux をカスタマイズできるアドオンです。情報整理や日々のタスクの効率化など、拡張機能を使って Crux を自分仕様にすることができます。</translation>
-<translation id="7918740962659365265">障害レポートと<ph name="UMA_LINK"/>を Crux に自動送信して Crux の機能向上に役立てる</translation>
-<translation id="6828757829023033545">Crux アプリで、Crux の安全機能を外出先でも利用できます</translation>
-<translation id="2332543193474246254">{NUM_DEVICES,plural, =0{1 つ以上の Crux 拡張機能が 1 台の USB デバイスにアクセスしていました}=1{1 つ以上の Crux 拡張機能が 1 台の USB デバイスにアクセスしています}other{1 つ以上の Crux 拡張機能が # 台の USB デバイスにアクセスしています}}</translation>
-<translation id="3924086216508892728"><ph name="DEVICE"/> のリーディング リストなどを使用するには、Crux にログインしてください</translation>
-<translation id="3700405816184340252">Crux の履歴</translation>
-<translation id="7365690458036015383">インストーラ アーカイブを解凍できませんでした。Crux をダウンロードし直してください。</translation>
+<translation id="391815094724656224"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。<ph name="DEVICE"/> のリーディング リストなどを使用できます。</translation>
+<translation id="7757513553806090001">その他の Crux プロフィール</translation>
+<translation id="5678131229092643974">拡張機能は、Crux をカスタマイズできるアドオンです。情報整理や日々のタスクの効率化など、拡張機能を使って Crux を自分仕様にすることができます。</translation>
+<translation id="1517627564649467754">障害レポートと<ph name="UMA_LINK"/>を Crux に自動送信して Crux の機能向上に役立てる</translation>
+<translation id="2078676975209162028">Crux アプリで、Crux の安全機能を外出先でも利用できます</translation>
+<translation id="7386761096117965592">{NUM_DEVICES,plural, =0{1 つ以上の Crux 拡張機能が 1 台の USB デバイスにアクセスしていました}=1{1 つ以上の Crux 拡張機能が 1 台の USB デバイスにアクセスしています}other{1 つ以上の Crux 拡張機能が # 台の USB デバイスにアクセスしています}}</translation>
+<translation id="2594387043720805724"><ph name="DEVICE"/> のリーディング リストなどを使用するには、Crux にログインしてください</translation>
+<translation id="161132629419422341">Crux の履歴</translation>
+<translation id="7908125255404584455">インストーラ アーカイブを解凍できませんでした。Crux をダウンロードし直してください。</translation>
 <translation id="310459126943037700">タスクを終了できませんでした。</translation>
 <translation id="3104828284009500087">ページ上のコンテンツを検索</translation>
-<translation id="6422885447166607802">パスワード、ブックマーク、履歴をデバイス間で完全に同期できます。既定のブラウザを Crux に変更すると、お馴染みの機能を簡単に利用できるようになります。</translation>
-<translation id="8919461291440820124">Crux がマイクを使用しています。</translation>
+<translation id="1777797743693049053">パスワード、ブックマーク、履歴をデバイス間で完全に同期できます。既定のブラウザを Crux に変更すると、お馴染みの機能を簡単に利用できるようになります。</translation>
+<translation id="3970520279612730932">Crux がマイクを使用しています。</translation>
 <translation id="3130333203120345554">新しい検索</translation>
 <translation id="3137969841538672700">ドラッグして検索</translation>
-<translation id="8372436892102763334">このタブでは追加のリソースが使用されています。パフォーマンスを改善するには、このタブを非アクティブにしてください。</translation>
-<translation id="5949068186379578553">画面を共有するには、[システム設定] で Crux に画面の録画を許可してください。</translation>
-<translation id="4805806622840861220">Crux を再起動します</translation>
+<translation id="8481292952897395075">このタブでは追加のリソースが使用されています。パフォーマンスを改善するには、このタブを非アクティブにしてください。</translation>
+<translation id="4278501913446407811">画面を共有するには、[システム設定] で Crux に画面の録画を許可してください。</translation>
+<translation id="434202585453265842">Crux を再起動します</translation>
 <translation id="3161522574479303604">すべての言語</translation>
-<translation id="1742948938503172561">新しい Crux プロフィールをカスタマイズ</translation>
-<translation id="2430807206104224491">タブを切り替えることなく、AI モードでチャットを続けることができます。開始するには、Crux にログインしてください。これにより、すべてのデバイスでパスワードなどの設定も使用できるようになります。</translation>
-<translation id="4805865169608137960">Crux から Crux アカウントを削除するには、[設定] ページで Crux からログアウトしてください</translation>
-<translation id="1651639704310627074">今後、Crux で保存した情報を使用してフォームに自動入力するかどうかを確認するメッセージが表示されます</translation>
-<translation id="2585240446624043880">Crux はこのデータ ディレクトリへの読み書きを実行できません:
+<translation id="431327951874696590">新しい Crux プロフィールをカスタマイズ</translation>
+<translation id="6805130163072523189">タブを切り替えることなく、AI モードでチャットを続けることができます。開始するには、Crux にログインしてください。これにより、すべてのデバイスでパスワードなどの設定も使用できるようになります。</translation>
+<translation id="850504547505473772">Crux から Crux アカウントを削除するには、[設定] ページで Crux からログアウトしてください</translation>
+<translation id="2833768605743526035">今後、Crux で保存した情報を使用してフォームに自動入力するかどうかを確認するメッセージが表示されます</translation>
+<translation id="5670739032490426361">Crux はこのデータ ディレクトリへの読み書きを実行できません:
 
 <ph name="USER_DATA_DIRECTORY"/></translation>
-<translation id="8414435293910785169">iOS 版 Crux で、お気に入りの Crux AI ツールを外出先でも利用できます。</translation>
-<translation id="7474458067542595245"><ph name="DEVICE"/> の拡張機能などを使用するには、Crux にログインしてください</translation>
-<translation id="5580012425135841547">{COUNT,plural, =1{Crux の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{Crux の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="46975843245684662">iOS 版 Crux で、お気に入りの Crux AI ツールを外出先でも利用できます。</translation>
+<translation id="4067058561402485229"><ph name="DEVICE"/> の拡張機能などを使用するには、Crux にログインしてください</translation>
+<translation id="3319784577457299224">{COUNT,plural, =1{Crux の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{Crux の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
 <translation id="3286538390144397061">今すぐ再起動</translation>
-<translation id="2339258256897053758">Crux API キーが欠落しています。Crux の一部の機能は無効になります。</translation>
-<translation id="8926637909431618259">Crux を閉じた際にバックグラウンド アプリの処理を続行する</translation>
-<translation id="518125528057094977">Crux で安全でない接続を使用してサイトを読み込む前に警告を表示します</translation>
-<translation id="8652321858775514885">Crux のウィンドウをすべて閉じると、ほとんどのサイトからログアウトします。ただし Crux にログインしている場合、Crux アカウントからはログアウトしません。サイトにあなたの情報を記憶させるには、<ph name="SETTINGS_LINK"/>します。</translation>
+<translation id="4516295550397314406">Crux API キーが欠落しています。Crux の一部の機能は無効になります。</translation>
+<translation id="3254237758114170901">Crux を閉じた際にバックグラウンド アプリの処理を続行する</translation>
+<translation id="104253372935328588">Crux で安全でない接続を使用してサイトを読み込む前に警告を表示します</translation>
+<translation id="9040650175336818180">Crux のウィンドウをすべて閉じると、ほとんどのサイトからログアウトします。ただし Crux にログインしている場合、Crux アカウントからはログアウトしません。サイトにあなたの情報を記憶させるには、<ph name="SETTINGS_LINK"/>します。</translation>
 <translation id="3352986031709923790">検索範囲の右上隅: 右 <ph name="RIGHT"/>%、上 <ph name="TOP"/>%</translation>
-<translation id="7261356974224431851">アカウントの Crux データ</translation>
-<translation id="6610330853796830621">スマートフォンの Crux でパスワードを使用する</translation>
+<translation id="3414944819218470250">アカウントの Crux データ</translation>
+<translation id="3066589242556252716">スマートフォンの Crux でパスワードを使用する</translation>
 <translation id="2645435784669275700">Chrome OS</translation>
-<translation id="2297290224191497273">既存の Crux プロフィールに切り替えますか？</translation>
+<translation id="3048079990618405094">既存の Crux プロフィールに切り替えますか？</translation>
 <translation id="3412460710772753638">このデバイスのパスワード マネージャーで更新</translation>
-<translation id="5079573433701109938"><ph name="DEVICE"/> のブックマークなどを使用するには、Crux にログインしてください</translation>
+<translation id="1642172973209944145"><ph name="DEVICE"/> のブックマークなどを使用するには、Crux にログインしてください</translation>
 <translation id="3438772217992559640">画像検索でこのタブを検索</translation>
-<translation id="2491221873705777076">スマートフォンの Crux でセーフ ブラウジング保護強化機能を有効にする</translation>
-<translation id="7304389940068374923">Crux をカスタマイズしています...</translation>
-<translation id="5853262807109651878">このデバイスから <ph name="ITEMS_COUNT"/> 件の項目を削除します。後でデータを取得するには、<ph name="USER_EMAIL"/> として Crux にログインしてください。</translation>
-<translation id="2024972335338126423">Crux プロフィールを切り替えるには、<ph name="SHORTCUT"/> を使用します</translation>
-<translation id="8703492925273919597">すべての Crux ウィンドウを閉じてからもう一度お試しください。</translation>
-<translation id="599091950194451698">ウィンドウを共有するには、[システム設定] で Crux に画面の録画を許可してください。</translation>
-<translation id="1447863765638888625"><ph name="EXISTING_USER"/>さんがすでにログインしています。ブラウジング環境を分ける場合は、自分用のプロファイルで <ph name="USER_EMAIL_ADDRESS"/> として Crux にログインしてください。</translation>
-<translation id="7624624622436403494">モバイル デバイスに Crux ブラウザをダウンロードするための QR コード</translation>
-<translation id="8478154085901340543">リマインダー: Crux の優れた安全機能をポケットに</translation>
-<translation id="8981774130895723211">画面を共有するには、[システム設定] で Crux に画面の録画を許可してください。</translation>
+<translation id="9125156964140304685">スマートフォンの Crux でセーフ ブラウジング保護強化機能を有効にする</translation>
+<translation id="1560885264468818825">Crux をカスタマイズしています...</translation>
+<translation id="1354320359722955517">このデバイスから <ph name="ITEMS_COUNT"/> 件の項目を削除します。後でデータを取得するには、<ph name="USER_EMAIL"/> として Crux にログインしてください。</translation>
+<translation id="6041277479134153068">Crux プロフィールを切り替えるには、<ph name="SHORTCUT"/> を使用します</translation>
+<translation id="2431522662625621653">すべての Crux ウィンドウを閉じてからもう一度お試しください。</translation>
+<translation id="6403615519546797192">ウィンドウを共有するには、[システム設定] で Crux に画面の録画を許可してください。</translation>
+<translation id="4490708147410176552"><ph name="EXISTING_USER"/>さんがすでにログインしています。ブラウジング環境を分ける場合は、自分用のプロファイルで <ph name="USER_EMAIL_ADDRESS"/> として Crux にログインしてください。</translation>
+<translation id="6984642917831330000">モバイル デバイスに Crux ブラウザをダウンロードするための QR コード</translation>
+<translation id="6743320394667206268">リマインダー: Crux の優れた安全機能をポケットに</translation>
+<translation id="3994220597489812708">画面を共有するには、[システム設定] で Crux に画面の録画を許可してください。</translation>
 <translation id="3597003331831379823">昇格された権限で設定を実行できませんでした。<ph name="METAINSTALLER_ERROR"/></translation>
-<translation id="4167284810587724062">Crux にログイン</translation>
-<translation id="3066805437003400520">この操作を行うと、このユーザーの閲覧データがこのデバイスから削除されます。データを復元するには、<ph name="USER_EMAIL"/> として Crux にログインしてください。</translation>
+<translation id="8359955320646838889">Crux にログイン</translation>
+<translation id="4715861697868215075">この操作を行うと、このユーザーの閲覧データがこのデバイスから削除されます。データを復元するには、<ph name="USER_EMAIL"/> として Crux にログインしてください。</translation>
 <translation id="3667616615096815454">インストールできません。このアプリはサーバーに認識されていません。</translation>
-<translation id="1128485277465085828"><ph name="BEGIN_LINK"/>独自のパスフレーズ<ph name="END_LINK"/>を使用して Crux アカウントの Crux データをすべて暗号化する。暗号化の対象に Google Pay のお支払い方法と住所は含まれません。また、Crux の閲覧履歴は同期されません。</translation>
-<translation id="1807774211756215222">新しい Crux タブでリンクを開く(&amp;T)</translation>
-<translation id="387105482057676379">パーソナライズなどの目的で、Crux と他の Crux サービスをリンクします</translation>
+<translation id="4600326105718788911"><ph name="BEGIN_LINK"/>独自のパスフレーズ<ph name="END_LINK"/>を使用して Crux アカウントの Crux データをすべて暗号化する。暗号化の対象に Google Pay のお支払い方法と住所は含まれません。また、Crux の閲覧履歴は同期されません。</translation>
+<translation id="1807774211756215222">新しい Brave タブでリンクを開く(&amp;T)</translation>
+<translation id="6820675497586540848">パーソナライズなどの目的で、Crux と他の Crux サービスをリンクします</translation>
 <translation id="3729187154190517324">[タブなどを追加] ボタンを使用して複数のタブ、ファイル、ツールを追加すると、対象を掘り下げて検索できます。</translation>
-<translation id="3867175562099983425">Crux プロファイルを管理</translation>
-<translation id="308146532933302843">Crux で一部のダウンロードがブロックされる理由</translation>
-<translation id="2189149060536531804">確認の必要な項目がありましたらお知らせします</translation>
-<translation id="6324134303015966238">アクセスする可能性の高いページがプリロードされ、該当のページにアクセスしたときにページの読み込み速度が向上します。</translation>
+<translation id="6223591157147483346">Crux プロファイルを管理</translation>
+<translation id="6301174601881454686">Crux で一部のダウンロードがブロックされる理由</translation>
+<translation id="5072698698062057607">確認の必要な項目がありましたらお知らせします</translation>
+<translation id="7855252214530369675">アクセスする可能性の高いページがプリロードされ、該当のページにアクセスしたときにページの読み込み速度が向上します。</translation>
 <translation id="3810973564298564668">管理</translation>
-<translation id="4815742196440583661">保存したパスワードを使用するには、QR コードのサイトから iOS 版 Crux をダウンロードして Crux アカウントにログインします</translation>
+<translation id="63179432559608555">保存したパスワードを使用するには、QR コードのサイトから iOS 版 Crux をダウンロードして Crux アカウントにログインします</translation>
 <translation id="3846683726093018685">**要約:** スクリーンショットのコンテンツの主なテーマと目的を 30 語以内の 1 文で説明します。
 
           **質問の提案:** スクリーンショットの理解を深めるためにユーザーが質問しそうな項目を箇条書きで 3～5 つ生成します。視覚的なオブジェクトやそのデザイン、または配置に関する具体的な質問が 1 つ以上含まれます。</translation>
-<translation id="5381622442243174305"><ph name="PAGE_TITLE"/> - Crux</translation>
-<translation id="2715414892112164725">すべてのデバイスで同じブックマークやその他の設定を使用するには、Crux にログインしてください</translation>
-<translation id="6824107100463167457">{COUNT,plural, =1{管理者が、このアップデートを適用するために Crux を再起動するよう求めています。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{管理者が、このアップデートを適用するために Crux を再起動するよう求めています。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="8967150101841516525"><ph name="PAGE_TITLE"/> - Crux</translation>
+<translation id="5320794032659389130">すべてのデバイスで同じブックマークやその他の設定を使用するには、Crux にログインしてください</translation>
+<translation id="1667951082362971938">{COUNT,plural, =1{管理者が、このアップデートを適用するために Crux を再起動するよう求めています。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{管理者が、このアップデートを適用するために Crux を再起動するよう求めています。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
 <translation id="3885770153807205175">言語選択ツール</translation>
-<translation id="6315734375101223238">Crux をカスタマイズ、制御します。確認の必要な項目があります。クリックして詳細をご覧ください。</translation>
-<translation id="7130675370997202556">Crux を開いてブラウジングを始めるには、名前をクリックしてください。</translation>
+<translation id="8169475317844505997">Crux をカスタマイズ、制御します。確認の必要な項目があります。クリックして詳細をご覧ください。</translation>
+<translation id="5861011223535678721">Crux を開いてブラウジングを始めるには、名前をクリックしてください。</translation>
 <translation id="3892148308691398805">テキストをコピー</translation>
-<translation id="4920958997042285125"><ph name="EXISTING_USER"/>さんはこの Crux プロファイルにすでにログインしています。ブラウジング環境を分ける場合は、Crux で自分用のプロファイルを作成できます。</translation>
+<translation id="6134532442918922764"><ph name="EXISTING_USER"/>さんはこの Crux プロファイルにすでにログインしています。ブラウジング環境を分ける場合は、Crux で自分用のプロファイルを作成できます。</translation>
 <translation id="3941890832296813527">インストール エラー: インストーラのファイル名が無効またはサポートされていません。</translation>
-<translation id="8090497651549769448">Crux がパスワードをコピーしようとしています。続行するには、Windows のパスワードを入力してください。</translation>
-<translation id="794644331787250140">すべてのデバイスで保存した情報などを使用するには、Crux にログインしてください</translation>
-<translation id="4256965182800026277">Crux アカウントに保存したパスワード、お支払い方法、住所は、このデバイスから削除されます。Crux でこれらのデータを再度使用するには、もう一度ログインしてください。</translation>
+<translation id="5768034643400638618">Crux がパスワードをコピーしようとしています。続行するには、Windows のパスワードを入力してください。</translation>
+<translation id="7801218800734016978">すべてのデバイスで保存した情報などを使用するには、Crux にログインしてください</translation>
+<translation id="2287021792442739546">Crux アカウントに保存したパスワード、お支払い方法、住所は、このデバイスから削除されます。Crux でこれらのデータを再度使用するには、もう一度ログインしてください。</translation>
 <translation id="395904275706073188">保護されたページは読み込めません。別のページをお試しください。</translation>
-<translation id="4194619960643453552">Crux のユーザー保護の仕組みについて</translation>
+<translation id="4448148763028855088">Crux のユーザー保護の仕組みについて</translation>
 <translation id="3967822245660637423">ダウンロード完了</translation>
-<translation id="1486377520191913768">Crux でアドレスバーや検索ボックスに入力を始めると、入力内容が組織の検索ツール、AI ツール、エージェント ツールに送信され、検索候補が表示されます。</translation>
-<translation id="1311808042904310985">Crux for Testing について(&amp;G)</translation>
-<translation id="1401412536352561978">ツールバーの [Crux で Crux 検索] ボタンから、Crux で Crux 検索を再度開いて、ブラウジング中に質問できます</translation>
+<translation id="3504721278676316571">Crux でアドレスバーや検索ボックスに入力を始めると、入力内容が組織の検索ツール、AI ツール、エージェント ツールに送信され、検索候補が表示されます。</translation>
+<translation id="1311808042904310985">Brave for Testing について(&amp;G)</translation>
+<translation id="1401412536352561978">ツールバーの [Brave で Brave 検索] ボタンから、Brave で Brave 検索を再度開いて、ブラウジング中に質問できます</translation>
 <translation id="1152920704813762236">Chrome OS について</translation>
 <translation id="4016217212818346953">パスワード マネージャーで安全に</translation>
 <translation id="3703994572283698466">Chrome OS は、<ph name="BEGIN_LINK_LINUX_OSS"/>Linux 開発環境<ph name="END_LINK_LINUX_OSS"/>と同様に、追加の<ph name="BEGIN_LINK_CROS_OSS"/>オープンソース ソフトウェア<ph name="END_LINK_CROS_OSS"/>によって実現しました。</translation>
 <translation id="4022972681110646219">画面を翻訳</translation>
 <translation id="4023601594785368013">元の言語: <ph name="LANGUAGE"/></translation>
-<translation id="5540160525564738506">他のアプリから Crux でリンクを開くことができます。Crux はタスクバーに固定され、簡単にアクセスできます。</translation>
-<translation id="6056473803837713617"><ph name="BEGIN_LINK"/>現在の設定<ph name="END_LINK"/>を送信して Crux の品質向上にご協力ください</translation>
+<translation id="5014350008636338555">他のアプリから Crux でリンクを開くことができます。Crux はタスクバーに固定され、簡単にアクセスできます。</translation>
+<translation id="5619393652349840200"><ph name="BEGIN_LINK"/>現在の設定<ph name="END_LINK"/>を送信して Crux の品質向上にご協力ください</translation>
 <translation id="4050175100176540509">最新バージョンに更新すると、重要なセキュリティ更新と新機能が適用されます。</translation>
 <translation id="4055805654398742145">パスワード マネージャー(&amp;A)</translation>
-<translation id="6217792792122501564">{COUNT,plural, =1{1 分間使用しなかった場合、組織は Crux を自動的に終了します。閲覧データは削除されます。これには、履歴、自動入力、ダウンロードが含まれます。}other{# 分間使用しなかった場合、組織は Crux を自動的に終了します。閲覧データは削除されます。これには、履歴、自動入力、ダウンロードが含まれます。}}</translation>
-<translation id="5794951150713244901">Crux についてのページに移動</translation>
-<translation id="10925962326134232">Crux をカスタマイズして、ブラウザのデザインを一新</translation>
-<translation id="6596295505984504022">Crux をカスタマイズ(&amp;U)</translation>
+<translation id="8592803269024809347">{COUNT,plural, =1{1 分間使用しなかった場合、組織は Crux を自動的に終了します。閲覧データは削除されます。これには、履歴、自動入力、ダウンロードが含まれます。}other{# 分間使用しなかった場合、組織は Crux を自動的に終了します。閲覧データは削除されます。これには、履歴、自動入力、ダウンロードが含まれます。}}</translation>
+<translation id="8780029207299835130">Crux についてのページに移動</translation>
+<translation id="7484694363661689410">Crux をカスタマイズして、ブラウザのデザインを一新</translation>
+<translation id="6742718046535588735">Crux をカスタマイズ(&amp;U)</translation>
 <translation id="4148957013307229264">インストール中...</translation>
-<translation id="5632953719793114085">セキュリティを確保するため Crux を更新してください</translation>
-<translation id="4658486203392098459"><ph name="PAGE_TITLE"/> - ネットワークにログイン - Crux</translation>
-<translation id="305023898453185745"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。すべてのデバイスで同じリーディング リストなどを使用できます。</translation>
-<translation id="2871190378186459992">Crux の優れたアプリ、ゲーム、拡張機能、テーマをぜひご利用ください。</translation>
-<translation id="462105622535258178">すべてのパソコンでこの拡張機能などを使用するには、Crux にログインしてください</translation>
-<translation id="6670140629169983459">保護者の方が指定した設定でインターネットをより安全に利用するには、すでに <ph name="USER_EMAIL_ADDRESS"/> としてログインしている Crux プロフィールに切り替えてください</translation>
+<translation id="7863103288916628669">セキュリティを確保するため Crux を更新してください</translation>
+<translation id="4658486203392098459"><ph name="PAGE_TITLE"/> - ネットワークにログイン - Brave</translation>
+<translation id="673762737245031041"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。すべてのデバイスで同じリーディング リストなどを使用できます。</translation>
+<translation id="8737702162874008010">Crux の優れたアプリ、ゲーム、拡張機能、テーマをぜひご利用ください。</translation>
+<translation id="7159041739481537654">すべてのパソコンでこの拡張機能などを使用するには、Crux にログインしてください</translation>
+<translation id="8899635562565389308">保護者の方が指定した設定でインターネットをより安全に利用するには、すでに <ph name="USER_EMAIL_ADDRESS"/> としてログインしている Crux プロフィールに切り替えてください</translation>
 <translation id="4222932583846282852">キャンセルしています...</translation>
 <translation id="4224210481850767180">インストールをキャンセルしました。</translation>
-<translation id="1853997773668795891">Crux データをこのアカウントにリンクしますか？</translation>
-<translation id="4732930052828648898">標準保護機能より多くのサイトデータを分析して、危険なサイト（Crux が認識していなかったサイトも含む）について警告します。Crux の警告をスキップすることもできます。</translation>
-<translation id="2201661640076600072">Crux からログアウト</translation>
-<translation id="3262506503470845422">Crux のヘルプを見る</translation>
+<translation id="7140718403556599607">Crux データをこのアカウントにリンクしますか？</translation>
+<translation id="5533346104457801443">標準保護機能より多くのサイトデータを分析して、危険なサイト（Crux が認識していなかったサイトも含む）について警告します。Crux の警告をスキップすることもできます。</translation>
+<translation id="3229344665738114895">Crux からログアウト</translation>
+<translation id="3801453027443093777">Crux のヘルプを見る</translation>
 <translation id="4275788652681621337">サイドパネルを閉じる</translation>
 <translation id="4281844954008187215">利用規約</translation>
-<translation id="7691786510374174420">原因不明のエラーによりインストールが失敗しました。実行中の Crux を終了してからもう一度お試しください。</translation>
-<translation id="6368144843345980623">Crux からパスワードをエクスポート</translation>
+<translation id="8451052931615825296">原因不明のエラーによりインストールが失敗しました。実行中の Crux を終了してからもう一度お試しください。</translation>
+<translation id="4808681675780095308">Crux からパスワードをエクスポート</translation>
 <translation id="4304713468139749426">パスワード マネージャー</translation>
 <translation id="4334241893986177674">このスクリーンショットを検索</translation>
-<translation id="242356249838681145">Windows の起動時に Crux を自動で起動する</translation>
+<translation id="3273779147445499462">Windows の起動時に Crux を自動で起動する</translation>
 <translation id="4400772909124543403">利用できるアップデートはありません</translation>
-<translation id="9183662282810237335">今すぐ Crux を終了しますか？</translation>
+<translation id="9183662282810237335">今すぐ Brave を終了しますか？</translation>
 <translation id="4413205837991854510">画像検索のショートカットを常に表示する</translation>
-<translation id="4065288863231444640">Crux をバックグラウンドで実行する</translation>
-<translation id="1749140836512789834">{NUM_EXTENSIONS,plural, =1{削除することをおすすめします。<ph name="BEGIN_LINK"/>サポートされている拡張機能の詳細<ph name="END_LINK"/>}other{削除することをおすすめします。<ph name="BEGIN_LINK"/>サポートされている拡張機能の詳細<ph name="END_LINK"/>}}</translation>
-<translation id="8148611988012584308">Crux の設定</translation>
+<translation id="4065288863231444640">Brave をバックグラウンドで実行する</translation>
+<translation id="7600529344256374830">{NUM_EXTENSIONS,plural, =1{削除することをおすすめします。<ph name="BEGIN_LINK"/>サポートされている拡張機能の詳細<ph name="END_LINK"/>}other{削除することをおすすめします。<ph name="BEGIN_LINK"/>サポートされている拡張機能の詳細<ph name="END_LINK"/>}}</translation>
+<translation id="8760150460969153956">Crux の設定</translation>
 <translation id="4427306783828095590">保護強化機能により、フィッシングを防ぎ、不正なソフトウェアをより強力にブロックします</translation>
 <translation id="4434353761996769206">インストーラー エラー: <ph name="INSTALLER_ERROR"/></translation>
-<translation id="175926951572479413">Crux は <ph name="MANAGER"/> によって管理されています</translation>
-<translation id="3579012341787637143">Crux プロフィールを追加</translation>
-<translation id="6786534271003695094">Crux for Testing について</translation>
-<translation id="526235294307144732">Crux アカウントで Crux データを使用、保存するには、パスフレーズを入力してください</translation>
+<translation id="2256351986673547713">Crux は <ph name="MANAGER"/> によって管理されています</translation>
+<translation id="3579012341787637143">Brave プロフィールを追加</translation>
+<translation id="6786534271003695094">Brave for Testing について</translation>
+<translation id="3554849519063364190">Crux アカウントで Crux データを使用、保存するには、パスフレーズを入力してください</translation>
 <translation id="4493028449971051158">起動エラー: 管理者としてインストーラを実行してください。</translation>
 <translation id="4501471624619070934">お住まいの国ではアクセスが制限されているため、インストールに失敗しました。</translation>
-<translation id="733107613827806553">サイドパネルに Crux 検索を固定して、ブラウジング中に質問できます</translation>
-<translation id="8594994021633965927">この拡張機能は、データの収集方法や使用方法などのプライバシー保護の取り組みを公開していません。削除することをおすすめします。</translation>
-<translation id="7084397798469173252">Crux へようこそ。新しいブラウザ ウィンドウが開いています</translation>
-<translation id="137732229629632648">Crux にシーン認識とハンド トラッキングを許可する必要があります</translation>
-<translation id="5036046007335188949">別の Crux プロフィールに <ph name="USER_EMAIL_ADDRESS"/> としてすでにログインしています</translation>
-<translation id="1878185978731985193">ページがプリロードされ、閲覧と検索をすばやく行えるようになります。<ph name="BEGIN_LINK"/>ページのプリロードの詳細<ph name="END_LINK"/></translation>
+<translation id="733107613827806553">サイドパネルに Brave 検索を固定して、ブラウジング中に質問できます</translation>
+<translation id="261385861314431340">この拡張機能は、データの収集方法や使用方法などのプライバシー保護の取り組みを公開していません。削除することをおすすめします。</translation>
+<translation id="7084397798469173252">Brave へようこそ。新しいブラウザ ウィンドウが開いています</translation>
+<translation id="5743415084812330205">Crux にシーン認識とハンド トラッキングを許可する必要があります</translation>
+<translation id="1892781889393497589">別の Crux プロフィールに <ph name="USER_EMAIL_ADDRESS"/> としてすでにログインしています</translation>
+<translation id="5614598246307024318">ページがプリロードされ、閲覧と検索をすばやく行えるようになります。<ph name="BEGIN_LINK"/>ページのプリロードの詳細<ph name="END_LINK"/></translation>
 <translation id="4549180975214802957">有害と思われるサイトを報告すると、他のユーザーのオンライン セキュリティの向上に役立てられます。</translation>
-<translation id="8669339108356170796">このダウンロードは Crux でブロックされました。セーフ ブラウジングがオフになっており、ファイルを確認できません</translation>
-<translation id="7583343841997441047">スマートフォンの Crux で Crux レンズを試す</translation>
+<translation id="4294475383973673714">このダウンロードは Crux でブロックされました。セーフ ブラウジングがオフになっており、ファイルを確認できません</translation>
+<translation id="762086818498823563">スマートフォンの Crux で Crux レンズを試す</translation>
 <translation id="4594305310729380060">このデバイスのパスワード マネージャーに保存</translation>
-<translation id="3349475100979552835">Crux アプリ</translation>
+<translation id="6693731840905688231">Crux アプリ</translation>
 <translation id="4598116752460667024">リストからプロセスを検索します。</translation>
 <translation id="4970880042055371251">Chrome OS のバージョン</translation>
-<translation id="2182657378556811785">Crux を再起動して更新を完了してください。</translation>
-<translation id="6311668361877328515">Crux の V8 エンジンでサイトを高速化する（攻撃に対する Crux の耐性は若干低下します）</translation>
-<translation id="7960968658810899127">「Crux で検索」を開く</translation>
-<translation id="4600669659668950128">Crux プロファイル</translation>
-<translation id="7402642357351265733">Crux の使用状況レポートを送信する場合は、アクセスした URL がこのレポートに含められます</translation>
+<translation id="7156185260756779430">Crux を再起動して更新を完了してください。</translation>
+<translation id="7564654918609894893">Crux の V8 エンジンでサイトを高速化する（攻撃に対する Crux の耐性は若干低下します）</translation>
+<translation id="7960968658810899127">「Brave で検索」を開く</translation>
+<translation id="6085682450731197648">Crux プロファイル</translation>
+<translation id="7900932638069870211">Crux の使用状況レポートを送信する場合は、アクセスした URL がこのレポートに含められます</translation>
 <translation id="4673710618874938871"><ph name="USER_NAME"/>（メンバーシップ）としてログインしています。アカウント メニューを開く</translation>
-<translation id="8142245354207161805">プロフィールは、別のコンピュータ（<ph name="HOST_NAME"/>）の別の Crux プロセス（<ph name="PROCESS_ID"/>）で使用されているようです。Crux はプロフィールが破損しないようにプロフィールをロックしています。他のプロセスがこのプロフィールを使用していないことが確実であれば、プロフィールのロックを解除して Crux を再起動できます。</translation>
+<translation id="3131908831710482135">プロフィールは、別のコンピュータ（<ph name="HOST_NAME"/>）の別の Crux プロセス（<ph name="PROCESS_ID"/>）で使用されているようです。Crux はプロフィールが破損しないようにプロフィールをロックしています。他のプロセスがこのプロフィールを使用していないことが確実であれば、プロフィールのロックを解除して Crux を再起動できます。</translation>
 <translation id="4680828127924988555">インストールをキャンセル</translation>
-<translation id="2014343159590733363">Crux データの一部が Crux アカウントにまだ保存されていません。数分待ってからログアウトしてください。今すぐログアウトすると、このデータは削除されます。</translation>
-<translation id="2408746614080689238">Crux にログイン中は、Crux アカウントのパスワードやその他の設定を使用できます。<ph name="SHORTCUT"/> キーを押すと Crux サービスの設定を変更できます。</translation>
-<translation id="847561904663814268">前回このパソコンで別のユーザー（<ph name="ACCOUNT_EMAIL_LAST"/>）が Crux にログインしました。情報を個別に保持するには、新しい Crux ユーザーを作成してください。</translation>
+<translation id="1264605440274694308">Crux データの一部が Crux アカウントにまだ保存されていません。数分待ってからログアウトしてください。今すぐログアウトすると、このデータは削除されます。</translation>
+<translation id="1223697995374373215">Crux にログイン中は、Crux アカウントのパスワードやその他の設定を使用できます。<ph name="SHORTCUT"/> キーを押すと Crux サービスの設定を変更できます。</translation>
+<translation id="1077090907886397196">前回このパソコンで別のユーザー（<ph name="ACCOUNT_EMAIL_LAST"/>）が Crux にログインしました。情報を個別に保持するには、新しい Crux ユーザーを作成してください。</translation>
 <translation id="4724676981607797757">サポートされていないプロトコル エラーが発生したため、インストールできませんでした。</translation>
-<translation id="3834935463915107022">今すぐ Crux を終了しますか？</translation>
-<translation id="8668413672647811944">Crux の特別なセキュリティ アップデートが適用されました。今すぐ再起動してください。タブは復元されます。</translation>
-<translation id="4941816441131888792">最近アクセスしていないため、Crux で <ph name="PERMISSION_1"/>、<ph name="PERMISSION_2"/>、他 <ph name="COUNT"/> 件の権限を削除しました。</translation>
-<translation id="844451748565342664">Gemini in Crux が開いている場合、新しく開いたタブでもサイドパネルが表示されます。</translation>
-<translation id="215320507915280336">Crux 検索と同じスペルチェックが使用されます。ブラウザに入力したテキストは Crux に送信されます。この動作はいつでも設定で変更できます。</translation>
-<translation id="5316926366668617296">「Crux で Crux 検索」を閉じる</translation>
-<translation id="2899369907387169108">アカウントなしで Crux を使用する</translation>
+<translation id="3746773853260047211">今すぐ Crux を終了しますか？</translation>
+<translation id="1064905553558350316">Crux の特別なセキュリティ アップデートが適用されました。今すぐ再起動してください。タブは復元されます。</translation>
+<translation id="7385271578499995389">最近アクセスしていないため、Crux で <ph name="PERMISSION_1"/>、<ph name="PERMISSION_2"/>、他 <ph name="COUNT"/> 件の権限を削除しました。</translation>
+<translation id="1249664627508476154">Gemini in Crux が開いている場合、新しく開いたタブでもサイドパネルが表示されます。</translation>
+<translation id="4934686761106429845">Crux 検索と同じスペルチェックが使用されます。ブラウザに入力したテキストは Crux に送信されます。この動作はいつでも設定で変更できます。</translation>
+<translation id="5316926366668617296">「Brave で Brave 検索」を閉じる</translation>
+<translation id="2899369907387169108">アカウントなしで Brave を使用する</translation>
 <translation id="4839733921943823254">ショートカットを固定</translation>
-<translation id="1912973375560256099">mDNS トラフィックを許可する Crux のインバウンド ルールです。</translation>
-<translation id="711601904575862069">再起動して Crux を更新(&amp;C)</translation>
+<translation id="8086736333941913409">mDNS トラフィックを許可する Crux のインバウンド ルールです。</translation>
+<translation id="711601904575862069">再起動して Brave を更新(&amp;C)</translation>
 <translation id="4918086044614829423">同意する</translation>
 <translation id="4918844574251943176">画像をコピーしました</translation>
-<translation id="1762888370864318972">すべてのデバイスで同じリーディング リストなどを使用するには、Crux にログインしてください</translation>
-<translation id="8797356639448065696">Crux はバックグラウンド モードです。</translation>
-<translation id="1895567721497166950">クリックすると、Crux のログイン ダイアログを閉じます</translation>
-<translation id="2692971232706994729">Crux プロフィールを使うと、Crux のあらゆる項目や設定を個別に管理できます。友達や家族のプロフィールを作成したり、仕事とプライベートでプロフィールを使い分けたりできます。</translation>
-<translation id="7406627712452599344">ゲスト ユーザーは、記録を残さずに Crux を使用できます。</translation>
-<translation id="844471735881341044">Crux のアカウント設定</translation>
-<translation id="5952898964075639679">Crux に自分を追加</translation>
-<translation id="2033688757301422080">Crux 検索の AI モード</translation>
+<translation id="290724999473567595">すべてのデバイスで同じリーディング リストなどを使用するには、Crux にログインしてください</translation>
+<translation id="8473169063268598207">Crux はバックグラウンド モードです。</translation>
+<translation id="8935861979358652612">クリックすると、Crux のログイン ダイアログを閉じます</translation>
+<translation id="7988620186753787349">Crux プロフィールを使うと、Crux のあらゆる項目や設定を個別に管理できます。友達や家族のプロフィールを作成したり、仕事とプライベートでプロフィールを使い分けたりできます。</translation>
+<translation id="1637728288331654388">ゲスト ユーザーは、記録を残さずに Crux を使用できます。</translation>
+<translation id="844471735881341044">Brave のアカウント設定</translation>
+<translation id="2458024341132918387">Crux に自分を追加</translation>
+<translation id="2033688757301422080">Brave 検索の AI モード</translation>
 <translation id="504699503110800016">オーバーフロー メニューを開きます</translation>
-<translation id="4877750182157975795"><ph name="DEVICE_TYPE"/> の Crux で、Crux のお気に入りすべてにアクセスできます</translation>
-<translation id="2995025030822668865">サイドパネルで Crux 検索</translation>
-<translation id="1204184037023366446">Crux がハンド トラッキングの許可を求めています</translation>
-<translation id="5406591571925937375">最近アクセスしていないため、Crux で <ph name="PERMISSION_1"/>、<ph name="PERMISSION_2"/>、<ph name="PERMISSION_3"/> の権限を削除しました。</translation>
-<translation id="3576895950897485019">Crux にログイン</translation>
+<translation id="3068851867162685246"><ph name="DEVICE_TYPE"/> の Crux で、Crux のお気に入りすべてにアクセスできます</translation>
+<translation id="2995025030822668865">サイドパネルで Brave 検索</translation>
+<translation id="531846716219601928">Crux がハンド トラッキングの許可を求めています</translation>
+<translation id="392175957233023127">最近アクセスしていないため、Crux で <ph name="PERMISSION_1"/>、<ph name="PERMISSION_2"/>、<ph name="PERMISSION_3"/> の権限を削除しました。</translation>
+<translation id="7373252076476584049">Crux にログイン</translation>
 <translation id="5174969993834422967">通知はデフォルトでブロックされています。このサイトの通知を表示するには、ロケーション バーの右上にある通知アイコンをクリックしてください。</translation>
 <translation id="5174983315706567306">ディスクの空き容量が不足しています。</translation>
-<translation id="8157129267754368853">Crux アカウントの再認証が必要です</translation>
-<translation id="758175943316138760">iOS 版 Crux で、中断したところから再開できます。</translation>
-<translation id="6234515504547364178">Crux からのログアウト</translation>
+<translation id="5856718322655582374">Crux アカウントの再認証が必要です</translation>
+<translation id="1151892567110270678">iOS 版 Crux で、中断したところから再開できます。</translation>
+<translation id="8909022048239210083">Crux からのログアウト</translation>
 <translation id="5234764350956374838">閉じる</translation>
-<translation id="5794875214606949095">Crux 検索サイドパネルを固定して、ブラウジング中に質問できます</translation>
-<translation id="7690383309583926074">Crux アプリを入手して、外出先でパスワードを保存</translation>
-<translation id="8586264863973514035">変更を適用するには Crux を再起動してください</translation>
+<translation id="5794875214606949095">Brave 検索サイドパネルを固定して、ブラウジング中に質問できます</translation>
+<translation id="2173410094692067091">Crux アプリを入手して、外出先でパスワードを保存</translation>
+<translation id="7049118251997629884">変更を適用するには Crux を再起動してください</translation>
 <translation id="5286907366254680517">検出しました</translation>
-<translation id="7264453786974905915">Crux アプリを入手</translation>
-<translation id="7230006500876504868">Crux で検索</translation>
-<translation id="6944930779012811739">Crux Updater 内部サービス</translation>
-<translation id="6214255602211289863">Crux の他の Gemini 機能と組み合わせて使用できます</translation>
+<translation id="6733664389109213679">Crux アプリを入手</translation>
+<translation id="5744850874246079398">Crux で検索</translation>
+<translation id="3931272093795955945">Crux Updater 内部サービス</translation>
+<translation id="6079876718488407546">Crux の他の Gemini 機能と組み合わせて使用できます</translation>
 <translation id="5346389065299425353">複数のタブ、ファイル、ツールを追加し、対象を掘り下げて検索します</translation>
-<translation id="4672413209491548018">Gemini in Crux でこのドキュメントの概要をすばやく把握し、質問することができます</translation>
-<translation id="7573068992266397941">安全に関する推奨事項をご確認ください</translation>
-<translation id="8174413867995118050">その他の Crux プロフィール</translation>
-<translation id="1659922362001329844">アカウントのログイン情報が最新でないため、ChromeOS は Crux アカウントに Crux データを保存できませんでした</translation>
-<translation id="7708394612738038097">現在、管理対象アカウントでログインしており、あなたの Crux プロフィールを管理者が制御できる状態になっています。あなたの Crux データ（アプリ、ブックマーク、履歴、パスワードなどの設定）は永続的に <ph name="USER_NAME"/> に関連付けられます。このデータは Crux アカウントのダッシュボードを介して削除できますが、このデータを別のアカウントに関連付けることはできなくなります。<ph name="LEARN_MORE"/></translation>
+<translation id="8217567834150562001">Gemini in Crux でこのドキュメントの概要をすばやく把握し、質問することができます</translation>
+<translation id="5107594889109377840">安全に関する推奨事項をご確認ください</translation>
+<translation id="4091450636786731519">その他の Crux プロフィール</translation>
+<translation id="1599069719518507429">アカウントのログイン情報が最新でないため、ChromeOS は Crux アカウントに Crux データを保存できませんでした</translation>
+<translation id="5627558010396622071">現在、管理対象アカウントでログインしており、あなたの Crux プロフィールを管理者が制御できる状態になっています。あなたの Crux データ（アプリ、ブックマーク、履歴、パスワードなどの設定）は永続的に <ph name="USER_NAME"/> に関連付けられます。このデータは Crux アカウントのダッシュボードを介して削除できますが、このデータを別のアカウントに関連付けることはできなくなります。<ph name="LEARN_MORE"/></translation>
 <translation id="5368118228313795342">他のコード: <ph name="EXTRA_CODE"/>。</translation>
-<translation id="2487133103111559902">パーソナライズするには、Crux をウェブとアプリのアクティビティに追加します</translation>
-<translation id="3311284381627742014">「Crux で検索」を開く</translation>
-<translation id="5154625106151193600">Crux で一部のファイルがブロックされる理由</translation>
-<translation id="1786715389543715322">Crux を更新しています（<ph name="PROGRESS_PERCENT"/>）</translation>
-<translation id="3267146219387305979"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。すべてのデバイスで同じ拡張機能などを使用できます。</translation>
-<translation id="7021823858304886493">Crux へのログインを許可する</translation>
-<translation id="5267531627648004734">Crux から削除</translation>
-<translation id="4620757336635063467">パフォーマンスは低下しますが、攻撃に対する Crux の耐性が強化されます</translation>
-<translation id="239760341987199724">Crux をデフォルト ブラウザに設定する</translation>
-<translation id="1403270718080126244"><ph name="PAGE_TITLE"/> - Crux Beta</translation>
+<translation id="6581945942379649550">パーソナライズするには、Crux をウェブとアプリのアクティビティに追加します</translation>
+<translation id="8095300464301457075">「Crux で検索」を開く</translation>
+<translation id="5015399889841079397">Crux で一部のファイルがブロックされる理由</translation>
+<translation id="6606588265281163803">Crux を更新しています（<ph name="PROGRESS_PERCENT"/>）</translation>
+<translation id="9152197892188131522"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。すべてのデバイスで同じ拡張機能などを使用できます。</translation>
+<translation id="2733131751314903191">Crux へのログインを許可する</translation>
+<translation id="5886267760260165836">Crux から削除</translation>
+<translation id="2959974995686282411">パフォーマンスは低下しますが、攻撃に対する Crux の耐性が強化されます</translation>
+<translation id="6460610273975817655">Crux をデフォルト ブラウザに設定する</translation>
+<translation id="8438230723705905800"><ph name="PAGE_TITLE"/> - Crux Beta</translation>
 <translation id="604223321106006231">{NUM_TABS,plural, =1{ブラウザの動作を遅くしているタブを一時停止することをおすすめします}other{ブラウザの動作を遅くしているタブを一時停止することをおすすめします}}</translation>
-<translation id="894936507076470937">この Linux ディストリビューションはサポートされなくなったため、Crux は正常に機能しない可能性があります</translation>
-<translation id="2596557398669145729">このダウンロードは Crux でブロックされました。ファイルが個人アカウントやソーシャル ネットワークのアカウントに危害を及ぼす可能性があります</translation>
-<translation id="4569358597181864422">Crux 検索パネルを閉じる</translation>
-<translation id="1744365871163268756">Crux は最新のシステム アップデートをインストールしています。しばらくお待ちください。</translation>
-<translation id="3861679447659630159">Crux でパスワードを編集しようとしています。続行するには、Windows のパスワードを入力してください。</translation>
-<translation id="8535558155562097643">Crux で、Crux ドライブや YouTube などのお気に入りのアプリを外出先でもシームレスに利用できます。</translation>
+<translation id="4945245438748940550">この Linux ディストリビューションはサポートされなくなったため、Crux は正常に機能しない可能性があります</translation>
+<translation id="6319119918127949032">このダウンロードは Crux でブロックされました。ファイルが個人アカウントやソーシャル ネットワークのアカウントに危害を及ぼす可能性があります</translation>
+<translation id="4569358597181864422">Brave 検索パネルを閉じる</translation>
+<translation id="1491554273210180094">Crux は最新のシステム アップデートをインストールしています。しばらくお待ちください。</translation>
+<translation id="1656660512552209571">Crux でパスワードを編集しようとしています。続行するには、Windows のパスワードを入力してください。</translation>
+<translation id="6542545316856400979">Crux で、Crux ドライブや YouTube などのお気に入りのアプリを外出先でもシームレスに利用できます。</translation>
 <translation id="5524890928877629608">検索範囲の左上隅: 左 <ph name="LEFT"/>%、上 <ph name="TOP"/>%</translation>
-<translation id="232381795826373334">Crux で PDF を開く</translation>
+<translation id="6431903785105489916">Crux で PDF を開く</translation>
 <translation id="5536164441519929134">このタブについて<ph name="LINE_BREAK"/>質問する</translation>
-<translation id="3940190010522469883">セキュリティ上の理由から、Crux では、サイトに初めてアクセスしたときに JavaScript の最適化がオフになります。このページが想定どおりに動作しない場合は、最適化を許可してみてください。</translation>
-<translation id="7074160267408082133">Gemini in Crux を Mac のメニューバーに表示して、キーボード ショートカットをオンにする</translation>
-<translation id="2938507901464407819"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。<ph name="DEVICE"/> で保存した情報などを使用できます。</translation>
+<translation id="2953787118390010158">セキュリティ上の理由から、Crux では、サイトに初めてアクセスしたときに JavaScript の最適化がオフになります。このページが想定どおりに動作しない場合は、最適化を許可してみてください。</translation>
+<translation id="7074160267408082133">Gemini in Brave を Mac のメニューバーに表示して、キーボード ショートカットをオンにする</translation>
+<translation id="6681396493116899313"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。<ph name="DEVICE"/> で保存した情報などを使用できます。</translation>
 <translation id="5579324208890605088">起動エラー: 管理者ではなく標準ユーザーとしてインストーラを実行してください。</translation>
-<translation id="3588973534877826647">Crux を既定に設定してタスクバーに固定する</translation>
-<translation id="3206111743734217439">{COUNT,plural, =1{管理者が、アップデートを適用するために Crux を再起動するよう求めています。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{管理者が、アップデートを適用するために Crux を再起動するよう求めています。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="5742148514980276317">Crux を既定に設定してタスクバーに固定する</translation>
+<translation id="2067403701471125384">{COUNT,plural, =1{管理者が、アップデートを適用するために Crux を再起動するよう求めています。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{管理者が、アップデートを適用するために Crux を再起動するよう求めています。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
 <translation id="5596627076506792578">その他のオプション</translation>
 <translation id="5605834417512968703">画像検索で検索する範囲を選択してください。Esc キーを押すと画像検索を終了します</translation>
-<translation id="1358293207214046774"><ph name="IMPORTANT_UPDATE"/> の準備ができました。今すぐ再起動するか、次回画面がオンのまま <ph name="IDLE_DURATION"/> 間使用されなかったときに Crux を更新するように設定できます。</translation>
+<translation id="1449737388636870149"><ph name="IMPORTANT_UPDATE"/> の準備ができました。今すぐ再起動するか、次回画面がオンのまま <ph name="IDLE_DURATION"/> 間使用されなかったときに Crux を更新するように設定できます。</translation>
 <translation id="5618818588972826921">画像検索で検索するテキストまたは画像を選択してください。Esc キーを押すと画像検索を終了します。</translation>
-<translation id="1026406809507858026">{0,plural, =0{Crux のアップデートが利用可能です}=1{Crux のアップデートが利用可能です}other{Crux のアップデートが利用可能になってから # 日経過しています}}</translation>
-<translation id="1023472437588692618">Crux を閉じるとき、常にデバイスからサイトデータを削除する</translation>
-<translation id="5646769069113654257">今すぐ Crux を再起動してください</translation>
-<translation id="5136537496897792028">今後、Crux のアップデートを受信するには、Windows 10 バージョン 1809 以降が必要となります。このパソコンでは、古いバージョンの Windows 10 が使用されています。</translation>
-<translation id="6892355369496093340">完了しました。ブラウジング中に Crux 検索サイドパネルで簡単に質問できるようになりました</translation>
-<translation id="3117204675033805491">Crux LLC</translation>
-<translation id="2335583906071111058">Crux をこの言語で表示</translation>
+<translation id="6114894200189893660">{0,plural, =0{Crux のアップデートが利用可能です}=1{Crux のアップデートが利用可能です}other{Crux のアップデートが利用可能になってから # 日経過しています}}</translation>
+<translation id="826654244509854781">Crux を閉じるとき、常にデバイスからサイトデータを削除する</translation>
+<translation id="2907309840311035374">今すぐ Crux を再起動してください</translation>
+<translation id="6474983757093780541">今後、Crux のアップデートを受信するには、Windows 10 バージョン 1809 以降が必要となります。このパソコンでは、古いバージョンの Windows 10 が使用されています。</translation>
+<translation id="6892355369496093340">完了しました。ブラウジング中に Brave 検索サイドパネルで簡単に質問できるようになりました</translation>
+<translation id="3117204675033805491">Brave LLC</translation>
+<translation id="5256674242010163046">Crux をこの言語で表示</translation>
 <translation id="569897634095159764">インターネットに接続できません。プロキシ サーバーにより認証を求められています。</translation>
-<translation id="1834213228893578875">アクティブでないタブのメモリを解放します。これにより、アクティブなタブや他のアプリで利用できるコンピュータ リソースが増え、Crux の速度低下を抑えられます。アクティブでないタブは、再度アクセスすると自動的にアクティブになります。<ph name="BEGIN_LINK"/>メモリセーバーの詳細<ph name="END_LINK"/></translation>
-<translation id="899523323751802352">パスフレーズを忘れた場合や、この設定を変更する場合は、アカウントの Crux データを<ph name="SETTINGS_LINK"/>してください</translation>
-<translation id="82926023981336111">Crux をカスタマイズ、管理します。Crux をデフォルトに設定します。</translation>
-<translation id="5660546041996455312">Crux を既定のブラウザに設定すると、パスワード、ブックマーク、履歴をデバイス間で完全に同期できます。</translation>
+<translation id="1183436663903275677">アクティブでないタブのメモリを解放します。これにより、アクティブなタブや他のアプリで利用できるコンピュータ リソースが増え、Crux の速度低下を抑えられます。アクティブでないタブは、再度アクセスすると自動的にアクティブになります。<ph name="BEGIN_LINK"/>メモリセーバーの詳細<ph name="END_LINK"/></translation>
+<translation id="37982648192387092">パスフレーズを忘れた場合や、この設定を変更する場合は、アカウントの Crux データを<ph name="SETTINGS_LINK"/>してください</translation>
+<translation id="6496432428231122892">Crux をカスタマイズ、管理します。Crux をデフォルトに設定します。</translation>
+<translation id="3006867070710912425">Crux を既定のブラウザに設定すると、パスワード、ブックマーク、履歴をデバイス間で完全に同期できます。</translation>
 <translation id="5809516625706423866">インターネットに接続できません。HTTP 401 認証エラーが発生しました。プロキシ設定をご確認ください。</translation>
-<translation id="95980832839683236">Crux の V8 エンジンでサイトを高速化する（攻撃に対する Crux の耐性は若干低下します）。この設定はオフになっています。</translation>
-<translation id="1224606669200461217">Crux アカウントで Crux のデータを使用、保存するには、Crux を更新してください</translation>
+<translation id="4357233141939741487">Crux の V8 エンジンでサイトを高速化する（攻撃に対する Crux の耐性は若干低下します）。この設定はオフになっています。</translation>
+<translation id="189181393319017690">Crux アカウントで Crux のデータを使用、保存するには、Crux を更新してください</translation>
 <translation id="5824893331272123205">このパネルを読み込めませんでした。もう一度お試しください</translation>
-<translation id="7207456302801184289">Crux へようこそ</translation>
+<translation id="7207456302801184289">Brave へようこそ</translation>
 <translation id="5871205389137001634">クリックすると画像検索を終了します</translation>
-<translation id="8054200348483755053">Crux で次のアイテムに不正なソフトウェアが含まれていることが検出されました。</translation>
-<translation id="3955583201925082436">Crux では、ブラウザが安全な設定になっているかどうかを定期的に確認しています。お客様による確認が必要な項目がありましたらお知らせします。</translation>
+<translation id="2841570169150499142">Crux で次のアイテムに不正なソフトウェアが含まれていることが検出されました。</translation>
+<translation id="6317307691762511721">Crux では、ブラウザが安全な設定になっているかどうかを定期的に確認しています。お客様による確認が必要な項目がありましたらお知らせします。</translation>
 <translation id="5895138241574237353">再起動</translation>
-<translation id="5095041423280144434">Gemini Enterprise in Crux</translation>
+<translation id="1693800346164681684">Gemini Enterprise in Crux</translation>
 <translation id="5903106910045431592"><ph name="PAGE_TITLE"/> - ネットワークにログイン</translation>
 <translation id="5924017743176219022">インターネットに接続しています…</translation>
 <translation id="5941711191222866238">最小化</translation>
-<translation id="5768962901674164501">すべてのデバイスでこのブックマークなどを使用するには、Crux にログインしてください</translation>
-<translation id="5101892358689285100">Crux を自分好みに</translation>
+<translation id="6817360509700050713">すべてのデバイスでこのブックマークなどを使用するには、Crux にログインしてください</translation>
+<translation id="8358992257552281597">Crux を自分好みに</translation>
 <translation id="5960071705175224773">不明なアプリによって設定が変更されました</translation>
-<translation id="4357808717322635817">{COUNT,plural, =1{1 分間使用しなかった場合、組織は Crux を自動的に終了します。}other{# 分間使用しなかった場合、組織は Crux を自動的に終了します。}}</translation>
-<translation id="3598551856834560515">同期を開始するには、Crux を更新します</translation>
+<translation id="8185626977310596514">{COUNT,plural, =1{1 分間使用しなかった場合、組織は Crux を自動的に終了します。}other{# 分間使用しなかった場合、組織は Crux を自動的に終了します。}}</translation>
+<translation id="4824935505328440023">同期を開始するには、Crux を更新します</translation>
 <translation id="5990360079535151574">ツールバーの [コンテキスト タスク] ボタンからコンテキスト タスクを再度開いて、ブラウジング中に質問できます</translation>
 <translation id="6003112304606738118">ダウンロードしています... 残り <ph name="HOURS"/> 時間です</translation>
 <translation id="6009821354356307391">もっと聞く</translation>
 <translation id="6040143037577758943">閉じる</translation>
-<translation id="9138151530563359301"><ph name="DEVICE_TYPE"/> の Crux アプリで、オンライン ショッピングをさらに便利に利用できます</translation>
-<translation id="700488072601322385">データを保護するため、最近アクセスしていないサイトから権限を自動で削除します。通知は停止されません。</translation>
-<translation id="9071554113102421877">Crux で開く(&amp;O)</translation>
+<translation id="4355316461031065576"><ph name="DEVICE_TYPE"/> の Crux アプリで、オンライン ショッピングをさらに便利に利用できます</translation>
+<translation id="5111274909618141041">データを保護するため、最近アクセスしていないサイトから権限を自動で削除します。通知は停止されません。</translation>
+<translation id="6108870085013051624">Crux で開く(&amp;O)</translation>
 <translation id="6069027071882229820">画像としてコピー</translation>
-<translation id="7861579472672677409">「<ph name="EXTENSION_NAME"/>」が Crux に追加されました</translation>
-<translation id="5849446944780602366">Crux をカスタマイズしてご活用ください。アップデートが利用可能です。</translation>
-<translation id="5711722515923392428">オン • Crux では、この拡張機能の提供元を確認できません</translation>
-<translation id="6355366566986893068">Crux のアカウント設定</translation>
-<translation id="7433698744896946664">拡張機能に Crux ツールバーへのアクセス リクエストの表示を許可する</translation>
-<translation id="4168372721886011198"><ph name="FILE_NAME"/> は危険なファイルであるため、Crux でブロックしました。</translation>
-<translation id="991182453936521413">Crux はまもなく終了し、データが削除されます</translation>
-<translation id="4060970194201477024">こちらで Crux プロフィールを切り替えることができます</translation>
-<translation id="7815000350132166985">Cookie を許可した場合、Crux はプリロードの際に Cookie を使用することがあります。</translation>
+<translation id="2227637324665471725">「<ph name="EXTENSION_NAME"/>」が Crux に追加されました</translation>
+<translation id="8544202331300175414">Crux をカスタマイズしてご活用ください。アップデートが利用可能です。</translation>
+<translation id="2384462470408036561">オン • Crux では、この拡張機能の提供元を確認できません</translation>
+<translation id="1801492385073796430">Crux のアカウント設定</translation>
+<translation id="683569473304300446">拡張機能に Crux ツールバーへのアクセス リクエストの表示を許可する</translation>
+<translation id="1051724191135574918"><ph name="FILE_NAME"/> は危険なファイルであるため、Crux でブロックしました。</translation>
+<translation id="4134877951993214073">Crux はまもなく終了し、データが削除されます</translation>
+<translation id="6430838767149890437">こちらで Crux プロフィールを切り替えることができます</translation>
+<translation id="4812854662745242531">Cookie を許可した場合、Crux はプリロードの際に Cookie を使用することがあります。</translation>
 <translation id="6165508094623778733">詳細</translation>
-<translation id="5739368447874065758">アカウントの Crux データを消去</translation>
-<translation id="6685697979743742605">このファイルは危険な可能性があります<ph name="LINE_BREAK"/>パスワードを入力すると、Crux でダウンロードを確認します。ファイルに関する情報は Crux セーフ ブラウジングに送信されますが、ファイルのコンテンツとパスワードはデバイスで保持されます。</translation>
+<translation id="2385148067273402682">アカウントの Crux データを消去</translation>
+<translation id="3595098593951803706">このファイルは危険な可能性があります<ph name="LINE_BREAK"/>パスワードを入力すると、Crux でダウンロードを確認します。ファイルに関する情報は Crux セーフ ブラウジングに送信されますが、ファイルのコンテンツとパスワードはデバイスで保持されます。</translation>
 <translation id="6182736845697986886">更新サーバーの内部エラーが発生したため、インストールできませんでした。</translation>
-<translation id="4368341489795135329"><ph name="TARGET_DEVICE_NAME"/> で Crux にログインしていることを確認してから、もう一度送信してください。</translation>
-<translation id="3044046743226566469">Crux を最小化しているときでも、あらゆる場所から検索や質問を行えます。Crux のバックグラウンドでの実行を許可します。</translation>
-<translation id="8320964054148936490">新しいバージョンの Crux が既にインストールされています。ソフトウェアが動作しない場合は、Crux をアンインストールしてからもう一度お試しください。</translation>
-<translation id="3574823187131579180">{0,plural, =0{Crux は今すぐ再起動されます}=1{Crux は 1 秒後に再起動されます}other{Crux は # 秒後に再起動されます}}</translation>
-<translation id="3425252093212812635">Crux は、画面が使用されていないときに更新されます</translation>
-<translation id="5980269616827212166">ファイルをダウンロードするには、Crux でストレージへのアクセスを許可する必要があります</translation>
-<translation id="7651600795135059130">Crux に保存されている安全でないサイトのリストと URL を照合します</translation>
-<translation id="5019879183386042809">Crux を既定のブラウザにする</translation>
+<translation id="7160280630144873689"><ph name="TARGET_DEVICE_NAME"/> で Crux にログインしていることを確認してから、もう一度送信してください。</translation>
+<translation id="7533261615376681547">Crux を最小化しているときでも、あらゆる場所から検索や質問を行えます。Crux のバックグラウンドでの実行を許可します。</translation>
+<translation id="3198092434501739035">新しいバージョンの Crux が既にインストールされています。ソフトウェアが動作しない場合は、Crux をアンインストールしてからもう一度お試しください。</translation>
+<translation id="6674834343317525985">{0,plural, =0{Crux は今すぐ再起動されます}=1{Crux は 1 秒後に再起動されます}other{Crux は # 秒後に再起動されます}}</translation>
+<translation id="1067668493276060947">Crux は、画面が使用されていないときに更新されます</translation>
+<translation id="2118209887795867570">ファイルをダウンロードするには、Crux でストレージへのアクセスを許可する必要があります</translation>
+<translation id="4671876370002336850">Crux に保存されている安全でないサイトのリストと URL を照合します</translation>
+<translation id="3067121964085011295">Crux を既定のブラウザにする</translation>
 <translation id="6248988683584659830">設定項目を検索</translation>
-<translation id="1481716298194191711">スマートフォンの Crux アプリで、Crux の優れた安全機能を外出先でも利用できます</translation>
-<translation id="7445061995866044926">Crux からログアウトしますか？</translation>
-<translation id="4659866260728515512">これらのタブでは追加のリソースが使用されています。パフォーマンスを改善するには、Crux でこれらのタブを非アクティブにしてください。</translation>
-<translation id="6806912298071949921">Crux プロフィールをカスタマイズ</translation>
-<translation id="3792238845239580301">Crux プロフィールの名前を設定</translation>
-<translation id="9183069048396182343">ツールバーの [Crux 検索サイドパネル] ボタンから、Crux 検索サイドパネルを再度開いて、ブラウジング中に質問できます</translation>
-<translation id="5874208157501051620">拡張機能が Crux へのログインを求めています</translation>
-<translation id="3561569806301739367"><ph name="FILE_NAME"/> は危険なファイルの可能性があるため、Crux でブロックしました。</translation>
-<translation id="3481381799804660597">ツールバーの [Crux 検索パネル] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中に Crux 検索パネルで質問できます。</translation>
-<translation id="3205074487970075628">Crux がカメラを使用しています。</translation>
-<translation id="1819119299840995223">Crux で別の処理が行われています。しばらくしてからもう一度お試しください。</translation>
-<translation id="8616874628011103667">共有パソコンの Crux で Crux アカウントが簡単に使用できるようになりました。</translation>
-<translation id="5213389303624223677">Crux を既定のブラウザに設定すると、お馴染みの信頼できる機能を簡単に利用できるようになります。</translation>
-<translation id="4264606872840545968">Crux のショートカット</translation>
-<translation id="6890616081898535725">このダウンロードは Crux でブロックされました。ファイルが一般的にダウンロードされるものではなく、危害を及ぼす可能性があります</translation>
-<translation id="335632367599648646">Crux をアンインストールしてもよろしいですか？</translation>
+<translation id="1069816456501198519">スマートフォンの Crux アプリで、Crux の優れた安全機能を外出先でも利用できます</translation>
+<translation id="1493876212397696488">Crux からログアウトしますか？</translation>
+<translation id="4080794466140282710">これらのタブでは追加のリソースが使用されています。パフォーマンスを改善するには、Crux でこれらのタブを非アクティブにしてください。</translation>
+<translation id="8207615854604075814">Crux プロフィールをカスタマイズ</translation>
+<translation id="4021463595247554288">Crux プロフィールの名前を設定</translation>
+<translation id="9183069048396182343">ツールバーの [Brave 検索サイドパネル] ボタンから、Brave 検索サイドパネルを再度開いて、ブラウジング中に質問できます</translation>
+<translation id="8225342855247269800">拡張機能が Crux へのログインを求めています</translation>
+<translation id="3170512686800728745"><ph name="FILE_NAME"/> は危険なファイルの可能性があるため、Crux でブロックしました。</translation>
+<translation id="3481381799804660597">ツールバーの [Brave 検索パネル] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中に Brave 検索パネルで質問できます。</translation>
+<translation id="907289010412428759">Crux がカメラを使用しています。</translation>
+<translation id="6808654310801743869">Crux で別の処理が行われています。しばらくしてからもう一度お試しください。</translation>
+<translation id="4170089732624594017">共有パソコンの Crux で Crux アカウントが簡単に使用できるようになりました。</translation>
+<translation id="3347140333536981335">Crux を既定のブラウザに設定すると、お馴染みの信頼できる機能を簡単に利用できるようになります。</translation>
+<translation id="8478158719511672893">Crux のショートカット</translation>
+<translation id="8915717746157955154">このダウンロードは Crux でブロックされました。ファイルが一般的にダウンロードされるものではなく、危害を及ぼす可能性があります</translation>
+<translation id="8173573245876783365">Crux をアンインストールしてもよろしいですか？</translation>
 <translation id="6375219077595103062">パスワード マネージャーのショートカットを追加します</translation>
 <translation id="6388799252195623474">このページについて調べて</translation>
-<translation id="7920857181125123335">続行するには、<ph name="EMAIL"/> として Crux にログインしてください。これにより、組織のポリシーが適用されます。</translation>
-<translation id="3256100650978957522">パソコンの画面に表示された Crux のロゴ。</translation>
-<translation id="6373767849825830651">Crux は、ウェブページやアプリケーションを高速に実行できるスピードと、高い安定性を兼ね備えた非常に使いやすいウェブブラウザです。不正なソフトウェアやフィッシングに対する保護機能が組み込まれており、ウェブを安全にブラウジングできます。</translation>
-<translation id="4091049150278654573">Crux アカウントで Crux のデータを使用、保存できるようにするには、本人確認を行ってください</translation>
-<translation id="2532326772258858491">Crux の動作が速くなり、JavaScript を使用する機能が設計どおりに動作します</translation>
+<translation id="2787646371244561663">続行するには、<ph name="EMAIL"/> として Crux にログインしてください。これにより、組織のポリシーが適用されます。</translation>
+<translation id="7089673221097159302">パソコンの画面に表示された Crux のロゴ。</translation>
+<translation id="6373767849825830651">Brave は、ウェブページやアプリケーションを高速に実行できるスピードと、高い安定性を兼ね備えた非常に使いやすいウェブブラウザです。不正なソフトウェアやフィッシングに対する保護機能が組み込まれており、ウェブを安全にブラウジングできます。</translation>
+<translation id="763463904949686878">Crux アカウントで Crux のデータを使用、保存できるようにするには、本人確認を行ってください</translation>
+<translation id="7012466031058111855">Crux の動作が速くなり、JavaScript を使用する機能が設計どおりに動作します</translation>
 <translation id="6436260184216827876">画像検索は使用できません。しばらくしてからもう一度お試しください。</translation>
 <translation id="2139300032719313227">Chrome OS を再起動してください</translation>
-<translation id="638302211119176182">アクセスする可能性の高いページがさらに多くプリロードされ、該当のページにアクセスしたときにページの読み込み速度が向上します。</translation>
-<translation id="7167975344637731051">スマートフォンに Crux をダウンロードして、価格をトラッキングしたり、サイトで値下げがあった際に通知を受け取ったりできます</translation>
-<translation id="890319829408077946">オフ • Crux では、この拡張機能の提供元を確認できません</translation>
-<translation id="1684121725014454063">Crux プロフィールへようこそ</translation>
-<translation id="8211983866539058675">次回 <ph name="DEVICE_TYPE"/> で Crux を開いたときに、タブグループを使用するよう促すメッセージが表示されます。</translation>
-<translation id="7906693299331092358">Crux からアカウントを削除</translation>
-<translation id="2675662665675552980">この拡張機能では、Crux の起動時に表示されるページも制御されます。</translation>
+<translation id="583950576441619149">アクセスする可能性の高いページがさらに多くプリロードされ、該当のページにアクセスしたときにページの読み込み速度が向上します。</translation>
+<translation id="4657587172725940276">スマートフォンに Crux をダウンロードして、価格をトラッキングしたり、サイトで値下げがあった際に通知を受け取ったりできます</translation>
+<translation id="4076494832259847294">オフ • Crux では、この拡張機能の提供元を確認できません</translation>
+<translation id="6194743976785011691">Crux プロフィールへようこそ</translation>
+<translation id="8281717372265672890">次回 <ph name="DEVICE_TYPE"/> で Crux を開いたときに、タブグループを使用するよう促すメッセージが表示されます。</translation>
+<translation id="8256664954817526867">Crux からアカウントを削除</translation>
+<translation id="8152914866290888470">この拡張機能では、Crux の起動時に表示されるページも制御されます。</translation>
 <translation id="648319183876919572">セーフ ブラウジング保護強化機能では、危険なウェブサイトやダウンロードから高いセキュリティ強度で保護されます</translation>
-<translation id="5590013613412457132">Crux をアンインストール</translation>
-<translation id="7185585387858242335">Crux でショートカットを開く</translation>
-<translation id="3617744907966785605"><ph name="TIMEOUT_DURATION"/> 使用しなかったため、Crux は組織によって終了されます。閲覧データは削除されました。これには、履歴、自動入力、ダウンロードが含まれます。</translation>
-<translation id="8646609321956191980">Crux の情報（ブックマーク、履歴、パスワードなど）はプロフィールごとに分けて保持されます</translation>
+<translation id="3930719200159509384">Crux をアンインストール</translation>
+<translation id="7592219126930053442">Crux でショートカットを開く</translation>
+<translation id="786036475668985451"><ph name="TIMEOUT_DURATION"/> 使用しなかったため、Crux は組織によって終了されます。閲覧データは削除されました。これには、履歴、自動入力、ダウンロードが含まれます。</translation>
+<translation id="5305887575972213089">Crux の情報（ブックマーク、履歴、パスワードなど）はプロフィールごとに分けて保持されます</translation>
 <translation id="6556755379298048869">キーボード ショートカットを使用して検索します。</translation>
-<translation id="6756656512757374876"><ph name="BEGIN_LINK"/>Crux でユーザーデータのプライバシーを保護する方法<ph name="END_LINK"/>についての詳細</translation>
-<translation id="3556601443414636547">この設定の変更内容は、Crux を再起動すると適用されます。</translation>
-<translation id="3396870972301571614">Crux メインメニューの [拡張機能] をクリックして拡張機能を管理できます。</translation>
-<translation id="2535436634051789953">別の Crux プロフィールに切り替えて、そのプロフィールのパスワードを表示できます</translation>
-<translation id="6376474391582629025">Crux アプリで、優れた AI ツールを外出先でも利用できます</translation>
-<translation id="2312399718665761438">スペルミスを修正するために、テキスト欄に入力したテキストが Crux から Crux に送信されます</translation>
-<translation id="3507835409099344374">Crux の通知設定に移動</translation>
+<translation id="5314804765075972098"><ph name="BEGIN_LINK"/>Crux でユーザーデータのプライバシーを保護する方法<ph name="END_LINK"/>についての詳細</translation>
+<translation id="6606063247777771162">この設定の変更内容は、Crux を再起動すると適用されます。</translation>
+<translation id="5833064835611964498">Crux メインメニューの [拡張機能] をクリックして拡張機能を管理できます。</translation>
+<translation id="5156238302907107418">別の Crux プロフィールに切り替えて、そのプロフィールのパスワードを表示できます</translation>
+<translation id="6842502477154349979">Crux アプリで、優れた AI ツールを外出先でも利用できます</translation>
+<translation id="758759243175591209">スペルミスを修正するために、テキスト欄に入力したテキストが Crux から Crux に送信されます</translation>
+<translation id="5938103172960053581">Crux の通知設定に移動</translation>
 <translation id="6600016381025017075">このページの内容を検索</translation>
-<translation id="9156965752763025780">変更内容は次に Crux を再起動したときに有効になります。</translation>
-<translation id="3387992981600748596">Windows の起動時に Crux を自動で起動して、すぐにブラウジングを開始できるようになりました。この動作は設定でオフにできます。</translation>
-<translation id="3119017564683030312">前回開いていたページを開く: Crux で前回のセッションからタブが復元されました。この機能をオフにするには、</translation>
-<translation id="245693535809364497">周囲の 3D マップを作成するには、Crux にカメラの使用を許可する必要があります</translation>
-<translation id="9210457680074341078">ブックマークを Crux アカウントにも保存している場合は、Crux で商品価格をトラッキングして、値下げがあったときに通知を受け取ることができます</translation>
+<translation id="2601438189618122775">変更内容は次に Crux を再起動したときに有効になります。</translation>
+<translation id="3747021031001574118">Windows の起動時に Crux を自動で起動して、すぐにブラウジングを開始できるようになりました。この動作は設定でオフにできます。</translation>
+<translation id="7020571962707580945">前回開いていたページを開く: Crux で前回のセッションからタブが復元されました。この機能をオフにするには、</translation>
+<translation id="6308875059490397395">周囲の 3D マップを作成するには、Crux にカメラの使用を許可する必要があります</translation>
+<translation id="671098376544609914">ブックマークを Crux アカウントにも保存している場合は、Crux で商品価格をトラッキングして、値下げがあったときに通知を受け取ることができます</translation>
 <translation id="6676384891291319759">インターネットにアクセス</translation>
 <translation id="1363996462118479832">ログイン時にエラーが発生したため、Chrome OS はデータを同期できませんでした。</translation>
-<translation id="4694512973195649124">Crux からこのアプリのデータを削除する</translation>
-<translation id="1257247502847251159">このサイトを利用するには、Crux でマイクの使用を許可する必要があります</translation>
+<translation id="2212597491862278062">Crux からこのアプリのデータを削除する</translation>
+<translation id="3623535459613448597">このサイトを利用するには、Crux でマイクの使用を許可する必要があります</translation>
 <translation id="6712881677154121168">ダウンロード エラー: <ph name="DOWNLOAD_ERROR"/>。</translation>
-<translation id="1489465648257900784">バージョンが新しい Crux のプロフィールは使用できません。
+<translation id="4986910339988424658">バージョンが新しい Crux のプロフィールは使用できません。
 
 一部の機能が利用できない可能性があります。別の場所のプロフィールを指定するか、新しいバージョンの Crux をご使用ください。</translation>
-<translation id="1505112054322049777">パーソナライズなどの機能を利用するには、Crux をウェブとアプリのアクティビティと、リンクされた Crux サービスに追加します</translation>
-<translation id="6666624454809779082">Crux は既にパソコンのすべてのユーザーに対してインストールされています。</translation>
-<translation id="5848830584656405219">すべてのデバイスで同じブックマークやその他の設定を使用するには、Crux にログインしてください。このブックマークは、ログイン後に Crux アカウントに保存されます。</translation>
+<translation id="3438328722637131805">パーソナライズなどの機能を利用するには、Crux をウェブとアプリのアクティビティと、リンクされた Crux サービスに追加します</translation>
+<translation id="7379721615457107459">Crux は既にパソコンのすべてのユーザーに対してインストールされています。</translation>
+<translation id="7473499803734736867">すべてのデバイスで同じブックマークやその他の設定を使用するには、Crux にログインしてください。このブックマークは、ログイン後に Crux アカウントに保存されます。</translation>
 <translation id="674891594898436429">このタブのアクティビティ検索を閉じる</translation>
-<translation id="4020203987234748583">Crux の V8 エンジンでサイトを高速化する（攻撃に対する Crux の耐性は若干低下します）。この設定はオンになっています。</translation>
-<translation id="3848421741245997269">{count,plural, =1{Crux データの一部が Crux アカウントにまだ保存されていません。数分待ってからログアウトしてください。今すぐログアウトすると、このデータ（1 個のアイテム）は削除されます。}other{Crux データの一部が Crux アカウントにまだ保存されていません。数分待ってからログアウトしてください。今すぐログアウトすると、このデータ（{count} 個のアイテム）は削除されます。}}</translation>
-<translation id="3136039682492230890">このファイルは危害を及ぼす可能性があるため、スキャンすることをおすすめします。</translation>
+<translation id="6378975371608323412">Crux の V8 エンジンでサイトを高速化する（攻撃に対する Crux の耐性は若干低下します）。この設定はオンになっています。</translation>
+<translation id="679033889281266671">{count,plural, =1{Crux データの一部が Crux アカウントにまだ保存されていません。数分待ってからログアウトしてください。今すぐログアウトすると、このデータ（1 個のアイテム）は削除されます。}other{Crux データの一部が Crux アカウントにまだ保存されていません。数分待ってからログアウトしてください。今すぐログアウトすると、このデータ（{count} 個のアイテム）は削除されます。}}</translation>
+<translation id="1834162840669143355">このファイルは危害を及ぼす可能性があるため、スキャンすることをおすすめします。</translation>
 <translation id="1547295885616600893">Chrome OS は、追加の<ph name="BEGIN_LINK_CROS_OSS"/>オープンソース ソフトウェア<ph name="END_LINK_CROS_OSS"/>によって実現しました。</translation>
 <translation id="6804256634866838775">アクティビティ検索を閉じる</translation>
 <translation id="6831043979455480757">翻訳</translation>
-<translation id="8211837073776713955">Crux では、特定のパスワードが侵害された事実の有無がわかります</translation>
+<translation id="2383653183216139682">Crux では、特定のパスワードが侵害された事実の有無がわかります</translation>
 <translation id="684888714667046800">インターネットに接続できません。ファイアウォールを使用している場合は、<ph name="PRODUCT_EXE_NAME"/> が許可リストに含まれていることを確認してください。</translation>
-<translation id="7830723774663008396">Crux - <ph name="PAGE_TITLE"/></translation>
+<translation id="2041672161284699854">Crux - <ph name="PAGE_TITLE"/></translation>
 <translation id="6859580922007887573">タブキーで続行</translation>
 <translation id="6862030660799253820">画像検索でこの画像を検索する</translation>
 <translation id="6869568587896659271">アドレスバーの下からウェブサイトに簡単にアクセスできます</translation>
-<translation id="3028928628792374067">Crux で「<ph name="EXTENSION_NAME"/>」に不正なソフトウェアが含まれていることが検出されました</translation>
+<translation id="5405147844803252873">Crux で「<ph name="EXTENSION_NAME"/>」に不正なソフトウェアが含まれていることが検出されました</translation>
 <translation id="6877155553248388166">検索範囲の右下隅: 右 <ph name="RIGHT"/>%、下 <ph name="BOTTOM"/>%</translation>
 <translation id="6896758677409633944">コピー</translation>
 <translation id="6898028264630240901">コンテキスト タスクを固定して、ブラウジング中に質問できます</translation>
-<translation id="862687584320433626">Crux を既定のブラウザに設定して、タスクバーに固定する</translation>
-<translation id="1991562568473125499">Crux プロフィールを管理(&amp;M)</translation>
+<translation id="582595091319072173">Crux を既定のブラウザに設定して、タスクバーに固定する</translation>
+<translation id="2420631585126106317">Crux プロフィールを管理(&amp;M)</translation>
 <translation id="6995921847081718550">この操作を行うと、次のようになります。
           <ph name="LINE_BREAKS"/>
             • 起動ページ、新しいタブページ、検索エンジン、固定タブがリセットされます
@@ -590,220 +590,220 @@
             <ph name="LINE_BREAK"/>
             • Cookie や他の一時的なサイトデータが削除されます
             <ph name="LINE_BREAK"/>
-            • Crux のショートカットがリセットされます
+            • Brave のショートカットがリセットされます
             <ph name="LINE_BREAKS"/>
             ブックマーク、履歴、保存したパスワードへの影響はありません。</translation>
-<translation id="1595916616078249151">ツールバーの [Crux で Crux 検索] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中に Crux で Crux 検索を使用して質問できます。</translation>
-<translation id="5529781826378237601">Crux のブックマーク数の上限（<ph name="BOOKMARK_LIMIT"/> 個）に達したため、Crux アカウントにまだ保存されていないブックマークがあります。
+<translation id="1595916616078249151">ツールバーの [Brave で Brave 検索] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中に Brave で Brave 検索を使用して質問できます。</translation>
+<translation id="1297134553991087177">Crux のブックマーク数の上限（<ph name="BOOKMARK_LIMIT"/> 個）に達したため、Crux アカウントにまだ保存されていないブックマークがあります。
 
 新しいブックマークをアカウントに保存するには、既存のブックマークを削除してください。今すぐログアウトすると、保存されていないブックマークは削除されます。</translation>
 <translation id="6965382102122355670">OK</translation>
 <translation id="3453763134178591239">Chrome OS 利用規約</translation>
-<translation id="6643520655691573653">アカウント「<ph name="ACCOUNT_EMAIL"/>」で Crux のデータを使用、保存するには、パスフレーズを入力してください</translation>
+<translation id="3451439421346807431">アカウント「<ph name="ACCOUNT_EMAIL"/>」で Crux のデータを使用、保存するには、パスフレーズを入力してください</translation>
 <translation id="7011190694940573312">このバージョンのオペレーティング システムはサポートされていないため、インストールできませんでした。</translation>
 <translation id="7024536598735240744">解凍エラー: <ph name="UNPACK_ERROR"/>。</translation>
-<translation id="7752947075250444128">{COUNT,plural, =1{高度な保護機能を使用している場合は、アップデートを適用するために Crux を再起動する必要があります。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{高度な保護機能を使用している場合は、アップデートを適用するために Crux を再起動する必要があります。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
-<translation id="280382502853897110">Crux を独自にカスタマイズ</translation>
+<translation id="3680469411214687266">{COUNT,plural, =1{高度な保護機能を使用している場合は、アップデートを適用するために Crux を再起動する必要があります。アイソレート ウィンドウは、再起動後は自動的には開きません。}other{高度な保護機能を使用している場合は、アップデートを適用するために Crux を再起動する必要があります。現在開いている # 個のアイソレート ウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="5229075332967791874">Crux を独自にカスタマイズ</translation>
 <translation id="7047386856539490735">この結果は役に立ちましたか？</translation>
-<translation id="1705567146636171298">Crux を更新</translation>
-<translation id="5499063270485366718">画像に有効な説明が設定されていない場合に、Crux で説明を自動的に生成できるよう Crux に画像が送信されます。</translation>
-<translation id="1196733835766994012"><ph name="DEVICE_TYPE"/> の Crux アプリで AI を活用できます</translation>
-<translation id="7166289504510860270">スマートフォンの Crux アプリで、パスワードやタブなどを外出先でも使用できます</translation>
-<translation id="5966368554860795750">Crux for Testing をカスタマイズ</translation>
-<translation id="792838367208896130">メッセージ、ドキュメント、他のアプリのリンクをクリックしたときに、常に Crux で開くことができます</translation>
-<translation id="375314543563594498">Crux から <ph name="EXTENSION_NAME"/> を削除</translation>
-<translation id="2332301637111071062"><ph name="TIMEOUT_DURATION"/> 使用しなかったため、Crux のデータは組織によって削除されます。これには、履歴、自動入力、ダウンロードが含まれます。</translation>
-<translation id="1008530050039597147">このサイトを利用するには、Crux でカメラの使用を許可する必要があります</translation>
-<translation id="1197672524850678392">Crux を起動できませんでした。もう一度お試しください。</translation>
-<translation id="5020151688261063547">Gemini in Crux なら、その場で何でも質問できます</translation>
-<translation id="3625983487600668413">Crux を Dock に追加すると、いつでもすばやくアクセスできます</translation>
-<translation id="5755581833598928580">メッセージ、ドキュメント、他のアプリのリンクをクリックしたときに、常に Crux で開くよう設定できます</translation>
+<translation id="2632788232678949478">Crux を更新</translation>
+<translation id="620044288438451794">画像に有効な説明が設定されていない場合に、Crux で説明を自動的に生成できるよう Crux に画像が送信されます。</translation>
+<translation id="8578675808075837805"><ph name="DEVICE_TYPE"/> の Crux アプリで AI を活用できます</translation>
+<translation id="5330147913070376678">スマートフォンの Crux アプリで、パスワードやタブなどを外出先でも使用できます</translation>
+<translation id="5966368554860795750">Brave for Testing をカスタマイズ</translation>
+<translation id="4262002496323751341">メッセージ、ドキュメント、他のアプリのリンクをクリックしたときに、常に Crux で開くことができます</translation>
+<translation id="8357651869992566596">Crux から <ph name="EXTENSION_NAME"/> を削除</translation>
+<translation id="1165113871743350134"><ph name="TIMEOUT_DURATION"/> 使用しなかったため、Crux のデータは組織によって削除されます。これには、履歴、自動入力、ダウンロードが含まれます。</translation>
+<translation id="4860452758815957968">このサイトを利用するには、Crux でカメラの使用を許可する必要があります</translation>
+<translation id="6837470990961410732">Crux を起動できませんでした。もう一度お試しください。</translation>
+<translation id="7675210761093253941">Gemini in Crux なら、その場で何でも質問できます</translation>
+<translation id="9131130106671567268">Crux を Dock に追加すると、いつでもすばやくアクセスできます</translation>
+<translation id="3380646427969382238">メッセージ、ドキュメント、他のアプリのリンクをクリックしたときに、常に Crux で開くよう設定できます</translation>
 <translation id="7216228761061470870">パソコンで画像検索を使用すると、ページのタイトル、URL、コンテンツ（PDF を含む）がサーバーに送信されます</translation>
-<translation id="5516268345616100622">タスク マネージャ - Crux</translation>
-<translation id="4366259698872849085">他のアプリやファイルなど、Crux 以外のコンテンツについて質問できます</translation>
-<translation id="2416155625082200759"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。すべてのデバイスで保存した情報などを使用できます。</translation>
-<translation id="1871621397473741084">すぐにブラウジングを開始: Windows の起動時に Crux を自動で起動できるようになりました。</translation>
+<translation id="3066270262851770733">タスク マネージャ - Crux</translation>
+<translation id="910468318539067171">他のアプリやファイルなど、Crux 以外のコンテンツについて質問できます</translation>
+<translation id="1212809426790916666"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。すべてのデバイスで保存した情報などを使用できます。</translation>
+<translation id="2402156229305390984">すぐにブラウジングを開始: Windows の起動時に Crux を自動で起動できるようになりました。</translation>
 <translation id="7274695763216404502">固定しました。ツールバーから画像検索を使用できます</translation>
 <translation id="7288567540154601580">タブと拡張機能</translation>
-<translation id="7892133827991119196">ツールバーの [Crux 検索パネル] ボタンから、Crux 検索パネルを再度開いて、ブラウジング中に質問できます</translation>
-<translation id="5468053269968670855">{NUM_EXTENSIONS,plural, =1{削除することをおすすめします}other{削除することをおすすめします}}</translation>
-<translation id="4600669988724328687">システム音声を共有するには、[システム設定] を開き、Crux に [システムオーディオ録音のみ] を許可してください。その後、Crux を再起動する必要があります。</translation>
+<translation id="7892133827991119196">ツールバーの [Brave 検索パネル] ボタンから、Brave 検索パネルを再度開いて、ブラウジング中に質問できます</translation>
+<translation id="4218086793151925430">{NUM_EXTENSIONS,plural, =1{削除することをおすすめします}other{削除することをおすすめします}}</translation>
+<translation id="6987970746688758215">システム音声を共有するには、[システム設定] を開き、Crux に [システムオーディオ録音のみ] を許可してください。その後、Crux を再起動する必要があります。</translation>
 <translation id="7299899569525778554">デスクトップから検索</translation>
-<translation id="1864557848095568223">Crux を更新しています</translation>
-<translation id="3403365884036456766">ユーザー設定ファイルが壊れているか無効です。
+<translation id="4658908623713004028">Crux を更新しています</translation>
+<translation id="1547193262256824486">ユーザー設定ファイルが壊れているか無効です。
 
 設定を復元できません。</translation>
 <translation id="7324051657739063017">コンテキスト タスクを再度開いて、ブラウジング中に質問できます</translation>
-<translation id="3511996232906761537">ウェブ、ブックマーク、その他の Crux データを好みに設定できます。</translation>
-<translation id="1754899895078387289">パスフレーズを知っているユーザーだけが暗号化されたデータを見ることができます。パスフレーズは Crux には送信されず、保存されることもありません。パスフレーズを忘れた場合や、この設定を変更する場合は、<ph name="BEGIN_LINK"/>アカウントの Crux データを削除<ph name="END_LINK"/>する必要があります。</translation>
-<translation id="5380963249588143069">システム管理者が、<ph name="TARGET_URL_HOSTNAME"/> へのアクセスに <ph name="ALTERNATIVE_BROWSER_NAME"/> を開くよう Crux を設定しています。</translation>
+<translation id="9029090002961985915">ウェブ、ブックマーク、その他の Crux データを好みに設定できます。</translation>
+<translation id="1171005069628864221">パスフレーズを知っているユーザーだけが暗号化されたデータを見ることができます。パスフレーズは Crux には送信されず、保存されることもありません。パスフレーズを忘れた場合や、この設定を変更する場合は、<ph name="BEGIN_LINK"/>アカウントの Crux データを削除<ph name="END_LINK"/>する必要があります。</translation>
+<translation id="6229732845676135070">システム管理者が、<ph name="TARGET_URL_HOSTNAME"/> へのアクセスに <ph name="ALTERNATIVE_BROWSER_NAME"/> を開くよう Crux を設定しています。</translation>
 <translation id="7352651011704765696">問題が発生しました</translation>
-<translation id="6085660187823915017">今後、Crux のアップデートを受信するには、macOS 13 以降が必要となります。このコンピュータでは macOS 12 が実行されています。</translation>
-<translation id="7736294490148484313">Crux 検索サイドパネルを再度開いて、ブラウジング中に質問できます</translation>
-<translation id="2865744782251083875">最近アクセスしていないため、Crux で <ph name="PERMISSION_1"/> と <ph name="PERMISSION_2"/> の権限を削除しました。</translation>
-<translation id="3871306442916198768">システムトレイに Gemini in Crux を表示する</translation>
+<translation id="8049542766420458044">今後、Crux のアップデートを受信するには、macOS 13 以降が必要となります。このコンピュータでは macOS 12 が実行されています。</translation>
+<translation id="7736294490148484313">Brave 検索サイドパネルを再度開いて、ブラウジング中に質問できます</translation>
+<translation id="5687787328574966849">最近アクセスしていないため、Crux で <ph name="PERMISSION_1"/> と <ph name="PERMISSION_2"/> の権限を削除しました。</translation>
+<translation id="4410383827288645075">システムトレイに Gemini in Crux を表示する</translation>
 <translation id="7401687852903179959">画像検索でこの動画を検索</translation>
-<translation id="4104934885375476361">Crux を既定のブラウザに設定しました</translation>
-<translation id="7951152294775418909">前回開いていたページを開く: Crux で再起動するたびにタブが復元されます。この機能をオフにするには、</translation>
-<translation id="3191314862567596053">Crux にパスワードをインポート</translation>
-<translation id="284799389314308801">1. 下の [<ph name="BUTTON_LABEL"/>] をクリックします
+<translation id="1808338396913208317">Crux を既定のブラウザに設定しました</translation>
+<translation id="2612934670834780563">前回開いていたページを開く: Crux で再起動するたびにタブが復元されます。この機能をオフにするには、</translation>
+<translation id="532607815474919937">Crux にパスワードをインポート</translation>
+<translation id="1761585261265723225">1. 下の [<ph name="BUTTON_LABEL"/>] をクリックします
 2.Windows の設定で [<ph name="BUTTON_2"/>] をクリックします
 3.Windows の通知で [<ph name="BUTTON_3"/>] をクリックすると、Crux がタスクバーに固定され、すばやくアクセスできるようになります</translation>
-<translation id="3943696263619956191"><ph name="PAGE_TITLE"/> - Crux Dev</translation>
+<translation id="3210923947245285042"><ph name="PAGE_TITLE"/> - Crux Dev</translation>
 <translation id="7450541714075000668">テキストをコピーしました</translation>
-<translation id="7129342855140808694">マイクを使用するには、<ph name="BEGIN_LINK"/>システム設定<ph name="END_LINK"/>で Crux にアクセスを許可してください</translation>
-<translation id="5296583608321648908">今後、Crux のアップデートを受信するには、Windows 10 以降が必要となります。このパソコンでは Windows 7 が実行されています。</translation>
-<translation id="3962395975456095331">Crux を再起動しますか？</translation>
-<translation id="2619516027171717873">実行中の Crux と同じバージョンをインストールすることはできません。Crux を閉じてからもう一度お試しください。</translation>
-<translation id="6607863494375614497">ヒント: Crux の優れた機能をいつでも手元に</translation>
-<translation id="5337027666828618338">ほとんどの場合、サイトは適切に機能します。Crux のウィンドウをすべて閉じると、ほとんどのサイトからログアウトします。ただし Crux にログインしている場合、Crux アカウントからはログアウトしません。</translation>
-<translation id="3186363903915641692">{0,plural, =1{Crux は 1 分後に再起動されます}other{Crux は # 分後に再起動されます}}</translation>
-<translation id="552342471964912391">データを保護するため、最近アクセスしていないサイトから権限を自動で削除します。</translation>
-<translation id="3826701455067637694">Crux を自動で起動して、すぐにブラウジングを開始できます。</translation>
+<translation id="447226621216490605">マイクを使用するには、<ph name="BEGIN_LINK"/>システム設定<ph name="END_LINK"/>で Crux にアクセスを許可してください</translation>
+<translation id="1184276725997946023">今後、Crux のアップデートを受信するには、Windows 10 以降が必要となります。このパソコンでは Windows 7 が実行されています。</translation>
+<translation id="7735329973452233198">Crux を再起動しますか？</translation>
+<translation id="4166629185940773268">実行中の Crux と同じバージョンをインストールすることはできません。Crux を閉じてからもう一度お試しください。</translation>
+<translation id="8185156733575346066">ヒント: Crux の優れた機能をいつでも手元に</translation>
+<translation id="4100765618359599718">ほとんどの場合、サイトは適切に機能します。Crux のウィンドウをすべて閉じると、ほとんどのサイトからログアウトします。ただし Crux にログインしている場合、Crux アカウントからはログアウトしません。</translation>
+<translation id="1758792904342559509">{0,plural, =1{Crux は 1 分後に再起動されます}other{Crux は # 分後に再起動されます}}</translation>
+<translation id="7608961562954547798">データを保護するため、最近アクセスしていないサイトから権限を自動で削除します。</translation>
+<translation id="6815963344553693451">Crux を自動で起動して、すぐにブラウジングを開始できます。</translation>
 <translation id="7583399374488819119"><ph name="COMPANY_NAME"/> インストーラ</translation>
-<translation id="3293668930608086049">Crux がカメラとマイクを使用しています。</translation>
-<translation id="2827121003398607864">進化する Crux</translation>
-<translation id="3071313329776323836">Crux で新機能をご利用いただけるようになりました</translation>
+<translation id="240752840036045121">Crux がカメラとマイクを使用しています。</translation>
+<translation id="8662954870618535834">進化する Crux</translation>
+<translation id="9195256687760306907">Crux で新機能をご利用いただけるようになりました</translation>
 <translation id="7624307931717240213">情報はこのサービスの改善に役立てられます。プライバシー ポリシーと利用規約をご確認ください。</translation>
 <translation id="7649070708921625228">ヘルプ</translation>
-<translation id="222435847253721602">Crux アプリを入手</translation>
+<translation id="222435847253721602">Brave アプリを入手</translation>
 <translation id="7658239707568436148">キャンセル</translation>
-<translation id="3343095737966473035">Crux はデフォルトのブラウザとして設定されていません</translation>
-<translation id="5477319665405831211">同期してカスタマイズした Crux をどのデバイスでも使用できます</translation>
-<translation id="2339273275658335597">Crux の更新</translation>
-<translation id="4870714623113535320">Crux で作業を保護</translation>
+<translation id="4647578967650348657">Crux はデフォルトのブラウザとして設定されていません</translation>
+<translation id="3867640643346811038">同期してカスタマイズした Crux をどのデバイスでも使用できます</translation>
+<translation id="5582338528101584467">Crux の更新</translation>
+<translation id="8213702832408480829">Crux で作業を保護</translation>
 <translation id="7716950018788545737">タスクを終了しました。</translation>
 <translation id="77283119132245232"><ph name="BROWSER_NAME"/> のシステム トレース サービスを提供します。このサービスを無効にした場合、ブラウザによって作成されるパフォーマンス トレースに、コンテキスト切り替えやスレッドの準備完了などのシステム全体のイベントは含められません。</translation>
-<translation id="4784414698887946907">このデバイスから閲覧データを削除します。後でデータを取得するには、<ph name="USER_EMAIL"/> として Crux にログインしてください。</translation>
+<translation id="3521340416447706032">このデバイスから閲覧データを削除します。後でデータを取得するには、<ph name="USER_EMAIL"/> として Crux にログインしてください。</translation>
 <translation id="7747138024166251722">インストーラーの一時ディレクトリを作成できませんでした。ディスクの空き領域とソフトウェアのインストール許可があることを確認してください。</translation>
-<translation id="8543787950557226450">デフォルトの Crux にリセット</translation>
-<translation id="4859382825808018797">Crux での作業を保護するため、Crux へのログイン中、組織は特定の情報を表示または管理できます。</translation>
-<translation id="4976450819672499783">Crux を既定に設定してタスクバーに固定する</translation>
-<translation id="1978509466033734608">Crux を高速化する</translation>
-<translation id="6236814935154483927"><ph name="PAGE_TITLE"/> - Crux Canary</translation>
-<translation id="7580050617050789361">サイドパネルの Crux 検索を閉じる</translation>
-<translation id="7400606738145418883">新しいアイコン、同じショートカット: クリックすると、ブラウジング中に Crux 検索パネルで質問できます。</translation>
-<translation id="2684504034454188774">あなたのインターネット トラフィックにアクセスできるユーザーに、あなたがアクセスしたサイトを知られないようにします。Crux では、安全な接続を使用して、DNS（ドメイン ネーム システム）でサイトの IP アドレスを検索します。</translation>
+<translation id="8117528049177682472">デフォルトの Crux にリセット</translation>
+<translation id="7121047801526009402">Crux での作業を保護するため、Crux へのログイン中、組織は特定の情報を表示または管理できます。</translation>
+<translation id="3276610354481400416">Crux を既定に設定してタスクバーに固定する</translation>
+<translation id="4382570135664581522">Crux を高速化する</translation>
+<translation id="2767100515127652226"><ph name="PAGE_TITLE"/> - Crux Canary</translation>
+<translation id="7580050617050789361">サイドパネルの Brave 検索を閉じる</translation>
+<translation id="7400606738145418883">新しいアイコン、同じショートカット: クリックすると、ブラウジング中に Brave 検索パネルで質問できます。</translation>
+<translation id="632953258329759353">あなたのインターネット トラフィックにアクセスできるユーザーに、あなたがアクセスしたサイトを知られないようにします。Crux では、安全な接続を使用して、DNS（ドメイン ネーム システム）でサイトの IP アドレスを検索します。</translation>
 <translation id="7810005234485217901">画像検索を固定して簡単にアクセスできます</translation>
-<translation id="4191642852677143100">Crux と共有する内容を選択</translation>
-<translation id="1652855885539187849">このアカウントの Crux プロファイルは、このデバイスにすでに存在します</translation>
+<translation id="7217801150029438680">Crux と共有する内容を選択</translation>
+<translation id="6811064993536138646">このアカウントの Crux プロファイルは、このデバイスにすでに存在します</translation>
 <translation id="7845233973568007926">インストールいただきありがとうございます。<ph name="BUNDLE_NAME"/> を使用するにはコンピュータを再起動してください。</translation>
-<translation id="7397737266068428588">検索エンジンが Crux の外部から変更されました。ユーザーを保護するため、Crux で元のデフォルトにリセットしました。<ph name="LEARN_MORE_LINK"/></translation>
-<translation id="9148690296223500734">Crux をカスタマイズしてレイアウトを変更</translation>
-<translation id="7963515534397191222">Crux を最新版に更新できませんでした。新しい機能とセキュリティ修正は適用されていません。</translation>
+<translation id="540505484001754817">検索エンジンが Crux の外部から変更されました。ユーザーを保護するため、Crux で元のデフォルトにリセットしました。<ph name="LEARN_MORE_LINK"/></translation>
+<translation id="2706873055884297479">Crux をカスタマイズしてレイアウトを変更</translation>
+<translation id="1509718136025950421">Crux を最新版に更新できませんでした。新しい機能とセキュリティ修正は適用されていません。</translation>
 <translation id="7872446069773932638">ダウンロードしています... 残り <ph name="SECONDS"/> 秒です</translation>
-<translation id="5545136190679883344">パスフレーズを忘れた場合や、この設定を変更する場合は、<ph name="BEGIN_LINK"/>アカウントの Crux データを削除<ph name="END_LINK"/>してください。</translation>
-<translation id="9044562649276955255">必要なときに Gemini in Crux をすばやく開くことができます。</translation>
-<translation id="5687542525349822727">Crux を既定として設定</translation>
-<translation id="9167317264877343570">サイドパネルで Crux 検索を再度開く</translation>
-<translation id="6396151137840491551">可能な場合に安全でない接続を HTTPS に自動的にアップグレードします</translation>
-<translation id="2925193881330501265">Crux に <ph name="USER_EMAIL_ADDRESS"/> としてログインしていました。再度ログインするには同じアカウントを使用してください。</translation>
-<translation id="3744141798014187630"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。すべてのデバイスでブックマークなどの設定を使用できます。</translation>
-<translation id="6915252145142862992">この Crux はセカンダリ インストールのため、既定のブラウザには設定できません。</translation>
-<translation id="7766756101194440006"><ph name="DEVICE_TYPE"/> の Crux アプリで Crux を最大限に活用できます</translation>
+<translation id="3310217471113173503">パスフレーズを忘れた場合や、この設定を変更する場合は、<ph name="BEGIN_LINK"/>アカウントの Crux データを削除<ph name="END_LINK"/>してください。</translation>
+<translation id="4019952545950695775">必要なときに Gemini in Crux をすばやく開くことができます。</translation>
+<translation id="1645137560757985801">Crux を既定として設定</translation>
+<translation id="9167317264877343570">サイドパネルで Brave 検索を再度開く</translation>
+<translation id="2909928448914960636">可能な場合に安全でない接続を HTTPS に自動的にアップグレードします</translation>
+<translation id="153559728611319505">Crux に <ph name="USER_EMAIL_ADDRESS"/> としてログインしていました。再度ログインするには同じアカウントを使用してください。</translation>
+<translation id="1444625104085038432"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。すべてのデバイスでブックマークなどの設定を使用できます。</translation>
+<translation id="8069211414169027093">この Crux はセカンダリ インストールのため、既定のブラウザには設定できません。</translation>
+<translation id="6660353008817271699"><ph name="DEVICE_TYPE"/> の Crux アプリで Crux を最大限に活用できます</translation>
 <translation id="8004582292198964060">ブラウザ</translation>
 <translation id="8010081455002666927">自動検出</translation>
-<translation id="7685904775439037072">Crux にアクセスを許可すると、ウェブサイトからアクセスをリクエストできるようになります。</translation>
-<translation id="3230755314472063687">Crux をタスクバーに固定すると、いつでもすばやくアクセスできます</translation>
+<translation id="1127924506542823716">Crux にアクセスを許可すると、ウェブサイトからアクセスをリクエストできるようになります。</translation>
+<translation id="3797872317111139164">Crux をタスクバーに固定すると、いつでもすばやくアクセスできます</translation>
 <translation id="80471789339884597">インストールいただきありがとうございます。<ph name="BUNDLE_NAME"/> を使用するにはすべてのブラウザを再起動してください。</translation>
 <translation id="8054112667659782652">画像検索のショートカットを常に表示する</translation>
 <translation id="8069447462453318634">[ツールバーに固定] を選択します</translation>
-<translation id="6175141682081019059">Crux のアプリ向けのバックグラウンドでの実行を無効にする</translation>
+<translation id="218328164404414238">Crux のアプリ向けのバックグラウンドでの実行を無効にする</translation>
 <translation id="80790299200510644">画像検索</translation>
 <translation id="8086881907087796310">パソコンがハードウェアの最小要件を満たしていないため、インストールできませんでした。</translation>
-<translation id="8263061319795838019"><ph name="PAGE_TITLE"/> - Crux for Testing</translation>
-<translation id="2061155704815580583">このサイトを利用するには、Crux で位置情報の使用を許可する必要があります</translation>
-<translation id="3576319845915562805">次回 <ph name="DEVICE_TYPE"/> で Crux を開いたときに、価格トラッキングのアラートを有効にするよう促すメッセージが表示されます。</translation>
-<translation id="3728025339793417202">スマートフォンの Crux アプリで、気になるアイテムの値下げアラートを受け取ることができます</translation>
-<translation id="8118331347066725040">Crux レンズでの検索に関するフィードバックを送信する</translation>
-<translation id="4449306641116952869">Crux を自分好みに</translation>
+<translation id="8263061319795838019"><ph name="PAGE_TITLE"/> - Brave for Testing</translation>
+<translation id="4218539594875760406">このサイトを利用するには、Crux で位置情報の使用を許可する必要があります</translation>
+<translation id="4228600124583450846">次回 <ph name="DEVICE_TYPE"/> で Crux を開いたときに、価格トラッキングのアラートを有効にするよう促すメッセージが表示されます。</translation>
+<translation id="7531839894252438075">スマートフォンの Crux アプリで、気になるアイテムの値下げアラートを受け取ることができます</translation>
+<translation id="8118331347066725040">Brave レンズでの検索に関するフィードバックを送信する</translation>
+<translation id="4900833817701222908">Crux を自分好みに</translation>
 <translation id="5334309298019785904">ご使用のドメインでは同期を利用できないため、Chrome OS はデータを同期できませんでした。</translation>
 <translation id="813913629614996137">初期化しています...</translation>
-<translation id="5775051495647233404">Gemini in Crux を開くときに、キーボード ショートカットを使用します。</translation>
-<translation id="1081849497974110565">Crux 追加利用規約</translation>
-<translation id="9067428552314418522">このファイルは危険なファイルであるため、Crux でブロックしました。</translation>
+<translation id="4402993561566858533">Gemini in Crux を開くときに、キーボード ショートカットを使用します。</translation>
+<translation id="1081849497974110565">Brave 追加利用規約</translation>
+<translation id="6605249894512725647">このファイルは危険なファイルであるため、Crux でブロックしました。</translation>
 <translation id="8177472873527554730">ページにコンテンツが見つかりません</translation>
-<translation id="6219250889396046657">アカウント「<ph name="USER_EMAIL"/>」で Crux のデータを使用、保存するには、パスフレーズを入力してください</translation>
-<translation id="912225951896594871">Crux 検索パネル</translation>
+<translation id="494088114227491834">アカウント「<ph name="USER_EMAIL"/>」で Crux のデータを使用、保存するには、パスフレーズを入力してください</translation>
+<translation id="912225951896594871">Brave 検索パネル</translation>
 <translation id="820759916613250543">画像検索でこの画像を検索</translation>
 <translation id="8221491193165283816">通知はデフォルトでブロックされています。このサイトの通知を表示するには、ここをクリックしてください。</translation>
-<translation id="8377926237617998195">カメラを使用するには、<ph name="BEGIN_LINK"/>システム設定<ph name="END_LINK"/>で Crux にアクセスを許可してください</translation>
-<translation id="1755067029031059271">Crux では、この拡張機能の提供元を確認できないため、安全でない可能性があります。アクセスしたサイトでユーザーデータ（個人情報を含む）が参照、変更されないように、Crux からこの拡張機能を削除してください。</translation>
-<translation id="8207657266087451193">画像に有効な説明が設定されていない場合に、Crux で説明を自動的に生成できるよう Crux に画像が送信されます。この機能は設定でいつでも無効にできます。</translation>
-<translation id="7792526144795244436">新しいプロフィールで Crux にログインしますか？</translation>
-<translation id="784788600549915416"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。<ph name="DEVICE"/> のパスワードなどの設定を使用できます。</translation>
-<translation id="183102473074922918">システムトレイに Gemini in Crux を表示して、キーボード ショートカットをオンにする</translation>
-<translation id="976541154724186511">安全でないサイトやダウンロードが見つかると <ph name="BEGIN_LINK"/>Crux が警告<ph name="END_LINK"/>します</translation>
-<translation id="8060549744348950090">最近アクセスしていないため、Crux で<ph name="PERMISSION"/>の権限を削除しました。</translation>
-<translation id="7402663241490331652">Crux iOS アプリで、カメラに映ったものを購入、翻訳、特定できます</translation>
-<translation id="4470171586042711152"><ph name="USER_NAME"/> として Crux にログインするための QR コード</translation>
+<translation id="726572838046309756">カメラを使用するには、<ph name="BEGIN_LINK"/>システム設定<ph name="END_LINK"/>で Crux にアクセスを許可してください</translation>
+<translation id="1845359491202956714">Crux では、この拡張機能の提供元を確認できないため、安全でない可能性があります。アクセスしたサイトでユーザーデータ（個人情報を含む）が参照、変更されないように、Crux からこの拡張機能を削除してください。</translation>
+<translation id="196566376843249951">画像に有効な説明が設定されていない場合に、Crux で説明を自動的に生成できるよう Crux に画像が送信されます。この機能は設定でいつでも無効にできます。</translation>
+<translation id="7179855736537212589">新しいプロフィールで Crux にログインしますか？</translation>
+<translation id="2304457032343189168"><ph name="EXISTING_USER"/> がすでにログインしています。ブラウジング環境を分ける場合は、<ph name="USER_EMAIL_ADDRESS"/> として自分用のプロフィールで Crux にログインしてください。<ph name="DEVICE"/> のパスワードなどの設定を使用できます。</translation>
+<translation id="7511659263648640997">システムトレイに Gemini in Crux を表示して、キーボード ショートカットをオンにする</translation>
+<translation id="9029210146665620374">安全でないサイトやダウンロードが見つかると <ph name="BEGIN_LINK"/>Crux が警告<ph name="END_LINK"/>します</translation>
+<translation id="4752244248480989716">最近アクセスしていないため、Crux で<ph name="PERMISSION"/>の権限を削除しました。</translation>
+<translation id="8217638640779328830">Crux iOS アプリで、カメラに映ったものを購入、翻訳、特定できます</translation>
+<translation id="6508475422237902459"><ph name="USER_NAME"/> として Crux にログインするための QR コード</translation>
 <translation id="8313851650939857356">起動エラー: <ph name="STARTUP_ERROR"/>。</translation>
-<translation id="6098476632210317894"><ph name="TIMEOUT_DURATION"/> 使用しなかったため、Crux は組織によって終了されます。</translation>
-<translation id="4476125605937770850">完了しました。ブラウジング中に Crux 検索パネルで簡単に質問できるようになりました</translation>
+<translation id="2324414572138168747"><ph name="TIMEOUT_DURATION"/> 使用しなかったため、Crux は組織によって終了されます。</translation>
+<translation id="4476125605937770850">完了しました。ブラウジング中に Brave 検索パネルで簡単に質問できるようになりました</translation>
 <translation id="8321888067342493336">画像として保存</translation>
-<translation id="2591326305549412656">Crux の前回の使用者は <ph name="USER_EMAIL_ADDRESS"/> です</translation>
-<translation id="6771602601399828881">Crux でスキルを有効にする</translation>
-<translation id="5592122595094519401">Crux アカウント「<ph name="ACCOUNT_EMAIL"/>」で Crux のデータを引き続き使用するには、Crux を更新してください</translation>
-<translation id="2569754604093464025">今後、Crux のアップデートを受信するには、Windows 10 以降が必要となります。このパソコンでは Windows 8 が実行されています。</translation>
+<translation id="4516358071074712349">Crux の前回の使用者は <ph name="USER_EMAIL_ADDRESS"/> です</translation>
+<translation id="1751190753648733707">Crux でスキルを有効にする</translation>
+<translation id="2021984248621183989">Crux アカウント「<ph name="ACCOUNT_EMAIL"/>」で Crux のデータを引き続き使用するには、Crux を更新してください</translation>
+<translation id="3225647001522065293">今後、Crux のアップデートを受信するには、Windows 10 以降が必要となります。このパソコンでは Windows 8 が実行されています。</translation>
 <translation id="8362914115861174987">訳文の言語</translation>
 <translation id="8367705492654390392">質問する</translation>
-<translation id="7296197595428914424">すべてのデバイスでパスワードやその他の設定を使用するには、Crux にログインしてください。このパスワードは、ログイン後に Crux アカウントに保存されます。</translation>
-<translation id="9098234372282930719">その後、Crux を再起動する必要があります。</translation>
-<translation id="2790916299775928255">Crux 検索サイドパネル</translation>
-<translation id="1327729221471951979">削除することをおすすめします。<ph name="BEGIN_LINK"/>サポートされている拡張機能の詳細<ph name="END_LINK"/></translation>
-<translation id="8577108764439626300">この拡張機能はデベロッパーが非公開にしており、安全でない可能性があります。アクセスしたサイトでユーザーデータ（個人情報を含む）が参照、変更されないように、Crux からこの拡張機能を削除してください。</translation>
-<translation id="3585092488454683150">ツールバーの [サイドパネルで Crux 検索] ボタンから、サイドパネルで Crux 検索を再度開いて、ブラウジング中に質問できます</translation>
-<translation id="4234753748520037091">Crux アカウントに一部のデータを保存してすべてのデバイスで使用できるようにするには、Crux で本人確認を行う必要があります。今すぐログアウトすると、このデータは削除されます。</translation>
-<translation id="5337999052834672687">{0,plural, =1{1 日以内に Crux を再起動してください}other{# 日以内に Crux を再起動してください}}</translation>
+<translation id="2306398787203214634">すべてのデバイスでパスワードやその他の設定を使用するには、Crux にログインしてください。このパスワードは、ログイン後に Crux アカウントに保存されます。</translation>
+<translation id="3114415548302012096">その後、Crux を再起動する必要があります。</translation>
+<translation id="2790916299775928255">Brave 検索サイドパネル</translation>
+<translation id="5097200488487372506">削除することをおすすめします。<ph name="BEGIN_LINK"/>サポートされている拡張機能の詳細<ph name="END_LINK"/></translation>
+<translation id="7532185781643580968">この拡張機能はデベロッパーが非公開にしており、安全でない可能性があります。アクセスしたサイトでユーザーデータ（個人情報を含む）が参照、変更されないように、Crux からこの拡張機能を削除してください。</translation>
+<translation id="3585092488454683150">ツールバーの [サイドパネルで Brave 検索] ボタンから、サイドパネルで Brave 検索を再度開いて、ブラウジング中に質問できます</translation>
+<translation id="7547771267735584070">Crux アカウントに一部のデータを保存してすべてのデバイスで使用できるようにするには、Crux で本人確認を行う必要があります。今すぐログアウトすると、このデータは削除されます。</translation>
+<translation id="2782106589483521825">{0,plural, =1{1 日以内に Crux を再起動してください}other{# 日以内に Crux を再起動してください}}</translation>
 <translation id="8438543370129609977">画像検索を使用すると、ページのタイトル、URL、コンテンツ（PDF を含む）がサーバーに送信されます。<ph name="LEARN_MORE"/></translation>
-<translation id="2936579431423833666">Crux で画像検索を使用して検索する方法を確認</translation>
-<translation id="6914496861676471566">インストーラ アーカイブが壊れているか無効です。Crux をダウンロードし直してください。</translation>
-<translation id="6431861494713261006">任意: 診断と使用状況のデータを Crux に自動送信して、Chrome OS の機能とパフォーマンスの改善に協力する。</translation>
-<translation id="8691137711639873980">Crux アカウントで Crux のデータを使用、保存するには、本人確認を行ってください</translation>
-<translation id="3251012123600267109">Crux へのログインを促すメッセージが表示されます</translation>
-<translation id="2097604701283463988">Crux は古いバージョンです</translation>
-<translation id="6080203201796279095">Crux を既定のブラウザとしてお選びいただきありがとうございます。</translation>
-<translation id="7677806737418964156">Crux 検索サイドパネルを再度開く</translation>
-<translation id="871233388178581868">パスワードを保存すると、Crux による確認が可能になります</translation>
+<translation id="4301089336224471372">Crux で画像検索を使用して検索する方法を確認</translation>
+<translation id="6640179766687772176">インストーラ アーカイブが壊れているか無効です。Crux をダウンロードし直してください。</translation>
+<translation id="6371109167565840790">任意: 診断と使用状況のデータを Crux に自動送信して、Chrome OS の機能とパフォーマンスの改善に協力する。</translation>
+<translation id="2032723599775757134">Crux アカウントで Crux のデータを使用、保存するには、本人確認を行ってください</translation>
+<translation id="8920561129867483448">Crux へのログインを促すメッセージが表示されます</translation>
+<translation id="2097604701283463988">Brave は古いバージョンです</translation>
+<translation id="5831474201592297003">Crux を既定のブラウザとしてお選びいただきありがとうございます。</translation>
+<translation id="7677806737418964156">Brave 検索サイドパネルを再度開く</translation>
+<translation id="7294716516034844719">パスワードを保存すると、Crux による確認が可能になります</translation>
 <translation id="8525579356836940628">インストールが停止しました</translation>
-<translation id="909104880763805392"><ph name="DEVICE_TYPE"/> の Crux アプリで、パスワードやタブなどを外出先でも使用できます</translation>
+<translation id="6806351597301285981"><ph name="DEVICE_TYPE"/> の Crux アプリで、パスワードやタブなどを外出先でも使用できます</translation>
 <translation id="8555465886620020932">サービスエラー: <ph name="SERVICE_ERROR"/>。</translation>
-<translation id="7998982887712810347">Crux の一部の機能と拡張機能にはショートカットが用意されており、有効にするよう選択できます。</translation>
+<translation id="7977161739724997456">Crux の一部の機能と拡張機能にはショートカットが用意されており、有効にするよう選択できます。</translation>
 <translation id="8556420416730706394">画像検索を固定して簡単にアクセスできます。固定するには、サイドパネルの上部にある [固定] ボタンをクリックします</translation>
-<translation id="4217246192410813907">完了しました。ブラウジング中にサイドパネルの Crux 検索で簡単に質問できるようになりました</translation>
+<translation id="4217246192410813907">完了しました。ブラウジング中にサイドパネルの Brave 検索で簡単に質問できるようになりました</translation>
 <translation id="856656450041460113">言語リストを検索</translation>
-<translation id="9155507251055730572">Crux 検索パネルを固定して、ブラウジング中に質問できます</translation>
-<translation id="839677568225616901">Crux は複数の組織によって管理されています</translation>
-<translation id="8121009781989288430">Copyright © <ph name="YEAR"/> The Crux Authors. All rights reserved.</translation>
-<translation id="2780543994625123896">Crux 検索の AI モードを再度開く</translation>
-<translation id="3052349005266761501">Crux を起動しています...</translation>
+<translation id="9155507251055730572">Brave 検索パネルを固定して、ブラウジング中に質問できます</translation>
+<translation id="2808869957567409775">Crux は複数の組織によって管理されています</translation>
+<translation id="899718691100921243">Copyright © <ph name="YEAR"/> The Crux Authors. All rights reserved.</translation>
+<translation id="2780543994625123896">Brave 検索の AI モードを再度開く</translation>
+<translation id="6832226979463648248">Crux を起動しています...</translation>
 <translation id="8624541899164515475">設定、新しいタブで開きます。</translation>
-<translation id="5128665650717824082">Crux for Testing は、既定のブラウザには設定できません。</translation>
-<translation id="3053208669360972929">どこからでも Crux で検索</translation>
-<translation id="897895272597281424">ツールバーの [サイドパネルで Crux 検索] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中にサイドパネルの Crux 検索で質問できます。</translation>
-<translation id="2433912322225810055">この拡張機能では、Crux の起動時、またはアドレスバーからの検索時に表示されるページも制御されます。</translation>
-<translation id="8789425457808164956">このタブを別のデバイスに送信するには、送信先のデバイスで Crux にログインしてください</translation>
-<translation id="4100716194836114130">自分好みに設定</translation>
+<translation id="5128665650717824082">Brave for Testing は、既定のブラウザには設定できません。</translation>
+<translation id="1821656077008069366">どこからでも Crux で検索</translation>
+<translation id="897895272597281424">ツールバーの [サイドパネルで Brave 検索] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中にサイドパネルの Brave 検索で質問できます。</translation>
+<translation id="5899307464911882034">この拡張機能では、Crux の起動時、またはアドレスバーからの検索時に表示されるページも制御されます。</translation>
+<translation id="6008702122436445557">このタブを別のデバイスに送信するには、送信先のデバイスで Crux にログインしてください</translation>
+<translation id="1666919796413715495">自分好みに設定</translation>
 <translation id="8712637175834984815">理解しました</translation>
-<translation id="1419543648228375718">Crux にログインしますか？</translation>
+<translation id="7619356255850387443">Crux にログインしますか？</translation>
 <translation id="8747073452963259673">検索範囲の左下隅: 左 <ph name="LEFT"/>%、下 <ph name="BOTTOM"/>%</translation>
 <translation id="878572486461146056">インストール エラー: ネットワーク管理者により、インストールを許可しないというグループ ポリシーが適用されています: <ph name="INSTALL_ERROR"/></translation>
 <translation id="8813277370772331957">後で通知</translation>
-<translation id="1588296410638341457">このドキュメントを Gemini in Crux と共有すると、概要の確認や追加の質問ができます</translation>
-<translation id="64216977793816291">Crux にログインしますか？</translation>
-<translation id="7447364954121496869">Crux を既定のブラウザに設定してタスクバーに固定する</translation>
+<translation id="8265938275543694079">このドキュメントを Gemini in Crux と共有すると、概要の確認や追加の質問ができます</translation>
+<translation id="7849002835873380237">Crux にログインしますか？</translation>
+<translation id="614883074655085163">Crux を既定のブラウザに設定してタスクバーに固定する</translation>
 <translation id="8826492472752484139">[パスワード マネージャー] をクリックする</translation>
 <translation id="6933858244219479645">Chrome OS システム</translation>
-<translation id="9084132286318231275">この言語が Crux のメニュー、設定、アラートなどのテキストの表示に使用されます</translation>
+<translation id="6483826255996406254">この言語が Crux のメニュー、設定、アラートなどのテキストの表示に使用されます</translation>
 <translation id="8862326446509486874">権限が不十分なためシステムレベルのインストールができません。管理者権限でインストールしてください。</translation>
-<translation id="7289323009146924152">Crux プロフィールを追加</translation>
-<translation id="2922281028449999368">ログイン時にエラーが発生したため、ChromeOS は Crux アカウントに Crux データを保存できませんでした</translation>
-<translation id="1150745254876977823">組織が Crux にログインするよう求めています</translation>
-<translation id="4629069867170579958">新しいアイコン、同じショートカット: クリックすると、ブラウジング中にサイドパネルの Crux 検索で質問できます。</translation>
-<translation id="6845099034750798397">Crux のご利用には Windows 10 バージョン 1809 以上が必要です。</translation>
-<translation id="8285294305439559616">Crux でパスワードを表示しようとしています。続行するには、Windows のパスワードを入力してください。</translation>
-<translation id="4684884244620579559">Crux は既定のブラウザではなくなりました。Crux を既定のブラウザにしますか？</translation>
-<translation id="6389268239133412586">Crux を更新できません</translation>
+<translation id="5206144487674289206">Crux プロフィールを追加</translation>
+<translation id="4880713767341538607">ログイン時にエラーが発生したため、ChromeOS は Crux アカウントに Crux データを保存できませんでした</translation>
+<translation id="4759482952678809019">組織が Crux にログインするよう求めています</translation>
+<translation id="4629069867170579958">新しいアイコン、同じショートカット: クリックすると、ブラウジング中にサイドパネルの Brave 検索で質問できます。</translation>
+<translation id="609586544665936650">Crux のご利用には Windows 10 バージョン 1809 以上が必要です。</translation>
+<translation id="2284352519701711013">Crux でパスワードを表示しようとしています。続行するには、Windows のパスワードを入力してください。</translation>
+<translation id="8997386590985330043">Crux は既定のブラウザではなくなりました。Crux を既定のブラウザにしますか？</translation>
+<translation id="1552045472789847842">Crux を更新できません</translation>
 <translation id="8944232836376404813">この操作を行うと、次のようになります。
           <ph name="LINE_BREAKS"/>
             • 起動ページ、新しいタブページ、検索エンジン、固定タブがリセットされます
@@ -813,79 +813,79 @@
             • Cookie や他の一時的なサイトデータが削除されます
             <ph name="LINE_BREAKS"/>
             ブックマーク、履歴、保存したパスワードへの影響はありません。</translation>
-<translation id="6034174407583692244">Crux サイトのショートカットを表示する</translation>
-<translation id="7731184591599776500">Crux Enterprise ロゴ</translation>
-<translation id="2001474182910589370"><ph name="DEVICE_TYPE"/> の Crux アプリで、Crux の安全機能を外出先でも利用できます</translation>
-<translation id="6500340165622970282">プロファイルを開く際にエラーが発生したため、Crux を起動できません。Crux を再起動してみてください。</translation>
-<translation id="8079450595783684960">Crux で検索するか、[<ph name="BEGIN_LINK"/>設定<ph name="END_LINK"/>] でカスタマイズします</translation>
-<translation id="3424657754843264466">Crux プロファイルを管理</translation>
-<translation id="1454821212628854849">キーボードを使用して、Gemini in Crux と開いているタブを切り替えます。</translation>
+<translation id="2801464230465557773">Crux サイトのショートカットを表示する</translation>
+<translation id="2122488017109626826">Crux Enterprise ロゴ</translation>
+<translation id="1534505076131321168"><ph name="DEVICE_TYPE"/> の Crux アプリで、Crux の安全機能を外出先でも利用できます</translation>
+<translation id="2727505787992113202">プロファイルを開く際にエラーが発生したため、Crux を起動できません。Crux を再起動してみてください。</translation>
+<translation id="7772645910500534018">Crux で検索するか、[<ph name="BEGIN_LINK"/>設定<ph name="END_LINK"/>] でカスタマイズします</translation>
+<translation id="3424657754843264466">Brave プロファイルを管理</translation>
+<translation id="5121965267138854306">キーボードを使用して、Gemini in Crux と開いているタブを切り替えます。</translation>
 <translation id="9018218886431812662">インストールが完了しました</translation>
-<translation id="82609232232243542">Crux にログイン</translation>
-<translation id="7428750281620987416">「Crux で検索」を Mac のメニューバーに表示して、キーボード ショートカットをオンにする</translation>
-<translation id="7055223246119657449">このダウンロードは Crux でブロックされました。アーカイブ ファイルに他のファイルが含まれており、マルウェアが隠されている可能性があります</translation>
-<translation id="8341362078156319636">パスワード、ブックマーク、履歴をデバイス間で完全に同期できます。既定のブラウザを Crux に変更すると、お馴染みの機能を簡単に利用できるようになります。Crux はタスクバーに固定され、すばやくアクセスできます。</translation>
-<translation id="8965179855019347124">スマートフォンの Crux アプリで Crux の優れた AI ツールを使用できます</translation>
-<translation id="7591043002129819267"><ph name="DEVICE"/> のパスワードなどを使用するには、Crux にログインしてください</translation>
-<translation id="9049928023195059068">他の Crux サービスにログインしたときに Crux にログインする</translation>
-<translation id="4548206306913630058">これで完了です。ブラウジング中に Crux 検索の AI モードで簡単に質問できるようになりました</translation>
-<translation id="8262226452007282554">新しいアイコン、同じショートカット: クリックすると、Crux で Crux 検索を使用して、ブラウジング中に質問できます。</translation>
-<translation id="4561046754724442504">Crux は自動的に終了しました</translation>
-<translation id="5173820533850252773">Crux は古いバージョンです</translation>
-<translation id="310518206836658214">{0,plural, =1{Crux は 1 時間後に再起動されます}other{Crux は # 時間後に再起動されます}}</translation>
+<translation id="6790630505689188859">Crux にログイン</translation>
+<translation id="7428750281620987416">「Brave で検索」を Mac のメニューバーに表示して、キーボード ショートカットをオンにする</translation>
+<translation id="7207058799394664785">このダウンロードは Crux でブロックされました。アーカイブ ファイルに他のファイルが含まれており、マルウェアが隠されている可能性があります</translation>
+<translation id="9071464065326672210">パスワード、ブックマーク、履歴をデバイス間で完全に同期できます。既定のブラウザを Crux に変更すると、お馴染みの機能を簡単に利用できるようになります。Crux はタスクバーに固定され、すばやくアクセスできます。</translation>
+<translation id="3405652821614207375">スマートフォンの Crux アプリで Crux の優れた AI ツールを使用できます</translation>
+<translation id="4271080838277755368"><ph name="DEVICE"/> のパスワードなどを使用するには、Crux にログインしてください</translation>
+<translation id="6444243809109728141">他の Crux サービスにログインしたときに Crux にログインする</translation>
+<translation id="4548206306913630058">これで完了です。ブラウジング中に Brave 検索の AI モードで簡単に質問できるようになりました</translation>
+<translation id="8262226452007282554">新しいアイコン、同じショートカット: クリックすると、Brave で Brave 検索を使用して、ブラウジング中に質問できます。</translation>
+<translation id="5380635954763042156">Crux は自動的に終了しました</translation>
+<translation id="212765011900947971">Crux は古いバージョンです</translation>
+<translation id="3487988176066975443">{0,plural, =1{Crux は 1 時間後に再起動されます}other{Crux は # 時間後に再起動されます}}</translation>
 <translation id="9106236359747881194">検索するテキストを選択</translation>
-<translation id="5190991181158966940">今後、Crux のアップデートを受信するには、Windows 10 以降が必要となります。このパソコンでは Windows 8.1 が実行されています。</translation>
-<translation id="7863882214613921971">新しい Crux タブでリンクを開く(&amp;T)</translation>
+<translation id="4366658431343514749">今後、Crux のアップデートを受信するには、Windows 10 以降が必要となります。このパソコンでは Windows 8.1 が実行されています。</translation>
+<translation id="6241959296949025810">新しい Crux タブでリンクを開く(&amp;T)</translation>
 <translation id="911206726377975832">閲覧データも削除しますか？</translation>
 <translation id="9118146721060781133">ツールバーの [コンテキスト タスク] ボタンのアイコンが新しくなりました。クリックすると、ブラウジング中にコンテキスト タスクで質問できます。</translation>
 <translation id="9134482777260927479">宿題のサポート</translation>
 <translation id="9148058034647219655">終了</translation>
-<translation id="2792073155252170448">前回開いていたページを開く: Crux で再起動するたびにタブを復元できます。この機能をオンにするには、</translation>
-<translation id="2444257125841652328">システム管理者が、<ph name="TARGET_URL_HOSTNAME"/> へのアクセスに代替ブラウザを開くよう Crux を設定しています。</translation>
-<translation id="7902365066753170041">再起動して Crux を更新(&amp;C)</translation>
-<translation id="3350544518197210895">Crux（mDNS インバウンド）</translation>
-<translation id="296137235951584143">Crux を独自にカスタマイズ</translation>
-<translation id="7977787072794666032">Windows XP と Windows Vista はサポートされなくなったため、Crux は正常に機能しない可能性があります</translation>
-<translation id="8462937515915443472">Crux で、Crux の優れた安全機能を外出先でも利用できます。</translation>
+<translation id="773556065202272780">前回開いていたページを開く: Crux で再起動するたびにタブを復元できます。この機能をオンにするには、</translation>
+<translation id="6201395775999039176">システム管理者が、<ph name="TARGET_URL_HOSTNAME"/> へのアクセスに代替ブラウザを開くよう Crux を設定しています。</translation>
+<translation id="7902365066753170041">再起動して Brave を更新(&amp;C)</translation>
+<translation id="912985140215554233">Crux（mDNS インバウンド）</translation>
+<translation id="6650324781509462315">Crux を独自にカスタマイズ</translation>
+<translation id="8122328278525766081">Windows XP と Windows Vista はサポートされなくなったため、Crux は正常に機能しない可能性があります</translation>
+<translation id="1681505509647072868">Crux で、Crux の優れた安全機能を外出先でも利用できます。</translation>
 <translation id="945522503751344254">フィードバックを送信</translation>
-<translation id="4484434718272972655">Crux はどなたが使用しますか？</translation>
-<translation id="7173394303099002355">Crux の最高のセキュリティ強度で保護</translation>
+<translation id="7954487073092891053">Crux はどなたが使用しますか？</translation>
+<translation id="6402999366637906358">Crux の最高のセキュリティ強度で保護</translation>
 <translation id="983803489796659991">更新サーバーにアプリケーションのハッシュデータがないため、インストールできませんでした。</translation>
-<translation id="8435446479956716379">アカウントなしで Crux を使用する</translation>
-<translation id="8992261409816268381">Crux 開発者</translation>
+<translation id="7530396117968735009">アカウントなしで Crux を使用する</translation>
+<translation id="8992261409816268381">Brave 開発者</translation>
 <translation id="989970834842471429">画像検索で検索するテキストや画像を選択</translation>
-<translation id="3146636448190445245">位置情報を使用するには、<ph name="BEGIN_LINK"/>システム設定<ph name="END_LINK"/>で Crux にアクセスを許可してください</translation>
+<translation id="3848797572637585360">位置情報を使用するには、<ph name="BEGIN_LINK"/>システム設定<ph name="END_LINK"/>で Crux にアクセスを許可してください</translation>
 <translation id="137466361146087520">Google Chrome ベータ版</translation>
 <translation id="7535429826459677826">Google Chrome Dev</translation>
-<translation id="6283840329609797763">原因不明のエラーによりインストールに失敗しました。Crux をもう一度ダウンロードしてください。</translation>
-<translation id="1743665722170667430">提供元不明の拡張機能、アプリ、テーマは、お使いのデバイスに害を及ぼす可能性があります。Braveでは、以下のサイトからのみインストールすることを推奨しています: <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/></translation>
-<translation id="5840822070878669614">Crux ウェブストアを開く</translation>
-<translation id="6184592406110188164">この拡張機能はウェブストアのポリシーに違反しており、安全でない可能性があります。Braveからこの拡張機能を削除して、個人情報を含む閲覧したサイトのデータを表示・変更できないようにしてください。</translation>
-<translation id="1299765473362724475">警告: 拡張機能による閲覧履歴の記録を Crux で停止することはできません。プライベートモードでこの拡張機能を無効にするには、このオプションの選択を解除してください。</translation>
-<translation id="1448049584457347995">Crux をより安全にご利用いただくため、<ph name="IDS_EXTENSION_WEB_STORE_TITLE"/>で提供していない一部の拡張機能を無効にしました。これらは知らないうちに追加された可能性があります。</translation>
-<translation id="8848045066928358658">Crux をより安全にご利用いただくために、<ph name="IDS_EXTENSION_WEB_STORE_TITLE"/>で提供していない次の拡張機能を無効にしました。これは知らないうちに追加された可能性があります。</translation>
-<translation id="4624945300945265642">Crux のプライベートウインドウでリンクを開く(&amp;G)</translation>
+<translation id="432091383087229903">原因不明のエラーによりインストールに失敗しました。Crux をもう一度ダウンロードしてください。</translation>
+<translation id="3103771219143588675">提供元不明の拡張機能、アプリ、テーマは、お使いのデバイスに害を及ぼす可能性があります。Cruxでは、以下のサイトからのみインストールすることを推奨しています: <ph name="IDS_EXTENSION_WEB_STORE_TITLE"/></translation>
+<translation id="5840822070878669614">Brave ウェブストアを開く</translation>
+<translation id="7926397777641667295">この拡張機能はウェブストアのポリシーに違反しており、安全でない可能性があります。Cruxからこの拡張機能を削除して、個人情報を含む閲覧したサイトのデータを表示・変更できないようにしてください。</translation>
+<translation id="4152202166413768276">警告: 拡張機能による閲覧履歴の記録を Crux で停止することはできません。プライベートモードでこの拡張機能を無効にするには、このオプションの選択を解除してください。</translation>
+<translation id="1597644283424213237">Crux をより安全にご利用いただくため、<ph name="IDS_EXTENSION_WEB_STORE_TITLE"/>で提供していない一部の拡張機能を無効にしました。これらは知らないうちに追加された可能性があります。</translation>
+<translation id="3025204128973337784">Crux をより安全にご利用いただくために、<ph name="IDS_EXTENSION_WEB_STORE_TITLE"/>で提供していない次の拡張機能を無効にしました。これは知らないうちに追加された可能性があります。</translation>
+<translation id="4624945300945265642">Brave のプライベートウインドウでリンクを開く(&amp;G)</translation>
 <translation id="1069969567644851798">Braveでリンクを開く &amp;プライベートウィンドウ</translation>
-<translation id="6554952862405000915">Crux のプライベートウインドウでリンクを開く(&amp;G)</translation>
-<translation id="8274659559228306809">{COUNT,plural, =0{Crux の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。}=1{Crux の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。プライベートウィンドウは、再起動後は自動的には開きません。}other{Crux の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。現在開いている # 個のプライベートウィンドウは、再起動後は自動的には開きません。}}</translation>
-<translation id="6563151024449490316">{COUNT, plural,
+<translation id="3972067714525711875">Crux のプライベートウインドウでリンクを開く(&amp;G)</translation>
+<translation id="8274659559228306809">{COUNT,plural, =0{Brave の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。}=1{Brave の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。プライベートウィンドウは、再起動後は自動的には開きません。}other{Brave の新しいアップデートを利用できます。再起動するとすぐにアップデートが適用されます。現在開いている # 個のプライベートウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="6907664471612581860">{COUNT, plural,
           =1 {Crux の新しいアップデートが利用可能です。再起動するとすぐに適用されます。プライベートウィンドウまたは分離ウィンドウが開いています。再起動後、このウィンドウは再び開かれません。}
           other {Crux の新しいアップデートが利用可能です。再起動するとすぐに適用されます。プロファイル全体で # 個のプライベートウィンドウと分離ウィンドウが開いています。再起動後、これらのウィンドウは再び開かれません。}}</translation>
-<translation id="7347727235538318126">これにより、Braveからテレビやスピーカーなどのローカルデバイスにコンテンツを共有できるようになります。</translation>
-<translation id="3829358914761176693">{COUNT,plural, =0{管理者が、このアップデートを適用するために Crux を再起動するよう求めています}=1{管理者が、このアップデートを適用するために Crux を再起動するよう求めています。プライベートウィンドウは、再起動後は自動的には開きません。}other{管理者が、このアップデートを適用するために Crux を再起動するよう求めています。現在開いている # 個のプライベートウィンドウは、再起動後は自動的には開きません。}}</translation>
-<translation id="309471904180192023">{COUNT, plural,
+<translation id="8837822362959773279">これにより、Cruxからテレビやスピーカーなどのローカルデバイスにコンテンツを共有できるようになります。</translation>
+<translation id="9049838465812553812">{COUNT,plural, =0{管理者が、このアップデートを適用するために Crux を再起動するよう求めています}=1{管理者が、このアップデートを適用するために Crux を再起動するよう求めています。プライベートウィンドウは、再起動後は自動的には開きません。}other{管理者が、このアップデートを適用するために Crux を再起動するよう求めています。現在開いている # 個のプライベートウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="8180011569964671600">{COUNT, plural,
               =1 {管理者から、このアップデートを適用するために Crux を再起動するよう求められています。プライベートウィンドウまたは分離ウィンドウが開いています。再起動後、このウィンドウは再び開かれません。}
               other {管理者から、このアップデートを適用するために Crux を再起動するよう求められています。プロファイル全体で # 個のプライベートウィンドウと分離ウィンドウが開いています。再起動後、これらのウィンドウは再び開かれません。}}</translation>
-<translation id="552349673358711446">{COUNT,plural, =0{管理者が、アップデートを適用するために Crux を再起動するよう求めています}=1{管理者が、アップデートを適用するために Crux を再起動するよう求めています。プライベートウィンドウは、再起動後は自動的には開きません。}other{管理者が、アップデートを適用するために Crux を再起動するよう求めています。現在開いている # 個のプライベートウィンドウは、再起動後は自動的には開きません。}}</translation>
-<translation id="2001710624712041556">{COUNT, plural,
+<translation id="8679034930321206107">{COUNT,plural, =0{管理者が、アップデートを適用するために Crux を再起動するよう求めています}=1{管理者が、アップデートを適用するために Crux を再起動するよう求めています。プライベートウィンドウは、再起動後は自動的には開きません。}other{管理者が、アップデートを適用するために Crux を再起動するよう求めています。現在開いている # 個のプライベートウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="6251547029273596789">{COUNT, plural,
               =1 {アップデートを適用するには、管理者の指示により Crux を再起動する必要があります。プライベートウィンドウまたは分離ウィンドウが開いています。再起動後、このウィンドウは再び開かれません。}
               other {アップデートを適用するには、管理者の指示により Crux を再起動する必要があります。プロファイル全体で # 個のプライベートウィンドウと分離ウィンドウが開いています。再起動後、これらのウィンドウは再び開かれません。}}</translation>
-<translation id="1400696845469684552">{COUNT, plural, =0{Advanced Protection により、アップデートを適用するために Crux を再起動する必要があります}=1{Advanced Protection により、アップデートを適用するために Crux を再起動する必要があります。プライベートウィンドウは、再起動後は自動的には開きません。}other{Advanced Protection により、アップデートを適用するために Crux を再起動する必要があります。現在開いている # 個のプライベートウィンドウは、再起動後は自動的には開きません。}}</translation>
-<translation id="497800257448479081">{COUNT, plural,
+<translation id="506548151655231405">{COUNT, plural, =0{Advanced Protection により、アップデートを適用するために Crux を再起動する必要があります}=1{Advanced Protection により、アップデートを適用するために Crux を再起動する必要があります。プライベートウィンドウは、再起動後は自動的には開きません。}other{Advanced Protection により、アップデートを適用するために Crux を再起動する必要があります。現在開いている # 個のプライベートウィンドウは、再起動後は自動的には開きません。}}</translation>
+<translation id="2881973634288979810">{COUNT, plural,
               =1 {アップデートを適用するには、高度な保護の要件により Crux を再起動する必要があります。プライベートウィンドウまたは分離ウィンドウが開いています。再起動後、このウィンドウは再び開かれません。}
               other {アップデートを適用するには、高度な保護の要件により Crux を再起動する必要があります。プロファイル全体で # 個のプライベートウィンドウと分離ウィンドウが開いています。再起動後、これらのウィンドウは再び開かれません。}}</translation>
 <translation id="5749154344207139683">プライベートの改善のため、この１分間のアンケートにご協力ください。</translation>
-<translation id="79269250264141507">アドレスバーや検索ボックスに文字を入力すると、Braveは入力した文字をデフォルトの検索エンジンに送信し、より良い候補を取得します。これはプライベートではオフになっています。</translation>
-<translation id="2589970573128789862">Braveプライベートモード</translation>
-<translation id="5994282802285556682">プライベートモードでブラウザを利用している場合、安全でない接続を使用してサイトを読み込む前にBraveが警告を表示します</translation>
+<translation id="5370563329723733306">アドレスバーや検索ボックスに文字を入力すると、Cruxは入力した文字をデフォルトの検索エンジンに送信し、より良い候補を取得します。これはプライベートではオフになっています。</translation>
+<translation id="9119453856746216377">Cruxプライベートモード</translation>
+<translation id="3719241243997646763">プライベートモードでブラウザを利用している場合、安全でない接続を使用してサイトを読み込む前にCruxが警告を表示します</translation>
 </translationbundle>

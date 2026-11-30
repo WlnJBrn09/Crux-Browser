@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,7 +15,7 @@ namespace glic {
 class BraveGlicEnablingTest : public testing::Test {
  public:
   void SetUp() override {
-    // Everything upstream requires for Glic is in place, so only Crux's
+    // Everything upstream requires for Glic is in place, so only Brave's
     // override can turn it off.
     feature_list_.InitWithFeatures({features::kGlic},
                                    {features::kGlicLocaleFiltering});

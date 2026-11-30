@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -111,7 +111,7 @@ TEST_F(SerpMetricsP3ATest, SlowAndTypicalRotationsAreNoOps) {
 
 TEST_F(SerpMetricsP3ATest, ReportsZerosOnExpressRotation) {
   serp_metrics_p3a_->OnRotation(p3a::MetricLogType::kExpress);
-  // Crux is reported for 0+; count 0 maps to bucket 0.
+  // Brave is reported for 0+; count 0 maps to bucket 0.
   histogram_tester_.ExpectUniqueSample(kBraveSerpHistogramName, 0, 1);
   // The others are suppressed when zero.
   histogram_tester_.ExpectUniqueSample(kGoogleSerpHistogramName, INT_MAX - 1,
@@ -130,7 +130,7 @@ TEST_F(SerpMetricsP3ATest, ReportsAfterUTCMidnightRollover) {
   AdvanceClockToNextUTCMidnight();
   serp_metrics_p3a_->OnRotation(p3a::MetricLogType::kExpress);
 
-  // Crux: 1 query -> bucket 1.
+  // Brave: 1 query -> bucket 1.
   histogram_tester_.ExpectUniqueSample(kBraveSerpHistogramName, 1, 1);
   // Google: 1 query -> bucket 1.
   histogram_tester_.ExpectUniqueSample(kGoogleSerpHistogramName, 1, 1);
@@ -150,7 +150,7 @@ TEST_F(SerpMetricsP3ATest, TodaySearchesExcludedFromAllMetrics) {
   // not be counted.
   serp_metrics_p3a_->OnRotation(p3a::MetricLogType::kExpress);
 
-  // Crux: 0 today -> bucket 0.
+  // Brave: 0 today -> bucket 0.
   histogram_tester_.ExpectUniqueSample(kBraveSerpHistogramName, 0, 1);
   // Others suppressed.
   histogram_tester_.ExpectUniqueSample(kGoogleSerpHistogramName, INT_MAX - 1,
@@ -182,7 +182,7 @@ TEST_F(SerpMetricsP3ATest, StaleSerpSumsAcrossAllEngines) {
 }
 
 TEST_F(SerpMetricsP3ATest, BucketBoundaries) {
-  // Day 0: Stale — 2 Crux searches.
+  // Day 0: Stale — 2 Brave searches.
   serp_metrics_->RecordSearch(SerpMetricType::kBrave);
   serp_metrics_->RecordSearch(SerpMetricType::kBrave);
   AdvanceClockToNextDay();
@@ -202,7 +202,7 @@ TEST_F(SerpMetricsP3ATest, BucketBoundaries) {
   AdvanceClockToNextUTCMidnight();
   serp_metrics_p3a_->OnRotation(p3a::MetricLogType::kExpress);
 
-  // Crux: 18 yesterday -> bucket 11 (18+).
+  // Brave: 18 yesterday -> bucket 11 (18+).
   histogram_tester_.ExpectUniqueSample(kBraveSerpHistogramName, 11, 1);
   // Google: 35 yesterday -> bucket 12 (35+).
   histogram_tester_.ExpectUniqueSample(kGoogleSerpHistogramName, 12, 1);
@@ -213,21 +213,21 @@ TEST_F(SerpMetricsP3ATest, BucketBoundaries) {
 }
 
 TEST_F(SerpMetricsP3ATest, OnMetricCycledUpdatesPerMetricLastReportedTime) {
-  // Day 0: Record a Crux search.
+  // Day 0: Record a Brave search.
   serp_metrics_->RecordSearch(SerpMetricType::kBrave);
 
   // Day 1: Day 0 is now yesterday.
   AdvanceClockToNextUTCMidnight();
 
-  // First rotation reports the Crux search (yesterday = 1).
+  // First rotation reports the Brave search (yesterday = 1).
   serp_metrics_p3a_->OnRotation(p3a::MetricLogType::kExpress);
   histogram_tester_.ExpectUniqueSample(kBraveSerpHistogramName, 1, 1);
 
-  // Cycle the Crux metric — this sets its last-reported time to now.
+  // Cycle the Brave metric — this sets its last-reported time to now.
   serp_metrics_p3a_->OnMetricCycled(kBraveSerpHistogramName);
 
   // Second rotation: the cutoff now covers Day 0, so yesterday (Day 0) has
-  // no unreported Crux searches. Crux: 0 -> bucket 0.
+  // no unreported Brave searches. Brave: 0 -> bucket 0.
   serp_metrics_p3a_->OnRotation(p3a::MetricLogType::kExpress);
   histogram_tester_.ExpectBucketCount(kBraveSerpHistogramName, 0, 1);
   histogram_tester_.ExpectTotalCount(kBraveSerpHistogramName, 2);

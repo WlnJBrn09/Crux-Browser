@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Crux Authors. All rights reserved.
+// Copyright (c) 2021 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -59,7 +59,7 @@ brave_shields::DomainBlockNavigationThrottle::BlockResult
 ShouldBlockDomainOnTaskRunner(
     const GURL& url,
     brave_shields::AdBlockEngineWrapper* engine_wrapper) {
-  SCOPED_UMA_HISTOGRAM_TIMER("Crux.DomainBlock.ShouldBlock");
+  SCOPED_UMA_HISTOGRAM_TIMER("Brave.DomainBlock.ShouldBlock");
   brave_shields::DomainBlockNavigationThrottle::BlockResult block_result;
   // force aggressive blocking to `true` for domain blocking - these requests
   // are all "first-party", but the throttle is already only called when
@@ -172,7 +172,7 @@ DomainBlockNavigationThrottle::WillStartRequest() {
   DomainBlockingType domain_blocking_type =
       brave_shields::GetDomainBlockingType(content_settings_, request_url);
   content::WebContents* web_contents = handle->GetWebContents();
-  // Maybe don't block based on Crux Shields settings
+  // Maybe don't block based on Brave Shields settings
   if (domain_blocking_type == DomainBlockingType::kNone) {
     DomainBlockTabStorage* tab_storage =
         DomainBlockTabStorage::FromWebContents(web_contents);

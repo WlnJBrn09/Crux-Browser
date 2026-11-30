@@ -1,7 +1,7 @@
-/* The title of the screen explaining Crux Shields */
-"AboutBraveShields" = "Crux Kalkanları Hakkında";
+/* The title of the screen explaining Brave Shields */
+"AboutBraveShields" = "Brave Kalkanları Hakkında";
 
-/* The body of the screen explaining Crux Shields */
+/* The body of the screen explaining Brave Shields */
 "AboutBraveShieldsBody" = "Siteler genellikle sizi ve cihazınızı tanımlamaya çalışan çerezler ve komut dosyaları içerir. Kim olduğunuzu öğrenmek ve sizi web'de takip etmek ve her sitede ne yaptığınızı izlemek istiyorlar.\n\nBrave, takip edilmeden gezinebilmeniz için bunları engeller.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "Reklam \nEngellendi";
 
-/* A discription of the Crux Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "**Crux Player** ile reklamsız ve kesintisiz bir video deneyimi elde edin.";
+/* A discription of the Brave Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "**Brave Player** ile reklamsız ve kesintisiz bir video deneyimi elde edin.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "Kalkanları Benim İçin Ayarla";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "Bu site bazı reklam engelleyicileri engellemeye başladı, bu durumda bu siteler beklendiği gibi çalışmayabilir.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "Bu sorunu çözmek amacıyla Crux sizin için kalkan ayarlarını yapabilir. Ayar yapıldıktan sonra bu içeriği Crux Player'da izlemeyi deneyebilirsiniz.";
+"AntiAdBlockWarningDescription2" = "Bu sorunu çözmek amacıyla Brave sizin için kalkan ayarlarını yapabilir. Ayar yapıldıktan sonra bu içeriği Brave Player'da izlemeyi deneyebilirsiniz.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "Mevcut Ayarları Tut";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "JavaScript'i engeller (siteleri bozabilir).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Crux Player";
+"BravePlayer" = "Brave Player";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "Bu sitedeki videoları her zaman Crux Player ile aç";
+"BravePlayerAlwaysOpenYouTubeLinks" = "Bu sitedeki videoları her zaman Brave Player ile aç";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "Dene";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "Şimdi Değil";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "Crux Player ile videoları kesintisiz izleyin.";
+"BravePlayerInfoMessage" = "Brave Player ile videoları kesintisiz izleyin.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "Crux Player'da İzle";
+"BravePlayerInfoTitle" = "Brave Player'da İzle";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "Gelişmiş Denetimler";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "Bu site bozuk görünüyorsa, Kalkanları indirerek deneyin";
 
-/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
-"BraveShieldsStatusTitle" = "Crux Kalkanları";
+/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
+"BraveShieldsStatusTitle" = "Brave Kalkanları";
 
-/* Context: The 'Down' in 'Crux Shields Down' */
+/* Context: The 'Down' in 'Brave Shields Down' */
 "BraveShieldsStatusValueDown" = "Aşağı";
 
-/* Context: The 'Up' in 'Crux Shields Up' */
+/* Context: The 'Up' in 'Brave Shields Up' */
 "BraveShieldsStatusValueUp" = "Yukarı";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "Crux Kalkanları'nı değiştirmek için iki kez dokunun";
+"BraveShieldsToggleHint" = "Brave Kalkanları'nı değiştirmek için iki kez dokunun";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "İçerik Filtreleme";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "Varsayılan Filtre Listeleri";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "İzleyicilerin ve reklamların katı bir şekilde engellenmesini istediğiniz için, Crux bu siteyi ilk ağ bağlantısından önce engelliyor.";
+"DomainBlockedPageDescription" = "İzleyicilerin ve reklamların katı bir şekilde engellenmesini istediğiniz için, Brave bu siteyi ilk ağ bağlantısından önce engelliyor.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Crux şu sitenin yüklenmesini engelledi:";
+"DomainBlockedPageMessage" = "Brave şu sitenin yüklenmesini engelledi:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "Bu Site Diğer Sitelerdeki Hareketinizi İzleme Girişiminde Bulunabilir";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "Bir seçenek seçin";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "Crux'in geliştiricilerine bu sitenin beklendiği gibi çalışmadığını bildirin:";
+"ReportBrokenSiteBody1" = "Brave'in geliştiricilerine bu sitenin beklendiği gibi çalışmadığını bildirin:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "Not: Crux sunucularına gönderilen rapor site adresini, Crux sürüm numarasını, Kalkanlar ayarlarını, VPN durumunu ve dil ayarlarını içerecektir.";
+"ReportBrokenSiteBody2" = "Not: Brave sunucularına gönderilen rapor site adresini, Brave sürüm numarasını, Kalkanlar ayarlarını, VPN durumunu ve dil ayarlarını içerecektir.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "Gönder";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "Shields açık durumdayken bu site doğru çalışmıyor mu?";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "Bu site düzgün görüntülenmiyorsa, Kalkanlar'ı kapatmayı deneyin. Bu, Crux'in gizlilik korumalarını azaltabilir. [Daha fazla bilgi edinin](%@)";
+"shields.siteSeemsBroken" = "Bu site düzgün görüntülenmiyorsa, Kalkanlar'ı kapatmayı deneyin. Bu, Brave'in gizlilik korumalarını azaltabilir. [Daha fazla bilgi edinin](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "Kaynak URL'si";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "i̇zleyiciler, reklamlar ve daha fazlası engellendi";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Crux Kalkanları Küresel Varsayılanları";
+"ShieldsDefaults" = "Brave Kalkanları Küresel Varsayılanları";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "Bunlar, yeni siteler için varsayılan Kalkan ayarlarıdır. Bunları değiştirmek mevcut site başına ayarlarınızı etkilemez.";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "Crux'in gizlilik koruması olmadan bu siteye göz atıyorsunuz. Kalkanlar açıkken düzgün çalışmıyor mu?";
+"ShieldsDownDisclaimer" = "Brave'in gizlilik koruması olmadan bu siteye göz atıyorsunuz. Kalkanlar açıkken düzgün çalışmıyor mu?";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "G";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "Uygulama Kapatıldığında";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "Tarama verileri, Crux uygulaması kapatıldığında / yeniden başlatıldığında otomatik olarak yok edilir";
+"ShredOnAppCloseDescription" = "Tarama verileri, Brave uygulaması kapatıldığında / yeniden başlatıldığında otomatik olarak yok edilir";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "Site Sekmeleri Kapatıldığında";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "Site güvenli değil";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "Crux'in geliştiricilerine bu sitede bir sorun olduğunu bildirin. Düzeltmek için elimizden geleni yapacağız!";
+"SiteReportedBody" = "Brave'in geliştiricilerine bu sitede bir sorun olduğunu bildirin. Düzeltmek için elimizden geleni yapacağız!";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "Teşekkürler";

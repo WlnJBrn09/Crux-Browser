@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -51,7 +51,7 @@ int OnBeforeURLRequest_DecentralizedDnsPreRedirectWork(
     return net::OK;
   }
 
-  // Check if Crux Wallet is disabled by policy - if so, disable decentralized
+  // Check if Brave Wallet is disabled by policy - if so, disable decentralized
   // DNS
   auto* prefs = user_prefs::UserPrefs::Get(ctx->browser_context());
   if (!brave_wallet::IsAllowed(prefs)) {

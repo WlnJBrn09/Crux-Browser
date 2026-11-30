@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -17,7 +17,7 @@
 #include "testing/gmock/include/gmock/gmock.h"
 
 // Upstream's "Relaunch to update" app menu command relaunches straight away on
-// desktop, without the update dialog Crux used to go through. With no Sparkle
+// desktop, without the update dialog Brave used to go through. With no Sparkle
 // update pending, macOS relaunches the same way.
 class RelaunchToUpdateBrowserTest : public InProcessBrowserTest {
  protected:

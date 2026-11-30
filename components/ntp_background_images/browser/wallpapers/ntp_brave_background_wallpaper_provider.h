@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,7 +15,7 @@ class NTPBackgroundImagesService;
 class NTPCustomBackgroundDelegate;
 class ViewCounterModel;
 
-// Crux-provided background photos. Always eligible: this is both the
+// Brave-provided background photos. Always eligible: this is both the
 // destination when the user picks a specific photo with random rotation off,
 // and the final fallback when nothing else applies.
 class NTPBraveBackgroundWallpaperProvider final : public NTPWallpaperProvider {

@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -8,8 +8,8 @@
 
 // The class below can be used on desktop only
 // because BrowserCollectionObserver is available on desktop only
-// Crux.Core.LastTimeIncognitoUsed and
-// Crux.Core.TorEverUsed don't work on Android
+// Brave.Core.LastTimeIncognitoUsed and
+// Brave.Core.TorEverUsed don't work on Android
 
 #include "build/build_config.h"
 
@@ -32,7 +32,7 @@ namespace brave {
 
 // BraveWindowTracker is under !OS_ANDROID guard because
 // BrowserCollectionObserver should only be only on desktop
-// Crux.Uptime.BrowserOpenMinutes and Crux.Core.LastTimeIncognitoUsed
+// Brave.Uptime.BrowserOpenMinutes and Brave.Core.LastTimeIncognitoUsed
 // don't work on Android
 #if !BUILDFLAG(IS_ANDROID)
 // Periodically records P3A stats (extracted from Local State) regarding the

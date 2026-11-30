@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -17,15 +17,15 @@ class PrefService;
 namespace ai_chat {
 
 inline constexpr char kTabFocusAvgTabCountHistogramName[] =
-    "Crux.AIChat.TabFocus.AvgTabCount";
+    "Brave.AIChat.TabFocus.AvgTabCount";
 inline constexpr char kTabFocusMaxTabCountHistogramName[] =
-    "Crux.AIChat.TabFocus.MaxTabCount";
+    "Brave.AIChat.TabFocus.MaxTabCount";
 inline constexpr char kTabFocusEnabledHistogramName[] =
-    "Crux.AIChat.TabFocus.Enabled";
+    "Brave.AIChat.TabFocus.Enabled";
 inline constexpr char kTabFocusSessionCountHistogramName[] =
-    "Crux.AIChat.TabFocus.SessionCount";
+    "Brave.AIChat.TabFocus.SessionCount";
 inline constexpr char kTabFocusLastUsageTimeHistogramName[] =
-    "Crux.AIChat.TabFocus.LastUsageTime";
+    "Brave.AIChat.TabFocus.LastUsageTime";
 
 class AIChatTabFocusMetrics {
  public:

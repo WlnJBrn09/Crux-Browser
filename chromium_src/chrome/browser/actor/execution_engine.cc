@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -22,7 +22,7 @@ bool IsChromeWebStoreURL(const GURL& url) {
 
 }  // namespace
 
-// Add Crux-specific restrictions before delegating to the origin gating
+// Add Brave-specific restrictions before delegating to the origin gating
 // checker. Applied at both the page-action (`SafetyChecksForNextAction`) and
 // navigation (`IsAcceptableNavigationDestination`) entry points for `url`.
 #define BRAVE_MAY_ACT_ON_URL_INTERNAL(callback)                               \

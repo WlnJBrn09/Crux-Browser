@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -136,7 +136,7 @@
 
 #define IDC_SHOW_APPS_PAGE 56352
 
-// Crux Containers
+// Brave Containers
 #define IDC_OPEN_IN_CONTAINER 56353
 #define IDC_OPEN_IN_CONTAINER_START 56354
 #define IDC_OPEN_IN_CONTAINER_NO_CONTAINER IDC_OPEN_IN_CONTAINER_START
@@ -166,7 +166,7 @@
 // acceleratable so users can assign it a custom keyboard shortcut.
 #define IDC_BLOCK_ELEMENTS 56470
 
-// Crux Containers: Open a new tab directly in the nth container.
+// Brave Containers: Open a new tab directly in the nth container.
 #define IDC_NEW_TAB_IN_CONTAINER_1 56471
 #define IDC_NEW_TAB_IN_CONTAINER_2 56472
 #define IDC_NEW_TAB_IN_CONTAINER_3 56473

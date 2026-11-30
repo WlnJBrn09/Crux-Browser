@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -35,9 +35,9 @@ class LeoModelOptions;
 class ModelOptions;
 }  // namespace mojom
 
-// An AI Chat engine consumer that uses the remote HTTP Crux Conversation API
+// An AI Chat engine consumer that uses the remote HTTP Brave Conversation API
 // which is using OpenAI API format with some customization, such as a
-// customized content block type handled by Crux aichat server.
+// customized content block type handled by Brave aichat server.
 // Converts between AI Chat's Conversation actions and data model
 // (history, associated content, suggested questions, etc.) and the Conversation
 // API's request/response format.

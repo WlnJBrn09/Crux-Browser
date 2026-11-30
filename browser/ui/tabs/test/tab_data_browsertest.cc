@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -24,7 +24,7 @@ namespace tabs {
 
 class BraveTabDataBrowserTest : public InProcessBrowserTest {};
 
-// Verifies that the NTP tab gets the Crux themed favicon and that favicon
+// Verifies that the NTP tab gets the Brave themed favicon and that favicon
 // themification is disabled so the icon is displayed as-is rather than being
 // tinted by the tab background colour.
 IN_PROC_BROWSER_TEST_F(BraveTabDataBrowserTest, NTPFaviconOverride) {
@@ -38,10 +38,10 @@ IN_PROC_BROWSER_TEST_F(BraveTabDataBrowserTest, NTPFaviconOverride) {
   auto tab_data_observer = std::make_unique<TabDataObserver>(tab_interface);
   const TabData& data = tab_data_observer->tab_data();
 
-  // Crux supplies its own NTP icon and should not tint it.
+  // Brave supplies its own NTP icon and should not tint it.
   EXPECT_FALSE(data.should_themify_favicon);
 
-  // The favicon must be exactly one of the two Crux NTP variants (light or
+  // The favicon must be exactly one of the two Brave NTP variants (light or
   // dark). ResourceBundle caches images by ID so pointer equality holds.
   auto& rb = ui::ResourceBundle::GetSharedInstance();
   const ui::ImageModel dark_favicon =

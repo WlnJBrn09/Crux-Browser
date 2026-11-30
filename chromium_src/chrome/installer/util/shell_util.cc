@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -45,7 +45,7 @@ int GetIconIndexForFileType() {
   GetProgIdEntries(app_info, entries);
 
 // Give BraveXXFile prog id for some file type.(ex, .pdf or .svg) instead of
-// CruxHTML.
+// BraveHTML.
 #define BRAVE_GET_APP_EXT_REGISTRATION_ENTRIES                         \
   if (installer::ShouldUseFileTypeProgId(ext)) {                       \
     entries->push_back(std::make_unique<RegistryEntry>(                \
@@ -54,7 +54,7 @@ int GetIconIndexForFileType() {
   }
 
 // Give BraveXXFile prog id for some file type.(ex, .pdf or .svg) instead of
-// CruxHTML.
+// BraveHTML.
 #define BRAVE_GET_SHELL_INTEGRATION_ENTRIES                              \
   if (installer::ShouldUseFileTypeProgId(association)) {                 \
     entries->push_back(std::make_unique<RegistryEntry>(                  \

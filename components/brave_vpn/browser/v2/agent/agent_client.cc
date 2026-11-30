@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -328,7 +328,7 @@ void AgentClient::OnInitializeResult(mojom::InitializeResult result) {
       return;
 
     case mojom::InitializeResult::kInconclusive:
-      // The agent could not determine whether this browser is Crux: its image
+      // The agent could not determine whether this browser is Brave: its image
       // was replaced mid-update, a signing cert rotated. Neither is a verdict
       // about this binary, and a fresh connection may well succeed.
       VLOG(1) << "Agent could not verify the browser";

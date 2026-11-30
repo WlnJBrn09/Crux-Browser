@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -346,9 +346,9 @@ void NewTabPageHandler::OpenSearch(const std::string& query,
                                    const std::string& engine,
                                    mojom::EventDetailsPtr details,
                                    OpenSearchCallback callback) {
-  // GetTemplateURLForHost can resolve the Crux Search host to a starter pack
+  // GetTemplateURLForHost can resolve the Brave Search host to a starter pack
   // engine (@ask) because starter packs outrank other engines on host
-  // collisions, so look up the Crux engine by its unique keyword instead.
+  // collisions, so look up the Brave engine by its unique keyword instead.
   const bool is_brave = engine == kBraveSearchHost;
   TemplateURL* template_url =
       is_brave ? template_url_service_->GetTemplateURLForKeyword(

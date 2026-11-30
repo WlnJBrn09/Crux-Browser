@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -26,11 +26,11 @@ class GURL;
 
 namespace brave_ads {
 
-// AdsService is the key interface for the Crux Ads component, managing ad
+// AdsService is the key interface for the Brave Ads component, managing ad
 // serving, user interactions, and ad-related events. It handles all ad types
 // including notification ads, new tab page ads, and search result ads.
-// Note: This header can be included even when Crux Ads is disabled by build
-// flag. When Crux Ads is disabled, the pointer to AdsService should be
+// Note: This header can be included even when Brave Ads is disabled by build
+// flag. When Brave Ads is disabled, the pointer to AdsService should be
 // nullptr and no ads functionality should be available.
 class AdsService : public KeyedService {
  public:

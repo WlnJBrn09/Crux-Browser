@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -281,7 +281,7 @@ void NewsMetrics::RecordNewUserReturning() {
 void NewsMetrics::RecordWeeklySessionCount(bool is_add) {
   DVLOG(1) << __FUNCTION__ << " is_add: " << is_add;
   // Track how many times in the past week
-  // user has scrolled to Crux News.
+  // user has scrolled to Brave News.
   constexpr int kBuckets[] = {0, 1, 3, 7, 12, 18, 25, 1000};
   uint64_t total_session_count =
       AddToWeeklyStorageAndGetSum(prefs::kBraveNewsWeeklySessionCount, is_add);

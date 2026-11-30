@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -33,7 +33,7 @@ namespace content {
 
 namespace {
 
-// Crux's engine constructor is the only caller of GetAsrSession, so a request
+// Brave's engine constructor is the only caller of GetAsrSession, so a request
 // for a session is how these tests tell that CreateSession reached it. The
 // invalid remote it returns is what the engine ignores rather than binds.
 class FakeContentBrowserClient : public ContentBrowserClient {
@@ -68,7 +68,7 @@ class TestSpeechRecognitionManagerImpl : public SpeechRecognitionManagerImpl {
 class BraveSpeechRecognitionManagerImplTest : public testing::Test {
  protected:
   explicit BraveSpeechRecognitionManagerImplTest(bool brave_engine_enabled) {
-    // Upstream's own on-device models are pinned off, so Crux's feature is
+    // Upstream's own on-device models are pinned off, so Brave's feature is
     // the only thing that can put a session on the optimization guide path,
     // and with it off the session goes to SODA. Left to their defaults these
     // would decide the branch instead, and this family does flip.
@@ -135,7 +135,7 @@ class BraveSpeechRecognitionManagerImplDisabledTest
 
 // The preempted IsOptimizationGuideSpeechModel puts an on-device session on
 // the optimization guide path, where CreateOnDeviceSpeechRecognitionEngine
-// builds Crux's engine in place of upstream's.
+// builds Brave's engine in place of upstream's.
 TEST_F(BraveSpeechRecognitionManagerImplEnabledTest,
        OnDeviceSessionUsesBraveEngine) {
   CreateOnDeviceSession();
@@ -143,7 +143,7 @@ TEST_F(BraveSpeechRecognitionManagerImplEnabledTest,
 }
 
 // A session carrying an audio forwarder goes to the speech recognition service
-// process, bypassing the browser and with it Crux's engine, unless it is on
+// process, bypassing the browser and with it Brave's engine, unless it is on
 // the optimization guide path. CreateSession recomputes that condition inline,
 // so the takeover has to be stated there too.
 TEST_F(BraveSpeechRecognitionManagerImplEnabledTest,
@@ -156,12 +156,12 @@ TEST_F(BraveSpeechRecognitionManagerImplEnabledTest,
 
 // With the feature off the preemption falls through to upstream's answer.
 // Upstream's models are pinned off above, so that answer is false and the
-// session goes to SODA, which never asks the embedder for one of Crux's.
+// session goes to SODA, which never asks the embedder for one of Brave's.
 TEST_F(BraveSpeechRecognitionManagerImplDisabledTest,
        OnDeviceSessionDoesNotUseBraveEngine) {
   CreateOnDeviceSession();
 
-  // Crux's engine posts its request for a session to the UI thread in the
+  // Brave's engine posts its request for a session to the UI thread in the
   // constructor while CreateSession runs. A marker posted to that runner
   // afterwards is queued behind it, so once the marker has run the request has
   // too. An unset future at that point means the request was never made rather

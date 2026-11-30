@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -18,7 +18,7 @@ TEST(BraveFaviconUtilsTest, ShouldThemeifyFaviconForBraveInternalUrl) {
   const GURL unthemeable_url_newtab("chrome://newtab");
   const GURL themeable_url("chrome://brave-somethingelse");
 
-// Crux's override for some brave-internal urls should not be themeable.
+// Brave's override for some brave-internal urls should not be themeable.
 #if BUILDFLAG(ENABLE_BRAVE_WALLET)
   entry->SetVirtualURL(unthemeable_url_wallet);
   EXPECT_FALSE(ShouldThemifyFaviconForEntry(entry.get()));
@@ -26,7 +26,7 @@ TEST(BraveFaviconUtilsTest, ShouldThemeifyFaviconForBraveInternalUrl) {
   entry->SetVirtualURL(unthemeable_url_newtab);
   EXPECT_FALSE(ShouldThemifyFaviconForEntry(entry.get()));
 
-  // Crux's override should not interfere with other themeable urls.
+  // Brave's override should not interfere with other themeable urls.
   entry->SetVirtualURL(themeable_url);
   EXPECT_TRUE(ShouldThemifyFaviconForEntry(entry.get()));
 }

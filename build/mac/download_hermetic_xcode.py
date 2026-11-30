@@ -1,14 +1,14 @@
 #!/usr/bin/env vpython3
-# Copyright (c) 2022 The Crux Authors. All rights reserved.
+# Copyright (c) 2022 The Brave Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
-"""Crux's hermetic Xcode toolchain installer.
+"""Brave's hermetic Xcode toolchain installer.
 
 Mirrors the structure of upstream's build/mac_toolchain.py so changes there
-port cleanly. Crux-specific differences:
+port cleanly. Brave-specific differences:
 
-  * Downloads a Crux-internal tarball rather than a CIPD package.
+  * Downloads a Brave-internal tarball rather than a CIPD package.
   * Gated on USE_BRAVE_HERMETIC_TOOLCHAIN=1 in place of upstream's
     should_use_hermetic_xcode.py check.
   * Compares Xcode versions via packaging.version.parse (semver-aware)
@@ -104,7 +104,7 @@ def _get_hermetic_xcode_version() -> str:
 
 
 def _install_xcode_binaries() -> int:
-    """Installs the Xcode binaries needed to build Crux and accepts the
+    """Installs the Xcode binaries needed to build Brave and accepts the
     license."""
     installer = TarballInstaller.for_object(
         MAC_BINARIES_ROOT,
@@ -200,7 +200,7 @@ def _install_xcode_binaries() -> int:
 
 def main() -> int:
     if not _use_hermetic_toolchain():
-        print('Crux hermetic toolchain is not configured')
+        print('Brave hermetic toolchain is not configured')
         return 0
 
     parser = argparse.ArgumentParser(description='Download hermetic Xcode.')

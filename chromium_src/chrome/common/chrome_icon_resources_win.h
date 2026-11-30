@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -20,22 +20,22 @@ enum {
   kApplication3Index = 2,
   kApplication4Index = 3,
 
-  // The Crux Canary application icon.
+  // The Brave Canary application icon.
   kSxSApplicationIndex = 4,
 
-  // The Crux App Launcher icon.
+  // The Brave App Launcher icon.
   kAppLauncherIndex = 5,
 
-  // The Crux App Launcher Canary icon.
+  // The Brave App Launcher Canary icon.
   kSxSAppLauncherIndex = 6,
 
-  // The Crux incognito icon.
+  // The Brave incognito icon.
   kIncognitoIndex = 7,
 
-  // The Crux Dev application icon.
+  // The Brave Dev application icon.
   kDevApplicationIndex = 8,
 
-  // The Crux Beta application icon.
+  // The Brave Beta application icon.
   kBetaApplicationIndex = 9,
 
   // The various file type icon(ex, pdf).
@@ -47,17 +47,17 @@ enum {
   // The Omnibox Everywhere icon.
   kOmniboxEverywhereIndex = 14,
 #else
-  // The Crux Developer App Launcher icon.
+  // The Brave Developer App Launcher icon.
   kAppLauncherIndex = 1,
 
-  // The Crux Developer incognito icon.
+  // The Brave Developer incognito icon.
   kIncognitoIndex = 2,
 
-  // The Crux Developer Omnibox Everywhere icon.
+  // The Brave Developer Omnibox Everywhere icon.
   kOmniboxEverywhereIndex = 6,
 #endif
 
-  // Crux has no dedicated isolated mode icon; reuse the incognito icon.
+  // Brave has no dedicated isolated mode icon; reuse the incognito icon.
   kIsolatedIndex = kIncognitoIndex,
 };
 

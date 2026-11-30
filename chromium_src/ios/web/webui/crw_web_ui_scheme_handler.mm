@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -22,13 +22,13 @@
 namespace {
 NSInteger GetErrorCodeForUrl(const GURL& URL);
 
-// Returns true if URL is a sub-resource that Crux additionally permits to
+// Returns true if URL is a sub-resource that Brave additionally permits to
 // be loaded from a WebUI page whose main-frame URL has a different
 // SchemeHostPort. Currently:
-//   - chrome://image, used by Crux WebUIs for image rendering.
-//   - chrome://favicon2, used by Crux WebUIs for favicon rendering.
+//   - chrome://image, used by Brave WebUIs for image rendering.
+//   - chrome://favicon2, used by Brave WebUIs for favicon rendering.
 //   - chrome-untrusted://... URLs served by a registered
-//     WebUIIOSControllerFactory, used by Crux's per-frame WebUIIOS
+//     WebUIIOSControllerFactory, used by Brave's per-frame WebUIIOS
 //     support (e.g. AI Chat embedding a sandboxed conversation iframe).
 // The chrome-untrusted bypass is intentionally scoped to that scheme so two
 // distinct chrome:// WebUIs remain cross-origin-isolated from each other.

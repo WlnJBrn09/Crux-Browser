@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -174,7 +174,7 @@ TEST_F(BraveSearchConversionTest, ConversionTypeTest) {
        {brave_search_conversion::features::kOmniboxDDGBanner, {}}},
       {});
 
-  // Set Crux and check no banner.
+  // Set Brave and check no banner.
   ConfigureBraveSearchAsDefaultProvider(false);
   EXPECT_EQ(ConversionType::kNone,
             GetConversionType(

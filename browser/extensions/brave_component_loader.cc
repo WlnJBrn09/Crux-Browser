@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -81,7 +81,7 @@ void BraveComponentLoader::UpdateBraveExtension() {
   std::optional<base::DictValue> manifest = base::JSONReader::ReadDict(
       resource_bundle.LoadDataResourceString(IDR_BRAVE_EXTENSION),
       base::JSON_PARSE_CHROMIUM_EXTENSIONS);
-  CHECK(manifest) << "invalid Crux Extension manifest";
+  CHECK(manifest) << "invalid Brave Extension manifest";
 
   // The background page is a conditional. Replace MAYBE_background in the
   // manifest to "background" or remove it.

@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -13,9 +13,9 @@ class PrefService;
 namespace sidebar {
 namespace p3a {
 
-inline constexpr char kSidebarEnabledHistogramName[] = "Crux.Sidebar.Enabled";
-inline constexpr char kSettingChangeSidebarEnabledAHistogramName[] = "Crux.Sidebar.SettingChange.SidebarEnabledA";
-inline constexpr char kSettingChangeSidebarEnabledBHistogramName[] = "Crux.Sidebar.SettingChange.SidebarEnabledB";
+inline constexpr char kSidebarEnabledHistogramName[] = "Brave.Sidebar.Enabled";
+inline constexpr char kSettingChangeSidebarEnabledAHistogramName[] = "Brave.Sidebar.SettingChange.SidebarEnabledA";
+inline constexpr char kSettingChangeSidebarEnabledBHistogramName[] = "Brave.Sidebar.SettingChange.SidebarEnabledB";
 
 class SidebarP3A {
  public:

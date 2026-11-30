@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at https://mozilla.org/MPL/2.0/.
@@ -39,7 +39,7 @@ const diagnosticReportsLabel = formatLocale('braveWelcomeSendReportsLabel', {
 })
 
 const braveProductUsageDataLabel = formatLocale('braveWelcomeSendInsightsLabel', {
-  $1: content => <a href='https://support.brave.app/hc/en-us/articles/9140465918093-What-is-P3A-in-Crux-' target='_blank'>
+  $1: content => <a href='https://support.brave.app/hc/en-us/articles/9140465918093-What-is-P3A-in-Brave-' target='_blank'>
     {content}
   </a>
 })
@@ -73,7 +73,7 @@ function HelpImprove() {
   // Show toggles only if the preference is not managed by policy
   const showMetricsToggle = !loadTimeData.getBoolean('isMetricsReportingEnabledManaged')
   // <if expr="is_brave_origin_branded">
-  // Crux Origin: never show P3A toggle
+  // Brave Origin: never show P3A toggle
   const showP3AToggle = false
   // <else>
   const showP3AToggle = !loadTimeData.getBoolean('isP3AEnabledManaged')

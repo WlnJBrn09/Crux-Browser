@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -212,8 +212,8 @@ class PolkadotSubstrateRpc {
   GURL GetNetworkURL(std::string_view chain_id);
   GURL GetRpcUrlFromChainId(std::string_view chain_id);
 
-  // Issues a POST request with a JSON payload to `url`, attaching the Crux
-  // services key header when `url` points at a Crux wallet proxy endpoint.
+  // Issues a POST request with a JSON payload to `url`, attaching the Brave
+  // services key header when `url` points at a Brave wallet proxy endpoint.
   void MakePostRequestInternal(
       const GURL& url,
       const std::string& payload,

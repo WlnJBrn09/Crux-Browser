@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -268,7 +268,7 @@ void AdsTabHelper::MaybeNotifyTabTextContentDidChange() {
 
   if (IsNotificationAdsEnabled()) {
     // Only utilized for text classification, which requires the user to have
-    // joined Crux Rewards and notification ads to be enabled.
+    // joined Brave Rewards and notification ads to be enabled.
     web_contents()->GetPrimaryMainFrame()->ExecuteJavaScriptInIsolatedWorld(
         kDocumentBodyInnerTextJavaScript,
         base::BindOnce(&AdsTabHelper::OnMaybeNotifyTabTextContentDidChange,

@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Το Leo είναι ένας έξυπνος βοηθός που υποστηρίζεται από AI και είναι ενσωματωμένος στο πρόγραμμα περιήγησης.";
 
-/* The subtitle for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Συνδέστε την αγορά σας από το App Store με τον λογαριασμό σας Crux για να χρησιμοποιήσετε το Leo σε άλλες συσκευές.";
+/* The subtitle for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Συνδέστε την αγορά σας από το App Store με τον λογαριασμό σας Brave για να χρησιμοποιήσετε το Leo σε άλλες συσκευές.";
 
-/* The title for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "Συνδέστε την αγορά στον λογαριασμό σας Crux";
+/* The title for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "Συνδέστε την αγορά στον λογαριασμό σας Brave";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "Ενεργοποιεί μια συντόμευση για την εκκίνηση του Leo από τη γραμμή μηχανής γρήγορης αναζήτησης.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "Δεν έχετε συνδέσει ακόμη μοντέλο";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "Συνδέστε το δικό σας αυτο-φιλοξενούμενο ή φιλοξενούμενο από τρίτο LLM στο Leo και χρησιμοποιήστε το εντός του πρόγραμμα περιήγησης. Χρησιμοποιήστε οποιοδήποτε πλαίσιο συμβατό με OpenAI Chat Protocol όπως το Ollama. [Μάθετε περισσότερα](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
+"aichat.byomSectionHeaderDescription" = "Συνδέστε το δικό σας αυτο-φιλοξενούμενο ή φιλοξενούμενο από τρίτο LLM στο Leo και χρησιμοποιήστε το εντός του πρόγραμμα περιήγησης. Χρησιμοποιήστε οποιοδήποτε πλαίσιο συμβατό με OpenAI Chat Protocol όπως το Ollama. [Μάθετε περισσότερα](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "Φέρτε το δικό σας μοντέλο";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "Ετικέτα";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "Η διεύθυνση που εισαγάγατε φαίνεται να προέρχεται από ένα ιδιωτικό δίκτυο—όπως ο δρομολογητής ή ένας τοπικός διακομιστής. Το Crux τα μπλοκάρει αυτόματα για να σας διατηρήσει ασφαλείς, αλλά μπορείτε να τα ενεργοποιήσετε εάν είστε σίγουροι ότι είναι ασφαλή.\n\nΓια να συνεχίσετε, επισκεφθείτε το brave://flags/, αναζητήστε το \"brave-ai-chat-allow-private-ips,\" και ενεργοποιήστε τη δυνατότητα. Μόλις ενεργοποιηθεί, μπορείτε να χρησιμοποιήσετε ιδιωτικές διευθύνσεις δικτύου στις ρυθμίσεις του Leo.";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "Η διεύθυνση που εισαγάγατε φαίνεται να προέρχεται από ένα ιδιωτικό δίκτυο—όπως ο δρομολογητής ή ένας τοπικός διακομιστής. Το Brave τα μπλοκάρει αυτόματα για να σας διατηρήσει ασφαλείς, αλλά μπορείτε να τα ενεργοποιήσετε εάν είστε σίγουροι ότι είναι ασφαλή.\n\nΓια να συνεχίσετε, επισκεφθείτε το brave://flags/, αναζητήστε το \"brave-ai-chat-allow-private-ips,\" και ενεργοποιήστε τη δυνατότητα. Μόλις ενεργοποιηθεί, μπορείτε να χρησιμοποιήσετε ιδιωτικές διευθύνσεις δικτύου στις ρυθμίσεις του Leo.";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "Το όνομα του μοντέλου όπως θα πρέπει να εμφανίζεται στο αίτημα για το πλαίσιο εξυπηρέτησης, π.χ. phi-3 (λάβετε υπόψη ότι αν αυτό το όνομα δεν ταιριάζει ακριβώς με αυτό που αναμένεται από το πλαίσιο εξυπηρέτησης, η  ενσωμάτωση δεν θα λειτουργήσει).";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "Αποθήκευση";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "Η διεύθυνση URL όπου το πλαίσιο εξυπηρέτησής σας περιμένει αιτήματα. Εάν δεν είστε βέβαιοι, ελέγξτε τα έγγραφα του πλαισίου εξυπηρέτησης. Π.χ. για το Ollama, αυτή είναι πάντα η διεύθυνση http://localhost:11434/v1/chat/completions. Το Crux δεν δρομολογεί αυτά τα αιτήματα μέσω διακομιστή, παρακαλώ διαβάστε τους όρους απορρήτου του επιλεγμένου παρόχου.";
+"aichat.customModelFormServerEndpointFieldFooter" = "Η διεύθυνση URL όπου το πλαίσιο εξυπηρέτησής σας περιμένει αιτήματα. Εάν δεν είστε βέβαιοι, ελέγξτε τα έγγραφα του πλαισίου εξυπηρέτησης. Π.χ. για το Ollama, αυτή είναι πάντα η διεύθυνση http://localhost:11434/v1/chat/completions. Το Brave δεν δρομολογεί αυτά τα αιτήματα μέσω διακομιστή, παρακαλώ διαβάστε τους όρους απορρήτου του επιλεγμένου παρόχου.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "Τελικό σημείο διακομιστή";

@@ -1,4 +1,4 @@
-/* Copyright (c) 2018 The Crux Authors. All rights reserved.
+/* Copyright (c) 2018 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -154,7 +154,7 @@ class BraveTemplateURLPrepopulateDataTest : public testing::Test {
 
 // Verifies that the set of all prepopulate data doesn't contain entries with
 // duplicate keywords. This should make us notice if Chromium adds a search
-// engine in the future that Crux already added.
+// engine in the future that Brave already added.
 TEST_F(BraveTemplateURLPrepopulateDataTest, UniqueKeywords) {
   using PrepopulatedEngine = TemplateURLPrepopulateData::PrepopulatedEngine;
   const base::span<const PrepopulatedEngine* const> all_engines =
@@ -184,7 +184,7 @@ TEST_F(BraveTemplateURLPrepopulateDataTest, UniqueKeywords) {
 // list, not our overrides. If either flag becomes enabled, any engine we
 // override in brave/components/search_engines/brave_prepopulated_engines.h/cc
 // with a non-zero `migrate_to_id` (Yahoo JP, for example) would silently be
-// replaced by its plain upstream counterpart instead of a Crux-specified one.
+// replaced by its plain upstream counterpart instead of a Brave-specified one.
 TEST_F(BraveTemplateURLPrepopulateDataTest,
        PrepopulatedEnginesMigrationIsDisabled) {
   EXPECT_FALSE(

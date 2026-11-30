@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -123,13 +123,13 @@ const PrefsUtil::TypedPrefMap& BravePrefsUtil::GetAllowlistedKeys() {
   // Start with parent class allowlist
   const auto chromium_prefs = PrefsUtil::GetAllowlistedKeys();
   s_brave_allowlist->insert(chromium_prefs.begin(), chromium_prefs.end());
-  // Add Crux values to the allowlist
+  // Add Brave values to the allowlist
   // import data
   (*s_brave_allowlist)[kImportDialogExtensions] =
       settings_api::PrefType::kBoolean;
   (*s_brave_allowlist)[kImportDialogPayments] =
       settings_api::PrefType::kBoolean;
-  // Default Crux shields
+  // Default Brave shields
   (*s_brave_allowlist)[kShieldsAdvancedViewEnabled] =
       settings_api::PrefType::kBoolean;
   (*s_brave_allowlist)[kShieldsStatsBadgeVisible] =
@@ -281,7 +281,7 @@ const PrefsUtil::TypedPrefMap& BravePrefsUtil::GetAllowlistedKeys() {
       settings_api::PrefType::kBoolean;
 
 #if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  // Crux Wallet pref
+  // Brave Wallet pref
   (*s_brave_allowlist)[brave_wallet::kBraveWalletSelectedNetworks] =
       settings_api::PrefType::kDictionary;
   (*s_brave_allowlist)[brave_wallet::kDefaultEthereumWallet] =

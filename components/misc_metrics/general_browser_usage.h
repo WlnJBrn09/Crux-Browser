@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -19,15 +19,15 @@ class ISOWeeklyStorage;
 
 namespace misc_metrics {
 
-inline constexpr char kWeeklyUseHistogramName[] = "Crux.Core.WeeklyUsage";
-inline constexpr char kProfileCountHistogramName[] = "Crux.Core.ProfileCount";
+inline constexpr char kWeeklyUseHistogramName[] = "Brave.Core.WeeklyUsage";
+inline constexpr char kProfileCountHistogramName[] = "Brave.Core.ProfileCount";
 
-inline constexpr char kDayZeroVariantHistogramName[] = "Crux.DayZero.Variant";
+inline constexpr char kDayZeroVariantHistogramName[] = "Brave.DayZero.Variant";
 inline constexpr char kDayZeroAttributeName[] = "day_zero";
 
 // TODO(djandries): remove this metric when Nebula experiment is over
 inline constexpr char kWeeklyUseNebulaHistogramName[] =
-    "Crux.Core.WeeklyUsage.Nebula";
+    "Brave.Core.WeeklyUsage.Nebula";
 
 class GeneralBrowserUsage {
  public:

@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -23,19 +23,19 @@ namespace {
 
 constexpr auto kBaseConfigs =
     base::MakeFixedFlatMap<std::string_view, MetricConfig>({
-        {"Crux.Uptime.BrowserOpenMinutes",
+        {"Brave.Uptime.BrowserOpenMinutes",
          MetricConfig{
              .append_attributes =
                  MetricAttributesToAppend{MetricAttribute::kDateOfInstall},
          }},
-        {"Crux.Shields.UsageStatus",
+        {"Brave.Shields.UsageStatus",
          MetricConfig{
              .ephemeral = true,
              .nebula = true,
              .disable_country_strip = true,
              .record_activation_date = true,
          }},
-        {"Crux.Rewards.WalletBalance",
+        {"Brave.Rewards.WalletBalance",
          MetricConfig{
              .attributes = MetricAttributes{MetricAttribute::kVersion,
                                             MetricAttribute::kChannel},
@@ -44,10 +44,10 @@ constexpr auto kBaseConfigs =
 
 constexpr auto kLogTypes =
     base::MakeFixedFlatMap<std::string_view, MetricLogType>({
-        {"Crux.Uptime.BrowserOpenMinutes", MetricLogType::kExpress},
-        {"Crux.Shields.UsageStatus", MetricLogType::kTypical},
-        {"Crux.Rewards.WalletBalance", MetricLogType::kSlow},
-        {"Crux.UnmodifiedMetric", MetricLogType::kTypical},
+        {"Brave.Uptime.BrowserOpenMinutes", MetricLogType::kExpress},
+        {"Brave.Shields.UsageStatus", MetricLogType::kTypical},
+        {"Brave.Rewards.WalletBalance", MetricLogType::kSlow},
+        {"Brave.UnmodifiedMetric", MetricLogType::kTypical},
     });
 
 }  // namespace
@@ -102,7 +102,7 @@ TEST_F(P3ARemoteConfigManagerTest, LoadRemoteConfig) {
   run_loop_.Run();
 
   const auto* uptime_config = remote_config_manager_->GetRemoteMetricConfig(
-      "Crux.Uptime.BrowserOpenMinutes");
+      "Brave.Uptime.BrowserOpenMinutes");
   ASSERT_TRUE(uptime_config);
   EXPECT_TRUE(uptime_config->ephemeral);
   EXPECT_TRUE(uptime_config->nebula);
@@ -115,13 +115,13 @@ TEST_F(P3ARemoteConfigManagerTest, LoadRemoteConfig) {
             MetricAttribute::kDateOfInstall);
   ASSERT_TRUE(uptime_config->activation_metric_name.has_value());
   EXPECT_EQ(uptime_config->activation_metric_name.value(),
-            "Crux.Core.LastUsage");
+            "Brave.Core.LastUsage");
   ASSERT_TRUE(uptime_config->cadence.has_value());
   EXPECT_EQ(uptime_config->cadence.value(), MetricLogType::kExpress);
   EXPECT_TRUE(uptime_config->priority);
 
   const auto* shields_config = remote_config_manager_->GetRemoteMetricConfig(
-      "Crux.Shields.UsageStatus");
+      "Brave.Shields.UsageStatus");
   ASSERT_TRUE(shields_config);
   EXPECT_FALSE(shields_config->ephemeral);
   EXPECT_FALSE(shields_config->nebula);
@@ -131,7 +131,7 @@ TEST_F(P3ARemoteConfigManagerTest, LoadRemoteConfig) {
   EXPECT_EQ(shields_config->cadence.value(), MetricLogType::kTypical);
 
   const auto* rewards_config = remote_config_manager_->GetRemoteMetricConfig(
-      "Crux.Rewards.WalletBalance");
+      "Brave.Rewards.WalletBalance");
   ASSERT_TRUE(rewards_config);
   EXPECT_FALSE(rewards_config->ephemeral);
   EXPECT_FALSE(rewards_config->nebula);
@@ -141,11 +141,11 @@ TEST_F(P3ARemoteConfigManagerTest, LoadRemoteConfig) {
   EXPECT_EQ((*rewards_config->attributes)[2], MetricAttribute::kDateOfInstall);
 
   const auto* unmodified_config =
-      remote_config_manager_->GetRemoteMetricConfig("Crux.UnmodifiedMetric");
+      remote_config_manager_->GetRemoteMetricConfig("Brave.UnmodifiedMetric");
   EXPECT_FALSE(unmodified_config);
 
   EXPECT_FALSE(
-      remote_config_manager_->GetRemoteMetricConfig("Crux.NonExistentMetric"));
+      remote_config_manager_->GetRemoteMetricConfig("Brave.NonExistentMetric"));
 }
 
 TEST_F(P3ARemoteConfigManagerTest, InvalidConfig) {
@@ -155,11 +155,11 @@ TEST_F(P3ARemoteConfigManagerTest, InvalidConfig) {
 
   // All calls to GetRemoteMetricConfig should return nullptr
   EXPECT_FALSE(remote_config_manager_->GetRemoteMetricConfig(
-      "Crux.Uptime.BrowserOpenMinutes"));
+      "Brave.Uptime.BrowserOpenMinutes"));
   EXPECT_FALSE(remote_config_manager_->GetRemoteMetricConfig(
-      "Crux.Shields.UsageStatus"));
+      "Brave.Shields.UsageStatus"));
   EXPECT_FALSE(remote_config_manager_->GetRemoteMetricConfig(
-      "Crux.Rewards.WalletBalance"));
+      "Brave.Rewards.WalletBalance"));
 }
 
 }  // namespace p3a

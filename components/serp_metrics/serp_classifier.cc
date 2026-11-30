@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -65,10 +65,10 @@ std::unique_ptr<TemplateURL> MaybeGetTemplateURLForPrepopulatedEngine(
           SEARCH_ENGINE_STARTPAGE);
 }
 
-// Returns a `TemplateURL` if `url` matches the Ask Crux Search starter pack.
+// Returns a `TemplateURL` if `url` matches the Ask Brave Search starter pack.
 // Unlike `MaybeGetTemplateURLForPrepopulatedEngine`, this is not gated by
 // `IsAllowedSearchEngine` because `SEARCH_ENGINE_STARTER_PACK_ASK_BRAVE_SEARCH`
-// is not a prepopulated engine type and is always classified as Crux Search.
+// is not a prepopulated engine type and is always classified as Brave Search.
 std::unique_ptr<TemplateURL> MaybeGetTemplateURLForAskBraveSearch(
     const GURL& url) {
   return MaybeGetTemplateURLIfSearchUrl(
@@ -78,7 +78,7 @@ std::unique_ptr<TemplateURL> MaybeGetTemplateURLForAskBraveSearch(
 }
 
 // Returns a `TemplateURL` if `url` matches the search engine results page for
-// any prepopulated engine in the allow list, or the Ask Crux Search starter
+// any prepopulated engine in the allow list, or the Ask Brave Search starter
 // pack.
 std::unique_ptr<TemplateURL> MaybeGetTemplateUrl(const GURL& url) {
   for (const TemplateURLPrepopulateData::PrepopulatedEngine*
@@ -149,8 +149,8 @@ std::optional<SearchEngineType> MaybeClassifySearchEngine(const GURL& url) {
   if (const auto template_url = MaybeGetTemplateUrl(normalized_url)) {
     if (template_url->starter_pack_id() ==
         template_url_starter_pack_data::StarterPackId::kAskBraveSearch) {
-      // Ask Crux Search is a starter pack, not a prepopulated engine, so
-      // `GetEngineType()` cannot resolve it. It is still genuine use of Crux
+      // Ask Brave Search is a starter pack, not a prepopulated engine, so
+      // `GetEngineType()` cannot resolve it. It is still genuine use of Brave
       // Search, so it counts toward the same total.
       return SEARCH_ENGINE_BRAVE;
     }

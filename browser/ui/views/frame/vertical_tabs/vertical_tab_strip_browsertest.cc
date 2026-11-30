@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -2178,7 +2178,7 @@ class VerticalTabStripMigrationSwitchTest : public VerticalTabStripBrowserTest {
 // dev/QA switch (see docs/chrome/browser/ui/tabs/vertical_tab_migration.md
 // §8): verifies startup doesn't crash when the switch forces
 // prefs::kVerticalTabsEnabled on before the browser window is created, and
-// that Crux's vertical tabs correctly yield to upstream as a result.
+// that Brave's vertical tabs correctly yield to upstream as a result.
 IN_PROC_BROWSER_TEST_F(VerticalTabStripMigrationSwitchTest,
                        ForceUpstreamNoCrashOnStartup) {
   ASSERT_TRUE(browser());
@@ -2717,7 +2717,7 @@ IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
 }
 
 // The upstream strip's reserved width is the region view's preferred width
-// when every guard passes, and 0 once Crux's own vertical tabs take over.
+// when every guard passes, and 0 once Brave's own vertical tabs take over.
 IN_PROC_BROWSER_TEST_F(UpstreamVerticalTabsPositionTest,
                        UpstreamVerticalTabStripWidth) {
   auto* region = region_view();

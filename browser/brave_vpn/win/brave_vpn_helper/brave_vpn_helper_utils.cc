@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Crux Authors. All rights reserved.
+// Copyright (c) 2023 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -32,7 +32,7 @@
 namespace brave_vpn {
 
 // The service starts under system user so we save crashes to
-// %PROGRAMDATA%\CruxBrowser\{service name}\Crashpad
+// %PROGRAMDATA%\BraveSoftware\{service name}\Crashpad
 base::FilePath GetVpnHelperServiceProfileDir() {
   std::wstring program_data =
       install_static::GetEnvironmentString(L"PROGRAMDATA");
@@ -95,22 +95,22 @@ std::wstring GetBraveVpnHelperServiceName() {
 }
 
 std::wstring GetBraveVpnHelperServiceDescription() {
-  return L"Protects Crux VPN against DNS leaks with Smart Multi-Homed Name "
+  return L"Protects Brave VPN against DNS leaks with Smart Multi-Homed Name "
          L"Resolution when using IKEv2";
 }
 
 std::wstring GetBraveVpnHelperRegistryStoragePath() {
   switch (chrome::GetChannel()) {
     case version_info::Channel::CANARY:
-      return L"Software\\CruxBrowser\\Crux\\Vpn\\HelperServiceNightly";
+      return L"Software\\BraveSoftware\\Brave\\Vpn\\HelperServiceNightly";
     case version_info::Channel::DEV:
-      return L"Software\\CruxBrowser\\Crux\\Vpn\\HelperServiceDev";
+      return L"Software\\BraveSoftware\\Brave\\Vpn\\HelperServiceDev";
     case version_info::Channel::BETA:
-      return L"Software\\CruxBrowser\\Crux\\Vpn\\HelperServiceBeta";
+      return L"Software\\BraveSoftware\\Brave\\Vpn\\HelperServiceBeta";
     case version_info::Channel::STABLE:
-      return L"Software\\CruxBrowser\\Crux\\Vpn\\HelperService";
+      return L"Software\\BraveSoftware\\Brave\\Vpn\\HelperService";
     case version_info::Channel::UNKNOWN:
-      return L"Software\\CruxBrowser\\Crux\\Vpn\\HelperServiceDevelopment";
+      return L"Software\\BraveSoftware\\Brave\\Vpn\\HelperServiceDevelopment";
   }
 
   NOTREACHED();
@@ -119,16 +119,16 @@ std::wstring GetBraveVpnHelperRegistryStoragePath() {
 std::wstring GetBraveVpnOneTimeServiceCleanupStoragePath() {
   switch (chrome::GetChannel()) {
     case version_info::Channel::CANARY:
-      return L"Software\\CruxBrowser\\Crux\\Vpn\\OneTimeServiceCleanupNightl"
+      return L"Software\\BraveSoftware\\Brave\\Vpn\\OneTimeServiceCleanupNightl"
              L"y";
     case version_info::Channel::DEV:
-      return L"Software\\CruxBrowser\\Crux\\Vpn\\OneTimeServiceCleanupDev";
+      return L"Software\\BraveSoftware\\Brave\\Vpn\\OneTimeServiceCleanupDev";
     case version_info::Channel::BETA:
-      return L"Software\\CruxBrowser\\Crux\\Vpn\\OneTimeServiceCleanupBeta";
+      return L"Software\\BraveSoftware\\Brave\\Vpn\\OneTimeServiceCleanupBeta";
     case version_info::Channel::STABLE:
-      return L"Software\\CruxBrowser\\Crux\\Vpn\\OneTimeServiceCleanup";
+      return L"Software\\BraveSoftware\\Brave\\Vpn\\OneTimeServiceCleanup";
     case version_info::Channel::UNKNOWN:
-      return L"Software\\CruxBrowser\\Crux\\Vpn\\OneTimeServiceCleanupDevelo"
+      return L"Software\\BraveSoftware\\Brave\\Vpn\\OneTimeServiceCleanupDevelo"
              L"pment";
   }
 

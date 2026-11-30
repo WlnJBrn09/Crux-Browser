@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -25,7 +25,7 @@
 namespace {
 
 // Minimal fake for BrowserViewLayoutDelegate methods that are not exercised by
-// CalculateSeparatorInfo() on the "no top UI" path (Crux returns early).
+// CalculateSeparatorInfo() on the "no top UI" path (Brave returns early).
 class FakeBrowserViewLayoutDelegate : public BrowserViewLayoutDelegate {
  public:
   FakeBrowserViewLayoutDelegate() = default;
@@ -191,7 +191,7 @@ std::unique_ptr<BraveBrowserViewTabbedLayoutImpl> CreateLayoutWithWebPanel(
 // side panel beside the contents on the given side. The two are separate views
 // sharing that edge and either can be visible without the other, so they are
 // set independently. Pass a `vtab_host` with a non-zero preferred width to also
-// place Crux's vertical tab strip beside the contents; it must outlive the
+// place Brave's vertical tab strip beside the contents; it must outlive the
 // returned layout.
 std::unique_ptr<BraveBrowserViewTabbedLayoutImpl> CreateLayoutWithSidebar(
     bool sidebar_control_visible,
@@ -457,7 +457,7 @@ TEST(BraveBrowserViewTabbedLayoutImplTest,
   auto layout = std::make_unique<BraveBrowserViewTabbedLayoutImpl>(
       std::move(mock), std::move(views));
 
-  // With no visible top UI, Crux's override returns a default-constructed
+  // With no visible top UI, Brave's override returns a default-constructed
   // SeparatorInfo (no separators, no shadow box) before consulting upstream -
   // which would otherwise crash because `layout_data_` has not been populated.
   EXPECT_FALSE(layout->GetTopContainerSeparatorForTesting());
@@ -536,7 +536,7 @@ TEST(BraveBrowserViewTabbedLayoutImplTest,
 // ---------------------------------------------------------------------------
 // GetUpstreamVerticalTabStripWidth
 //
-// Upstream's vertical tab strip reserves no width when Crux's own vertical
+// Upstream's vertical tab strip reserves no width when Brave's own vertical
 // tabs are in use, when the tab strip isn't vertical, or when the region view
 // isn't parented to the browser view.
 // ---------------------------------------------------------------------------

@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -69,7 +69,7 @@ enum class FrameType { kMainFrame, kChildFrame };
 // A test fixture for MojoFacade's per-host behaviour. Copies the helper
 // methods from //ios/web/webui/mojo_facade_unittest.mm, adding a child frame
 // alongside the main one and a facade bound to that frame's host, mirroring
-// the second WebUIIOS Crux creates for a chrome-untrusted:// frame.
+// the second WebUIIOS Brave creates for a chrome-untrusted:// frame.
 class MojoFacadeTest : public WebTest {
  protected:
   MojoFacadeTest() {

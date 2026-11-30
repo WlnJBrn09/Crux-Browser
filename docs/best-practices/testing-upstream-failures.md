@@ -43,7 +43,7 @@ way to disable flaky upstream tests and are trivially reversible.
 **Prefer disabling over fixing** intermittent failures in upstream Chromium test
 files. Modifying upstream test code via patches is fragile and
 maintenance-heavy; a well-documented filter file entry is the correct long-term
-solution for upstream flakes. Only fix the upstream test code if Crux's own
+solution for upstream flakes. Only fix the upstream test code if Brave's own
 `chromium_src` overrides or patches are responsible for the failure.
 
 ---
@@ -52,8 +52,8 @@ solution for upstream flakes. Only fix the upstream test code if Crux's own
 
 ## ✅ Check Upstream Flakiness Before Filtering a Test
 
-**Before adding an upstream Chromium test to a filter file, verify that Crux
-code is not responsible for the failure.** If a Crux override or patch is
+**Before adding an upstream Chromium test to a filter file, verify that Brave
+code is not responsible for the failure.** If a Brave override or patch is
 causing the test to fail, fix that code — don't hide it with a filter.
 
 **Run the upstream flake check (from `src/brave`):**
@@ -65,7 +65,7 @@ vpython3 tools/chromium_tests_analysis/is_upstream_flake.py "TestSuite.TestMetho
 # Only the variants matching the platform that failed
 vpython3 tools/chromium_tests_analysis/is_upstream_flake.py "TestSuite.TestMethod" --os windows
 
-# Against upstream main instead of Crux's branch
+# Against upstream main instead of Brave's branch
 vpython3 tools/chromium_tests_analysis/is_upstream_flake.py "TestSuite.TestMethod" --ref main
 ```
 
@@ -77,14 +77,14 @@ checkout's position on its branch. Each variant gets one of four statuses:
 | ----------- | ---------------------------------------------------------------------- | --------------------------------------------------- |
 | **FLAKY**   | At least 3 flaky verdicts within ±7 days, at least 1 within ±1 weekday | Safe to filter for that platform.                   |
 | **FAILING** | At least 6 of the 10 nearest runs failed, or at least 3 in a row       | Safe to filter; the test is broken upstream.        |
-| **STABLE**  | Results exist and neither criterion is met                             | Investigate Crux-specific causes before filtering. |
+| **STABLE**  | Results exist and neither criterion is met                             | Investigate Brave-specific causes before filtering. |
 | **NO DATA** | No results near the position (hidden unless `--all` is passed)         | Manual investigation needed.                        |
 
 **Decision rule:**
 
 - **FLAKY or FAILING on the platform that failed** → prefer adding to a filter
   file over attempting a fix
-- **STABLE** → investigate Crux-specific causes:
+- **STABLE** → investigate Brave-specific causes:
   1. Check `src/brave/chromium_src/` for overrides in the test's directory tree
   2. Check `patches/` for any patch touching the same files
 

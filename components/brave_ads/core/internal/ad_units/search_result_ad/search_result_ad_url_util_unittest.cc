@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -23,7 +23,7 @@ TEST(BraveAdsSearchResultAdUrlUtilTest,
      IsSearchResultAdRedirectUrlForStagingHost) {
   // Act & Assert
   EXPECT_TRUE(IsSearchResultAdRedirectUrl(
-      GURL("https://search.crux.browser/a/redirect?placement_id=1")));
+      GURL("https://search.bravesoftware.com/a/redirect?placement_id=1")));
 }
 
 TEST(BraveAdsSearchResultAdUrlUtilTest,
@@ -46,7 +46,7 @@ TEST(BraveAdsSearchResultAdUrlUtilTest,
   EXPECT_FALSE(IsSearchResultAdRedirectUrl(
       GURL("http://search.brave.com/a/redirect?placement_id=1")));
   EXPECT_FALSE(IsSearchResultAdRedirectUrl(
-      GURL("http://search.crux.browser/a/redirect?placement_id=1")));
+      GURL("http://search.bravesoftware.com/a/redirect?placement_id=1")));
 }
 
 TEST(BraveAdsSearchResultAdUrlUtilTest,
@@ -55,7 +55,7 @@ TEST(BraveAdsSearchResultAdUrlUtilTest,
   EXPECT_FALSE(IsSearchResultAdRedirectUrl(
       GURL("https://search.brave.com/search?q=foo")));
   EXPECT_FALSE(IsSearchResultAdRedirectUrl(
-      GURL("https://search.crux.browser/search?q=foo")));
+      GURL("https://search.bravesoftware.com/search?q=foo")));
 }
 
 TEST(BraveAdsSearchResultAdUrlUtilTest,

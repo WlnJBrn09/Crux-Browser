@@ -90,9 +90,9 @@ Start with the simplest use case and build up to advanced usage.
 
 # ✅ CORRECT - orienting README
 
-# Crux Rewards Browser Integration
+# Brave Rewards Browser Integration
 
-This directory contains the browser-layer integration for Crux Rewards.
+This directory contains the browser-layer integration for Brave Rewards.
 
 <a id="DOC-006"></a>
 
@@ -150,7 +150,7 @@ apply it to entries in `docs/best-practices/*.md`.
 
 Follow the
 [Chromium feature flag guide](https://chromium.googlesource.com/chromium/src/+/main/docs/how_to_add_your_feature_flag.md).
-Crux-specific: also register in `brave/browser/about_flags.cc`.
+Brave-specific: also register in `brave/browser/about_flags.cc`.
 ```
 
 ---

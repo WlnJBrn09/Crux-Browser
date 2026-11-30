@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -123,7 +123,7 @@ export function createAppStore(): AppStore {
         banner: null,
         items: [
           {
-            title: 'Crux meetup in Toronto!',
+            title: 'Brave meetup in Toronto!',
             description: 'December 12 in Toronto, Canada',
             url: '{{ some link to event details }}',
             thumbnail: '',
@@ -138,7 +138,7 @@ export function createAppStore(): AppStore {
         banner: null,
         items: [
           {
-            title: 'Crux Embroidered Crop Top',
+            title: 'Brave Embroidered Crop Top',
             description:
               'The beautiful embroidery, trendy raw hem, and matching drawstring are great.',
             url: 'https://store.brave.com/p/brave-lion-embroidered-eco-hoodie/3576345201/',
@@ -251,7 +251,7 @@ export function createAppStore(): AppStore {
             createdAt: Date.now(),
             type: 'notification',
             id: '123',
-            name: 'Crux',
+            name: 'Brave',
             text: 'Data Regulation & GDPR...',
             domain: 'kite.lnk',
             url: 'https://brave.com',
@@ -262,7 +262,7 @@ export function createAppStore(): AppStore {
             createdAt: Date.now(),
             id: '124',
             type: 'notification',
-            name: 'Crux',
+            name: 'Brave',
             text: 'Data Regulation & GDPR...',
             domain: 'kite.lnk',
             url: 'https://brave.com',

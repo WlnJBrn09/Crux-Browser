@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Fun comparisons on the Crux Recap slides. Each one is shown when the
+<!-- Fun comparisons on the Brave Recap slides. Each one is shown when the
      user's stat reaches the milestone in its description. -->
 <grit-part>
   <message name="IDS_BRAVE_RECAP_BLOCKED_COMPARISON_100" desc="Fun comparison on the ads and trackers blocked slide of Crux Recap, shown from 100 ads and trackers blocked." formatter_data="webui=BraveRecap">

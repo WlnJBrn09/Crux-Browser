@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -44,7 +44,7 @@ class QueryFilterThrottleTest : public testing::Test {
 
   void SetUp() override {
     HostContentSettingsMap::RegisterProfilePrefs(prefs_.registry());
-    // Toggling Crux Shields records a P3A usage metric into local state.
+    // Toggling Brave Shields records a P3A usage metric into local state.
     brave_shields::RegisterShieldsP3ALocalPrefs(local_state_.registry());
     prefs_.registry()->RegisterBooleanPref(
         kTrackingQueryParametersFilteringEnabled, true);

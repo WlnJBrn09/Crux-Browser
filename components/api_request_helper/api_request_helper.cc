@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -382,7 +382,7 @@ void APIRequestHelper::URLLoaderHandler::OnDataReceived(
   } else {
     DVLOG(4) << "Chunk content: \n" << string_piece;
     TRACE_EVENT0("brave", "APIRequestHelper_OnDataReceivedNoSSE");
-    ScopedPerfTracker tracker("Crux.APIRequestHelper.OnDataReceivedNoSSE");
+    ScopedPerfTracker tracker("Brave.APIRequestHelper.OnDataReceivedNoSSE");
     if (MaybeAppendToErrorBodyBuffer(string_piece)) {
       std::move(resume).Run();
       return;
@@ -466,7 +466,7 @@ void APIRequestHelper::URLLoaderHandler::OnParseJsonResponse(
     ValueOrError result_value) {
   TRACE_EVENT1("brave", "APIRequestHelper_ProcessResultOnUI", "url",
                result.final_url().spec());
-  ScopedPerfTracker tracker("Crux.APIRequestHelper.ProcessResultOnUI");
+  ScopedPerfTracker tracker("Brave.APIRequestHelper.ProcessResultOnUI");
   // TODO(petemill): Simplify by combining OnParseJsonResponse with the Json
   // response handler in ParseSSE.
   if (!result_value.has_value()) {

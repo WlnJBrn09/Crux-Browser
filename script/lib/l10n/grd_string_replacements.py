@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #
-# Copyright (c) 2022 The Crux Browser Authors. All rights reserved.
+# Copyright (c) 2022 The Brave Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -14,25 +14,25 @@ GOOGLE_BRANDING_PATTERN = r'(Google)(?!\sPlay)'
 branding_replacements = [
     (
         r'The\sChromium\sAuthors.\sAll\srights\sreserved.',
-        r'The Crux Browser Authors. All rights reserved.',
+        r'The Brave Authors. All rights reserved.',
     ),
     (
         r'Google\sLLC.\sAll\srights\sreserved.',
-        r'The Crux Browser Authors. All rights reserved.',
+        r'The Brave Authors. All rights reserved.',
     ),
-    (r'The\sChromium\sAuthors', r'Crux Browser Project'),
-    (r'Google\sChrome', r'Crux'),
-    (GOOGLE_BRANDING_PATTERN, r'Crux'),
-    (r'Chromium', r'Crux'),
-    (r'Chrome', r'Crux'),
-    (r'क्रोमियम', r'Crux'),  # Chromium in Hindi
+    (r'The\sChromium\sAuthors', r'Brave Software Inc'),
+    (r'Google\sChrome', r'Brave'),
+    (GOOGLE_BRANDING_PATTERN, r'Brave'),
+    (r'Chromium', r'Brave'),
+    (r'Chrome', r'Brave'),
+    (r'क्रोमियम', r'Brave'),  # Chromium in Hindi
 ]
 
 
 # Strings we want to replace but that we need to use Crowdin for
 # to translate the XTB files
 default_replacements = [
-    (r'Crux Web Store', r'Web Store'),
+    (r'Brave Web Store', r'Web Store'),
     (r'You\'re incognito', r'This is a private window'),
     (r'an incognito', r'a private'),
     (r'an Incognito', r'a Private'),
@@ -41,42 +41,42 @@ default_replacements = [
     (r'inco&gnito', r'&private'),
     (r'Inco&gnito', r'&Private'),
     # TODO(https://github.com/brave/brave-browser/issues/60062): Remove once
-    # Crux Password Manager supports passkeys.
+    # Brave Password Manager supports passkeys.
     (r'Passwords · Passkeys', r'Passwords'),
 ]
 
 
 # Fix up some strings after aggressive first round replacement.
 fixup_replacements = [
-    (r'Crux Cloud Print', r'Google Cloud Print'),
-    (r'Crux Docs', r'Google Docs'),
-    (r'Crux Drive', r'Google Drive'),
-    (r'Crux OS', r'Chrome OS'),
-    (r'CruxOS', r'ChromeOS'),
-    (r'Crux Safe Browsing', r'Google Safe Browsing'),
+    (r'Brave Cloud Print', r'Google Cloud Print'),
+    (r'Brave Docs', r'Google Docs'),
+    (r'Brave Drive', r'Google Drive'),
+    (r'Brave OS', r'Chrome OS'),
+    (r'BraveOS', r'ChromeOS'),
+    (r'Brave Safe Browsing', r'Google Safe Browsing'),
     (
         r'Safe Browsing \(protects you and your device from dangerous sites\)',
         r'Google Safe Browsing (protects you and your device from dangerous sites)',
     ),
     (
-        r'Sends URLs of some pages you visit to Crux',
+        r'Sends URLs of some pages you visit to Brave',
         r'Sends URLs of some pages you visit to Google',
     ),
     (r'Google Google', r'Google'),
-    (r'Crux Account', r'Crux sync chain'),
-    (r'Crux Lens', r'Google Lens'),
-    (r'Cruxbook', r'Chromebook'),
-    (r'Cruxcast', r'Chromecast'),
-    (r'Crux Cloud', r'Google Cloud'),
-    (r'Crux Pay', r'Google Pay'),
-    (r'Crux Photos', r'Google Photos'),
-    (r'Crux Projects', r'Chromium Projects'),
-    (r'Crux Root Program', r'Chrome Root Program'),
-    (r'CruxVox', r'ChromeVox'),
-    (r'Crux Wallet', r'Google Wallet'),
-    (r'powered by Crux AI', r'powered by Google AI'),
+    (r'Brave Account', r'Brave sync chain'),
+    (r'Brave Lens', r'Google Lens'),
+    (r'Bravebook', r'Chromebook'),
+    (r'Bravecast', r'Chromecast'),
+    (r'Brave Cloud', r'Google Cloud'),
+    (r'Brave Pay', r'Google Pay'),
+    (r'Brave Photos', r'Google Photos'),
+    (r'Brave Projects', r'Chromium Projects'),
+    (r'Brave Root Program', r'Chrome Root Program'),
+    (r'BraveVox', r'ChromeVox'),
+    (r'Brave Wallet', r'Google Wallet'),
+    (r'powered by Brave AI', r'powered by Google AI'),
     (
-        r'Crux Extension developer documentation',
+        r'Brave Extension developer documentation',
         r'Google Extension developer documentation',
     ),
 ]
@@ -85,23 +85,23 @@ fixup_replacements = [
 # Declined or mistyped brand forms that the language-agnostic rules above miss,
 # keyed by locale. Applied to XTB translations after the rules above.
 language_branding_replacements = {
-    'cs': [(r'\bChromu\b', r'Crux')],
+    'cs': [(r'\bChromu\b', r'Brave')],
     # Skip chrome:// and chrome-untrusted:// URLs, paths such as /chrome and
     # chrome.exe, but not a sentence-ending "chrome.".
-    'fa': [(r'(?<![/.\-])\bchrome\b(?![:\-/]|\.\w)', r'Crux')],
+    'fa': [(r'(?<![/.\-])\bchrome\b(?![:\-/]|\.\w)', r'Brave')],
     # Chromium's translation starts with a Cyrillic C.
-    'ky': [(r'\u0421hrome', r'Crux')],
+    'ky': [(r'\u0421hrome', r'Brave')],
     'sl': [
-        (r'Crux Chroma\b', r'Crux'),
-        (r'\bChroma\b', r'Crux'),
-        (r'\bChromov\b', r'Cruxov'),
+        (r'Brave Chroma\b', r'Brave'),
+        (r'\bChroma\b', r'Brave'),
+        (r'\bChromov\b', r'Braveov'),
     ],
 }
 
 
-# Messages about Google services that Crux does not offer. Their translations
+# Messages about Google services that Brave does not offer. Their translations
 # keep "Google", because a localized name such as "Google 월렛" would otherwise
-# become "Crux 월렛". The English fixups above cannot cover localized names.
+# become "Brave 월렛". The English fixups above cannot cover localized names.
 keep_google_message_names = {
     'IDS_IPH_KEYBOARD_ACCESSORY_AUTOFILL_AI_VALUABLES_IPH',
     'IDS_IPH_KEYBOARD_ACCESSORY_ENABLE_LOYALTY_CARDS',
@@ -123,7 +123,7 @@ brave_strings_grd_replacements = [
     (
         'IDS_LOCAL_NETWORK_ACCESS_PERMISSION_DESC',
         r'''
-          This will allow you to share content from Crux to your local devices, such as a TV or speaker.
+          This will allow you to share content from Brave to your local devices, such as a TV or speaker.
         ''',
     ),
 ]

@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -142,11 +142,11 @@ bool IsBraveOverrideCommands(int id, const PrefService& pref_service) {
     // The upstream vertical tab strip is active, so the toggle must go through
     // the upstream command controller (which drives the upstream
     // VerticalTabStripStateController). brave::ToggleVerticalTabStrip() would
-    // toggle Crux's own pref, which has no effect on the upstream strip.
+    // toggle Brave's own pref, which has no effect on the upstream strip.
     return false;
   }
   if (id == IDC_CYCLE_TO_NEXT_TAB || id == IDC_CYCLE_TO_PREV_TAB) {
-    // Crux cycles through the whole MRU list while Ctrl is held, whereas
+    // Brave cycles through the whole MRU list while Ctrl is held, whereas
     // upstream's CycleToMruTab() toggles between two tabs. When the pref is
     // off, let upstream handle it so Ctrl-Tab falls back to adjacent-tab
     // navigation.
@@ -272,7 +272,7 @@ bool BraveBrowserCommandController::ExecuteCommandWithDispositionAndContext(
   // IDC_NEW_SPLIT_TAB splits the active tab, and the web panel's tab must never
   // join a split. Refuse here rather than disabling the command: its enabled
   // state is owned by upstream, which re-enables it from tab strip
-  // notifications Crux doesn't all observe, so the disable would go stale.
+  // notifications Brave doesn't all observe, so the disable would go stale.
   if (id == IDC_NEW_SPLIT_TAB &&
       sidebar::IsWebPanelTabActive(base::to_address(browser_))) {
     return true;
@@ -586,8 +586,8 @@ void BraveBrowserCommandController::UpdateCommandForSidebar() {
         playlist::IsPlaylistAllowed(browser_->GetProfile()->GetPrefs()));
 #endif
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-    // The Crux News side panel is only shown when the sidebar feature is on
-    // and the user has opted into Crux News.
+    // The Brave News side panel is only shown when the sidebar feature is on
+    // and the user has opted into Brave News.
     UpdateCommandEnabled(
         IDC_TOGGLE_BRAVE_NEWS_SIDE_PANEL,
         base::FeatureList::IsEnabled(brave_news::features::kBraveNewsSidebar) &&

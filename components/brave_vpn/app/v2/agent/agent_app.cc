@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -59,7 +59,7 @@ int AgentApp::Run() {
     return 1;  // Reason already logged. Non-zero so systemd/launchd sees it.
   }
 
-  VLOG(1) << "Hello from the Crux VPN Agent: server name = " << *server_name;
+  VLOG(1) << "Hello from the Brave VPN Agent: server name = " << *server_name;
 
   base::SingleThreadTaskExecutor main_task_executor(base::MessagePumpType::UI);
   main_runner_ = base::SingleThreadTaskRunner::GetCurrentDefault();
@@ -117,7 +117,7 @@ void AgentApp::Shutdown() {
 
 void AgentApp::ExecuteShutdown() {
   if (quit_closure_) {
-    VLOG(1) << "Shutting down Crux VPN Agent";
+    VLOG(1) << "Shutting down Brave VPN Agent";
     std::move(quit_closure_).Run();
   }
 }

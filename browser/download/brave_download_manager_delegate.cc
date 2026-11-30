@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -24,8 +24,8 @@
 #include "content/public/browser/browser_thread.h"
 
 // Factory used by the plastered download_core_service_impl.cc construction
-// site. Keeping the Crux header out of chrome/browser/download avoids pulling
-// Crux into that target's dependency graph.
+// site. Keeping the Brave header out of chrome/browser/download avoids pulling
+// Brave into that target's dependency graph.
 std::unique_ptr<ChromeDownloadManagerDelegate>
 CreateBraveDownloadManagerDelegate(Profile* profile) {
   return std::make_unique<BraveDownloadManagerDelegate>(profile);

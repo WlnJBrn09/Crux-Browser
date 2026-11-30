@@ -29,7 +29,7 @@
   },
   "reportBrokenSite": {
     "message": "బ్రోకెన్ సైట్ నివేదిక",
-    "description": "Message for the button allowing users to report a broken site to Crux developers"
+    "description": "Message for the button allowing users to report a broken site to Brave developers"
   },
   "itemsBlocked": {
     "message": "అంశాలు బ్లాక్ చేయబడ్డాయి",
@@ -189,7 +189,7 @@
   },
   "shieldsExplanation": {
     "message": "సైట్‌లు మరియు ఇతర స్క్రిప్ట్‌లు ఏమీ వాడడము ద్వారా మీ అంశాలను గుర్తించే ప్రయత్నాలు చేస్తాయి (బహుముఖంగా యాడ్స్‌లో). వారు మీరే ఎవరనే విషయం తెలుసుకోవాలనుకుంటున్నారు మరియు వెబ్ అంతగాని ఫాలో అవుతుంటారు - మీరు ఏ కార్యాన్ని చేస్తున్నారో ట్రాకింగ్ చేస్తారు. బ్రేవ్ ఈ అంశాలను బ్లాక్ చేస్తుంది కాబట్టి మీరు అనుసరించకుండా వెబ్‌ను బ్రౌజ్ చేయవచ్చు.",
-    "description": "Message in read-only view explaining what Crux Shields do"
+    "description": "Message in read-only view explaining what Brave Shields do"
   },
   "blockedResoucesExplanation": {
     "message": "క్రాస్-సైట్ ట్రాకర్స్ మరియు ఇతర భయంకరమైన అంశాలు బ్లాక్ చేయబడ్డాయి",
@@ -209,11 +209,11 @@
   },
   "addToBrave": {
     "message": "Braveకు జోడించండి",
-    "description": "Message for adding an extension to Crux"
+    "description": "Message for adding an extension to Brave"
   },
   "removeFromBrave": {
-    "message": "Crux నుండి తీసివేయండి",
-    "description": "Message for removing an extension from Crux"
+    "message": "Brave నుండి తీసివేయండి",
+    "description": "Message for removing an extension from Brave"
   },
   "addToChrome": {
     "message": "Chromeకి జోడించండి",

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -10,7 +10,7 @@
 
 namespace {
 
-// Crux uses a smaller window drag handle extension for compact horizontal
+// Brave uses a smaller window drag handle extension for compact horizontal
 // tabs. Upstream used to expose this through
 // TabStyle::GetDragHandleExtension(), which we overrode, but that method was
 // removed and its value inlined as a constant, so we adjust it here at its

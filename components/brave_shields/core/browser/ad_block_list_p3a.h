@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -21,9 +21,9 @@ namespace brave_shields {
 class FilterListCatalogEntry;
 
 inline constexpr char kFilterListUsageHistogramName[] =
-    "Crux.Shields.FilterLists.2";
+    "Brave.Shields.FilterLists.2";
 inline constexpr char kAdBlockOnlyModeEnabledHistogramName[] =
-    "Crux.Shields.AdBlockOnlyModeEnabled";
+    "Brave.Shields.AdBlockOnlyModeEnabled";
 
 class AdBlockListP3A {
  public:

@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -43,7 +43,7 @@ TEST_F(BravePolicySourceTest, BraveHasLowerPriority) {
 
   PolicyMap policy_map;
 
-  // Enterprise entry should have higher priority than Crux entry
+  // Enterprise entry should have higher priority than Brave entry
   EXPECT_TRUE(policy_map.EntryHasHigherPriority(enterprise_entry, brave_entry));
   EXPECT_FALSE(
       policy_map.EntryHasHigherPriority(brave_entry, enterprise_entry));

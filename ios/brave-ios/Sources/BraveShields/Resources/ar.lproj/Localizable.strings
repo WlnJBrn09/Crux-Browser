@@ -1,8 +1,8 @@
-/* The title of the screen explaining Crux Shields */
-"AboutBraveShields" = "حول Crux Shields";
+/* The title of the screen explaining Brave Shields */
+"AboutBraveShields" = "حول Brave Shields";
 
-/* The body of the screen explaining Crux Shields */
-"AboutBraveShieldsBody" = "غالبًا ما تتضمن المواقع ملفات تعريف الارتباط والبرامج النصية التي تحاول التعرف عليك وعلى جهازك. وتريد معرفة هويتك ومتابعتك عبر الويب - تتبع ما تفعله على كل موقع.\n\nيقوم Crux بحظر هذه الأشياء حتى تتمكن من التصفح دون متابعة.";
+/* The body of the screen explaining Brave Shields */
+"AboutBraveShieldsBody" = "غالبًا ما تتضمن المواقع ملفات تعريف الارتباط والبرامج النصية التي تحاول التعرف عليك وعلى جهازك. وتريد معرفة هويتك ومتابعتك عبر الويب - تتبع ما تفعله على كل موقع.\n\nيقوم Brave بحظر هذه الأشياء حتى تتمكن من التصفح دون متابعة.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
 "AddCustomFilterListDescription" = "أضف قوائم إضافية أنشأها مجتمعك الموثوق واحتفظ بها.";
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "تم حظر \nالإعلانات";
 
-/* A discription of the Crux Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "**مشغّل Crux** هي تذكرتك إلى تجربة فيديو خالية من الإعلانات ودون انقطاع.";
+/* A discription of the Brave Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "**مشغّل Brave** هي تذكرتك إلى تجربة فيديو خالية من الإعلانات ودون انقطاع.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "ضبط الدروع Shields من أجلي";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "بدأ هذا الموقع في حظر بعض أدوات حظر الإعلانات ، مما يعني أن موقعهم قد لا يعمل كما هو متوقع.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "لمعالجة هذه المشكلة، يمكن لـ Crux ضبط إعدادات الدروع Shields نيابة عنك. بمجرد التعديل، يمكنك محاولة مشاهدة هذا المحتوى في مشغّل Crux بدلًا من ذلك.";
+"AntiAdBlockWarningDescription2" = "لمعالجة هذه المشكلة، يمكن لـ Brave ضبط إعدادات الدروع Shields نيابة عنك. بمجرد التعديل، يمكنك محاولة مشاهدة هذا المحتوى في مشغّل Brave بدلًا من ذلك.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "احتفاظ بالإعدادات الحالية";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "يحظر JavaScript (قد يعطل المواقع).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "مشغّل Crux";
+"BravePlayer" = "مشغّل Brave";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "افتح دائمًا مقاطع الفيديو من هذا الموقع باستخدام مشغّل Crux";
+"BravePlayerAlwaysOpenYouTubeLinks" = "افتح دائمًا مقاطع الفيديو من هذا الموقع باستخدام مشغّل Brave";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "جربه";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "ليس الآن";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "يتيح لك مشغّل Crux مشاهدة مقاطع الفيديو دون انقطاع.";
+"BravePlayerInfoMessage" = "يتيح لك مشغّل Brave مشاهدة مقاطع الفيديو دون انقطاع.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "شاهد في مشغّل Crux بدلًا من ذلك";
+"BravePlayerInfoTitle" = "شاهد في مشغّل Brave بدلًا من ذلك";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "الضوابط المتقدمة";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "إذا ظهر هذا الموقع معطلًا ، فجرب إيقاف Shields";
 
-/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
-"BraveShieldsStatusTitle" = "دروع Crux";
+/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
+"BraveShieldsStatusTitle" = "دروع Brave";
 
-/* Context: The 'Down' in 'Crux Shields Down' */
+/* Context: The 'Down' in 'Brave Shields Down' */
 "BraveShieldsStatusValueDown" = "الأسفل";
 
-/* Context: The 'Up' in 'Crux Shields Up' */
+/* Context: The 'Up' in 'Brave Shields Up' */
 "BraveShieldsStatusValueUp" = "أعلى";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "انقر نقرًا مزدوجًا لتبديل Crux Shields";
+"BraveShieldsToggleHint" = "انقر نقرًا مزدوجًا لتبديل Brave Shields";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "تصفية المحتوى";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "قوائم الفلاتر الافتراضية";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "نظرًا لطلبك حجب المتتبعين والإعلانات بشكل قاطع، يحجب متصفح Crux هذا الموقع قبل إجراء أول اتصال بالشبكة.";
+"DomainBlockedPageDescription" = "نظرًا لطلبك حجب المتتبعين والإعلانات بشكل قاطع، يحجب متصفح Brave هذا الموقع قبل إجراء أول اتصال بالشبكة.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "قام Crux بمنع الموقع التالي من التحميل:";
+"DomainBlockedPageMessage" = "قام Brave بمنع الموقع التالي من التحميل:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "قد يحاول هذا الموقع تتبعك عبر مواقع أخرى";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "حدد خيارًا واحدًا";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "إخطار مطوري Crux بأن هذا الموقع لا يعمل كما هو متوقع:";
+"ReportBrokenSiteBody1" = "إخطار مطوري Brave بأن هذا الموقع لا يعمل كما هو متوقع:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "ملاحظة: سيتضمن التقرير المرسل إلى خوادم Crux عنوان الموقع ورقم إصدار متصفح Crux وإعدادات Shields وحالة VPN وإعدادات اللغة.";
+"ReportBrokenSiteBody2" = "ملاحظة: سيتضمن التقرير المرسل إلى خوادم Brave عنوان الموقع ورقم إصدار متصفح Brave وإعدادات Shields وحالة VPN وإعدادات اللغة.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "إرسال";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "هل هذا الموقع لا يعمل بشكل صحيح مع Shields مفعلة؟";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "إذا بدا هذا الموقع معطلاً، فجرب تعطيل Shields. قد يقلل هذا من حمايات خصوصية Crux. [معرفة المزيد](%@)";
+"shields.siteSeemsBroken" = "إذا بدا هذا الموقع معطلاً، فجرب تعطيل Shields. قد يقلل هذا من حمايات خصوصية Brave. [معرفة المزيد](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "عنوان URL المصدر";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "تم حظر أدوات التتبع والإعلانات وغيرها";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "إعدادات Crux Shields الافتراضية العالمية";
+"ShieldsDefaults" = "إعدادات Brave Shields الافتراضية العالمية";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "هذه هي إعدادات طرق الحماية الافتراضية للمواقع الجديدة. لن يؤثر تغييرها على إعداداتك الحالية لكل موقع";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "إنك تتصفح هذا الموقع دون حماية الخصوصية من Crux. ألا يعمل بشكل صحيح أثناء تشغيل Shields؟";
+"ShieldsDownDisclaimer" = "إنك تتصفح هذا الموقع دون حماية الخصوصية من Brave. ألا يعمل بشكل صحيح أثناء تشغيل Shields؟";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "يوم";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "إغلاق التطبيق";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "يتم تمزيق بيانات التصفح تلقائيًا عند إغلاق/إعادة تشغيل تطبيق Crux";
+"ShredOnAppCloseDescription" = "يتم تمزيق بيانات التصفح تلقائيًا عند إغلاق/إعادة تشغيل تطبيق Brave";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "تم إغلاق علامات تبويب الموقع";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "الموقع غير آمن";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "شكراً لإخطارك مطوري Crux بوجود خطأٍ في هذا الموقع. سنبذل قصارى جهدنا لإصلاحه!";
+"SiteReportedBody" = "شكراً لإخطارك مطوري Brave بوجود خطأٍ في هذا الموقع. سنبذل قصارى جهدنا لإصلاحه!";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "شكرًا";

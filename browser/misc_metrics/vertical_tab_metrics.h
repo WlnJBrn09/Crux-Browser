@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -26,11 +26,11 @@ class TabStripModel;
 namespace misc_metrics {
 
 inline constexpr char kVerticalOpenTabsHistogramName[] =
-    "Crux.VerticalTabs.OpenTabs";
+    "Brave.VerticalTabs.OpenTabs";
 inline constexpr char kVerticalGroupTabsHistogramName[] =
-    "Crux.VerticalTabs.GroupTabs";
+    "Brave.VerticalTabs.GroupTabs";
 inline constexpr char kVerticalPinnedTabsHistogramName[] =
-    "Crux.VerticalTabs.PinnedTabs";
+    "Brave.VerticalTabs.PinnedTabs";
 
 enum class TabCountType {
   kOpen,

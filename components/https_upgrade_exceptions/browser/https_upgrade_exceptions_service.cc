@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -75,7 +75,7 @@ bool HttpsUpgradeExceptionsService::CanUpgradeToHTTPS(const GURL& url) {
     return false;
   }
 
-  // The exceptions list is provided by the "Crux Local Data Files Updater"
+  // The exceptions list is provided by the "Brave Local Data Files Updater"
   // CRX. It contains a list of hosts that should be excluded from HTTPS
   // upgrades. The matching logic checks only the host name, as a result, if a
   // subdomain is not explicitly listed, it will still be upgraded to HTTPS.

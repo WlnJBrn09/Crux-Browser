@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -235,7 +235,7 @@ void BraveVpnAPIRequest::GetSubscriberCredentialV12(
   dict.Set("brave-vpn-premium-monthly-pass", skus_credential);
   std::string request_body = CreateJSONRequestBody(dict);
   OAuthRequest(base_url, "POST", request_body, std::move(internal_callback),
-               {{"Crux-Payments-Environment", environment}});
+               {{"Brave-Payments-Environment", environment}});
 }
 
 void BraveVpnAPIRequest::CreateSupportTicket(

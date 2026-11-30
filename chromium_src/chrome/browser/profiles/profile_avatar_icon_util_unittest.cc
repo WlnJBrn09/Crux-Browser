@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -37,13 +37,13 @@ TEST(ProfileUtilTest, BraveAvatarIconChoices) {
       profiles::kBraveDefaultAvatarIconsCount;
   const size_t actual_selectable_avatar_count = avatars.size();
 
-  // Avatars are Crux's, not Chromium's
+  // Avatars are Brave's, not Chromium's
   EXPECT_EQ(actual_selectable_avatar_count,
       expected_selectable_avatar_count);
 }
 
 TEST(ProfileUtilTest, RandomIconNeverFirstIcon) {
-  // Test that for Crux, a call to get a random
+  // Test that for Brave, a call to get a random
   // avatar icon will *never* get the placeholder icon.
 
   // Unfortunately this uses an implementation detail that may change,
@@ -83,7 +83,7 @@ class ProfileAvatarSelectorTest : public testing::Test {
 
 TEST_F(ProfileAvatarSelectorTest, ProfileAvatarSelectorPlaceholder) {
   // Test that the default avatar presented to the user in the profile
-  // customiztion UI is Crux's.
+  // customiztion UI is Brave's.
   base::ListValue avatars =
       profiles::GetIconsAndLabelsForProfileAvatarSelector(profile()->GetPath());
   ASSERT_FALSE(avatars.empty());

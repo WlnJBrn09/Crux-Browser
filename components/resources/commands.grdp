@@ -356,31 +356,31 @@
     Toggle Leo AI
   </message>
   <message name="IDS_IDC_SHOW_BRAVE_WALLET_PANEL">
-    Show Crux Wallet panel
+    Show Brave Wallet panel
   </message>
   <message name="IDS_IDC_CLOSE_BRAVE_WALLET_PANEL">
-    Close Crux Wallet panel
+    Close Brave Wallet panel
   </message>
   <message name="IDS_IDC_SHOW_BRAVE_VPN_PANEL">
-    Show Crux VPN panel
+    Show Brave VPN panel
   </message>
   <message name="IDS_IDC_TOGGLE_BRAVE_VPN_TOOLBAR_BUTTON">
-    Toggle Crux VPN toolbar button
+    Toggle Brave VPN toolbar button
   </message>
   <message name="IDS_IDC_TOGGLE_BRAVE_VPN_TRAY_ICON">
-    Toggle Crux VPN tray icon
+    Toggle Brave VPN tray icon
   </message>
   <message name="IDS_IDC_SEND_BRAVE_VPN_FEEDBACK">
-    Send Crux VPN feedback
+    Send Brave VPN feedback
   </message>
   <message name="IDS_IDC_ABOUT_BRAVE_VPN">
-    About Crux VPN
+    About Brave VPN
   </message>
   <message name="IDS_IDC_MANAGE_BRAVE_VPN_PLAN">
-    Manage Crux VPN plan
+    Manage Brave VPN plan
   </message>
   <message name="IDS_IDC_TOGGLE_BRAVE_VPN">
-    Toggle Crux VPN
+    Toggle Brave VPN
   </message>
   <message name="IDS_IDC_TOGGLE_TAB_MUTE">
     Toggle tab mute
@@ -401,7 +401,7 @@
     Toggle Playlist side panel
   </message>
   <message name="IDS_IDC_TOGGLE_BRAVE_NEWS_SIDE_PANEL">
-    Toggle Crux News side panel
+    Toggle Brave News side panel
   </message>
   <message name="IDS_IDC_TOGGLE_VERTICAL_TABS">
     Toggle vertical tabs
@@ -410,13 +410,13 @@
     Toggle vertical tabs window title
   </message>
   <message name="IDS_IDC_CONFIGURE_BRAVE_NEWS">
-    Configure Crux News
+    Configure Brave News
   </message>
   <message name="IDS_IDC_CONFIGURE_SHORTCUTS">
     Configure shortcuts
   </message>
   <message name="IDS_IDC_SHOW_BRAVE_TALK">
-    Show Crux Talk
+    Show Brave Talk
   </message>
   <message name="IDS_IDC_EXPORT_ALL_BOOKMARKS">
     Export all bookmarks

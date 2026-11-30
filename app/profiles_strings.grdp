@@ -607,7 +607,7 @@
 
   <if expr="not is_android">
 
-    <!-- Feature Showcase - Crux Password Manager -->
+    <!-- Feature Showcase - Brave Password Manager -->
     <message name="IDS_FEATURE_SHOWCASE_PASSWORD_MANAGER_NO_THANKS" desc="Label for the 'No thanks' button to not pin the Password Manager to toolbar.">
       No thanks
     </message>

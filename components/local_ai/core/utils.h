@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,7 +21,7 @@ namespace local_ai {
 
 enum class OnDeviceSpeechModel;
 
-// Whether Crux's feature and the Local AI master switch both allow on-device
+// Whether Brave's feature and the Local AI master switch both allow on-device
 // speech recognition. A null `local_state` reads as the switch's default, on.
 bool CanOfferOnDeviceSpeech(const PrefService* local_state);
 

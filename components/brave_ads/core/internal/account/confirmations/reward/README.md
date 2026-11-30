@@ -1,6 +1,6 @@
-# Crux Rewards User Confirmation Token Payload
+# Brave Rewards User Confirmation Token Payload
 
-Return to [Crux Rewards user confirmation token redemption](../../utility/redeem_confirmation/reward/README.md).
+Return to [Brave Rewards user confirmation token redemption](../../utility/redeem_confirmation/reward/README.md).
 
 Included when redeeming an anonymous confirmation token:
 

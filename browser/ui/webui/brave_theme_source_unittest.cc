@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -63,7 +63,7 @@ class BraveThemeSourceTest : public testing::Test {
 };
 
 #if !BUILDFLAG(IS_ANDROID)
-// Crux loads the ThemeSource in the system profile, which has no
+// Brave loads the ThemeSource in the system profile, which has no
 // ThemeService, so colors.css is served empty there instead of crashing.
 TEST_F(BraveThemeSourceTest, SystemProfileServesNoColorsCss) {
   Profile* system_profile = profile_manager_->CreateSystemProfile();

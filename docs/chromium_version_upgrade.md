@@ -34,7 +34,7 @@ update.
 | `Update patches`            | Regerated versions of all patches that applied cleanly.                                                                     |
 | `Updated strings`           | Translation strings may have had updates once regenerated under the new Chromium tag.                                       |
 
-There may be many other changes necessary to get Crux to build with the tag
+There may be many other changes necessary to get Brave to build with the tag
 being picked, but these four changes are a common idiom when doing doing a
 version bump.
 

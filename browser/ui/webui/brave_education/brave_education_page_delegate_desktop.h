@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -16,7 +16,7 @@ class BrowserWindowInterface;
 
 namespace brave_education {
 
-// Handles browser-level requests from the Crux Education WebUI.
+// Handles browser-level requests from the Brave Education WebUI.
 class BraveEducationPageDelegateDesktop
     : public BraveBrowserCommandHandler::Delegate {
  public:

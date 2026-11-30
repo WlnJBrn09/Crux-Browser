@@ -529,14 +529,14 @@ invasive changes, document the trade-off and accept the XML replacement.
 
 <a id="AND-027"></a>
 
-## ✅ Crux Resources Go in `brave-res`, Not Upstream Folders
+## ✅ Brave Resources Go in `brave-res`, Not Upstream Folders
 
-**Crux-specific Android resources (drawables, layouts, etc.) should be placed
+**Brave-specific Android resources (drawables, layouts, etc.) should be placed
 in a dedicated `brave-res` folder, not copied into upstream Chromium resource
 directories.** The upstream resource directories should only be used when
-intentionally overriding an existing upstream resource. Adding new Crux-only
+intentionally overriding an existing upstream resource. Adding new Brave-only
 resources to upstream folders creates confusion about whether a resource is a
-Crux addition or an upstream override.
+Brave addition or an upstream override.
 
 ---
 
@@ -558,7 +558,7 @@ across the codebase.
 
 **Remove Android version checks for API levels below the app's minimum SDK
 version.** Dead code checking for Lollipop (API 21) or Marshmallow (API 23)
-should be cleaned up since Crux's minimum SDK is higher.
+should be cleaned up since Brave's minimum SDK is higher.
 
 ---
 
@@ -577,7 +577,7 @@ have no upstream anchor that might change.
 
 ## ✅ Patches Are Acceptable for Anonymous Inner Classes
 
-**When the Crux override system cannot handle anonymous inner classes in
+**When the Brave override system cannot handle anonymous inner classes in
 upstream Chromium Java code, a `.patch` file is the accepted fallback.**
 Document the reason in the PR and link to the tracking issue for better override
 support.
@@ -612,8 +612,8 @@ with the Dynamic Colors flag both enabled and disabled.
 ## ❌ Don't Modify Upstream String Resource Files
 
 **Never modify upstream Chromium string resource files (e.g.,
-`chrome_strings.grd`, upstream `strings.xml`).** Add Crux-specific strings to
-`android_brave_strings.grd` or the appropriate Crux-owned resource file
+`chrome_strings.grd`, upstream `strings.xml`).** Add Brave-specific strings to
+`android_brave_strings.grd` or the appropriate Brave-owned resource file
 instead. Modifying upstream files creates patch conflicts during Chromium
 upgrades.
 
@@ -623,7 +623,7 @@ upgrades.
 
 ## ✅ Match Upstream Nullability Annotations in Overridden Methods
 
-**When overriding upstream methods in Crux Java code, match the upstream
+**When overriding upstream methods in Brave Java code, match the upstream
 nullability annotations (e.g., `@NullUnmarked`, `@Nullable`, `@NonNull`).**
 Mismatched annotations cause NullAway build failures and prevent merging.
 
@@ -972,7 +972,7 @@ public class TabInfo {
 }
 
 // At call sites, add comments for clarity:
-new TabInfo(/* title= */ "Home", /* url= */ "https://crux.browser");
+new TabInfo(/* title= */ "Home", /* url= */ "https://brave.com");
 ```
 
 ---
@@ -1149,9 +1149,9 @@ styled `Button`, `BottomSheetDialogFragment` over hand-rolled sheets,
 `MaterialAlertDialogBuilder` over custom modal views, `Snackbar`, `Chip`,
 `TextInputLayout`, `MaterialCardView`.
 
-**NEVER flag a Crux subclass of a Material component as a custom
+**NEVER flag a Brave subclass of a Material component as a custom
 reimplementation.** A class like `BraveSettingsSwitch extends MaterialSwitch` is
-how Crux adds theming or telemetry on top of Material. If a Crux subclass
+how Brave adds theming or telemetry on top of Material. If a Brave subclass
 exists in the module, callers should use it instead of the raw Material class.
 
 **Flag as `nit:` only. NEVER make this a blocker.** Ask why Material wasn't
@@ -1169,7 +1169,7 @@ just the file in the diff).
 **Default: put new feature-specific Java files in the feature's Android
 directory, not the legacy Android Java tree.** In Chromium, prefer
 `chrome/browser/<feature>/android/` over the deprecated
-`chrome/android/java/src/org/chromium/chrome/browser/...` layout. In Crux, use
+`chrome/android/java/src/org/chromium/chrome/browser/...` layout. In Brave, use
 `browser/<feature>/android/` rather than
 `android/java/org/chromium/chrome/browser/...` (paths relative to `brave-core`).
 This keeps Android code with the feature it implements.
@@ -1225,7 +1225,7 @@ code that feature-local Android code can depend on. **NEVER flag
 home for feature-specific Java files.
 
 **Exception: NEVER flag new files that subclass upstream classes in deprecated
-locations for using the corresponding deprecated Crux location.** For example,
+locations for using the corresponding deprecated Brave location.** For example,
 `android/java/org/chromium/chrome/browser/app/bookmarks/BraveBookmarkActivity.java`
 extends upstream `BookmarkActivity` in
 `chrome/android/java/src/org/chromium/chrome/browser/app/bookmarks/`.

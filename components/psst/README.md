@@ -19,7 +19,7 @@ https://docs.google.com/document/d/1ccnBWBV_KkknZpZYxcOXTwtfIiaSzeLS5dMd08N2pbs/
 4. If the user is not signed in, we just break the flow.
 5. To inform the user that the PSST feature is available for a given website, we
    display an infobar:
-   `Crux can help you optimize this site's privacy settings. Would you like to review Crux's suggestions?`
+   `Brave can help you optimize this site's privacy settings. Would you like to review Brave's suggestions?`
 6. If the user accepts the infobar prompt, we pass the list of URLs further and
    display a consent modal dialog. In this dialog, the user can choose their
    preferred privacy settings and track the progress of the operation.

@@ -1,7 +1,7 @@
 ---
 name: plaster-from-patch
 description:
-  "Create a Plaster (`rewrite/*.yaml`) config for an existing Crux-core
+  "Create a Plaster (`rewrite/*.yaml`) config for an existing Brave-core
   Chromium `.patch`, authoring an intent-conveying regex match per the Plaster
   Dos and Don'ts, then verifying it by running `plaster.py apply` and diffing
   the regenerated patch against the original. Does not modify sources or create
@@ -19,7 +19,7 @@ allowed-tools:
 # Plaster From Patch
 
 Create a 🩹 Plaster config for a patch the user has already written. The user
-made a normal Crux-core change the usual way — edited an upstream source under
+made a normal Brave-core change the usual way — edited an upstream source under
 `src/`, then ran `pnpm run update_patches` to generate
 `patches/<dashed-path>.patch` — and now wants the equivalent
 `rewrite/<path>.yaml` so the change is expressed as a robust regex substitution
@@ -154,7 +154,7 @@ commas. If the enum value is serialized/persisted, key positions are not free �
 handle case by case.
 
 ```yaml
-- description: 'Append Crux entries before kMaxValue'
+- description: 'Append Brave entries before kMaxValue'
   re_pattern: '(enum class RequestType \{.+?,)(\s+)kMaxValue = \w+'
   re_flags: [DOTALL]
   replace: |-
@@ -186,7 +186,7 @@ after instantiation** (they get passed onward, so extend before any use). One
 substitution per array — don't bundle. Scope the match to the specific target.
 
 ```yaml
-- description: 'Append Crux sources to component("foo")'
+- description: 'Append Brave sources to component("foo")'
   re_pattern: '(component\("foo"\).*?sources\s*=\s*\[.*?\])'
   re_flags: [DOTALL]
   replace: '\1\n  sources += brave_foo_sources'

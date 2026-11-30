@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -62,7 +62,7 @@ std::unique_ptr<views::Border> CreateOutlineBorder(
 BraveInfoBarContainerView::BraveInfoBarContainerView(
     infobars::InfoBarContainer::Delegate* delegate)
     : InfoBarContainerView(delegate) {
-  // Crux draws the infobar/page boundary itself (see UpdateBorder()), so
+  // Brave draws the infobar/page boundary itself (see UpdateBorder()), so
   // upstream's heavy drop shadow stays hidden for the view's lifetime.
   CHECK(content_shadow_);
   content_shadow_->SetVisible(false);

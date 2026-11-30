@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -19,9 +19,9 @@
 
 namespace misc_metrics {
 
-inline constexpr char kDefaultBrowserHistogramName[] = "Crux.Core.IsDefault";
+inline constexpr char kDefaultBrowserHistogramName[] = "Brave.Core.IsDefault";
 inline constexpr char kDefaultBrowserDailyHistogramName[] =
-    "Crux.Core.IsDefaultDaily.2";
+    "Brave.Core.IsDefaultDaily.2";
 
 // Periodically checks if the browser is the default browser and reports the
 // relevant metrics via P3A.

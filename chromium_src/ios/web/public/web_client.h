@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -21,11 +21,11 @@ class WebState;
 // `ShouldBlockJavaScript`, `GetUserAgentForRequest`,
 // `ShouldBlockUniversalLinks` and `IsGlobalPrivacyControlEnabled` will be
 // called from BraveCRWWKNavigationHandler
-// to allow us to implement a Crux specific features during web navigation
+// to allow us to implement a Brave specific features during web navigation
 //
 // `DidResetConfiguration` will be called from
 // `BraveWKWebViewConfigurationProvider` to allow us to do some post-reset setup
-// for Crux-specific configuration updates. This additional method will be
+// for Brave-specific configuration updates. This additional method will be
 // removed in the future
 //
 // `UseProfileWebViewConfigurationEnabled` returns whether or not web views

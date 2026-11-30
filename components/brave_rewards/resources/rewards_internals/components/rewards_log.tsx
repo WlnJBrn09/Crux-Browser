@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -122,15 +122,15 @@ export function RewardsLog() {
         onClose={() => setShowVerboseDialog(false)}
         backdropClickCloses={false}
       >
-        <div slot='title'>Crux Rewards Verbose Logging</div>
+        <div slot='title'>Brave Rewards Verbose Logging</div>
         <div className='verbose-logging-info'>
           <Icon name='warning-triangle-filled' />
           <div>
-            Enables detailed logging of Crux Rewards system events to a log
+            Enables detailed logging of Brave Rewards system events to a log
             file stored on your device. Please note that this log file could
             include information such as browsing history and credentials such as
             passwords and access tokens depending on your activity. Please do
-            not share it unless asked to by Crux staff.
+            not share it unless asked to by Brave staff.
           </div>
         </div>
         <div slot='actions'>

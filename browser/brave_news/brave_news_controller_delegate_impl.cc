@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -27,7 +27,7 @@ BraveNewsControllerDelegateImpl::BraveNewsControllerDelegateImpl(
 BraveNewsControllerDelegateImpl::~BraveNewsControllerDelegateImpl() = default;
 
 void BraveNewsControllerDelegateImpl::OpenSettings() {
-  // The New Tab Page shows the Crux News customize modal when opened with this
+  // The New Tab Page shows the Brave News customize modal when opened with this
   // query param (see the `openSettings` handling in the New Tab Page).
   NavigateParams params(
       &profile_.get(),
@@ -38,8 +38,8 @@ void BraveNewsControllerDelegateImpl::OpenSettings() {
 }
 
 void BraveNewsControllerDelegateImpl::CloseUI() {
-  // Close the side panel hosting the Crux News sidebar. The close button is
-  // only shown in the sidebar, so the active side panel is Crux News.
+  // Close the side panel hosting the Brave News sidebar. The close button is
+  // only shown in the sidebar, so the active side panel is Brave News.
   auto* collection = ProfileBrowserCollection::GetForProfile(&profile_.get());
   if (!collection) {
     return;

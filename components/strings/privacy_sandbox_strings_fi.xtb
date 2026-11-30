@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <!DOCTYPE translationbundle>
 <translationbundle lang="fi">
-<translation id="5725339460980108526">Kun olet incognito-tilassa, Crux estää sivustoja käyttämästä kolmannen osapuolen evästeitä</translation>
+<translation id="4944183080901003105">Kun olet incognito-tilassa, Crux estää sivustoja käyttämästä kolmannen osapuolen evästeitä</translation>
 <translation id="1365023215312302966">Sivustot voivat käyttää kolmannen osapuolen evästeitä personoidakseen sisältöä ja mainoksia sekä saadakseen tietoa toiminnoistasi muilla sivustoilla</translation>
 <translation id="7271018957317922139">Kun olet incognito-tilassa, sivustot eivät voi käyttää kolmannen osapuolen evästeitä. Jos näihin evästeisiin luottava sivusto ei toimi, voit <ph name="BEGIN_LINK"/>kokeilla antaa sille väliaikaisen pääsyn kolmannen osapuolen evästeisiin<ph name="END_LINK"/>.</translation>
 <translation id="2004697686368036666">Joidenkin sivustojen ominaisuudet eivät välttämättä toimi</translation>

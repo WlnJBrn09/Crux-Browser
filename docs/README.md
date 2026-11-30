@@ -1,6 +1,6 @@
-# Crux docs
+# Brave docs
 
-This directory contains documentation for the Crux Browser. For additional
+This directory contains documentation for the Brave Browser. For additional
 resources outside this repository, go to:
 
 - [brave-browser/wiki](https://github.com/brave/brave-browser/wiki)
@@ -28,7 +28,7 @@ resources outside this repository, go to:
 
 - [Premium Account Privacy](premium_account_privacy.md) - How blind tokens
   decouple payment identity from service usage.
-- [Cryptographic Features](cryptography.md) - Cryptographic features in Crux
+- [Cryptographic Features](cryptography.md) - Cryptographic features in Brave
   beyond standard Chromium encryption.
 
 ### General Development
@@ -41,11 +41,11 @@ resources outside this repository, go to:
   in our code base.
 - [Rust notes](rust.md) - General recommendations on integrating rust code into
   `brave-core`
-- [Adapting Chromium tests to the Crux Codebase](adapting_chromium_tests.md) -
+- [Adapting Chromium tests to the Brave Codebase](adapting_chromium_tests.md) -
   Suggestions on how to make chromium test work on our test targets.
 - [Ship a File to All Clients](ship_a_file_to_all_clients.md) - How to ship a
   file to all clients via component updater.
-- [Crux Variations (Griffin)](griffin.md) - Crux's feature rollout and
+- [Brave Variations (Griffin)](griffin.md) - Brave's feature rollout and
   experimentation service, including best practices for staged rollouts.
 - [Git Configuration](git_configuration.md) - General recommendations for
   setting up and optimizing your Git environment.

@@ -1,7 +1,7 @@
 #!/bin/bash
 # This postinstall script is run on macOS pkg installers
 
-# Extract a referral / promo code from the installer path of the format /dir/path/Setup-Crux-Anything-xxx001.pkg
+# Extract a referral / promo code from the installer path of the format /dir/path/Setup-Brave-Anything-xxx001.pkg
 # where the promo code would be xxx001
 installerPath=$1
 installationPath=$2

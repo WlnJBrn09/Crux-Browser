@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -90,7 +90,7 @@ class BraveNetErrorTabHelperBrowserTest : public PlatformBrowserTest {
   raw_ptr<CountingDnsProbeService> probe_service_ = nullptr;
 };
 
-// Crux's NetErrorTabHelper is a no-op (see
+// Brave's NetErrorTabHelper is a no-op (see
 // chromium_src/chrome/browser/net/net_error_tab_helper.cc), so no DNS probes
 // are sent (brave-browser#14219), even with the pref that upstream requires for
 // probes turned on.

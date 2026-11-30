@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -30,7 +30,7 @@ namespace brave_new_tab_page_refresh {
 
 #if BUILDFLAG(ENABLE_BRAVE_VPN)
 
-// Provides a simplified interface for accessing the Crux VPN service API from
+// Provides a simplified interface for accessing the Brave VPN service API from
 // the new tab page. This adapter is primarily used to avoid preprocessor
 // branching in `NewTabPageHandler`.
 class VPNFacade {
@@ -57,7 +57,7 @@ class VPNFacade {
 
 #else
 
-// Provides a no-op implementation for when the Crux VPN API does not exist.
+// Provides a no-op implementation for when the Brave VPN API does not exist.
 class VPNFacade {
  public:
   VPNFacade() = default;

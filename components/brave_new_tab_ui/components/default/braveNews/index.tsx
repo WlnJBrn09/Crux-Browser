@@ -1,4 +1,4 @@
-// Copyright (c) 2020 The Crux Authors. All rights reserved.
+// Copyright (c) 2020 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -16,7 +16,7 @@ import * as BraveNewsElement from './default'
 const Content = React.lazy(() => import('./content'))
 const FeedV2 = React.lazy(() => import('../../../../brave_news/browser/resources/Page'))
 
-// When FeedV2 is enabled, immediately start loading the Crux News chunk,
+// When FeedV2 is enabled, immediately start loading the Brave News chunk,
 // rather than waiting for the parent component to render.
 if (defaultState.featureFlagBraveNewsFeedV2Enabled) {
   import('../../../../brave_news/browser/resources/Page')
@@ -76,7 +76,7 @@ export default function BraveNewsSection(props: Props) {
         // be sent by the content component when the content is first interacted
         // with.
         const shouldMarkInteraction = !props.isPrompting
-        console.debug('Crux News: section is in position that requires requesting data load')
+        console.debug('Brave News: section is in position that requires requesting data load')
         dispatch(TodayActions.refresh({ isFirstInteraction: shouldMarkInteraction }))
         hasRequestedLoad.current = true
       }

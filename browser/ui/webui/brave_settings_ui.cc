@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -274,7 +274,7 @@ void BraveSettingsUI::AddResources(content::WebUIDataSource* html_source,
 #endif
 
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
-  // Sponsored Ads is tied to Crux Rewards, which is compiled out of Crux
+  // Sponsored Ads is tied to Brave Rewards, which is compiled out of Brave
   // Origin branded builds, so the setting is never available there.
   html_source->AddBoolean("isSponsoredAdsAllowed", false);
 #else

@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -96,29 +96,29 @@ class BraveRewardsNetworkAuditTest : public InProcessBrowserTest {
         net_log_path_, audit_results_path_,
         /*extra_allowed_prefixes=*/
         {
-            // Crux Rewards production.
+            // Brave Rewards production.
             "https://api.rewards.brave.com/v1/cards",
             "https://api.rewards.brave.com/v1/parameters",
             "https://rewards.brave.com/publishers/prefix-list",
             "https://grant.rewards.brave.com/v1/promotions",
 
-            // Crux Rewards staging & dev.
-            "https://api.rewards.crux.browser/v1/cards",
-            "https://api.rewards.crux.browser/v1/parameters",
-            "https://rewards-stg.crux.browser/publishers/prefix-list",
-            "https://grant.rewards.crux.browser/v1/promotions",
+            // Brave Rewards staging & dev.
+            "https://api.rewards.bravesoftware.com/v1/cards",
+            "https://api.rewards.bravesoftware.com/v1/parameters",
+            "https://rewards-stg.bravesoftware.com/publishers/prefix-list",
+            "https://grant.rewards.bravesoftware.com/v1/promotions",
 
-            // Crux Ads production.
+            // Brave Ads production.
             "https://geo.ads.brave.com/v1/getstate",
             "https://ohttp.ads.brave.com/v1/ohttp/gateway",
             "https://static.ads.brave.com/v9/catalog",
             "https://static.ads.brave.com/v1/ohttp/hpkekeyconfig",
 
-            // Crux Ads staging.
-            "https://geo.ads.crux.browser/v1/getstate",
-            "https://ohttp.ads.crux.browser/v1/ohttp/gateway",
-            "https://static.ads.crux.browser/v9/catalog",
-            "https://static.ads.crux.browser/v1/ohttp/hpkekeyconfig",
+            // Brave Ads staging.
+            "https://geo.ads.bravesoftware.com/v1/getstate",
+            "https://ohttp.ads.bravesoftware.com/v1/ohttp/gateway",
+            "https://static.ads.bravesoftware.com/v9/catalog",
+            "https://static.ads.bravesoftware.com/v1/ohttp/hpkekeyconfig",
         });
   }
 
@@ -139,7 +139,7 @@ class BraveRewardsNetworkAuditTest : public InProcessBrowserTest {
 };
 
 IN_PROC_BROWSER_TEST_F(BraveRewardsNetworkAuditTest, BasicTests) {
-  // Load brave://rewards and enable Crux Rewards.
+  // Load brave://rewards and enable Brave Rewards.
   ASSERT_TRUE(ui_test_utils::NavigateToURL(browser(), GURL("brave://rewards")));
   ASSERT_TRUE(EnableBraveRewards());
   WaitForTimeout(kMaxTimeoutPerLoadedURL);

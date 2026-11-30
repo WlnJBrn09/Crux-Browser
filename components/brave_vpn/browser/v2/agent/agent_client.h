@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -90,7 +90,7 @@ class AgentClient {
     // Sessions keep being established and then lost again almost immediately,
     // likely an agent crashes on startup. Retryable.
     kAgentUnstable,
-    // The agent repeatedly could not determine whether this browser is Crux,
+    // The agent repeatedly could not determine whether this browser is Brave,
     // or had no usable capture of this process. Could be transient - an image
     // replaced mid-update, a rotated signing cert, an expired capture - so only
     // a run of them is worth reporting. Retryable.

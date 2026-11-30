@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -7,7 +7,7 @@
 // kHistoryEmbeddings is enabled, so GetForProfile returns a non-null
 // service. This allows PageContentAnnotationsService to construct,
 // enabling the upstream page content extraction pipeline. The service
-// itself is safe to use because Crux blocks remote fetching via
+// itself is safe to use because Brave blocks remote fetching via
 // IsUserPermittedToFetchFromRemoteOptimizationGuide returning false.
 
 #include "brave/components/local_ai/buildflags/buildflags.h"

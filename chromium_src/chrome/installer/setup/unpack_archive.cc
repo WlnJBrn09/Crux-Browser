@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -42,7 +42,7 @@
 namespace installer {
 
 // Upstream's entry point, renamed by the #define below so that it does not
-// clash with Crux's version. Nothing calls it, but keeping it compiled gives
+// clash with Brave's version. Nothing calls it, but keeping it compiled gives
 // upstream's file-local helpers a user.
 base::expected<void, InstallStatus> UnpackChromeArchive_ChromiumImpl(
     const base::FilePath& unpack_path,
@@ -107,7 +107,7 @@ base::expected<void, InstallStatus> ApplyChromeArchivePatch(
   return base::ok();
 }
 
-// Crux's version of upstream's UnpackChromeArchiveImpl(), with the handling
+// Brave's version of upstream's UnpackChromeArchiveImpl(), with the handling
 // of differential archives restored.
 base::expected<void, InstallStatus> BraveUnpackChromeArchiveImpl(
     const base::FilePath& unpack_path,
@@ -172,7 +172,7 @@ base::expected<void, InstallStatus> BraveUnpackChromeArchiveImpl(
       // --install-archive was given: uncompress then unpack.
       installer_state.SetStage(UNCOMPRESSING);
 
-      VLOG(1) << "Installing Crux from compressed archive " << install_archive;
+      VLOG(1) << "Installing Brave from compressed archive " << install_archive;
       if (Unpack(UnPackConsumer::COMPRESSED_CHROME_ARCHIVE, install_archive,
                  unpack_path, &uncompressed_archive) != UNPACK_NO_ERROR) {
         return base::unexpected(UNCOMPRESSION_FAILED);
@@ -221,7 +221,7 @@ base::expected<void, InstallStatus> BraveUnpackChromeArchiveImpl(
   }
 
   if (uncompressed_archive.empty()) {
-    LOG(ERROR) << "Cannot install Crux without an uncompressed archive.";
+    LOG(ERROR) << "Cannot install Brave without an uncompressed archive.";
     return base::unexpected(INVALID_ARCHIVE);
   }
 

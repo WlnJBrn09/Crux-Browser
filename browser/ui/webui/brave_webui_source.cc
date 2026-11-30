@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -32,7 +32,7 @@ content::WebUIDataSource* CreateWebUIDataSource(
   content::WebUIDataSource* source = content::WebUIDataSource::CreateAndAdd(
       Profile::FromWebUI(web_ui), std::string(name));
 
-  // Create a trusted-types policy - note: Crux's default trusted types are
+  // Create a trusted-types policy - note: Brave's default trusted types are
   // applied in OverrideContentSecurityPolicy, so this is empty to clear the
   // trusted-types policies from upstream we don't need.
   source->OverrideContentSecurityPolicy(

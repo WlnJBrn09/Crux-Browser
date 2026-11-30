@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -94,7 +94,7 @@ AdBlockOnlyModePolicies AdBlockOnlyModePolicyManager::GetPoliciesImpl() const {
   // Do not block third-party cookies.
   policies.emplace(policy::key::kBlockThirdPartyCookies, base::Value(false));
 
-  // Disable Crux Fingerprinting protection.
+  // Disable Brave Fingerprinting protection.
   policies.emplace(policy::key::kDefaultBraveFingerprintingV2Setting,
                    base::Value(CONTENT_SETTING_ALLOW));
 
@@ -124,11 +124,11 @@ AdBlockOnlyModePolicies AdBlockOnlyModePolicyManager::GetPoliciesImpl() const {
   // Disable URL debouncing.
   policies.emplace(policy::key::kBraveDebouncingEnabled, base::Value(false));
 
-  // Disable Crux Tracking Query Parameters Filtering.
+  // Disable Brave Tracking Query Parameters Filtering.
   policies.emplace(policy::key::kBraveTrackingQueryParametersFilteringEnabled,
                    base::Value(false));
 
-  // Disable Crux Global Privacy Control.
+  // Disable Brave Global Privacy Control.
   policies.emplace(policy::key::kBraveGlobalPrivacyControlEnabled,
                    base::Value(false));
 

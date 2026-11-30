@@ -32,7 +32,7 @@
 "AGMpus" = "Konfiguracija prečaca";
 
 /* (No Comment) */
-"bUHTuL" = "Pitajte Crux";
+"bUHTuL" = "Pitajte Brave";
 
 /* (No Comment) */
 "bUXzTx" = "Vrsta statistike";
@@ -47,16 +47,16 @@
 "e13lS3-0W40Cl" = "Možete li potvrditi jeste li htjeli „Nova kartica”?";
 
 /* (No Comment) */
-"e13lS3-bUHTuL" = "Možete li potvrditi jeste li htjeli 'Pitaj Crux'?";
+"e13lS3-bUHTuL" = "Možete li potvrditi jeste li htjeli 'Pitaj Brave'?";
 
 /* (No Comment) */
 "e13lS3-crhbMy" = "Možete li potvrditi jeste li htjeli „Knjižne oznake”?";
 
 /* (No Comment) */
-"e13lS3-FGO5qW" = "Možete li potvrditi jeste li htjeli „Popis za reprodukciju preglednika Crux”?";
+"e13lS3-FGO5qW" = "Možete li potvrditi jeste li htjeli „Popis za reprodukciju preglednika Brave”?";
 
 /* (No Comment) */
-"e13lS3-jXiFQY" = "Možete li potvrditi jeste li htjeli „Novčanik Crux”?";
+"e13lS3-jXiFQY" = "Možete li potvrditi jeste li htjeli „Novčanik Brave”?";
 
 /* (No Comment) */
 "e13lS3-nthxSL" = "Možete li potvrditi jeste li htjeli „Preuzimanja”?";
@@ -77,7 +77,7 @@
 "e13lS3-vs094F" = "Možete li potvrditi jeste li htjeli „Nova privatna kartica”?";
 
 /* (No Comment) */
-"e13lS3-XCyA8c" = "Možete li potvrditi jeste li htjeli „Novosti Crux”?";
+"e13lS3-XCyA8c" = "Možete li potvrditi jeste li htjeli „Novosti Brave”?";
 
 /* (No Comment) */
 "e13lS3-Y7TWy8" = "Možete li potvrditi jeste li htjeli „Pretraživanje”?";
@@ -89,16 +89,16 @@
 "EvESs0-0W40Cl" = "Možete li potvrditi jeste li htjeli „Nova kartica”?";
 
 /* (No Comment) */
-"EvESs0-bUHTuL" = "Možete li potvrditi jeste li htjeli 'Pitaj Crux'?";
+"EvESs0-bUHTuL" = "Možete li potvrditi jeste li htjeli 'Pitaj Brave'?";
 
 /* (No Comment) */
 "EvESs0-crhbMy" = "Možete li potvrditi jeste li htjeli „Knjižne oznake”?";
 
 /* (No Comment) */
-"EvESs0-FGO5qW" = "Možete li potvrditi jeste li htjeli „Popis za reprodukciju preglednika Crux”?";
+"EvESs0-FGO5qW" = "Možete li potvrditi jeste li htjeli „Popis za reprodukciju preglednika Brave”?";
 
 /* (No Comment) */
-"EvESs0-jXiFQY" = "Možete li potvrditi jeste li htjeli „Novčanik Crux”?";
+"EvESs0-jXiFQY" = "Možete li potvrditi jeste li htjeli „Novčanik Brave”?";
 
 /* (No Comment) */
 "EvESs0-nthxSL" = "Možete li potvrditi jeste li htjeli „Preuzimanja”?";
@@ -119,13 +119,13 @@
 "EvESs0-vs094F" = "Možete li potvrditi jeste li htjeli „Nova privatna kartica”?";
 
 /* (No Comment) */
-"EvESs0-XCyA8c" = "Možete li potvrditi jeste li htjeli „Novosti Crux”?";
+"EvESs0-XCyA8c" = "Možete li potvrditi jeste li htjeli „Novosti Brave”?";
 
 /* (No Comment) */
 "EvESs0-Y7TWy8" = "Možete li potvrditi jeste li htjeli „Pretraživanje”?";
 
 /* (No Comment) */
-"FGO5qW" = "Popis za reprodukciju Crux";
+"FGO5qW" = "Popis za reprodukciju Brave";
 
 /* (No Comment) */
 "gpCwrM" = "Konfiguracija statistike";
@@ -140,22 +140,22 @@
 "joEZJM" = "#2";
 
 /* (No Comment) */
-"jXiFQY" = "Novčanik Crux";
+"jXiFQY" = "Novčanik Brave";
 
 /* (No Comment) */
 "L1fziM-0W40Cl" = "Sljedeći broj mogućnosti: ${count} podudara se s „Nova kartica”.";
 
 /* (No Comment) */
-"L1fziM-bUHTuL" = "Sljedeći broj mogućnosti: ${count} podudara se s 'Pitaj Crux'.";
+"L1fziM-bUHTuL" = "Sljedeći broj mogućnosti: ${count} podudara se s 'Pitaj Brave'.";
 
 /* (No Comment) */
 "L1fziM-crhbMy" = "Sljedeći broj mogućnosti: ${count} podudara se s „Knjižne oznake”.";
 
 /* (No Comment) */
-"L1fziM-FGO5qW" = "Sljedeći broj mogućnosti: ${count} podudara se s „Popis za reprodukciju preglednika Crux”.";
+"L1fziM-FGO5qW" = "Sljedeći broj mogućnosti: ${count} podudara se s „Popis za reprodukciju preglednika Brave”.";
 
 /* (No Comment) */
-"L1fziM-jXiFQY" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novčanik Crux”.";
+"L1fziM-jXiFQY" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novčanik Brave”.";
 
 /* (No Comment) */
 "L1fziM-nthxSL" = "Sljedeći broj mogućnosti: ${count} podudara se s „Preuzimanja”.";
@@ -176,7 +176,7 @@
 "L1fziM-vs094F" = "Sljedeći broj mogućnosti: ${count} podudara se s „Nova privatna kartica”.";
 
 /* (No Comment) */
-"L1fziM-XCyA8c" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novosti Crux”.";
+"L1fziM-XCyA8c" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novosti Brave”.";
 
 /* (No Comment) */
 "L1fziM-Y7TWy8" = "Sljedeći broj mogućnosti: ${count} podudara se s „Pretraživanje”.";
@@ -197,16 +197,16 @@
 "r2EI05-0W40Cl" = "Možete li potvrditi jeste li htjeli „Nova kartica”?";
 
 /* (No Comment) */
-"r2EI05-bUHTuL" = "Možete li potvrditi jeste li htjeli 'Pitaj Crux'?";
+"r2EI05-bUHTuL" = "Možete li potvrditi jeste li htjeli 'Pitaj Brave'?";
 
 /* (No Comment) */
 "r2EI05-crhbMy" = "Možete li potvrditi jeste li htjeli „Knjižne oznake”?";
 
 /* (No Comment) */
-"r2EI05-FGO5qW" = "Možete li potvrditi jeste li htjeli „Popis za reprodukciju preglednika Crux”?";
+"r2EI05-FGO5qW" = "Možete li potvrditi jeste li htjeli „Popis za reprodukciju preglednika Brave”?";
 
 /* (No Comment) */
-"r2EI05-jXiFQY" = "Možete li potvrditi jeste li htjeli „Novčanik Crux”?";
+"r2EI05-jXiFQY" = "Možete li potvrditi jeste li htjeli „Novčanik Brave”?";
 
 /* (No Comment) */
 "r2EI05-nthxSL" = "Možete li potvrditi jeste li htjeli „Preuzimanja”?";
@@ -227,7 +227,7 @@
 "r2EI05-vs094F" = "Možete li potvrditi jeste li htjeli „Nova privatna kartica”?";
 
 /* (No Comment) */
-"r2EI05-XCyA8c" = "Možete li potvrditi jeste li htjeli „Novosti Crux”?";
+"r2EI05-XCyA8c" = "Možete li potvrditi jeste li htjeli „Novosti Brave”?";
 
 /* (No Comment) */
 "r2EI05-Y7TWy8" = "Možete li potvrditi jeste li htjeli „Pretraživanje”?";
@@ -245,16 +245,16 @@
 "tNCrcE-0W40Cl" = "Sljedeći broj mogućnosti: ${count} podudara se s „Nova kartica”.";
 
 /* (No Comment) */
-"tNCrcE-bUHTuL" = "Sljedeći broj mogućnosti: ${count} podudara se s 'Pitaj Crux'.";
+"tNCrcE-bUHTuL" = "Sljedeći broj mogućnosti: ${count} podudara se s 'Pitaj Brave'.";
 
 /* (No Comment) */
 "tNCrcE-crhbMy" = "Sljedeći broj mogućnosti: ${count} podudara se s „Knjižne oznake”.";
 
 /* (No Comment) */
-"tNCrcE-FGO5qW" = "Sljedeći broj mogućnosti: ${count} podudara se s „Popis za reprodukciju preglednika Crux”.";
+"tNCrcE-FGO5qW" = "Sljedeći broj mogućnosti: ${count} podudara se s „Popis za reprodukciju preglednika Brave”.";
 
 /* (No Comment) */
-"tNCrcE-jXiFQY" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novčanik Crux”.";
+"tNCrcE-jXiFQY" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novčanik Brave”.";
 
 /* (No Comment) */
 "tNCrcE-nthxSL" = "Sljedeći broj mogućnosti: ${count} podudara se s „Preuzimanja”.";
@@ -275,7 +275,7 @@
 "tNCrcE-vs094F" = "Sljedeći broj mogućnosti: ${count} podudara se s „Nova privatna kartica”.";
 
 /* (No Comment) */
-"tNCrcE-XCyA8c" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novosti Crux”.";
+"tNCrcE-XCyA8c" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novosti Brave”.";
 
 /* (No Comment) */
 "tNCrcE-Y7TWy8" = "Sljedeći broj mogućnosti: ${count} podudara se s „Pretraživanje”.";
@@ -287,16 +287,16 @@
 "TxuMja-0W40Cl" = "Sljedeći broj mogućnosti: ${count} podudara se s „Nova kartica”.";
 
 /* (No Comment) */
-"TxuMja-bUHTuL" = "Sljedeći broj mogućnosti: ${count} podudara se s 'Pitaj Crux'.";
+"TxuMja-bUHTuL" = "Sljedeći broj mogućnosti: ${count} podudara se s 'Pitaj Brave'.";
 
 /* (No Comment) */
 "TxuMja-crhbMy" = "Sljedeći broj mogućnosti: ${count} podudara se s „Knjižne oznake”.";
 
 /* (No Comment) */
-"TxuMja-FGO5qW" = "Sljedeći broj mogućnosti: ${count} podudara se s „Popis za reprodukciju preglednika Crux”.";
+"TxuMja-FGO5qW" = "Sljedeći broj mogućnosti: ${count} podudara se s „Popis za reprodukciju preglednika Brave”.";
 
 /* (No Comment) */
-"TxuMja-jXiFQY" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novčanik Crux”.";
+"TxuMja-jXiFQY" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novčanik Brave”.";
 
 /* (No Comment) */
 "TxuMja-nthxSL" = "Sljedeći broj mogućnosti: ${count} podudara se s „Preuzimanja”.";
@@ -317,7 +317,7 @@
 "TxuMja-vs094F" = "Sljedeći broj mogućnosti: ${count} podudara se s „Nova privatna kartica”.";
 
 /* (No Comment) */
-"TxuMja-XCyA8c" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novosti Crux”.";
+"TxuMja-XCyA8c" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novosti Brave”.";
 
 /* (No Comment) */
 "TxuMja-Y7TWy8" = "Sljedeći broj mogućnosti: ${count} podudara se s „Pretraživanje”.";
@@ -344,7 +344,7 @@
 "xcI3h9" = "Oglasi Blokirani";
 
 /* (No Comment) */
-"XCyA8c" = "Novosti Crux";
+"XCyA8c" = "Novosti Brave";
 
 /* (No Comment) */
 "XkwBGY" = "Konfiguracija prečaca zaključanog zaslona";
@@ -356,16 +356,16 @@
 "YQiQuz-0W40Cl" = "Možete li potvrditi jeste li htjeli „Nova kartica”?";
 
 /* (No Comment) */
-"YQiQuz-bUHTuL" = "Možete li potvrditi jeste li htjeli 'Pitaj Crux'?";
+"YQiQuz-bUHTuL" = "Možete li potvrditi jeste li htjeli 'Pitaj Brave'?";
 
 /* (No Comment) */
 "YQiQuz-crhbMy" = "Možete li potvrditi jeste li htjeli „Knjižne oznake”?";
 
 /* (No Comment) */
-"YQiQuz-FGO5qW" = "Možete li potvrditi jeste li htjeli „Popis za reprodukciju preglednika Crux”?";
+"YQiQuz-FGO5qW" = "Možete li potvrditi jeste li htjeli „Popis za reprodukciju preglednika Brave”?";
 
 /* (No Comment) */
-"YQiQuz-jXiFQY" = "Možete li potvrditi jeste li htjeli „Novčanik Crux”?";
+"YQiQuz-jXiFQY" = "Možete li potvrditi jeste li htjeli „Novčanik Brave”?";
 
 /* (No Comment) */
 "YQiQuz-nthxSL" = "Možete li potvrditi jeste li htjeli „Preuzimanja”?";
@@ -386,7 +386,7 @@
 "YQiQuz-vs094F" = "Možete li potvrditi jeste li htjeli „Nova privatna kartica”?";
 
 /* (No Comment) */
-"YQiQuz-XCyA8c" = "Možete li potvrditi jeste li htjeli „Novosti Crux”?";
+"YQiQuz-XCyA8c" = "Možete li potvrditi jeste li htjeli „Novosti Brave”?";
 
 /* (No Comment) */
 "YQiQuz-Y7TWy8" = "Možete li potvrditi jeste li htjeli „Pretraživanje”?";
@@ -395,16 +395,16 @@
 "z517nu-0W40Cl" = "Sljedeći broj mogućnosti: ${count} podudara se s „Nova kartica”.";
 
 /* (No Comment) */
-"z517nu-bUHTuL" = "Sljedeći broj mogućnosti: ${count} podudara se s 'Pitaj Crux'.";
+"z517nu-bUHTuL" = "Sljedeći broj mogućnosti: ${count} podudara se s 'Pitaj Brave'.";
 
 /* (No Comment) */
 "z517nu-crhbMy" = "Sljedeći broj mogućnosti: ${count} podudara se s „Knjižne oznake”.";
 
 /* (No Comment) */
-"z517nu-FGO5qW" = "Sljedeći broj mogućnosti: ${count} podudara se s „Popis za reprodukciju preglednika Crux”.";
+"z517nu-FGO5qW" = "Sljedeći broj mogućnosti: ${count} podudara se s „Popis za reprodukciju preglednika Brave”.";
 
 /* (No Comment) */
-"z517nu-jXiFQY" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novčanik Crux”.";
+"z517nu-jXiFQY" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novčanik Brave”.";
 
 /* (No Comment) */
 "z517nu-nthxSL" = "Sljedeći broj mogućnosti: ${count} podudara se s „Preuzimanja”.";
@@ -425,7 +425,7 @@
 "z517nu-vs094F" = "Sljedeći broj mogućnosti: ${count} podudara se s „Nova privatna kartica”.";
 
 /* (No Comment) */
-"z517nu-XCyA8c" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novosti Crux”.";
+"z517nu-XCyA8c" = "Sljedeći broj mogućnosti: ${count} podudara se s „Novosti Brave”.";
 
 /* (No Comment) */
 "z517nu-Y7TWy8" = "Sljedeći broj mogućnosti: ${count} podudara se s „Pretraživanje”.";

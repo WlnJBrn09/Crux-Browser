@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leo je chytrý asistent s umělou inteligencí zabudovaný přímo do prohlížeče.";
 
-/* The subtitle for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Propojte svůj nákup v App Store se svým účtem Crux a používejte Leo na dalších zařízeních.";
+/* The subtitle for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Propojte svůj nákup v App Store se svým účtem Brave a používejte Leo na dalších zařízeních.";
 
-/* The title for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "Propojit nákup s účtem Crux";
+/* The title for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "Propojit nákup s účtem Brave";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "Umožňuje spustit Lea zkratkou z panelu rychlého vyhledávání.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "Ještě jste nepřipojili model";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "Připojte svůj vlastní nebo třetí stranou hostovaný LLM k Leo a používejte jej v prohlížeči. Používejte libovolný framework kompatibilní s OpenAI Chat Protocol, například Ollama. [Další informace](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
+"aichat.byomSectionHeaderDescription" = "Připojte svůj vlastní nebo třetí stranou hostovaný LLM k Leo a používejte jej v prohlížeči. Používejte libovolný framework kompatibilní s OpenAI Chat Protocol, například Ollama. [Další informace](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "Přineste svůj vlastní model";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "Štítek";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "Adresa, kterou jste zadali, se zdá být z privátní sítě – například z vašeho routeru nebo místního serveru. Crux tyto automaticky blokuje, aby vás chránil, ale pokud si jste jisti, že je bezpečná, můžete je povolit.\n\nChcete-li pokračovat, navštivte brave://flags/, vyhledejte „brave-ai-chat-allow-private-ips";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "Adresa, kterou jste zadali, se zdá být z privátní sítě – například z vašeho routeru nebo místního serveru. Brave tyto automaticky blokuje, aby vás chránil, ale pokud si jste jisti, že je bezpečná, můžete je povolit.\n\nChcete-li pokračovat, navštivte brave://flags/, vyhledejte „brave-ai-chat-allow-private-ips";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "Název modelu, jak by se měl objevit v požadavku na obslužný rámec, např. phi-3 (vezměte na vědomí, že pokud se tento název přesně neshoduje s tím, co očekává obslužný rámec, integrace nebude fungovat).";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "Uložit";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "Adresa URL, kde váš obslužný rámec naslouchá požadavkům. Pokud si nejste jisti, podívejte se do dokumentace k obslužnému rámci. Např. pro nástroj Ollama je to vždy `http://localhost:11434/v1/chat/completions`. Crux tyto požadavky nevysílá prostřednictvím proxy, přečtěte si prosím podmínky ochrany osobních údajů zvoleného poskytovatele.";
+"aichat.customModelFormServerEndpointFieldFooter" = "Adresa URL, kde váš obslužný rámec naslouchá požadavkům. Pokud si nejste jisti, podívejte se do dokumentace k obslužnému rámci. Např. pro nástroj Ollama je to vždy `http://localhost:11434/v1/chat/completions`. Brave tyto požadavky nevysílá prostřednictvím proxy, přečtěte si prosím podmínky ochrany osobních údajů zvoleného poskytovatele.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "Koncový bod serveru";

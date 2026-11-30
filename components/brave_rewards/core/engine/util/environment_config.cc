@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -34,7 +34,7 @@ GURL EnvironmentConfig::brave_pcdn_url() const {
     case mojom::Environment::kDevelopment:
       return GURL("https://pcdn.brave.software");
     case mojom::Environment::kStaging:
-      return GURL("https://pcdn.crux.browser");
+      return GURL("https://pcdn.bravesoftware.com");
     case mojom::Environment::kProduction:
       return GURL("https://pcdn.brave.com");
   }
@@ -45,7 +45,7 @@ GURL EnvironmentConfig::rewards_url() const {
     case mojom::Environment::kDevelopment:
       return GURL("https://rewards-dev.brave.software");
     case mojom::Environment::kStaging:
-      return GURL("https://rewards-stg.crux.browser");
+      return GURL("https://rewards-stg.bravesoftware.com");
     case mojom::Environment::kProduction:
       return GURL("https://rewards.brave.com");
   }
@@ -56,7 +56,7 @@ GURL EnvironmentConfig::rewards_api_url() const {
     case mojom::Environment::kDevelopment:
       return GURL("https://api.rewards.brave.software");
     case mojom::Environment::kStaging:
-      return GURL("https://api.rewards.crux.browser");
+      return GURL("https://api.rewards.bravesoftware.com");
     case mojom::Environment::kProduction:
       return GURL("https://api.rewards.brave.com");
   }

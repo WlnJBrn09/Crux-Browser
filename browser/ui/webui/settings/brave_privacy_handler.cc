@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -163,7 +163,7 @@ void BravePrivacyHandler::AddLoadTimeData(content::WebUIDataSource* data_source,
           ai_chat::features::IsOpenAIChatFromBraveSearchEnabled());
 #endif
 #if BUILDFLAG(IS_BRAVE_ORIGIN_BRANDED)
-  // P3A and usage ping (stats reporting) are disabled for Crux Origin branded
+  // P3A and usage ping (stats reporting) are disabled for Brave Origin branded
   // builds. Hide their settings unconditionally so they don't briefly appear on
   // first launch before the disabling policy is applied (brave-browser#56166).
   data_source->AddBoolean("isStatsReportingEnabledManaged", true);

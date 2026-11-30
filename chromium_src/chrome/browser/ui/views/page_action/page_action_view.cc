@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -24,7 +24,7 @@ void MaybeOverrideBorder(const page_actions::PageActionModelInterface* source,
   }
 }
 
-// Crux doesn't use a background color for page action chips: honour the
+// Brave doesn't use a background color for page action chips: honour the
 // model's SkColor override if set, otherwise keep the chip transparent.
 std::optional<SkColor> GetBraveBackgroundColor(
     const page_actions::PageActionModelInterface* source) {

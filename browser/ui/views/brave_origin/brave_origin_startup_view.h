@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -39,8 +39,8 @@ namespace views {
 class WebView;
 }  // namespace views
 
-// Standalone modal window that shows the Crux Origin startup dialog.
-// Class uses Crux* prefix because "Crux Origin" is the product name.
+// Standalone modal window that shows the Brave Origin startup dialog.
+// Class uses Brave* prefix because "Brave Origin" is the product name.
 // Appears before the profile picker on is_brave_origin_branded builds,
 // gating browser access until the user buys or restores a purchase.
 class BraveOriginStartupView : public views::WidgetDelegate,
@@ -71,7 +71,7 @@ class BraveOriginStartupView : public views::WidgetDelegate,
 #if BUILDFLAG(IS_LINUX)
     // Returns the WM_CLASS res_name / res_class (and equivalent Wayland
     // app_id) for the startup dialog's window. The window manager uses these
-    // to match the window to the Crux .desktop file and pick its icon; if
+    // to match the window to the Brave .desktop file and pick its icon; if
     // they're empty the taskbar shows a generic icon. Implemented in the
     // production delegate via shell_integration_linux. Routed through the
     // delegate to avoid a dependency cycle from this source set to

@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -30,7 +30,7 @@ namespace brave_new_tab_page_refresh {
 std::string_view GetSearchDefaultHost(
     regional_capabilities::RegionalCapabilitiesService* regional_capabilities);
 
-// Responsible for initialization of the Crux NTP WebUI, including strings,
+// Responsible for initialization of the Brave NTP WebUI, including strings,
 // resources, data sources, and CSP.
 class NewTabPageInitializer {
  public:

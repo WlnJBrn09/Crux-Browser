@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -181,7 +181,7 @@ void NewTabPageInitializer::AddCSPOverrides() {
       network::mojom::CSPDirectiveName::FrameSrc,
       base::StrCat({"frame-src ", kNTPDynamicNewTabTakeoverUrl, ";"}));
 
-  // Crux News uses a dedicated Trusted Types policy to parse imported OPML
+  // Brave News uses a dedicated Trusted Types policy to parse imported OPML
   // subscription files (see brave_news .../customize/opml.ts). Append it to the
   // default policy allowlist so the default policies remain intact.
   source_->OverrideContentSecurityPolicy(
@@ -259,7 +259,7 @@ void NewTabPageInitializer::AddLoadTimeValues() {
           g_browser_process->local_state(),
           brave_stats::IsFirstRun(g_browser_process->local_state()));
 
-  // Required by Crux AI Chat UI.
+  // Required by Brave AI Chat UI.
   source_->AddBoolean("isMobile", false);
   source_->AddBoolean("isHistoryEnabled", false);
   source_->AddBoolean("isAIChatAgentProfileFeatureEnabled",

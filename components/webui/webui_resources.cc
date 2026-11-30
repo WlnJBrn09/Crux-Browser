@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Crux Authors. All rights reserved.
+// Copyright (c) 2023 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -195,7 +195,7 @@ base::span<const webui::LocalizedString> GetWebUILocalizedStrings(
                {"searchPromotionSearchBoxPlaceholderLabel",
                 IDS_BRAVE_NEW_TAB_SEARCH_PROMOTION_SEARCH_BOX_PLACEHOLDER},
 
-               // Crux News
+               // Brave News
                {"braveNewsScrollHint", IDS_BRAVE_NEWS_SCROLL_HINT},
                {"braveNewsStatusFetching", IDS_BRAVE_NEWS_STATUS_FETCHING},
                {"braveNewsActionRefresh", IDS_BRAVE_NEWS_ACTION_REFRESH},
@@ -261,7 +261,7 @@ base::span<const webui::LocalizedString> GetWebUILocalizedStrings(
                {"loading", IDS_BRAVE_REWARDS_LOADING_LABEL},
 
 #if BUILDFLAG(ENABLE_BRAVE_VPN) & !BUILDFLAG(IS_ANDROID)
-               // Crux VPN Widget
+               // Brave VPN Widget
                {"braveVpnWidgetTitle", IDS_BRAVE_VPN_WIDGET_TITLE},
                {"braveVpnWidgetSettingTitle", IDS_BRAVE_VPN_WIDGET_TITLE},
                {"braveVpnWidgetSettingDesc", IDS_BRAVE_VPN_WIDGET_SETTING_DESC},
@@ -280,7 +280,7 @@ base::span<const webui::LocalizedString> GetWebUILocalizedStrings(
                {"braveVpnPurchased", IDS_BRAVE_VPN_HAS_PURCHASED},
 #endif
 
-               // Crux Talk  Widget
+               // Brave Talk  Widget
                {"braveTalkWidgetTitle", IDS_BRAVE_TALK_WIDGET_TITLE},
                {"braveTalkWidgetWelcomeTitle",
                 IDS_BRAVE_TALK_WIDGET_WELCOME_TITLE},

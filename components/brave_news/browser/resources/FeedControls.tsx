@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -59,7 +59,7 @@ const Title = styled.span`
   font: ${font.heading.h4};
 `
 
-// The Crux News feed controls: an optional feed-list menu plus customize and
+// The Brave News feed controls: an optional feed-list menu plus customize and
 // refresh buttons. Shared by the feed page and the side panel so both expose
 // the same actions; each surface supplies its own positioning container.
 export default function FeedControls({

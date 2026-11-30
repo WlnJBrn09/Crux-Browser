@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -25,10 +25,10 @@ enum class MenuGroup {
 };
 
 inline constexpr char kFrequentMenuGroupHistogramName[] =
-    "Crux.Toolbar.FrequentMenuGroup";
+    "Brave.Toolbar.FrequentMenuGroup";
 inline constexpr char kMenuDismissRateHistogramName[] =
-    "Crux.Toolbar.MenuDismissRate";
-inline constexpr char kMenuOpensHistogramName[] = "Crux.Toolbar.MenuOpens";
+    "Brave.Toolbar.MenuDismissRate";
+inline constexpr char kMenuOpensHistogramName[] = "Brave.Toolbar.MenuOpens";
 
 class MenuMetrics {
  public:
@@ -44,7 +44,7 @@ class MenuMetrics {
   // for the following P3A question:
   // What menu functionality group do you use the most?
   // 0. Tab & window actions (new tab/new window)
-  // 1. Crux features (Wallet, Rewards, Sync)
+  // 1. Brave features (Wallet, Rewards, Sync)
   // 2. Browser views (History, Bookmarks, Extensions, Settings)
   void RecordMenuGroupAction(MenuGroup group);
 

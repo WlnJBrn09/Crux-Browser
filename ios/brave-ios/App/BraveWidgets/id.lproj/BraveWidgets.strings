@@ -32,7 +32,7 @@
 "AGMpus" = "Konfigurasi Jalan Pintas";
 
 /* (No Comment) */
-"bUHTuL" = "Tanya Crux";
+"bUHTuL" = "Tanya Brave";
 
 /* (No Comment) */
 "bUXzTx" = "Jenis Statistik";
@@ -47,16 +47,16 @@
 "e13lS3-0W40Cl" = "Hanya untuk mengonfirmasi, Anda ingin 'Tab Baru'?";
 
 /* (No Comment) */
-"e13lS3-bUHTuL" = "Hanya untuk mengonfirmasi, Anda ingin 'Tanya Crux'?";
+"e13lS3-bUHTuL" = "Hanya untuk mengonfirmasi, Anda ingin 'Tanya Brave'?";
 
 /* (No Comment) */
 "e13lS3-crhbMy" = "Hanya untuk mengonfirmasi, Anda ingin 'Markah'?";
 
 /* (No Comment) */
-"e13lS3-FGO5qW" = "Hanya untuk mengonfirmasi, Anda ingin 'Daftar Putar Crux'?";
+"e13lS3-FGO5qW" = "Hanya untuk mengonfirmasi, Anda ingin 'Daftar Putar Brave'?";
 
 /* (No Comment) */
-"e13lS3-jXiFQY" = "Hanya untuk mengonfirmasi, Anda ingin 'Dompet Crux'?";
+"e13lS3-jXiFQY" = "Hanya untuk mengonfirmasi, Anda ingin 'Dompet Brave'?";
 
 /* (No Comment) */
 "e13lS3-nthxSL" = "Hanya untuk mengonfirmasi, Anda ingin 'Unduhan'?";
@@ -77,7 +77,7 @@
 "e13lS3-vs094F" = "Hanya untuk mengonfirmasi, Anda ingin 'Tab Privat baru'?";
 
 /* (No Comment) */
-"e13lS3-XCyA8c" = "Hanya untuk mengonfirmasi, Anda ingin 'Berita Crux'?";
+"e13lS3-XCyA8c" = "Hanya untuk mengonfirmasi, Anda ingin 'Berita Brave'?";
 
 /* (No Comment) */
 "e13lS3-Y7TWy8" = "Hanya untuk mengonfirmasi, Anda ingin 'Cari'?";
@@ -89,16 +89,16 @@
 "EvESs0-0W40Cl" = "Hanya untuk mengonfirmasi, Anda ingin 'Tab Baru'?";
 
 /* (No Comment) */
-"EvESs0-bUHTuL" = "Hanya untuk mengonfirmasi, Anda ingin 'Tanya Crux'?";
+"EvESs0-bUHTuL" = "Hanya untuk mengonfirmasi, Anda ingin 'Tanya Brave'?";
 
 /* (No Comment) */
 "EvESs0-crhbMy" = "Hanya untuk mengonfirmasi, Anda ingin 'Markah'?";
 
 /* (No Comment) */
-"EvESs0-FGO5qW" = "Hanya untuk mengonfirmasi, Anda ingin 'Daftar Putar Crux'?";
+"EvESs0-FGO5qW" = "Hanya untuk mengonfirmasi, Anda ingin 'Daftar Putar Brave'?";
 
 /* (No Comment) */
-"EvESs0-jXiFQY" = "Hanya untuk mengonfirmasi, Anda ingin 'Dompet Crux'?";
+"EvESs0-jXiFQY" = "Hanya untuk mengonfirmasi, Anda ingin 'Dompet Brave'?";
 
 /* (No Comment) */
 "EvESs0-nthxSL" = "Hanya untuk mengonfirmasi, Anda ingin 'Unduhan'?";
@@ -119,13 +119,13 @@
 "EvESs0-vs094F" = "Hanya untuk mengonfirmasi, Anda ingin 'Tab Privat baru'?";
 
 /* (No Comment) */
-"EvESs0-XCyA8c" = "Hanya untuk mengonfirmasi, Anda ingin 'Berita Crux'?";
+"EvESs0-XCyA8c" = "Hanya untuk mengonfirmasi, Anda ingin 'Berita Brave'?";
 
 /* (No Comment) */
 "EvESs0-Y7TWy8" = "Hanya untuk mengonfirmasi, Anda ingin 'Cari'?";
 
 /* (No Comment) */
-"FGO5qW" = "Daftar Putar Crux";
+"FGO5qW" = "Daftar Putar Brave";
 
 /* (No Comment) */
 "gpCwrM" = "Konfigurasi Statistik";
@@ -140,22 +140,22 @@
 "joEZJM" = "#2";
 
 /* (No Comment) */
-"jXiFQY" = "Dompet Crux";
+"jXiFQY" = "Dompet Brave";
 
 /* (No Comment) */
 "L1fziM-0W40Cl" = "Terdapat ${count} pilihan yang sesuai dengan 'Tab Baru'.";
 
 /* (No Comment) */
-"L1fziM-bUHTuL" = "Terdapat ${count} pilihan yang sesuai dengan 'Tanya Crux'.";
+"L1fziM-bUHTuL" = "Terdapat ${count} pilihan yang sesuai dengan 'Tanya Brave'.";
 
 /* (No Comment) */
 "L1fziM-crhbMy" = "Terdapat ${count} pilihan yang sesuai dengan 'Markah'.";
 
 /* (No Comment) */
-"L1fziM-FGO5qW" = "Terdapat ${count} pilihan yang sesuai dengan 'Daftar Putar Crux'.";
+"L1fziM-FGO5qW" = "Terdapat ${count} pilihan yang sesuai dengan 'Daftar Putar Brave'.";
 
 /* (No Comment) */
-"L1fziM-jXiFQY" = "Terdapat ${count} pilihan yang sesuai dengan 'Dompet Crux'.";
+"L1fziM-jXiFQY" = "Terdapat ${count} pilihan yang sesuai dengan 'Dompet Brave'.";
 
 /* (No Comment) */
 "L1fziM-nthxSL" = "Terdapat ${count} pilihan yang sesuai dengan 'Unduhan'.";
@@ -176,7 +176,7 @@
 "L1fziM-vs094F" = "Terdapat ${count} pilihan yang sesuai dengan 'Tab Privat Baru'.";
 
 /* (No Comment) */
-"L1fziM-XCyA8c" = "Terdapat ${count} opsi yang sesuai dengan ‘Berita Crux’.";
+"L1fziM-XCyA8c" = "Terdapat ${count} opsi yang sesuai dengan ‘Berita Brave’.";
 
 /* (No Comment) */
 "L1fziM-Y7TWy8" = "Terdapat ${count} pilihan yang sesuai dengan 'Cari'.";
@@ -197,16 +197,16 @@
 "r2EI05-0W40Cl" = "Hanya untuk mengonfirmasi, Anda ingin 'Tab Baru'?";
 
 /* (No Comment) */
-"r2EI05-bUHTuL" = "Hanya untuk mengonfirmasi, Anda ingin 'Tanya Crux'?";
+"r2EI05-bUHTuL" = "Hanya untuk mengonfirmasi, Anda ingin 'Tanya Brave'?";
 
 /* (No Comment) */
 "r2EI05-crhbMy" = "Hanya untuk mengonfirmasi, Anda ingin 'Markah'?";
 
 /* (No Comment) */
-"r2EI05-FGO5qW" = "Hanya untuk mengonfirmasi, Anda ingin 'Daftar Putar Crux'?";
+"r2EI05-FGO5qW" = "Hanya untuk mengonfirmasi, Anda ingin 'Daftar Putar Brave'?";
 
 /* (No Comment) */
-"r2EI05-jXiFQY" = "Hanya untuk mengonfirmasi, Anda ingin 'Dompet Crux'?";
+"r2EI05-jXiFQY" = "Hanya untuk mengonfirmasi, Anda ingin 'Dompet Brave'?";
 
 /* (No Comment) */
 "r2EI05-nthxSL" = "Hanya untuk mengonfirmasi, Anda ingin 'Unduhan'?";
@@ -227,7 +227,7 @@
 "r2EI05-vs094F" = "Hanya untuk mengonfirmasi, Anda ingin 'Tab Privat baru'?";
 
 /* (No Comment) */
-"r2EI05-XCyA8c" = "Hanya untuk mengonfirmasi, Anda ingin 'Berita Crux'?";
+"r2EI05-XCyA8c" = "Hanya untuk mengonfirmasi, Anda ingin 'Berita Brave'?";
 
 /* (No Comment) */
 "r2EI05-Y7TWy8" = "Hanya untuk mengonfirmasi, Anda ingin 'Cari'?";
@@ -245,16 +245,16 @@
 "tNCrcE-0W40Cl" = "Terdapat ${count} pilihan yang sesuai dengan 'Tab Baru'.";
 
 /* (No Comment) */
-"tNCrcE-bUHTuL" = "Terdapat ${count} pilihan yang sesuai dengan 'Tanya Crux'.";
+"tNCrcE-bUHTuL" = "Terdapat ${count} pilihan yang sesuai dengan 'Tanya Brave'.";
 
 /* (No Comment) */
 "tNCrcE-crhbMy" = "Terdapat ${count} pilihan yang sesuai dengan 'Markah'.";
 
 /* (No Comment) */
-"tNCrcE-FGO5qW" = "Terdapat ${count} pilihan yang sesuai dengan 'Daftar Putar Crux'.";
+"tNCrcE-FGO5qW" = "Terdapat ${count} pilihan yang sesuai dengan 'Daftar Putar Brave'.";
 
 /* (No Comment) */
-"tNCrcE-jXiFQY" = "Terdapat ${count} pilihan yang sesuai dengan 'Dompet Crux'.";
+"tNCrcE-jXiFQY" = "Terdapat ${count} pilihan yang sesuai dengan 'Dompet Brave'.";
 
 /* (No Comment) */
 "tNCrcE-nthxSL" = "Terdapat ${count} pilihan yang sesuai dengan 'Unduhan'.";
@@ -275,7 +275,7 @@
 "tNCrcE-vs094F" = "Terdapat ${count} pilihan yang sesuai dengan 'Tab Privat Baru'.";
 
 /* (No Comment) */
-"tNCrcE-XCyA8c" = "Terdapat ${count} opsi yang sesuai dengan ‘Berita Crux’.";
+"tNCrcE-XCyA8c" = "Terdapat ${count} opsi yang sesuai dengan ‘Berita Brave’.";
 
 /* (No Comment) */
 "tNCrcE-Y7TWy8" = "Terdapat ${count} pilihan yang sesuai dengan 'Cari'.";
@@ -287,16 +287,16 @@
 "TxuMja-0W40Cl" = "Terdapat ${count} pilihan yang sesuai dengan 'Tab Baru'.";
 
 /* (No Comment) */
-"TxuMja-bUHTuL" = "Terdapat ${count} pilihan yang sesuai dengan 'Tanya Crux'.";
+"TxuMja-bUHTuL" = "Terdapat ${count} pilihan yang sesuai dengan 'Tanya Brave'.";
 
 /* (No Comment) */
 "TxuMja-crhbMy" = "Terdapat ${count} pilihan yang sesuai dengan 'Markah'.";
 
 /* (No Comment) */
-"TxuMja-FGO5qW" = "Terdapat ${count} pilihan yang sesuai dengan 'Daftar Putar Crux'.";
+"TxuMja-FGO5qW" = "Terdapat ${count} pilihan yang sesuai dengan 'Daftar Putar Brave'.";
 
 /* (No Comment) */
-"TxuMja-jXiFQY" = "Terdapat ${count} pilihan yang sesuai dengan 'Dompet Crux'.";
+"TxuMja-jXiFQY" = "Terdapat ${count} pilihan yang sesuai dengan 'Dompet Brave'.";
 
 /* (No Comment) */
 "TxuMja-nthxSL" = "Terdapat ${count} pilihan yang sesuai dengan 'Unduhan'.";
@@ -317,7 +317,7 @@
 "TxuMja-vs094F" = "Terdapat ${count} pilihan yang sesuai dengan 'Tab Privat Baru'.";
 
 /* (No Comment) */
-"TxuMja-XCyA8c" = "Terdapat ${count} opsi yang sesuai dengan ‘Berita Crux’.";
+"TxuMja-XCyA8c" = "Terdapat ${count} opsi yang sesuai dengan ‘Berita Brave’.";
 
 /* (No Comment) */
 "TxuMja-Y7TWy8" = "Terdapat ${count} pilihan yang sesuai dengan 'Cari'.";
@@ -344,7 +344,7 @@
 "xcI3h9" = "Iklan yang Diblokir";
 
 /* (No Comment) */
-"XCyA8c" = "Crux News";
+"XCyA8c" = "Brave News";
 
 /* (No Comment) */
 "XkwBGY" = "Konfigurasi Jalan Pintas Layar Terkunci";
@@ -356,16 +356,16 @@
 "YQiQuz-0W40Cl" = "Hanya untuk mengonfirmasi, Anda ingin 'Tab Baru'?";
 
 /* (No Comment) */
-"YQiQuz-bUHTuL" = "Hanya untuk mengonfirmasi, Anda ingin 'Tanya Crux'?";
+"YQiQuz-bUHTuL" = "Hanya untuk mengonfirmasi, Anda ingin 'Tanya Brave'?";
 
 /* (No Comment) */
 "YQiQuz-crhbMy" = "Hanya untuk mengonfirmasi, Anda ingin 'Markah'?";
 
 /* (No Comment) */
-"YQiQuz-FGO5qW" = "Hanya untuk mengonfirmasi, Anda ingin 'Daftar Putar Crux'?";
+"YQiQuz-FGO5qW" = "Hanya untuk mengonfirmasi, Anda ingin 'Daftar Putar Brave'?";
 
 /* (No Comment) */
-"YQiQuz-jXiFQY" = "Hanya untuk mengonfirmasi, Anda ingin 'Dompet Crux'?";
+"YQiQuz-jXiFQY" = "Hanya untuk mengonfirmasi, Anda ingin 'Dompet Brave'?";
 
 /* (No Comment) */
 "YQiQuz-nthxSL" = "Hanya untuk mengonfirmasi, Anda ingin 'Unduhan'?";
@@ -386,7 +386,7 @@
 "YQiQuz-vs094F" = "Hanya untuk mengonfirmasi, Anda ingin 'Tab Privat baru'?";
 
 /* (No Comment) */
-"YQiQuz-XCyA8c" = "Hanya untuk mengonfirmasi, Anda ingin 'Berita Crux'?";
+"YQiQuz-XCyA8c" = "Hanya untuk mengonfirmasi, Anda ingin 'Berita Brave'?";
 
 /* (No Comment) */
 "YQiQuz-Y7TWy8" = "Hanya untuk mengonfirmasi, Anda ingin 'Cari'?";
@@ -395,16 +395,16 @@
 "z517nu-0W40Cl" = "Terdapat ${count} pilihan yang sesuai dengan 'Tab Baru'.";
 
 /* (No Comment) */
-"z517nu-bUHTuL" = "Terdapat ${count} pilihan yang sesuai dengan 'Tanya Crux'.";
+"z517nu-bUHTuL" = "Terdapat ${count} pilihan yang sesuai dengan 'Tanya Brave'.";
 
 /* (No Comment) */
 "z517nu-crhbMy" = "Terdapat ${count} pilihan yang sesuai dengan 'Markah'.";
 
 /* (No Comment) */
-"z517nu-FGO5qW" = "Terdapat ${count} pilihan yang sesuai dengan 'Daftar Putar Crux'.";
+"z517nu-FGO5qW" = "Terdapat ${count} pilihan yang sesuai dengan 'Daftar Putar Brave'.";
 
 /* (No Comment) */
-"z517nu-jXiFQY" = "Terdapat ${count} pilihan yang sesuai dengan 'Dompet Crux'.";
+"z517nu-jXiFQY" = "Terdapat ${count} pilihan yang sesuai dengan 'Dompet Brave'.";
 
 /* (No Comment) */
 "z517nu-nthxSL" = "Terdapat ${count} pilihan yang sesuai dengan 'Unduhan'.";
@@ -425,7 +425,7 @@
 "z517nu-vs094F" = "Terdapat ${count} pilihan yang sesuai dengan 'Tab Privat Baru'.";
 
 /* (No Comment) */
-"z517nu-XCyA8c" = "Terdapat ${count} opsi yang sesuai dengan ‘Berita Crux’.";
+"z517nu-XCyA8c" = "Terdapat ${count} opsi yang sesuai dengan ‘Berita Brave’.";
 
 /* (No Comment) */
 "z517nu-Y7TWy8" = "Terdapat ${count} pilihan yang sesuai dengan 'Cari'.";

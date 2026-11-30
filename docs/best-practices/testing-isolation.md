@@ -799,7 +799,7 @@ computation.
 ## ✅ Use chromium_src Include Pattern to Test Upstream Overrides
 
 **When overriding upstream Chromium code via `chromium_src`, include the
-upstream test file and add Crux-specific tests after it.** This runs all
+upstream test file and add Brave-specific tests after it.** This runs all
 upstream tests (catching regressions from your overrides) plus your new tests,
 with minimal effort.
 
@@ -811,9 +811,9 @@ with minimal effort.
 
 namespace foo {
 
-// Add Crux-specific tests using the upstream fixtures and mocks.
+// Add Brave-specific tests using the upstream fixtures and mocks.
 TEST_F(FooServiceTest, BraveSpecificBehavior) {
-  // Tests Crux-specific logic that was added via chromium_src override
+  // Tests Brave-specific logic that was added via chromium_src override
 }
 
 }  // namespace foo

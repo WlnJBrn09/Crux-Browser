@@ -1,4 +1,4 @@
-// Copyright (c) 2019 The Crux Authors. All rights reserved.
+// Copyright (c) 2019 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -19,7 +19,7 @@ class MdTextButton;
 
 namespace views {
 
-// Make visual changes to MdTextButton in line with Crux visual style:
+// Make visual changes to MdTextButton in line with Brave visual style:
 //  - Different hover text and boder color for non-prominent button
 //  - Different hover bg color for prominent background
 //  - No shadow for prominent background

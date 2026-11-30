@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -35,9 +35,9 @@ namespace containers {
 class ContainersService;
 }  // namespace containers
 
-// Crux specific tab implementation that extends the base Tab class.
+// Brave specific tab implementation that extends the base Tab class.
 // It includes features like vertical tab support.
-// Also customizes the tab layout and visual appearance for Crux's UI.
+// Also customizes the tab layout and visual appearance for Brave's UI.
 class BraveTab : public Tab
 #if BUILDFLAG(ENABLE_CONTAINERS)
     ,

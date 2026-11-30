@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -99,7 +99,7 @@ class BraveVerticalTabStyle : public HorizontalTabStyleViews {
 
  private:
   // Returns the concrete Tab this style belongs to. HorizontalTabStyleViews
-  // only keeps the abstract TabStyleViewDelegate, so Crux's subclass needs its
+  // only keeps the abstract TabStyleViewDelegate, so Brave's subclass needs its
   // own pointer for the tab-specific state it relies on below.
   const Tab* tab() const { return tab_; }
 

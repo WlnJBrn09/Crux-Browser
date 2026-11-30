@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -89,7 +89,7 @@ void FarblingJavaScriptFeature::ScriptMessageReceivedWithReply(
   value.Set("isFarblingEnabled", is_farbling_enabled);
   if (is_farbling_enabled) {
     // Seed the farbling args from the origin's persistent farbling token, the
-    // same seed source used by the rest of Crux's farbling code.
+    // same seed source used by the rest of Brave's farbling code.
     const base::Token farbling_token = service->GetFarblingToken(
         security_origin_url, /*additional_entropy=*/{});
     value.Set("args", MakeFarblingArgs(farbling_token));

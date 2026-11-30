@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -60,7 +60,7 @@ const onLearnMore = () => {
     .create({
       url:
         'https://support.brave.app'
-        + '/hc/en-us/articles/4415497656461-Crux-Wallet-FAQ',
+        + '/hc/en-us/articles/4415497656461-Brave-Wallet-FAQ',
     })
     .catch((e) => {
       console.error(e)

@@ -1,4 +1,4 @@
-// Copyright (c) 2019 The Crux Authors. All rights reserved.
+// Copyright (c) 2019 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -456,7 +456,7 @@ IN_PROC_BROWSER_TEST_F(BraveToolbarViewTest_AIChatDisabled,
 }
 #endif
 
-// When the toolbar is narrowed, Crux optional buttons (bookmark, side panel)
+// When the toolbar is narrowed, Brave optional buttons (bookmark, side panel)
 // must collapse to zero width before the location bar is forced below its
 // minimum size. This exercises SetBraveButtonFlexBehavior() and the additive
 // GetMinimumSize() in BraveLocationBarView.
@@ -467,7 +467,7 @@ IN_PROC_BROWSER_TEST_F(BraveToolbarViewTest,
   ASSERT_NE(location_bar, nullptr);
   const int location_bar_min = location_bar->GetMinimumSize().width();
 
-  // Narrow the toolbar to just above the location bar minimum so that Crux
+  // Narrow the toolbar to just above the location bar minimum so that Brave
   // optional buttons must be evicted to satisfy the location bar's minimum.
   auto toolbar_bounds = toolbar_view_->bounds();
   toolbar_bounds.set_width(location_bar_min + 150);

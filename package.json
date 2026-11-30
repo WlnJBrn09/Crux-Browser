@@ -57,7 +57,7 @@
     "url": "git+https://github.com/brave/brave-core.git"
   },
   "author": {
-    "name": "Crux Browser Project <support@crux.browser>"
+    "name": "Brave Software <support@brave.com>"
   },
   "license": "MPL-2.0",
   "bugs": {

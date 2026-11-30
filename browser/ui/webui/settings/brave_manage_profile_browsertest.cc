@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -119,7 +119,7 @@ class BraveManageProfileBrowserTest : public InProcessBrowserTest {
   ~BraveManageProfileBrowserTest() override = default;
 };
 
-// Verifies Crux renders Manage Profile theme/avatar pickers in seven columns.
+// Verifies Brave renders Manage Profile theme/avatar pickers in seven columns.
 IN_PROC_BROWSER_TEST_F(BraveManageProfileBrowserTest,
                        ManageProfilePickerUsesSevenColumns) {
   ASSERT_TRUE(ui_test_utils::NavigateToURL(

@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -30,7 +30,7 @@ TEST_F(BraveNewsPolicyTest, PolicyDisablesBraveNews) {
   EXPECT_FALSE(
       pref_service_.IsManagedPreference(prefs::kBraveNewsDisabledByPolicy));
 
-  // Set policy to disable Crux News
+  // Set policy to disable Brave News
   BlockBraveNewsByPolicy(true);
 
   // Test that the policy preference is set correctly
@@ -44,7 +44,7 @@ TEST_F(BraveNewsPolicyTest, PolicyDisablesBraveNews) {
 }
 
 TEST_F(BraveNewsPolicyTest, PolicyEnablesBraveNews) {
-  // Set policy to enable Crux News (policy value false = not disabled)
+  // Set policy to enable Brave News (policy value false = not disabled)
   BlockBraveNewsByPolicy(false);
 
   // Test that the policy preference is set correctly
@@ -77,14 +77,14 @@ TEST_F(BraveNewsPolicyTest, NoPolicyDefaultBehavior) {
 }
 
 TEST_F(BraveNewsPolicyTest, PolicyOverridesUserPreferences) {
-  // Set user preferences to enable Crux News
+  // Set user preferences to enable Brave News
   pref_service_.SetBoolean(prefs::kNewTabPageShowToday, true);
   pref_service_.SetBoolean(prefs::kBraveNewsOptedIn, true);
 
   // Without policy, should be enabled
   EXPECT_TRUE(IsEnabled(&pref_service_));
 
-  // Set policy to disable Crux News
+  // Set policy to disable Brave News
   BlockBraveNewsByPolicy(true);
 
   // Test that policy overrides user preferences

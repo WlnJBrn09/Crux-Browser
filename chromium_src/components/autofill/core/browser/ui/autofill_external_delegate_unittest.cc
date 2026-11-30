@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -41,7 +41,7 @@ class BraveAutofillExternalDelegateTest
   test::AutofillUnitTestEnvironment autofill_test_environment_;
 };
 
-// The email alias bubble is anchored on the field Crux gets here, which must
+// The email alias bubble is anchored on the field Brave gets here, which must
 // be the field the suggestion was accepted on, not the last queried one.
 TEST_F(BraveAutofillExternalDelegateTest, HandleSuggestionGetsAcceptedField) {
   FormData form = test::GetFormData(

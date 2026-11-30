@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -170,7 +170,7 @@ TEST_F(BraveTabStyleIsHoveringTest, IsHovering_SplitTabs_NeitherHovered) {
 }
 
 // Verifies that when hovering the second tab in a split, only that tab's
-// color changes (Crux behavior - not both tabs like upstream).
+// color changes (Brave behavior - not both tabs like upstream).
 TEST_F(BraveTabStyleIsHoveringTest, IsHovering_SplitTabs_SecondTabHovered) {
   Tab* tab1 = CreateTab(1);
   Tab* tab2 = CreateTab(2);

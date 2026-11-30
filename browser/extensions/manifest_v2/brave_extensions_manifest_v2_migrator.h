@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -53,7 +53,7 @@ class ExtensionsManifestV2Migrator
                             const extensions::Extension* extension,
                             bool is_updates) override;
 
-  // Starts the backup + Crux-hosted replacement flow for a known
+  // Starts the backup + Brave-hosted replacement flow for a known
   // WebStore-hosted MV2 extension (if settings backup is enabled).
   void MaybeBackupWebStoreExtension(
       const extensions::ExtensionId& webstore_extension_id);
@@ -70,7 +70,7 @@ class ExtensionsManifestV2Migrator
                        extensions::webstore_install::Result result);
 
   // Copies user-facing browser prefs (permissions, incognito, file access,
-  // pinned state) from a WebStore-hosted extension to its Crux-hosted
+  // pinned state) from a WebStore-hosted extension to its Brave-hosted
   // version.
   void CopyBrowserLevelSettings(
       const extensions::ExtensionId& webstore_extension_id,

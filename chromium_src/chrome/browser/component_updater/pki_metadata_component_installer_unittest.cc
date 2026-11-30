@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -14,7 +14,7 @@ TEST_F(PKIMetadataComponentInstallerKeyPinningTest,
   content::GetNetworkService();
   task_environment_.RunUntilIdle();
   WriteKPConfigToFile();
-  // Crux ignores the update, but must still reply so observers are notified.
+  // Brave ignores the update, but must still reply so observers are notified.
   PKIMetadataWaiter waiter;
   policy_->ComponentReady(base::Version("1.2.3.4"),
                           component_install_dir_.GetPath(), base::DictValue());

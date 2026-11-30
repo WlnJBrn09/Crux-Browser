@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -111,14 +111,14 @@ TEST_F(HistoryUIHandlerTest, GetMultipleHistoryEntries) {
 
 TEST_F(HistoryUIHandlerTest, SearchWithQuery) {
   // Add history entries with different titles
-  AddTestHistoryEntry("Crux Browser", GURL("https://brave.com"));
+  AddTestHistoryEntry("Brave Browser", GURL("https://brave.com"));
   AddTestHistoryEntry("Google Search", GURL("https://google.com"));
-  AddTestHistoryEntry("Crux Search", GURL("https://search.brave.com"));
+  AddTestHistoryEntry("Brave Search", GURL("https://search.brave.com"));
 
-  // Search for "Crux"
-  auto history = GetHistory("Crux");
+  // Search for "Brave"
+  auto history = GetHistory("Brave");
 
-  // Should return only entries matching "Crux"
+  // Should return only entries matching "Brave"
   ASSERT_EQ(2u, history.size());
 
   std::vector<std::string> titles;
@@ -126,7 +126,7 @@ TEST_F(HistoryUIHandlerTest, SearchWithQuery) {
     titles.push_back(entry->title);
   }
 
-  ExpectResults(FROM_HERE, {"Crux Browser", "Crux Search"},
+  ExpectResults(FROM_HERE, {"Brave Browser", "Brave Search"},
                 {GURL("https://brave.com"), GURL("https://search.brave.com")},
                 history);
 }

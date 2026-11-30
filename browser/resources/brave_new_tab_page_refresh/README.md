@@ -1,8 +1,8 @@
-# Crux NTP
+# Brave NTP
 
 ## Overview
 
-Crux NTP is a React application organized into the following folders:
+Brave NTP is a React application organized into the following folders:
 
 - `assets`: Images and other resources (e.g. SVGs) that will be bundled into the
   application

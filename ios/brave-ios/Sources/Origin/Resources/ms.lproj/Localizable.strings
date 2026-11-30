@@ -7,37 +7,37 @@
 /* A section header title for analytics-related settings */
 "analyticsHeader" = "Analitik";
 
-/* A button label to purchase Crux Origin */
+/* A button label to purchase Brave Origin */
 "buyNowButton" = "Beli Sekarang";
 
-/* A message shown in a toast informing the user that enabling or disabling a Crux feature requires restarting the browser to take effect */
-"featureEnabledToastMessage" = "Mengaktifkan atau menyahaktifkan ciri Crux memerlukan penyemak imbas dimulakan semula untuk menggunakan perubahan. Sila tutup (leret ke atas dalam Penukar Apl) dan kemudian buka semula Crux.";
+/* A message shown in a toast informing the user that enabling or disabling a Brave feature requires restarting the browser to take effect */
+"featureEnabledToastMessage" = "Mengaktifkan atau menyahaktifkan ciri Brave memerlukan penyemak imbas dimulakan semula untuk menggunakan perubahan. Sila tutup (leret ke atas dalam Penukar Apl) dan kemudian buka semula Brave.";
 
-/* A title shown in a toast that appears after toggling a Crux feature on or off in Origin settings */
-"featureEnabledToastTitle" = "Mengubah ciri Crux";
+/* A title shown in a toast that appears after toggling a Brave feature on or off in Origin settings */
+"featureEnabledToastTitle" = "Mengubah ciri Brave";
 
-/* A footer text explaining Crux Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
-"featuresFooter" = "**Sesuaikan pelayar anda sambil masih menyokong Crux**\n\nBrave Origin ialah versi berbayar bagi pelayar untuk pengguna yang tidak memerlukan semua ciri yang menyokong Crux sebagai perniagaan, tetapi masih mahukan privasi yang hanya Crux tawarkan. Pengguna Origin akan terus mendapat manfaat daripada privasi peringkat industri kami, pemblokiran iklan, dan kelajuan (melalui Perisai), serta kemas kini perisian biasa, tampalan Chromium, dan penambahbaikan keselamatan dan privasi. Origin akan mengeluarkan kebanyakan ciri lain daripada pelayar.";
+/* A footer text explaining Brave Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
+"featuresFooter" = "**Sesuaikan pelayar anda sambil masih menyokong Brave**\n\nBrave Origin ialah versi berbayar bagi pelayar untuk pengguna yang tidak memerlukan semua ciri yang menyokong Brave sebagai perniagaan, tetapi masih mahukan privasi yang hanya Brave tawarkan. Pengguna Origin akan terus mendapat manfaat daripada privasi peringkat industri kami, pemblokiran iklan, dan kelajuan (melalui Perisai), serta kemas kini perisian biasa, tampalan Chromium, dan penambahbaikan keselamatan dan privasi. Origin akan mengeluarkan kebanyakan ciri lain daripada pelayar.";
 
-/* A section header title that is shown over a list of Crux specific features */
+/* A section header title that is shown over a list of Brave specific features */
 "featuresHeader" = "Ciri";
 
 /* A button label to get a login code for users who purchased on brave.com */
-"getLoginCodeButton" = "Sahkan Pembelian Crux Origin";
+"getLoginCodeButton" = "Sahkan Pembelian Brave Origin";
 
-/* A toggle label for Crux Leo AI feature */
+/* A toggle label for Brave Leo AI feature */
 "leoAILabel" = "AI Leo";
 
-/* A button title that when triggered will allow a user to link their App Store purchase with Crux Account */
-"linkPurchase" = "Pautkan Pembelian Ke Akaun Crux Anda";
+/* A button title that when triggered will allow a user to link their App Store purchase with Brave Account */
+"linkPurchase" = "Pautkan Pembelian Ke Akaun Brave Anda";
 
-/* A toggle label for Crux News feature */
+/* A toggle label for Brave News feature */
 "newsLabel" = "Berita";
 
 /* A label indicating this is a one-time purchase product */
 "oneTimePurchaseLabel" = "Pembelian Sekali Sahaja";
 
-/* A toggle label for Crux Playlist feature */
+/* A toggle label for Brave Playlist feature */
 "playlistLabel" = "Senarai main";
 
 /* A toggle label for privacy preserving analytics feature */
@@ -53,7 +53,7 @@
 "purchaseErrorMessage" = "Tidak dapat menghabiskan pembelian. Sila cuba lagi, atau periksa maklumat pembayaran anda di Apple dan cuba lagi.";
 
 /* The footer shown below the Purchase section of the settings page */
-"purchaseSectionFooter" = "Pautkan pembelian App Store anda ke akaun Crux anda untuk menggunakan Crux Origin pada peranti lain";
+"purchaseSectionFooter" = "Pautkan pembelian App Store anda ke akaun Brave anda untuk menggunakan Brave Origin pada peranti lain";
 
 /* The header shown below the Purchase section of the settings page */
 "purchaseSectionHeader" = "Beli";
@@ -67,33 +67,33 @@
 /* A button label to restore previous purchases */
 "restoreButton" = "Menyimpan semula";
 
-/* A toggle label for Crux Rewards feature */
+/* A toggle label for Brave Rewards feature */
 "rewardsLabel" = "Ganjaran";
 
 /* A toggle label for statistics reporting feature */
 "statisticsReportingLabel" = "Pelaporan statistik";
 
-/* A toggle label for Crux Talk feature */
+/* A toggle label for Brave Talk feature */
 "talkLabel" = "Cakap";
 
 /* An upsell point about maintaining core features like adblock, privacy, and speed */
 "upsellCoreFeatures" = "Kekalkan penapisan iklan asas, privasi, & kelajuan";
 
 /* An upsell point about minimal browser UI */
-"upsellMinimalUI" = "UI pelayar minimum berasaskan Perisai Crux";
+"upsellMinimalUI" = "UI pelayar minimum berasaskan Perisai Brave";
 
 /* An upsell point about the one-time purchase model */
 "upsellOneTimePurchase" = "Pembelian sekali sahaja boleh diaktifkan beberapa kali merentas semua peranti anda";
 
-/* An upsell point about supporting Crux's mission and open-source work */
+/* An upsell point about supporting Brave's mission and open-source work */
 "upsellSupportMission" = "Sokong misi & kerja sumber terbuka kami";
 
 /* A button title that when triggered will allow a user to view their App Store receipt */
 "viewAppStoreReceipt" = "Paparkan Resit App Store";
 
-/* A toggle label for Crux VPN feature */
+/* A toggle label for Brave VPN feature */
 "vpnLabel" = "VPN";
 
-/* A toggle label for Crux Wallet feature */
+/* A toggle label for Brave Wallet feature */
 "walletLabel" = "Dompet";
 

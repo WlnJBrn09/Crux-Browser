@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -332,7 +332,7 @@ IN_PROC_BROWSER_TEST_F(BraveBrowserViewTest,
   EXPECT_FALSE(HasBraveConfirmInfoBarView(infobar_container()));
 }
 
-// Cmd/Ctrl+Shift+S (IDC_SHARING_HUB_SCREENSHOT) should open Crux's own
+// Cmd/Ctrl+Shift+S (IDC_SHARING_HUB_SCREENSHOT) should open Brave's own
 // screenshot bubble instead of upstream's Sharing Hub one, and should
 // temporarily reveal the screenshot toolbar button when it's hidden by the
 // "show screenshot button" pref, hiding it again once the bubble closes.
@@ -348,7 +348,7 @@ IN_PROC_BROWSER_TEST_F(BraveBrowserViewTest,
   const ui::Accelerator screenshot_accelerator(
       ui::VKEY_S, ui::EF_PLATFORM_ACCELERATOR | ui::EF_SHIFT_DOWN);
 
-  // Pressing the accelerator is handled by Crux (not passed through to
+  // Pressing the accelerator is handled by Brave (not passed through to
   // upstream), reveals the button, and shows the bubble.
   EXPECT_TRUE(browser_view()->AcceleratorPressed(screenshot_accelerator));
   EXPECT_TRUE(button->GetVisible());
@@ -639,7 +639,7 @@ IN_PROC_BROWSER_TEST_F(BraveBrowserViewTest,
 }
 #endif  // !BUILDFLAG(IS_MAC)
 
-// Tests Crux's UpdateExclusiveAccessBubble override: fullscreen exit
+// Tests Brave's UpdateExclusiveAccessBubble override: fullscreen exit
 // instruction bubble is shown or hidden based on kShowFullscreenReminder pref,
 // for both tab-initiated and browser-initiated fullscreen.
 IN_PROC_BROWSER_TEST_F(BraveBrowserViewTest,

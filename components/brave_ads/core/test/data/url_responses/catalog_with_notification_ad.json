@@ -17,7 +17,7 @@
               "payload": {
                 "body": "Test Body",
                 "title": "Test Title",
-                "targetUrl": "https://crux.browser"
+                "targetUrl": "https://brave.com"
               }
             }
           ],
@@ -31,7 +31,7 @@
           "conversions": [
             {
               "observationWindow": 30,
-              "urlPattern": "https://www.crux.browser/*"
+              "urlPattern": "https://www.brave.com/*"
             }
           ],
           "creativeSetId": "340c927f-696e-4060-9933-3eafc56c3f31",

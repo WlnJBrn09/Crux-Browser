@@ -2,7 +2,7 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="zu">
 <translation id="130631256467250065">Izinguquko zakho zakho zizosebenza ngesikhathi esilandelayo uma uqalisa kabusha idivayisi yakho.</translation>
-<translation id="2470048290583727811">Ithiphu yeBrave: Londoloza Amaphasiwedi</translation>
+<translation id="7989899092388527706">Ithiphu yeBrave: Londoloza Amaphasiwedi</translation>
 <translation id="6451924152958941455">Iya
           kumenyu yeBrave &gt;
           <ph name="SETTINGS_TITLE"/>
@@ -11,19 +11,19 @@
           &gt;
           <ph name="PROXIES_TITLE"/>
           bese uqinisekisa ukuthi izilungiselelo zakho zisethwe kokuthi "angabibikho ummeleli" noma "okuqondile."</translation>
-<translation id="7999989146447764333">Ukubika kokuphahlazeka akutholakali ku-Crux.</translation>
-<translation id="1953231710324290369">Ubuka ikhasi le-Crux eliphephile</translation>
-<translation id="907470742420136113">I-Crux izama ukulungisa amasethingi okugcwalisa izindlela zokukhokha.</translation>
-<translation id="4847979153841887006">Ilogo ye-Crux</translation>
-<translation id="6093965249696204223">Ithiphu yeBrave: Ukubhrawuza Okuphephe Ngokuthuthukisiwe</translation>
-<translation id="336808635693308470">I-Crux izama ukuhlela izindlela zokukhokha.</translation>
-<translation id="7932149101545999102">I-Crux yenziwa ukuthi ibe khona yi-<ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> iphrojekthi yomthombo ovulekile kanye nenye <ph name="BEGIN_LINK_OSS"/>isofthiwe yomthombo ovulekile<ph name="END_LINK_OSS"/>.</translation>
-<translation id="303960458633076466">Leli khasi livinjwe yi-Crux</translation>
-<translation id="2017237562285586622">Vumela i-Crux ukufinyelela inethiwekhi kuzilungiselelo zakho zohlelo lokuvikela noma isilwi magciwane.</translation>
+<translation id="7999989146447764333">Ukubika kokuphahlazeka akutholakali ku-Brave.</translation>
+<translation id="1953231710324290369">Ubuka ikhasi le-Brave eliphephile</translation>
+<translation id="6458068234559791074">I-Crux izama ukulungisa amasethingi okugcwalisa izindlela zokukhokha.</translation>
+<translation id="4847979153841887006">Ilogo ye-Brave</translation>
+<translation id="8963517180757193837">Ithiphu yeBrave: Ukubhrawuza Okuphephe Ngokuthuthukisiwe</translation>
+<translation id="854886415241484411">I-Crux izama ukuhlela izindlela zokukhokha.</translation>
+<translation id="7932149101545999102">I-Brave yenziwa ukuthi ibe khona yi-<ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> iphrojekthi yomthombo ovulekile kanye nenye <ph name="BEGIN_LINK_OSS"/>isofthiwe yomthombo ovulekile<ph name="END_LINK_OSS"/>.</translation>
+<translation id="4908110646649947266">Leli khasi livinjwe yi-Crux</translation>
+<translation id="2517102480066817692">Vumela i-Crux ukufinyelela inethiwekhi kuzilungiselelo zakho zohlelo lokuvikela noma isilwi magciwane.</translation>
 <translation id="4949828774841497663">Iya kuma-Application &gt; Amasethingi Ohlelo &gt; Inethiwekhi, khetha
           inethiwekhi esebenzayo, chofoza inkinobho ethi Imininingwane..., bese uyeka ukukhetha noma yibaphi abameleli
           okungenzeka ukuthi bakhethiwe.</translation>
-<translation id="3269554930871094325">Iya
+<translation id="802502505281758504">Iya
           kumenyu yeBrave &gt;
           <ph name="SETTINGS_TITLE"/>
           &gt;
@@ -33,20 +33,20 @@
           &gt;
           Inethiwekhi ne-inthanethi &gt; Ummeleli
           bese ususa ukukhetha kokuthi "Thola amasethingi ngokuzenzekelayo".</translation>
-<translation id="6159073403999048272">Lawa makhasi enzelwe ukusetshenziswa onjiniyela beBrave, futhi kungenzeka anganakekelwa noma ahlolwe. Ukuze uzinike amandla, funa kokuthi <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/>, chofoza inkinobho ukuze unike amandla amakhasi okususa iphutha, bese ufuna kuleli khasi futhi.</translation>
-<translation id="2765022094254723779">I-Crux iphinda yenziwe enye <ph name="BEGIN_LINK_OSS"/>isofthiwe yomthombo ovulekile<ph name="END_LINK_OSS"/>.</translation>
-<translation id="9156965752763025780">Izinguquko zakho zizosebenza ngesikhathi esilandelayo uma uqalisa kabusha i-Crux.</translation>
-<translation id="8828443087767259398">I-Crux idinga ukufinyelela kwe-Bluetooth ukuze iqhubeke 
+<translation id="5148704806740709456">Lawa makhasi enzelwe ukusetshenziswa onjiniyela beBrave, futhi kungenzeka anganakekelwa noma ahlolwe. Ukuze uzinike amandla, funa kokuthi <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/>, chofoza inkinobho ukuze unike amandla amakhasi okususa iphutha, bese ufuna kuleli khasi futhi.</translation>
+<translation id="2765022094254723779">I-Brave iphinda yenziwe enye <ph name="BEGIN_LINK_OSS"/>isofthiwe yomthombo ovulekile<ph name="END_LINK_OSS"/>.</translation>
+<translation id="9156965752763025780">Izinguquko zakho zizosebenza ngesikhathi esilandelayo uma uqalisa kabusha i-Brave.</translation>
+<translation id="22397090332129629">I-Crux idinga ukufinyelela kwe-Bluetooth ukuze iqhubeke 
  nokumatanisa. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="6477625882876869143">I-Crux yenziwe yenzeke iphrojekthi yomthombo ovulekile we-<ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/>.</translation>
-<translation id="4068928808254189629">Hamba
+<translation id="6477625882876869143">I-Brave yenziwe yenzeke iphrojekthi yomthombo ovulekile we-<ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/>.</translation>
+<translation id="3030372426400920695">Hamba
         kumenyu ye-Crux &gt;
         <ph name="SETTINGS_TITLE"/>
         &gt;
         <ph name="ADVANCED_TITLE"/>
         uphinde uyekise ukukhetha i-"<ph name="NO_PREFETCH_DESCRIPTION"/>."
         Uma ngabe lokhu kungaxazululi inkinga, sincoma ukuphinda ukhethe le nketho  ukuze uthole ukusebenza okuthuthukisiwe.</translation>
-<translation id="4159376633403260073">Ubuka ikhasi elivikelekile le-Crux Yokuhlola</translation>
-<translation id="88187049159266777">I-Crux ayizange ivaleke ngokulungile.</translation>
-<translation id="8208548103319284047">Ithiphu yeBrave: Sesha ngeLensi</translation>
+<translation id="4159376633403260073">Ubuka ikhasi elivikelekile le-Brave Yokuhlola</translation>
+<translation id="88187049159266777">I-Brave ayizange ivaleke ngokulungile.</translation>
+<translation id="8646367710398206124">Ithiphu yeBrave: Sesha ngeLensi</translation>
 </translationbundle>

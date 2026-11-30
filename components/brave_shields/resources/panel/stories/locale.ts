@@ -1,20 +1,20 @@
-// Copyright (c) 2021 The Crux Authors. All rights reserved.
+// Copyright (c) 2021 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at https://mozilla.org/MPL/2.0/.
 import { provideStrings } from '$storybook/locale'
 
 provideStrings({
-  braveShields: 'Crux Shields',
+  braveShields: 'Brave Shields',
   braveShieldsStandalone: 'Shields',
-  braveShieldsEnable: 'Enable Crux Shields',
+  braveShieldsEnable: 'Enable Brave Shields',
   braveShieldsUp: '$1Shields are UP$1 for this site',
   braveShieldsDown: '$1Shields are DOWN$1 for this site',
   braveShieldsBroken: 'If this site seems broken, try Shields down.',
-  braveShieldsBrokenNote: '$1Note: this may reduce Crux\'s privacy protections./$1',
+  braveShieldsBrokenNote: '$1Note: this may reduce Brave\'s privacy protections./$1',
   braveShieldsAreYouExperiencingIssuesWithThisSiteTitle: 'Are you experiencing issues with this site?',
   braveShieldsAreYouExperiencingIssuesWithThisSiteDesc1: 'We\'re trying out an experiment to increase website compatibility, where we keep only ad blocking enabled. Warning: removes all privacy protections. Do you want to try it out? $1Learn more/$1.',
-  braveShieldsAreYouExperiencingIssuesWithThisSiteDesc2: 'Please note that for individual websites broken by Crux\'s privacy protections, you can set Shields to DOWN.',
+  braveShieldsAreYouExperiencingIssuesWithThisSiteDesc2: 'Please note that for individual websites broken by Brave\'s privacy protections, you can set Shields to DOWN.',
   braveShieldsEnableAdBlockOnlyMode: 'Enable Adblock-Only mode',
   braveShieldsDismissAlert: 'Dismiss',
   braveShieldsIsThisSiteWorkingCorrectlyNowTitle: 'Is the site working correctly now?',
@@ -25,7 +25,7 @@ provideStrings({
   braveShieldsAdBlockOnlyModeEnabledDesc: 'You\'re currently using Adblock-Only mode. This mode only offers ad blocking protection (if Shields are UP). If you wish to return to full Shields mode, disable this mode from settings.',
   braveShieldsAdsBlockedNote: 'Ads blocked $1Learn more/$1',
   braveShieldsBlockedNote: 'Trackers, ads, and more blocked $1Learn more$1',
-  braveShieldsNOTBlockedNote: 'Not protected by Crux Shields $1Learn more$1',
+  braveShieldsNOTBlockedNote: 'Not protected by Brave Shields $1Learn more$1',
   braveShieldsAdvancedCtrls: 'Advanced controls',
   braveShieldSettingsDescription: 'Changing these settings might break sites.',
   braveShieldsGlobalSettingsTitle: 'Global Shield settings',
@@ -52,7 +52,7 @@ provideStrings({
   braveShieldsFingerprintingAllowAll: 'Allow fingerprinting',
   braveShieldsReportSite: 'Report site',
   braveShieldsReportSiteDesc: 'Tell us if the site wasn\'t working properly with Shields up.',
-  braveShieldsDownDesc: 'You are viewing this site without Crux\'s privacy protection',
+  braveShieldsDownDesc: 'You are viewing this site without Brave\'s privacy protection',
   braveShieldsBlockedScriptsLabel: 'Blocked scripts',
   braveShieldsManaged: 'Settings managed by organization',
   braveShieldsAllowScriptOnce: 'Allow',

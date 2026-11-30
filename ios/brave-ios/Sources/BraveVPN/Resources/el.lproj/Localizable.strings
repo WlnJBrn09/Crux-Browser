@@ -7,25 +7,25 @@
 /* Title on top the list of available servers */
 "vpn.availableServerTitle" = "ΔΙΑΘΕΣΙΜΟΙ ΔΙΑΚΟΜΙΣΤΕΣ";
 
-/* Button text to buy Crux VPN */
+/* Button text to buy Brave VPN */
 "vpn.buyButton" = "Αγορά";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
+/* Text for a checkbox to present the user benefits for using Brave VPN */
 "vpn.checkboxDevicesProtect" = "Προστατέψτε 5 συσκευές με 1 συνδρομή";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
+/* Text for a checkbox to present the user benefits for using Brave VPN */
 "vpn.checkboxGeoLocation" = "Επιλέξτε την τοποθεσία της γεωγραφικής περιοχής/χώρας σας";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
-"vpn.checkboxNoIPLog" = "Το Crux δεν καταγράφει ποτέ τη δραστηριότητά σας";
+/* Text for a checkbox to present the user benefits for using Brave VPN */
+"vpn.checkboxNoIPLog" = "Το Brave δεν καταγράφει ποτέ τη δραστηριότητά σας";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
+/* Text for a checkbox to present the user benefits for using Brave VPN */
 "vpn.checkboxProtectYourDevices" = "Προστατέψτε κάθε εφαρμογή και όλη τη συσκευή σας";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
+/* Text for a checkbox to present the user benefits for using Brave VPN */
 "vpn.checkboxSaferWifi" = "Ασφαλέστερο για οικιακό ή δημόσιο Wi-Fi";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
+/* Text for a checkbox to present the user benefits for using Brave VPN */
 "vpn.checkboxSpeedFast" = "Αστραπιαίες ταχύτητες, έως 100 Mbps";
 
 /* Text indicating how many cities is used for that country used as Ex: '1 City' */
@@ -41,7 +41,7 @@
 "vpn.contactFormAppVersion" = "Έκδοση εφαρμογής";
 
 /* Text to tell user to not modify support info below email's body. */
-"vpn.contactFormDoNotEditText" = "Η Crux δεν σας παρακολουθεί ούτε γνωρίζει πώς χρησιμοποιείτε την εφαρμογή μας, επομένως δεν γνωρίζουμε πώς έχετε ρυθμίσει το VPN. Στείλτε μας πληροφορίες σχετικά με το πρόβλημα που αντιμετωπίζετε και θα κάνουμε ό,τι καλύτερο μπορούμε για να το επιλύσουμε το συντομότερο δυνατό.";
+"vpn.contactFormDoNotEditText" = "Η Brave δεν σας παρακολουθεί ούτε γνωρίζει πώς χρησιμοποιείτε την εφαρμογή μας, επομένως δεν γνωρίζουμε πώς έχετε ρυθμίσει το VPN. Στείλτε μας πληροφορίες σχετικά με το πρόβλημα που αντιμετωπίζετε και θα κάνουμε ό,τι καλύτερο μπορούμε για να το επιλύσουμε το συντομότερο δυνατό.";
 
 /* Button name to send contact form. */
 "vpn.contactFormEmailNotConfiguredBody" = "Δεν είναι δυνατή η αποστολή email. Ελέγξτε τη διαμόρφωση του email σας.";
@@ -98,9 +98,9 @@
 "vpn.contactFormTimezone" = "Ζώνη ώρας iOS";
 
 /* Title for contact form email. */
-"vpn.contactFormTitle" = "Πρόβλημα Crux VPN";
+"vpn.contactFormTitle" = "Πρόβλημα Brave VPN";
 
-/* Button text to enable Crux VPN */
+/* Button text to enable Brave VPN */
 "vpn.enableButton" = "Ενεργοποίηση";
 
 /* Used in context: All plans include a 'free 7-day trial'! */
@@ -116,13 +116,13 @@
 "vpn.iapDisclaimer" = "Όλες οι συνδρομές ανανεώνονται αυτόματα, αλλά μπορούν να ακυρωθούν πριν από την ανανέωση.";
 
 /* Text explaining how the VPN works. */
-"vpn.installProfileBody" = "Αυτό το προφίλ επιτρέπει στο VPN να συνδέεται αυτόματα και να ασφαλίζει συνεχώς την κυκλοφορία στη συσκευή σας. Αυτή η σύνδεση VPN θα κρυπτογραφείται και θα δρομολογείται μέσω του έξυπνου τείχους προστασίας της Crux για να αποκλείει δυνητικά επιβλαβείς και παρεμβατικές συνδέσεις.";
+"vpn.installProfileBody" = "Αυτό το προφίλ επιτρέπει στο VPN να συνδέεται αυτόματα και να ασφαλίζει συνεχώς την κυκλοφορία στη συσκευή σας. Αυτή η σύνδεση VPN θα κρυπτογραφείται και θα δρομολογείται μέσω του έξυπνου τείχους προστασίας της Brave για να αποκλείει δυνητικά επιβλαβείς και παρεμβατικές συνδέσεις.";
 
 /* Text for 'install vpn profile' button */
 "vpn.installProfileButtonText" = "Εγκατάσταση προφίλ VPN";
 
 /* No comment provided by engineer. */
-"vpn.installProfileTitle" = "Το Crux θα εγκαταστήσει τώρα ένα προφίλ VPN.";
+"vpn.installProfileTitle" = "Το Brave θα εγκαταστήσει τώρα ένα προφίλ VPN.";
 
 /* Popup that shows after user installs the vpn for the first time. */
 "vpn.installSuccessPopup" = "Το VPN έχει ενεργοποιηθεί";
@@ -130,7 +130,7 @@
 /* Title for screen to install the VPN. */
 "vpn.installTitle" = "Εγκατάσταση VPN";
 
-/* Button text to try free Crux VPN */
+/* Button text to try free Brave VPN */
 "vpn.learnMore" = "Έναρξη δωρεάν δοκιμής 7 ημερών";
 
 /* Used in context: 'Monthly subscription, (it) renews monthly' */
@@ -145,8 +145,8 @@
 /* Text indicating how many server is used for that region used as Ex: '2 Servers' */
 "vpn.multipleServerCountTitle" = "%ld Διακομιστές";
 
-/* The text that briefly explains how Crux VPN subscription is going to be charged and managed. */
-"vpn.paywallDisclaimer" = "Οι συνδρομές θα χρεώνονται μέσω του λογαριασμού σας Apple. Οποιοδήποτε αχρησιμοποίητο τμήμα της δωρεάν δοκιμής, εάν προσφέρεται, χάνεται όταν αγοράζετε μια συνδρομή.\n\nΗ συνδρομή σας θα ανανεώνεται αυτόματα, εκτός εάν ακυρωθεί τουλάχιστον 24 ώρες πριν από το τέλος της τρέχουσας περιόδου.\n\nΜπορείτε να διαχειρίζεστε τις συνδρομές σας στις Ρυθμίσεις.\n\nΧρησιμοποιώντας το Crux, συμφωνείτε με τους Όρους χρήσης και την Πολιτική απορρήτου.";
+/* The text that briefly explains how Brave VPN subscription is going to be charged and managed. */
+"vpn.paywallDisclaimer" = "Οι συνδρομές θα χρεώνονται μέσω του λογαριασμού σας Apple. Οποιοδήποτε αχρησιμοποίητο τμήμα της δωρεάν δοκιμής, εάν προσφέρεται, χάνεται όταν αγοράζετε μια συνδρομή.\n\nΗ συνδρομή σας θα ανανεώνεται αυτόματα, εκτός εάν ακυρωθεί τουλάχιστον 24 ώρες πριν από το τέλος της τρέχουσας περιόδου.\n\nΜπορείτε να διαχειρίζεστε τις συνδρομές σας στις Ρυθμίσεις.\n\nΧρησιμοποιώντας το Brave, συμφωνείτε με τους Όρους χρήσης και την Πολιτική απορρήτου.";
 
 /* The text which will be used to indicate period of payments like 10 / month */
 "vpn.paywallMonthlyPriceDividend" = "μήνα";
@@ -236,10 +236,10 @@
 "vpn.settingsFAQ" = "Υποστήριξη VPN";
 
 /* Button to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceipt" = "Συνδέστε την αγορά στον λογαριασμό σας Crux";
+"vpn.settingsLinkReceipt" = "Συνδέστε την αγορά στον λογαριασμό σας Brave";
 
 /* Footer text to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceiptFooter" = "Συνδέστε την αγορά σας από το App Store με τον λογαριασμό σας Crux για να χρησιμοποιήσετε το Crux VPN σε άλλες συσκευές.";
+"vpn.settingsLinkReceiptFooter" = "Συνδέστε την αγορά σας από το App Store με τον λογαριασμό σας Brave για να χρησιμοποιήσετε το Brave VPN σε άλλες συσκευές.";
 
 /* Button to manage your VPN subscription */
 "vpn.settingsManageSubscription" = "Διαχείριση συνδρομής";
@@ -290,10 +290,10 @@
 "vpn.vpnActionUpdatePaymentMethodSettingsText" = "Ενημέρωση τρόπου πληρωμής";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationBody" = "Ακόμα και στο παρασκήνιο, το Crux θα συνεχίσει να σας προστατεύει.";
+"vpn.vpnBackgroundNotificationBody" = "Ακόμα και στο παρασκήνιο, το Brave θα συνεχίσει να σας προστατεύει.";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationTitle" = "Το Crux VPN είναι ΕΝΕΡΓΟ";
+"vpn.vpnBackgroundNotificationTitle" = "Το Brave VPN είναι ΕΝΕΡΓΟ";
 
 /* Text for description of list item which chooses the optimal server for the country region */
 "vpn.vpnCityRegionOptimalDescription" = "Χρήση του καλύτερου διαθέσιμου διακομιστή";
@@ -308,7 +308,7 @@
 "vpn.vpnConfigGenericErrorTitle" = "Σφάλμα";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
-"vpn.vpnConfigPermissionDeniedErrorBody" = "Για να λειτουργεί σωστά, το Crux VPN απαιτεί την εγκατάσταση ενός προφίλ VPN στη συσκευή σας. ";
+"vpn.vpnConfigPermissionDeniedErrorBody" = "Για να λειτουργεί σωστά, το Brave VPN απαιτεί την εγκατάσταση ενός προφίλ VPN στη συσκευή σας. ";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
 "vpn.vpnConfigPermissionDeniedErrorTitle" = "Η άδεια απορρίφθηκε";
@@ -323,7 +323,7 @@
 "vpn.vpnErrorPurchaseFailedTitle" = "Σφάλμα";
 
 /* Disclaimer for user purchasing the VPN plan. */
-"vpn.vpnIAPBoilerPlate" = "Οι συνδρομές θα χρεώνονται μέσω του λογαριασμού σας iTunes.\n\nΟποιοδήποτε αχρησιμοποίητο τμήμα της δωρεάν δοκιμής, εάν προσφέρεται, χάνεται όταν αγοράζετε μια συνδρομή.\n\nΗ συνδρομή σας θα ανανεώνεται αυτόματα, εκτός εάν ακυρωθεί τουλάχιστον 24 ώρες πριν από το τέλος της τρέχουσας περιόδου.\n\nΜπορείτε να διαχειρίζεστε τις συνδρομές σας στις Ρυθμίσεις.\n\nΧρησιμοποιώντας το Crux, συμφωνείτε με τους Όρους χρήσης και την Πολιτική απορρήτου.";
+"vpn.vpnIAPBoilerPlate" = "Οι συνδρομές θα χρεώνονται μέσω του λογαριασμού σας iTunes.\n\nΟποιοδήποτε αχρησιμοποίητο τμήμα της δωρεάν δοκιμής, εάν προσφέρεται, χάνεται όταν αγοράζετε μια συνδρομή.\n\nΗ συνδρομή σας θα ανανεώνεται αυτόματα, εκτός εάν ακυρωθεί τουλάχιστον 24 ώρες πριν από το τέλος της τρέχουσας περιόδου.\n\nΜπορείτε να διαχειρίζεστε τις συνδρομές σας στις Ρυθμίσεις.\n\nΧρησιμοποιώντας το Brave, συμφωνείτε με τους Όρους χρήσης και την Πολιτική απορρήτου.";
 
 /* The title shown on the menu when the VPN connection is disconnected */
 "vpn.vpnOffMenuButtonTitle" = "VPN Ανενεργό";
@@ -338,7 +338,7 @@
 "vpn.vpnRegionChangedTitle" = "Η περιοχή VPN άλλαξε";
 
 /* Message for alert to reset vpn configuration */
-"vpn.vpnResetAlertBody" = "Αυτό θα επαναφέρει τις ρυθμίσεις του Crux VPN και θα διορθώσει τυχόν σφάλματα. Η διαδικασία αυτή μπορεί να διαρκέσει ένα λεπτό.";
+"vpn.vpnResetAlertBody" = "Αυτό θα επαναφέρει τις ρυθμίσεις του Brave VPN και θα διορθώσει τυχόν σφάλματα. Η διαδικασία αυτή μπορεί να διαρκέσει ένα λεπτό.";
 
 /* Title for alert to reset vpn configuration */
 "vpn.vpnResetAlertTitle" = "Επαναφορά διαμόρφωσης";

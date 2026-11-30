@@ -7,37 +7,37 @@
 /* A section header title for analytics-related settings */
 "analyticsHeader" = "Analitika";
 
-/* A button label to purchase Crux Origin */
+/* A button label to purchase Brave Origin */
 "buyNowButton" = "Kupi sada";
 
-/* A message shown in a toast informing the user that enabling or disabling a Crux feature requires restarting the browser to take effect */
-"featureEnabledToastMessage" = "Omogućavanje ili onemogućavanje Crux funkcije zahteva ponovno pokretanje pregledača da bi se promene primenile. Zatvorite (prevucite nagore u prebacivaču aplikacija) i zatim ponovo otvorite Crux.";
+/* A message shown in a toast informing the user that enabling or disabling a Brave feature requires restarting the browser to take effect */
+"featureEnabledToastMessage" = "Omogućavanje ili onemogućavanje Brave funkcije zahteva ponovno pokretanje pregledača da bi se promene primenile. Zatvorite (prevucite nagore u prebacivaču aplikacija) i zatim ponovo otvorite Brave.";
 
-/* A title shown in a toast that appears after toggling a Crux feature on or off in Origin settings */
-"featureEnabledToastTitle" = "Promena Crux funkcija";
+/* A title shown in a toast that appears after toggling a Brave feature on or off in Origin settings */
+"featureEnabledToastTitle" = "Promena Brave funkcija";
 
-/* A footer text explaining Crux Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
-"featuresFooter" = "**Prilagodite svoj preglednik dok i dalje podržavate Crux**\n\nBrave Origin je plaćena verzija preglednika za korisnike kojima nisu potrebne sve značajke koje podržavaju Crux kao tvrtku, ali i dalje žele privatnost koju nudi samo Crux. Origin korisnici i dalje će imati koristi od naše vodeće privatnosti u industriji, blokiranja oglasa i brzine (putem Štitova), kao i redovitih softverskih ažuriranja, Chromium zakrpa te poboljšanja sigurnosti i privatnosti. Origin će ukloniti većinu ostalih značajki iz preglednika.";
+/* A footer text explaining Brave Origin subscription and its features. The stars represent markdown and the same paragraph should be also be bolded when translated. */
+"featuresFooter" = "**Prilagodite svoj preglednik dok i dalje podržavate Brave**\n\nBrave Origin je plaćena verzija preglednika za korisnike kojima nisu potrebne sve značajke koje podržavaju Brave kao tvrtku, ali i dalje žele privatnost koju nudi samo Brave. Origin korisnici i dalje će imati koristi od naše vodeće privatnosti u industriji, blokiranja oglasa i brzine (putem Štitova), kao i redovitih softverskih ažuriranja, Chromium zakrpa te poboljšanja sigurnosti i privatnosti. Origin će ukloniti većinu ostalih značajki iz preglednika.";
 
-/* A section header title that is shown over a list of Crux specific features */
+/* A section header title that is shown over a list of Brave specific features */
 "featuresHeader" = "Značajke";
 
 /* A button label to get a login code for users who purchased on brave.com */
-"getLoginCodeButton" = "Provjerite kupnju Crux Origina";
+"getLoginCodeButton" = "Provjerite kupnju Brave Origina";
 
-/* A toggle label for Crux Leo AI feature */
+/* A toggle label for Brave Leo AI feature */
 "leoAILabel" = "Pomoćnik Leo potpomognut umjetnom inteligencijom (AI)";
 
-/* A button title that when triggered will allow a user to link their App Store purchase with Crux Account */
-"linkPurchase" = "Povežite kupnju sa svojim računom Crux";
+/* A button title that when triggered will allow a user to link their App Store purchase with Brave Account */
+"linkPurchase" = "Povežite kupnju sa svojim računom Brave";
 
-/* A toggle label for Crux News feature */
+/* A toggle label for Brave News feature */
 "newsLabel" = "Vijesti";
 
 /* A label indicating this is a one-time purchase product */
 "oneTimePurchaseLabel" = "Jednokratna kupnja";
 
-/* A toggle label for Crux Playlist feature */
+/* A toggle label for Brave Playlist feature */
 "playlistLabel" = "Popis za reprodukciju";
 
 /* A toggle label for privacy preserving analytics feature */
@@ -53,7 +53,7 @@
 "purchaseErrorMessage" = "Nije moguće dovršiti kupnju. Pokušajte ponovno ili provjerite pojedinosti o plaćanju na Appleu i pokušajte ponovno.";
 
 /* The footer shown below the Purchase section of the settings page */
-"purchaseSectionFooter" = "Povežite svoju kupnju iz trgovine App Store sa svojim računom Crux kako biste mogli upotrebljavati Crux Origin na drugim uređajima";
+"purchaseSectionFooter" = "Povežite svoju kupnju iz trgovine App Store sa svojim računom Brave kako biste mogli upotrebljavati Brave Origin na drugim uređajima";
 
 /* The header shown below the Purchase section of the settings page */
 "purchaseSectionHeader" = "Kupnja";
@@ -67,33 +67,33 @@
 /* A button label to restore previous purchases */
 "restoreButton" = "Vrati";
 
-/* A toggle label for Crux Rewards feature */
-"rewardsLabel" = "Nagrade Crux";
+/* A toggle label for Brave Rewards feature */
+"rewardsLabel" = "Nagrade Brave";
 
 /* A toggle label for statistics reporting feature */
 "statisticsReportingLabel" = "Izvješće o statistici";
 
-/* A toggle label for Crux Talk feature */
+/* A toggle label for Brave Talk feature */
 "talkLabel" = "Razgovor";
 
 /* An upsell point about maintaining core features like adblock, privacy, and speed */
 "upsellCoreFeatures" = "Održavajte temeljnu zaštitu od oglasa, privatnost i brzinu";
 
 /* An upsell point about minimal browser UI */
-"upsellMinimalUI" = "Minimalističko korisničko sučelje preglednika usredotočeno na Crux Štitove";
+"upsellMinimalUI" = "Minimalističko korisničko sučelje preglednika usredotočeno na Brave Štitove";
 
 /* An upsell point about the one-time purchase model */
 "upsellOneTimePurchase" = "Jednokratna kupnja može se aktivirati više puta na svim vašim uređajima";
 
-/* An upsell point about supporting Crux's mission and open-source work */
+/* An upsell point about supporting Brave's mission and open-source work */
 "upsellSupportMission" = "Podržite našu misiju i rad otvorenog koda";
 
 /* A button title that when triggered will allow a user to view their App Store receipt */
 "viewAppStoreReceipt" = "Pregledajte račun App Storea";
 
-/* A toggle label for Crux VPN feature */
+/* A toggle label for Brave VPN feature */
 "vpnLabel" = "VPN";
 
-/* A toggle label for Crux Wallet feature */
+/* A toggle label for Brave Wallet feature */
 "walletLabel" = "Novčanik";
 

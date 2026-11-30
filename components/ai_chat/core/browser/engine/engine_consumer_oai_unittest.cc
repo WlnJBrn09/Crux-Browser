@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -452,7 +452,7 @@ TEST_F(EngineConsumerOAIUnitTest,
       std::nullopt,                    // No message edits
       std::nullopt,                    // No uploaded images
       nullptr,                         // No skill
-      false,                           // Not from Crux SERP
+      false,                           // Not from Brave SERP
       std::nullopt,                    // No model_key
       nullptr,                         // near_verification_status
       std::vector<std::string>{}       // child_thread_uuids

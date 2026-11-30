@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -10,8 +10,8 @@ std::unique_ptr<policy::ConfigurationPolicyProvider>
 CreateBraveProfilePolicyProvider();
 }  // namespace brave_policy
 
-// Create and Init the Crux Profile Policy Provider which is used
-// for Crux Origin and other Crux specific policies.
+// Create and Init the Brave Profile Policy Provider which is used
+// for Brave Origin and other Brave specific policies.
 // We do not need to define a patch for Shutdown since anything in
 // wrapped_policy_providers_ will automatically call Shutdown.
 #define BRAVE_PROFILE_POLICY_CONNECTOR_INIT                         \

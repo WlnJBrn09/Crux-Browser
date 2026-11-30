@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -111,7 +111,7 @@ TEST_F(BraveInfoBarContainerViewTest, NotifiesDelegateWhenInfoBarIsDetached) {
   EXPECT_GT(container_delegate_.state_changed_count(), state_changed_count);
 }
 
-// Crux draws the line at the infobar/page boundary as a border instead of
+// Brave draws the line at the infobar/page boundary as a border instead of
 // upstream's drop shadow, which paints outside the container's bounds.
 TEST_F(BraveInfoBarContainerViewTest, ReservesRoomForBottomSeparator) {
   manager_.AddInfoBar(std::make_unique<BraveConfirmInfoBar>(

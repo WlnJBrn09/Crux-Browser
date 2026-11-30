@@ -1,7 +1,7 @@
-/* The title of the screen explaining Crux Shields */
-"AboutBraveShields" = "Über Crux Schutz";
+/* The title of the screen explaining Brave Shields */
+"AboutBraveShields" = "Über Brave Schutz";
 
-/* The body of the screen explaining Crux Shields */
+/* The body of the screen explaining Brave Shields */
 "AboutBraveShieldsBody" = "Websites nutzen häufig Cookies und Skripte, mit denen man dich und dein Gerät erkennen kann. Das Ziel ist dabei, deine Identität zu ermitteln und deine Aktivitäten im Internet auf jeder der von deiner besuchten Websites zu verfolgen.\n\nBrave blockiert dieses Tracking, damit du surfen kannst, ohne im Web getrackt zu werden.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "Blockierte \nAnzeigen";
 
-/* A discription of the Crux Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "Der **Crux Player** ist dein Ticket zu einem werbe- und unterbrechungsfreien Videoerlebnis.";
+/* A discription of the Brave Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "Der **Brave Player** ist dein Ticket zu einem werbe- und unterbrechungsfreien Videoerlebnis.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "Schutz für mich anpassen";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "Diese Website hat damit begonnen, einige Werbeblocker zu blockieren. Das bedeutet, dass die Website möglicherweise nicht wie erwartet funktioniert.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "Um dieses Problem zu beheben, kann Crux deine Schutzeinstellungen für dich anpassen. Nach der Anpassung kannst du versuchen, diese Inhalte stattdessen im Crux Player anzuschauen.";
+"AntiAdBlockWarningDescription2" = "Um dieses Problem zu beheben, kann Brave deine Schutzeinstellungen für dich anpassen. Nach der Anpassung kannst du versuchen, diese Inhalte stattdessen im Brave Player anzuschauen.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "Aktuelle Einstellungen beibehalten";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "Blockiert Javascript (beeinträchtigt möglicherweise bestimmte Sites).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Crux Player";
+"BravePlayer" = "Brave Player";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "Videos dieser Website immer mit dem Crux Player öffnen";
+"BravePlayerAlwaysOpenYouTubeLinks" = "Videos dieser Website immer mit dem Brave Player öffnen";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "Ausprobieren";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "Nicht jetzt";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "Mit dem Crux Player kannst du Videos unterbrechungsfrei anschauen.";
+"BravePlayerInfoMessage" = "Mit dem Brave Player kannst du Videos unterbrechungsfrei anschauen.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "Stattdessen im Crux Player anschauen";
+"BravePlayerInfoTitle" = "Stattdessen im Brave Player anschauen";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "Erweiterte Steuerelemente";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "Wenn diese Website defekt erscheint, versuche es mit Shields down";
 
-/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
-"BraveShieldsStatusTitle" = "Crux Shields";
+/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
+"BraveShieldsStatusTitle" = "Brave Shields";
 
-/* Context: The 'Down' in 'Crux Shields Down' */
+/* Context: The 'Down' in 'Brave Shields Down' */
 "BraveShieldsStatusValueDown" = "Down";
 
-/* Context: The 'Up' in 'Crux Shields Up' */
+/* Context: The 'Up' in 'Brave Shields Up' */
 "BraveShieldsStatusValueUp" = "Online";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "Zum Umschalten von Crux Shields doppeltippen";
+"BraveShieldsToggleHint" = "Zum Umschalten von Brave Shields doppeltippen";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "Inhaltsfilterung";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "Standardfilterlisten";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "Weil du darum gebeten hast, Tracker und Anzeigen aggressiv zu blockieren, blockt Crux diese Site, bevor die erste Netzwerkverbindung hergestellt wird.";
+"DomainBlockedPageDescription" = "Weil du darum gebeten hast, Tracker und Anzeigen aggressiv zu blockieren, blockt Brave diese Site, bevor die erste Netzwerkverbindung hergestellt wird.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Crux hat das Laden der folgenden Site verhindert:";
+"DomainBlockedPageMessage" = "Brave hat das Laden der folgenden Site verhindert:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "Diese Website versucht möglicherweise, dich über andere Websites hinweg zu verfolgen";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "Wähle aus";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "Teile den Crux-Developern mit, dass diese Seite nicht richtig funktioniert:";
+"ReportBrokenSiteBody1" = "Teile den Brave-Developern mit, dass diese Seite nicht richtig funktioniert:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "Hinweis: Der an Crux Server gesendete Bericht wird die Website-Adresse, die Crux Versionsnummer, die Schutzeinstellungen, den VPN-Status und die Spracheinstellungen enthalten.";
+"ReportBrokenSiteBody2" = "Hinweis: Der an Brave Server gesendete Bericht wird die Website-Adresse, die Brave Versionsnummer, die Schutzeinstellungen, den VPN-Status und die Spracheinstellungen enthalten.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "Absenden";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "Funktioniert diese Website nicht korrekt, wenn Shields aktiviert ist?";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "Wenn diese Website nicht korrekt funktioniert, versuche, Shields zu deaktivieren. Dies kann den Datenschutz von Crux beeinträchtigen. [Mehr erfahren](%@)";
+"shields.siteSeemsBroken" = "Wenn diese Website nicht korrekt funktioniert, versuche, Shields zu deaktivieren. Dies kann den Datenschutz von Brave beeinträchtigen. [Mehr erfahren](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "Quell-URL";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "Tracker, Anzeigen und mehr blockiert";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Globale Crux Shields-Standardeinstellungen";
+"ShieldsDefaults" = "Globale Brave Shields-Standardeinstellungen";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "Dies sind die Standardeinstellungen für Schutz für neue Seiten. Wenn du die folgenden Einstellungen änderst, hat dies keine Auswirkung auf die Einstellungen, die du für bestimmte Websites gemacht hast.";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "Du surfst auf dieser Seite ohne die Datenschutzvorkehrungen von Crux. Funktioniert sie nicht richtig, wenn Shields aktiviert ist?";
+"ShieldsDownDisclaimer" = "Du surfst auf dieser Seite ohne die Datenschutzvorkehrungen von Brave. Funktioniert sie nicht richtig, wenn Shields aktiviert ist?";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "d";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "Bei geschlossener App";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "Browserdaten werden automatisch zerkleinert, wenn die Crux-App geschlossen / neu gestartet wird";
+"ShredOnAppCloseDescription" = "Browserdaten werden automatisch zerkleinert, wenn die Brave-App geschlossen / neu gestartet wird";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "Registerkarten der Website geschlossen";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "Website ist nicht sicher";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "Danke, dass du den Developern von Crux mitgeteilt habst, dass mit dieser Seite etwas nicht stimmt. Wir bemühen uns, das zu reparieren!";
+"SiteReportedBody" = "Danke, dass du den Developern von Brave mitgeteilt habst, dass mit dieser Seite etwas nicht stimmt. Wir bemühen uns, das zu reparieren!";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "Vielen Dank";

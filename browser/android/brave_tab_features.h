@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -84,7 +84,7 @@ class BraveTabFeatures : public TabFeatures_Chromium {
   std::unique_ptr<ContentsObservingTabFeature> drm_tab_helper_;
 #endif  // BUILDFLAG(ENABLE_WIDEVINE)
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-  // Finds the page's Crux News feeds. Null off the record.
+  // Finds the page's Brave News feeds. Null off the record.
   std::unique_ptr<ContentsObservingTabFeature> brave_news_tab_helper_;
 #endif  // BUILDFLAG(ENABLE_BRAVE_NEWS)
 #if BUILDFLAG(ENABLE_BRAVE_WALLET)

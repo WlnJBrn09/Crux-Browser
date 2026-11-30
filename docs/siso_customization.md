@@ -1,4 +1,4 @@
-# Crux's Siso Build System Customization
+# Brave's Siso Build System Customization
 
 This document explains how we customize the upstream Chromium Siso build system
 to support our build requirements, particularly the `chromium_src` override
@@ -132,12 +132,12 @@ execution:
    `.pdl`, `.json`, `.html`, etc.)
 2. For each input file, checks if a `brave/chromium_src/` override exists
 3. Adds all found overrides to the action's input list
-4. Ensures Crux utility scripts (`brave_chromium_utils.py`,
+4. Ensures Brave utility scripts (`brave_chromium_utils.py`,
    `override_utils.py`) are uploaded for remote execution
 
 The handler also attaches a remote wrapper script that:
 
-- Sets `PYTHONPATH` to include Crux's script directories
+- Sets `PYTHONPATH` to include Brave's script directories
 - Fixes path separators when commands originate from Windows hosts
 
 ## 3. Siso Configuration Files: `.sisoenv` and `.sisorc`

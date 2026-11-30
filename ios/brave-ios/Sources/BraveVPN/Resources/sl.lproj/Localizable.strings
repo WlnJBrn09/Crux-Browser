@@ -7,25 +7,25 @@
 /* Title on top the list of available servers */
 "vpn.availableServerTitle" = "RAZPOLOŽLJIVI STREŽNIKI";
 
-/* Button text to buy Crux VPN */
+/* Button text to buy Brave VPN */
 "vpn.buyButton" = "Kupi";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
+/* Text for a checkbox to present the user benefits for using Brave VPN */
 "vpn.checkboxDevicesProtect" = "Zaščitite 5 naprav z eno naročnino";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
+/* Text for a checkbox to present the user benefits for using Brave VPN */
 "vpn.checkboxGeoLocation" = "Izberite svojo geografsko lokacijo/državo";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
-"vpn.checkboxNoIPLog" = "Crux nikoli ne beleži vaših dejavnosti";
+/* Text for a checkbox to present the user benefits for using Brave VPN */
+"vpn.checkboxNoIPLog" = "Brave nikoli ne beleži vaših dejavnosti";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
+/* Text for a checkbox to present the user benefits for using Brave VPN */
 "vpn.checkboxProtectYourDevices" = "Zaščitite vsako aplikacijo in amp; amp; amp; celotno napravo";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
+/* Text for a checkbox to present the user benefits for using Brave VPN */
 "vpn.checkboxSaferWifi" = "Varnejše za domači ali javni Wi-Fi";
 
-/* Text for a checkbox to present the user benefits for using Crux VPN */
+/* Text for a checkbox to present the user benefits for using Brave VPN */
 "vpn.checkboxSpeedFast" = "Svetlobna hitrost do 100 Mb/s";
 
 /* Text indicating how many cities is used for that country used as Ex: '1 City' */
@@ -41,7 +41,7 @@
 "vpn.contactFormAppVersion" = "Različica aplikacije";
 
 /* Text to tell user to not modify support info below email's body. */
-"vpn.contactFormDoNotEditText" = "Crux vam ne sledi in ne ve, kako uporabljate našo aplikacijo, zato ne vemo, kako ste nastavili VPN. Prosimo, sporočite informacije o težavi, s katero se soočate, in potrudili se bomo, da jo čim prej odpravimo.";
+"vpn.contactFormDoNotEditText" = "Brave vam ne sledi in ne ve, kako uporabljate našo aplikacijo, zato ne vemo, kako ste nastavili VPN. Prosimo, sporočite informacije o težavi, s katero se soočate, in potrudili se bomo, da jo čim prej odpravimo.";
 
 /* Button name to send contact form. */
 "vpn.contactFormEmailNotConfiguredBody" = "E-pošte ni mogoče poslati. Prosimo, preverite nastavitve e-pošte.";
@@ -98,9 +98,9 @@
 "vpn.contactFormTimezone" = "Časovni pas iOS";
 
 /* Title for contact form email. */
-"vpn.contactFormTitle" = "Težava z Crux VPN";
+"vpn.contactFormTitle" = "Težava z Brave VPN";
 
-/* Button text to enable Crux VPN */
+/* Button text to enable Brave VPN */
 "vpn.enableButton" = "Omogoči";
 
 /* Used in context: All plans include a 'free 7-day trial'! */
@@ -116,13 +116,13 @@
 "vpn.iapDisclaimer" = "Vse naročnine se samodejno podaljšajo, vendar jih lahko prekličete pred podaljšanjem.";
 
 /* Text explaining how the VPN works. */
-"vpn.installProfileBody" = "Ta profil omogoča VPN, da samodejno povezuje in varuje promet v vaši napravi ves čas. Ta VPN povezava bo šifrirana in preusmerjena prek inteligentnega požarnega zidu Crux, da blokira potencialno škodljive in invazivne povezave.";
+"vpn.installProfileBody" = "Ta profil omogoča VPN, da samodejno povezuje in varuje promet v vaši napravi ves čas. Ta VPN povezava bo šifrirana in preusmerjena prek inteligentnega požarnega zidu Brave, da blokira potencialno škodljive in invazivne povezave.";
 
 /* Text for 'install vpn profile' button */
 "vpn.installProfileButtonText" = "Namesti VPN profil";
 
 /* No comment provided by engineer. */
-"vpn.installProfileTitle" = "Crux bo zdaj namestil VPN profil.";
+"vpn.installProfileTitle" = "Brave bo zdaj namestil VPN profil.";
 
 /* Popup that shows after user installs the vpn for the first time. */
 "vpn.installSuccessPopup" = "VPN je zdaj omogočen";
@@ -130,7 +130,7 @@
 /* Title for screen to install the VPN. */
 "vpn.installTitle" = "Namesti VPN";
 
-/* Button text to try free Crux VPN */
+/* Button text to try free Brave VPN */
 "vpn.learnMore" = "Začni 7-dnevni brezplačni preizkus";
 
 /* Used in context: 'Monthly subscription, (it) renews monthly' */
@@ -145,8 +145,8 @@
 /* Text indicating how many server is used for that region used as Ex: '2 Servers' */
 "vpn.multipleServerCountTitle" = "%ld Strežnikov";
 
-/* The text that briefly explains how Crux VPN subscription is going to be charged and managed. */
-"vpn.paywallDisclaimer" = "Naročnine bodo zaračunane prek vašega Apple računa. Vsak morebitni neizkoriščen del brezplačnega preizkusa se ob nakupu naročnine izgubi.\n\nVaša naročnina se bo samodejno obnovila, razen če je preklicana vsaj 24 ur pred koncem trenutnega obdobja.\n\nNaročnine lahko upravljate v nastavitvah.\n\nZ uporabo brskalnika Crux se strinjate s pogoji uporabe in politiko zasebnosti.";
+/* The text that briefly explains how Brave VPN subscription is going to be charged and managed. */
+"vpn.paywallDisclaimer" = "Naročnine bodo zaračunane prek vašega Apple računa. Vsak morebitni neizkoriščen del brezplačnega preizkusa se ob nakupu naročnine izgubi.\n\nVaša naročnina se bo samodejno obnovila, razen če je preklicana vsaj 24 ur pred koncem trenutnega obdobja.\n\nNaročnine lahko upravljate v nastavitvah.\n\nZ uporabo brskalnika Brave se strinjate s pogoji uporabe in politiko zasebnosti.";
 
 /* The text which will be used to indicate period of payments like 10 / month */
 "vpn.paywallMonthlyPriceDividend" = "mesec";
@@ -236,10 +236,10 @@
 "vpn.settingsFAQ" = "Podpora za VPN";
 
 /* Button to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceipt" = "Povežite nakup z računom Crux";
+"vpn.settingsLinkReceipt" = "Povežite nakup z računom Brave";
 
 /* Footer text to link your VPN receipt to other devices. */
-"vpn.settingsLinkReceiptFooter" = "Povežite nakup v App Store s svojim računom Crux, da uporabljate Crux VPN v drugih napravah.";
+"vpn.settingsLinkReceiptFooter" = "Povežite nakup v App Store s svojim računom Brave, da uporabljate Brave VPN v drugih napravah.";
 
 /* Button to manage your VPN subscription */
 "vpn.settingsManageSubscription" = "Urejanje naročnine";
@@ -290,10 +290,10 @@
 "vpn.vpnActionUpdatePaymentMethodSettingsText" = "Posodobi način plačila";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationBody" = "Celo v ozadju bo Crux še naprej varovati vam.";
+"vpn.vpnBackgroundNotificationBody" = "Celo v ozadju bo Brave še naprej varovati vam.";
 
 /* Notification title to tell user that the vpn is turned on even in background */
-"vpn.vpnBackgroundNotificationTitle" = "Crux VPN je VKLOPLJEN";
+"vpn.vpnBackgroundNotificationTitle" = "Brave VPN je VKLOPLJEN";
 
 /* Text for description of list item which chooses the optimal server for the country region */
 "vpn.vpnCityRegionOptimalDescription" = "Uporabite najboljši razpoložljivi strežnik";
@@ -308,7 +308,7 @@
 "vpn.vpnConfigGenericErrorTitle" = "Napaka";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
-"vpn.vpnConfigPermissionDeniedErrorBody" = "Crux VPN zahteva, da je na vaši napravi nameščen profil VPN. ";
+"vpn.vpnConfigPermissionDeniedErrorBody" = "Brave VPN zahteva, da je na vaši napravi nameščen profil VPN. ";
 
 /* Title for an alert when the user didn't allow to install VPN profile */
 "vpn.vpnConfigPermissionDeniedErrorTitle" = "Dovoljenje zavrnjeno";
@@ -323,7 +323,7 @@
 "vpn.vpnErrorPurchaseFailedTitle" = "Napaka";
 
 /* Disclaimer for user purchasing the VPN plan. */
-"vpn.vpnIAPBoilerPlate" = "Naročnine bodo zaračunane prek vašega iTunes računa.\n\nVsak morebitni neizkoriščen del brezplačnega preizkusa se ob nakupu naročnine izgubi.\n\nVaša naročnina se bo samodejno obnovila, razen če je preklicana vsaj 24 ur pred koncem trenutnega obdobja.\n\nNaročnine lahko upravljate v nastavitvah.\n\nZ uporabo brskalnika Crux se strinjate s pogoji uporabe in politiko zasebnosti.";
+"vpn.vpnIAPBoilerPlate" = "Naročnine bodo zaračunane prek vašega iTunes računa.\n\nVsak morebitni neizkoriščen del brezplačnega preizkusa se ob nakupu naročnine izgubi.\n\nVaša naročnina se bo samodejno obnovila, razen če je preklicana vsaj 24 ur pred koncem trenutnega obdobja.\n\nNaročnine lahko upravljate v nastavitvah.\n\nZ uporabo brskalnika Brave se strinjate s pogoji uporabe in politiko zasebnosti.";
 
 /* The title shown on the menu when the VPN connection is disconnected */
 "vpn.vpnOffMenuButtonTitle" = "VPN izključena";
@@ -338,7 +338,7 @@
 "vpn.vpnRegionChangedTitle" = "Regija VPN spremenjena";
 
 /* Message for alert to reset vpn configuration */
-"vpn.vpnResetAlertBody" = "To bo ponastavilo vašo konfiguraciju Crux VPN in odpravilo napake. Ta postopek lahko traja minuto.";
+"vpn.vpnResetAlertBody" = "To bo ponastavilo vašo konfiguraciju Brave VPN in odpravilo napake. Ta postopek lahko traja minuto.";
 
 /* Title for alert to reset vpn configuration */
 "vpn.vpnResetAlertTitle" = "Ponastavi konfiguracijo";

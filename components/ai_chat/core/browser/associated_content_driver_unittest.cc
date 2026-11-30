@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -147,7 +147,7 @@ TEST_F(AssociatedContentDriverUnitTest, GetStagedEntriesFromContent) {
 TEST_F(AssociatedContentDriverUnitTest,
        GetStagedEntriesFromContent_NotBraveSearchSERP) {
   SetSearchQuerySummaryInterceptor(true);
-  // Fetch should not be called if page URL is not Crux Search SERP, staged
+  // Fetch should not be called if page URL is not Brave Search SERP, staged
   // query and summary will be cleared.
   associated_content_driver_->SetUrl(GURL("https://search.brave.com"));
   EXPECT_CALL(*associated_content_driver_, GetSearchSummarizerKey).Times(0);

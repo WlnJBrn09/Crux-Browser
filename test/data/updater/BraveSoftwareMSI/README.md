@@ -1,7 +1,7 @@
 # BraveSoftwareMSI
 
 Test MSI installers for upstream's `IntegrationTestMsi.*` suite in
-`updater_tests_system`. They are not related to anything Crux ships; the suite
+`updater_tests_system`. They are not related to anything Brave ships; the suite
 exercises Omaha 4 installing an application that is packaged as an MSI.
 
 `//chrome/updater/test/test_installer:test_msi_installer<version>` looks the

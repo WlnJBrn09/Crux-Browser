@@ -1,4 +1,4 @@
-// Copyright (c) 2020 The Crux Authors. All rights reserved.
+// Copyright (c) 2020 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -133,7 +133,7 @@ bool WillHandleBraveURLRedirect(GURL* url, web::BrowserState* browser_state) {
 
 std::vector<web::JavaScriptFeature*> BraveWebClient::GetJavaScriptFeatures(
     web::BrowserState* browser_state) const {
-  // Add any JavaScriptFeature's from Chromium or Crux as needed
+  // Add any JavaScriptFeature's from Chromium or Brave as needed
   std::vector<web::JavaScriptFeature*> features;
   features.push_back(
       security_interstitials::IOSSecurityInterstitialJavaScriptFeature::
@@ -157,10 +157,10 @@ std::vector<web::JavaScriptFeature*> BraveWebClient::GetJavaScriptFeatures(
         language::LanguageDetectionJavaScriptFeature::GetInstance());
     features.push_back(translate::TranslateJavaScriptFeature::GetInstance());
 
-    // The base safe builtins should be added before other Crux JS features
+    // The base safe builtins should be added before other Brave JS features
     features.push_back(SafeBuiltinsJavaScriptFeature::GetInstance());
 
-    // Add Crux iOS ported JavaScriptFeatures based on their original
+    // Add Brave iOS ported JavaScriptFeatures based on their original
     // counterpart in //brave-ios
     features.push_back(
         brave_ads::AdsMediaReportingJavaScriptFeature::GetInstance());

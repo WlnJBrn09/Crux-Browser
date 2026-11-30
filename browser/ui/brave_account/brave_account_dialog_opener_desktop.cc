@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -30,7 +30,7 @@ constexpr int kDialogWidth = 500;
 constexpr gfx::Size kDialogMinSize(kDialogWidth, 300);
 constexpr gfx::Size kDialogMaxSize(kDialogWidth, 800);
 
-// Tracks whether a Crux Account dialog is open for a WebContents.
+// Tracks whether a Brave Account dialog is open for a WebContents.
 // This prevents multiple dialogs from being created via rapid clicks.
 class BraveAccountDialogTracker
     : public content::WebContentsUserData<BraveAccountDialogTracker> {

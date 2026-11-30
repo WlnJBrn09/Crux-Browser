@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -169,7 +169,7 @@ bool ConfigureBraveWireguardService(const std::wstring& service_name) {
   return true;
 }
 
-// Installs Crux VPN Wireguard Windows service and configures the service
+// Installs Brave VPN Wireguard Windows service and configures the service
 // config.
 bool InstallBraveWireguardService(const base::FilePath& root_dir) {
   base::CommandLine service_cmd(
@@ -200,7 +200,7 @@ bool InstallBraveWireguardService(const base::FilePath& root_dir) {
   return false;
 }
 
-// Uninstalling and clearing Crux VPN service data.
+// Uninstalling and clearing Brave VPN service data.
 bool UninstallBraveWireguardService() {
   brave_vpn::wireguard::RemoveExistingWireguardService();
   auto last_used_config = brave_vpn::wireguard::GetLastUsedConfigPath();

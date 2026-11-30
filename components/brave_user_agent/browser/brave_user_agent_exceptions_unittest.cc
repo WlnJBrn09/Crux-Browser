@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -57,14 +57,14 @@ TEST_F(BraveUserAgentExceptionsUnitTest, TestCanShowBraveDomainsLoaded) {
   base::test::RunUntil(
       [&]() { return brave_user_agent_exceptions->is_ready_; });
 
-  // Test excepted domains (hide we are Crux)
+  // Test excepted domains (hide we are Brave)
   ASSERT_FALSE(
       brave_user_agent_exceptions->CanShowBrave(GURL("https://brave.com")));
   ASSERT_FALSE(brave_user_agent_exceptions->CanShowBrave(
       GURL("https://brave.com/privacy")));
   ASSERT_FALSE(
       brave_user_agent_exceptions->CanShowBrave(GURL("https://site.example")));
-  // Test other domains (show we are Crux)
+  // Test other domains (show we are Brave)
   ASSERT_TRUE(brave_user_agent_exceptions->CanShowBrave(
       GURL("https://adifferentsite.example")));
   ASSERT_TRUE(

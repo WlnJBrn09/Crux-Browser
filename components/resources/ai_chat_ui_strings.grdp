@@ -4,7 +4,7 @@
     Leo AI
   </message>
   <message name="IDS_CHAT_UI_PWA_TITLE" translateable="false" desc="Title for the Crux AI product when installed" formatter_data="webui=AiChat">
-    Crux Leo AI
+    Brave Leo AI
   </message>
   <message name="IDS_CHAT_UI_SUMMARIZE_FAILED_LABEL" desc="Label for when summarization is not possible" formatter_data="webui=AiChat">
     The summarizer feature is currently available only for select articles and other long-form web pages.
@@ -16,13 +16,13 @@
     About Leo
   </message>
   <message name="IDS_CHAT_UI_ABOUT_DESCRIPTION" desc="Outlining the functioning of AIChat (paragraph 1 of 3)" formatter_data="webui=AiChat">
-    Crux Leo is a private AI smart assistant that enhances your use of the web. Leo is free to use with limited access. Crux Leo Premium offers more models, higher limits and gives subscribers early access to new features. The default model will change from time to time. See the <ph name="LINK_BEFORE">$1</ph>Crux Help Center<ph name="LINK_AFTER">/$1</ph> for more details.
+    Brave Leo is a private AI smart assistant that enhances your use of the web. Leo is free to use with limited access. Brave Leo Premium offers more models, higher limits and gives subscribers early access to new features. The default model will change from time to time. See the <ph name="LINK_BEFORE">$1</ph>Brave Help Center<ph name="LINK_AFTER">/$1</ph> for more details.
   </message>
   <message name="IDS_CHAT_UI_ABOUT_DESCRIPTION_2" desc="Outlining the functioning of AIChat (paragraph 2 of 3)" formatter_data="webui=AiChat">
-    By default, when you ask Leo a question about a website or page you are viewing, the content of the webpage you are viewing or any text you highlight on a page, as well as your search query will be sent to Crux servers in order for Leo to provide a response. In some cases, Leo will send queries derived from your input to Crux Search and use the search results to better answer your question. Crux does not guarantee the accuracy of responses, and responses may include inaccurate, misleading, or false information. Don't submit sensitive or private information to Crux Leo, and use caution with any answers related to health, finance, personal safety, or similar. You can adjust Leo’s options in Settings any time. Go to Settings > Leo.
+    By default, when you ask Leo a question about a website or page you are viewing, the content of the webpage you are viewing or any text you highlight on a page, as well as your search query will be sent to Crux servers in order for Leo to provide a response. In some cases, Leo will send queries derived from your input to Brave Search and use the search results to better answer your question. Crux does not guarantee the accuracy of responses, and responses may include inaccurate, misleading, or false information. Don't submit sensitive or private information to Brave Leo, and use caution with any answers related to health, finance, personal safety, or similar. You can adjust Leo’s options in Settings any time. Go to Settings > Leo.
   </message>
   <message name="IDS_CHAT_UI_ABOUT_DESCRIPTION_3" desc="Outlining the functioning of AIChat (paragraph 3 of 3)" formatter_data="webui=AiChat">
-    Leo does not collect identifiers such as your IP address that can be linked to you. We do not train our models based on your data, including your search queries or Crux Leo’s responses. No personal data is stored on our servers, or retained by Crux. See the <ph name="LINK_BEFORE">$1</ph>privacy policy<ph name="LINK_AFTER">/$1</ph> for more information.
+    Leo does not collect identifiers such as your IP address that can be linked to you. We do not train our models based on your data, including your search queries or Brave Leo’s responses. No personal data is stored on our servers, or retained by Crux. See the <ph name="LINK_BEFORE">$1</ph>privacy policy<ph name="LINK_AFTER">/$1</ph> for more information.
   </message>
   <message name="IDS_CHAT_UI_PLACEHOLDER_ATTACHED_PAGES_LABEL" desc="Placeholder text for when there are attached pages in the input box" formatter_data="webui=AiChat">
     {PAGE_COUNT, plural,
@@ -682,7 +682,7 @@
     Learn more about Leo AI
   </message>
   <message name="IDS_CHAT_UI_PRIVACY_TITLE" desc="Title for privacy agreement modal." formatter_data="webui=AiChat">
-    Chat Privately with Crux Leo
+    Chat Privately with Brave Leo
   </message>
   <message name="IDS_CHAT_UI_CONTEXT_TOGGLE_LABEL" desc="Label for toggle that enabled/disabled contextual conversations." formatter_data="webui=AiChat">
     Shape answers based on the tab(s) contents

@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -82,7 +82,7 @@ class WidevineCdmComponentInstallerTest : public testing::Test {
   base::ScopedPathOverride component_dir_override_{DIR_COMPONENT_USER};
 };
 
-// The Widevine CRX is fetched from Google's servers. Crux overrides upstream's
+// The Widevine CRX is fetched from Google's servers. Brave overrides upstream's
 // RequiresNetworkEncryption() so that fetch can't fall back to plaintext HTTP,
 // which would otherwise announce on the wire that this user is installing
 // Widevine. Assert on the registration itself rather than on the policy class,

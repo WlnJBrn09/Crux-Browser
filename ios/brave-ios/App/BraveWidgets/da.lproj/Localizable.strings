@@ -1,20 +1,20 @@
-/* Description for the Ask Crux widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.askBraveWidgetDescription" = "Stil Crux et spørgsmål.";
+/* Description for the Ask Brave widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.askBraveWidgetDescription" = "Stil Brave et spørgsmål.";
 
-/* Title for the Ask Crux widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.askBraveWidgetTitle" = "Spørg Crux";
+/* Title for the Ask Brave widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.askBraveWidgetTitle" = "Spørg Brave";
 
 /* The name of the feature */
-"widgets.braveNews" = "Crux News";
+"widgets.braveNews" = "Brave News";
 
-/* Title for the Crux Search control. Crux is the company name and should not be translated */
-"widgets.braveSearch" = "Crux-søgning";
+/* Title for the Brave Search control. Brave is the company name and should not be translated */
+"widgets.braveSearch" = "Brave-søgning";
 
-/* Description for the Crux Search widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.braveSearchWidgetDescription" = "Søg på nettet med Crux.";
+/* Description for the Brave Search widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.braveSearchWidgetDescription" = "Søg på nettet med Brave.";
 
-/* Title for the Crux Search widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.braveSearchWidgetTitle" = "Crux-søgning";
+/* Title for the Brave Search widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.braveSearchWidgetTitle" = "Brave-søgning";
 
 /* Description for favorites widget on 'add widget' screen. */
 "widgets.favoritesWidgetDescription" = "Få hurtigt adgang til dine yndlingswebsteder.";
@@ -22,31 +22,31 @@
 /* Displayed on a news widget that has failed to load */
 "widgets.newsClusteringErrorLabel" = "Prøv igen senere";
 
-/* Displayed on a news widget that links into the app to read more Crux News content */
+/* Displayed on a news widget that links into the app to read more Brave News content */
 "widgets.newsClusteringReadMoreButtonTitle" = "Læs mere";
 
-/* Description for Crux News widgets that display the top news */
+/* Description for Brave News widgets that display the top news */
 "widgets.newsClusteringWidgetDescription" = "Få de seneste nyheder";
 
-/* Title for Crux News widgets that display the top news */
+/* Title for Brave News widgets that display the top news */
 "widgets.newsClusteringWidgetTitle" = "Største nyheder";
 
 /* Displayed on a news widget wont load due to admin policies */
-"widgets.newsUnavailableByPolicy" = "Crux Nyheder er deaktiveret";
+"widgets.newsUnavailableByPolicy" = "Brave Nyheder er deaktiveret";
 
 /* Displayed on a news widget wont load due to admin policies */
 "widgets.newsUnavailableByPolicyDescription" = "Slået fra af din organisations politik";
 
 /* This shows when you add a widget but have no favorites added in your app */
-"widgets.noFavoritesFound" = "Åbn Crux for at se dine favoritter her";
+"widgets.noFavoritesFound" = "Åbn Brave for at se dine favoritter her";
 
-/* Description for Crux Shields widget on 'add widget' screen. */
-"widgets.shieldStatsDescription" = "En oversigt over, hvordan Crux sparer dig tid og beskytter dig online.";
+/* Description for Brave Shields widget on 'add widget' screen. */
+"widgets.shieldStatsDescription" = "En oversigt over, hvordan Brave sparer dig tid og beskytter dig online.";
 
-/* Title for Crux Shields widget on 'add widget' screen. */
+/* Title for Brave Shields widget on 'add widget' screen. */
 "widgets.shieldStatsTitle" = "Databeskyttelsesstatistik";
 
-/* Title of Crux Shields widget shown above stat numbers. */
+/* Title of Brave Shields widget shown above stat numbers. */
 "widgets.shieldStatsWidgetTitle" = "Databeskyttelsesstatistik";
 
 /* A label shown on the widget has no available shortcuts to display. */
@@ -56,14 +56,14 @@
 "widgets.shortcutsEnterURLButton" = "Søg eller skriv en URL";
 
 /* Description for shortcuts widget on 'add widget' screen. */
-"widgets.shortcutsWidgetDescription" = "Hurtig adgang til at søge på nettet eller åbne websider i Crux.";
+"widgets.shortcutsWidgetDescription" = "Hurtig adgang til at søge på nettet eller åbne websider i Brave.";
 
 /* Title for shortcuts widget on 'add widget' screen. */
 "widgets.shortcutsWidgetTitle" = "Genveje";
 
-/* Description for Crux Shields single stat widget on 'add widget' screen. */
-"widgets.singleStatDescription" = "En oversigt over, hvordan Crux har beskyttet dig online.";
+/* Description for Brave Shields single stat widget on 'add widget' screen. */
+"widgets.singleStatDescription" = "En oversigt over, hvordan Brave har beskyttet dig online.";
 
-/* Title for Crux Shields single stat widget on 'add widget' screen. */
+/* Title for Brave Shields single stat widget on 'add widget' screen. */
 "widgets.singleStatTitle" = "Privatlivsstatistik";
 

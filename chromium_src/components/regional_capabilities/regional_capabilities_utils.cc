@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -15,7 +15,7 @@
 #include "components/prefs/pref_service.h"
 #include "components/search_engines/search_engines_pref_names.h"
 
-// Use Crux's lists of per-country engines.
+// Use Brave's lists of per-country engines.
 #define GetPrepopulatedEngines GetPrepopulatedEngines_UnUsed
 #include <components/regional_capabilities/regional_capabilities_utils.cc>
 #undef GetPrepopulatedEngines

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -10,7 +10,7 @@
 
 namespace brave_rewards::p3a {
 
-// Crux.Rewards.TipsSent.2 is recorded by both RecordTipsSent() and
+// Brave.Rewards.TipsSent.2 is recorded by both RecordTipsSent() and
 // RecordNoWalletCreatedForAllMetrics(), and both must derive the same
 // bucket count from kTipsSentBuckets. If they ever disagree,
 // base::Histogram::Factory::Build() detects the mismatched construction

@@ -535,10 +535,10 @@ bottomConstraint = view.bottomAnchor.constraint(
 
 <a id="IOS-027"></a>
 
-## ✅ Use Crux Design System Colors
+## ✅ Use Brave Design System Colors
 
 **Use `UIColor(braveSystemName:)` for colors, not hard-coded values.** This
-ensures consistency with the Crux design system and proper dark mode support.
+ensures consistency with the Brave design system and proper dark mode support.
 
 Using system colors is acceptable in settings-like screens where we expect to
 match the default styling of iOS.
@@ -1055,7 +1055,7 @@ the design specifically calls for it.
 
 **When overriding iOS Chromium classes via chromium_src, prefer subclassing over
 code duplication.** Use the `#define`/`#include`/`#undef` pattern to substitute
-Crux subclasses.
+Brave subclasses.
 
 ```cpp
 // chromium_src/ios/chrome/browser/some_file.mm
@@ -1150,7 +1150,7 @@ Button {
 ## ✅ Use Nala Design System Icons Over Apple's System Icons
 
 **Use `Image(braveSystemName:)` with Nala (Leo) icons instead of Apple's
-`Image(systemName:)`.** Nala icons ensure visual consistency with the Crux
+`Image(systemName:)`.** Nala icons ensure visual consistency with the Brave
 design system.
 
 ```swift

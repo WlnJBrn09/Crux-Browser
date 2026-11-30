@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -101,7 +101,7 @@ class BraveSpellingOptionsSubMenuObserverTest : public InProcessBrowserTest {
   std::unique_ptr<SpellingOptionsSubMenuObserver> observer_;
 };
 
-// Tests that "Ask Crux for suggestions" isn't shown in the menu and the menu
+// Tests that "Ask Brave for suggestions" isn't shown in the menu and the menu
 // doesn't end with a separator.
 
 IN_PROC_BROWSER_TEST_F(BraveSpellingOptionsSubMenuObserverTest,

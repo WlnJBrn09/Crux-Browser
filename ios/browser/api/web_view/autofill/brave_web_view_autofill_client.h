@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -16,7 +16,7 @@ namespace autofill {
 
 // An autofill client for BraveWebView's
 //
-// We create a Crux subclass of the standard WebView autofill client to allow
+// We create a Brave subclass of the standard WebView autofill client to allow
 // us to create one using Chrome Profile's rather than WebViewBrowserState and
 // to ensure we implement GetAppLocale correcty using the main Chrome
 // application context.

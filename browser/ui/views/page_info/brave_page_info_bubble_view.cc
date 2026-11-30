@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -172,7 +172,7 @@ void BravePageInfoBubbleView::InitializeView() {
 
   OnShieldsEnabledChanged();
 
-  // Add the Crux Shields view.
+  // Add the Brave Shields view.
   auto* tab_interface = tabs::TabInterface::GetFromContents(web_contents());
   shields_page_view_ = AddChildView(std::make_unique<BraveShieldsPageInfoView>(
       tab_interface->GetBrowserWindowInterface(),
@@ -216,7 +216,7 @@ void BravePageInfoBubbleView::UpdateContentVisibilityForCurrentTab() {
   CHECK(tab_switcher_);
   Tab current_tab = tab_switcher_->GetCurrentTab();
 
-  // Show/hide the Crux Shields page.
+  // Show/hide the Brave Shields page.
   CHECK(shields_page_view_);
   shields_page_view_->SetVisible(current_tab == Tab::kShields);
 

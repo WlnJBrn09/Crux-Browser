@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -218,7 +218,7 @@ const PrepopulatedEngine brave_yandex =
 
 // LINT.IfChange
 const PrepopulatedEngine brave_search = MakeBravePrepopulatedEngine(
-    u"Crux",
+    u"Brave",
     u":br",
     "https://cdn.search.brave.com/serp/favicon.ico",
     "IDR_SEARCH_ENGINE_BRAVE",

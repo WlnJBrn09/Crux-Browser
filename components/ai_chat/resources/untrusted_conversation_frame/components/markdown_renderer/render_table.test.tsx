@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -131,12 +131,12 @@ describe('Table Rendering', () => {
       const markdown = `
 | Name | Website |
 |------|---------|
-| John | [Crux](https://brave.com) |
+| John | [Brave](https://brave.com) |
       `.trim()
 
       renderMarkdown(markdown)
 
-      const link = screen.getByText('Crux')
+      const link = screen.getByText('Brave')
       expect(link).toBeInTheDocument()
       expect(link.tagName).toBe('A')
       expect(link).toHaveClass('conversationLink')

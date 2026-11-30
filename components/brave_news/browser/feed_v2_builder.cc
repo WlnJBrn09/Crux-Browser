@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Crux Authors. All rights reserved.
+// Copyright (c) 2023 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -253,7 +253,7 @@ mojom::FeedItemMetadataPtr FromTopicArticle(
 }
 
 // We use this for the Top News cluster, at the start of the feed, to match
-// (more or less) what Crux Search does.
+// (more or less) what Brave Search does.
 std::vector<mojom::FeedItemV2Ptr> GenerateTopTopicsBlock(
     FeedGenerationInfo& info) {
   auto topics = info.topics();
@@ -958,7 +958,7 @@ void FeedV2Builder::GenerateFeed(const SubscriptionsSnapshot& subscriptions,
               // any feeds.
               if (builder->subscribed_count_ == 0 && !publishers.empty()) {
                 feed->error = mojom::FeedV2Error::NoFeeds;
-                // If fetching Crux's feed failed because we couldn't reach the
+                // If fetching Brave's feed failed because we couldn't reach the
                 // server, the user is likely offline. A failing direct (custom
                 // RSS) feed does not set this, so a single broken custom feed
                 // does not put the whole feed into a connection-error state.

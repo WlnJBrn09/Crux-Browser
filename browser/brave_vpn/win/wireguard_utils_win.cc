@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -75,7 +75,7 @@ void MaybeEnableSystemProxy() {
       // Set the system proxy URL.
       current_proxy_url = base::UTF8ToWide(GetSmartProxyUrlInstance());
       rv = key.WriteValue(kAutoConfigURL, current_proxy_url.c_str());
-      VLOG(1) << L"Set Crux VPN smart proxy routing to = \""
+      VLOG(1) << L"Set Brave VPN smart proxy routing to = \""
               << current_proxy_url << "\"";
     }
   }
@@ -109,10 +109,10 @@ void MaybeDisableSystemProxy() {
     return;
   }
 
-  // 3) The URL is for Crux VPN.
+  // 3) The URL is for Brave VPN.
   GURL guardian_proxy_url(kProxyUrl);
   if (current_proxy_gurl.DomainIs(guardian_proxy_url.host())) {
-    VLOG(1) << "Removing Crux VPN smart proxy routing value: \""
+    VLOG(1) << "Removing Brave VPN smart proxy routing value: \""
             << current_proxy_url << "\".";
     key.DeleteValue(kAutoConfigURL);
   }

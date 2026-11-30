@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -190,7 +190,7 @@ class BraveTabFeatures : public TabFeatures {
 
   // Opens the Leo panel once for users in the sidebar test.
   std::unique_ptr<ContentsObservingTabFeature> sidebar_tab_helper_;
-  // Highlights the Crux Shields icon once for new users.
+  // Highlights the Brave Shields icon once for new users.
   std::unique_ptr<ContentsObservingTabFeature> onboarding_tab_helper_;
 
   // Records searches. Null when SERP metrics are disabled or off the record.
@@ -216,7 +216,7 @@ class BraveTabFeatures : public TabFeatures {
   std::unique_ptr<ContentsObservingTabFeature> rewards_tab_helper_;
 #endif  // BUILDFLAG(ENABLE_BRAVE_REWARDS)
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-  // Finds the page's Crux News feeds. Null off the record. Declared before the
+  // Finds the page's Brave News feeds. Null off the record. Declared before the
   // page action controllers that observe it.
   std::unique_ptr<ContentsObservingTabFeature> brave_news_tab_helper_;
 #endif  // BUILDFLAG(ENABLE_BRAVE_NEWS)

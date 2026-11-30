@@ -1,4 +1,4 @@
-/* Copyright (c) 2018 The Crux Authors. All rights reserved.
+/* Copyright (c) 2018 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -123,8 +123,8 @@ base::FilePath GetBraveUserDataFolder() {
   base::FilePath result = base::PathService::CheckedGet(base::DIR_HOME);
 
   result = result.Append(".config");
-  result = result.Append("CruxBrowser");
-  result = result.Append("Crux-Browser");
+  result = result.Append("BraveSoftware");
+  result = result.Append("Brave-Browser");
 
   return result;
 }

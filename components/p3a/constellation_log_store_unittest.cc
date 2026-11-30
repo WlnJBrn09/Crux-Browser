@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -55,11 +55,11 @@ class P3AConstellationLogStoreTest : public testing::Test,
   }
 
   void UpdateSomeMessages(uint8_t epoch, size_t message_count) {
-    log_store_->UpdateMessage("Crux.Test.Metric1", epoch,
+    log_store_->UpdateMessage("Brave.Test.Metric1", epoch,
                               "should be overwritten");
     for (uint64_t i = 1; i <= message_count; i++) {
       std::string histogram_name =
-          "Crux.Test.Metric" + base::NumberToString(i);
+          "Brave.Test.Metric" + base::NumberToString(i);
       std::string content = GenerateMockConstellationMessage();
       log_store_->UpdateMessage(histogram_name, epoch, content);
     }
@@ -193,7 +193,7 @@ TEST_F(P3AConstellationLogStoreTest, ShouldDeleteOldMessages) {
 }
 
 TEST_F(P3AConstellationLogStoreTest, PriorityMessagesStagedFirst) {
-  priority_metrics_.insert("Crux.Test.Metric3");
+  priority_metrics_.insert("Brave.Test.Metric3");
   SetUpLogStore(MetricLogType::kTypical);
   log_store()->SetCurrentEpoch(1);
 
@@ -201,7 +201,7 @@ TEST_F(P3AConstellationLogStoreTest, PriorityMessagesStagedFirst) {
   ASSERT_TRUE(log_store()->has_unsent_priority_logs());
 
   log_store()->StageNextLog();
-  EXPECT_EQ(log_store()->staged_log_histogram_name(), "Crux.Test.Metric3");
+  EXPECT_EQ(log_store()->staged_log_histogram_name(), "Brave.Test.Metric3");
   log_store()->MarkStagedLogAsSent();
   log_store()->DiscardStagedLog();
 
@@ -217,23 +217,23 @@ TEST_F(P3AConstellationLogStoreTest, PriorityAppliedAfterConfigChange) {
   UpdateSomeMessages(1, 3);
   ASSERT_FALSE(log_store()->has_unsent_priority_logs());
 
-  priority_metrics_.insert("Crux.Test.Metric2");
+  priority_metrics_.insert("Brave.Test.Metric2");
   log_store()->NotifyConfigReady();
   ASSERT_TRUE(log_store()->has_unsent_priority_logs());
 
   log_store()->StageNextLog();
-  EXPECT_EQ(log_store()->staged_log_histogram_name(), "Crux.Test.Metric2");
+  EXPECT_EQ(log_store()->staged_log_histogram_name(), "Brave.Test.Metric2");
   log_store()->MarkStagedLogAsSent();
   log_store()->DiscardStagedLog();
   EXPECT_FALSE(log_store()->has_unsent_priority_logs());
 
-  priority_metrics_.insert("Crux.Test.Metric1");
+  priority_metrics_.insert("Brave.Test.Metric1");
   log_store()->NotifyConfigReady();
   EXPECT_TRUE(log_store()->has_unsent_priority_logs());
 }
 
 TEST_F(P3AConstellationLogStoreTest, PriorityPreservedAcrossReload) {
-  priority_metrics_.insert("Crux.Test.Metric2");
+  priority_metrics_.insert("Brave.Test.Metric2");
   SetUpLogStore(MetricLogType::kTypical);
   log_store()->SetCurrentEpoch(1);
 
@@ -243,7 +243,7 @@ TEST_F(P3AConstellationLogStoreTest, PriorityPreservedAcrossReload) {
   EXPECT_TRUE(log_store()->has_unsent_priority_logs());
 
   log_store()->StageNextLog();
-  EXPECT_EQ(log_store()->staged_log_histogram_name(), "Crux.Test.Metric2");
+  EXPECT_EQ(log_store()->staged_log_histogram_name(), "Brave.Test.Metric2");
 }
 
 }  // namespace p3a

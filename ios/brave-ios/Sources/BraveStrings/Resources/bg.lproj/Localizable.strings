@@ -1,10 +1,10 @@
-/* A label shown above a list of icons designed by Crux */
-"altAppIcon.braveIconsHeader" = "Икони на Crux";
+/* A label shown above a list of icons designed by Brave */
+"altAppIcon.braveIconsHeader" = "Икони на Brave";
 
 /* The title for the screen that lets the user select a custom app icon */
 "altAppIcon.changeAppIcon" = "Промяна на иконата на приложението";
 
-/* A label shown next to the default Crux app icon */
+/* A label shown next to the default Brave app icon */
 "altAppIcon.defaultAppIcon" = "По подразбиране";
 
 /* A title shown if some sort of error occurs while changing the app icon */
@@ -35,7 +35,7 @@
 "newTabTakeoverInfoBarLearnMoreOptOutChoices" = "Научете повече / варианти за отписване";
 
 /* The text of new tab takeover infobar message. */
-"NewTabTakeoverInfoBarMessage" = "Спонсорираните фонови изображения подкрепят мисията на Crux да гради независима уеб мрежа, фокусирана върху потребителите. И за разлика от големите технологични компании, ние измерваме ефективността на рекламите анонимно, за да защитим вашата поверителност.";
+"NewTabTakeoverInfoBarMessage" = "Спонсорираните фонови изображения подкрепят мисията на Brave да гради независима уеб мрежа, фокусирана върху потребителите. И за разлика от големите технологични компании, ние измерваме ефективността на рекламите анонимно, за да защитим вашата поверителност.";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "NewTabTitle" = "Нов раздел";
@@ -58,11 +58,11 @@
 /* A subtitle shown on the checkout button that denotes that this checkout option is discounted. The first `%@` is replaced with a promo code, the second `%@` is replaced by the discount percentage */
 "paywall.braveAccountCheckoutOptionSubtitle" = "Код **%1$@** за %2$@ намаление";
 
-/* The checkout option that lets the user use Crux's own purchase flow */
-"paywall.braveAccountCheckoutOptionTitle" = "Crux акаунт";
+/* The checkout option that lets the user use Brave's own purchase flow */
+"paywall.braveAccountCheckoutOptionTitle" = "Brave акаунт";
 
-/* Button action text which will bring user to Crux VPN web page for more information. */
-"paywall.braveVPNLearnMoreButtonTitle" = "Научете повече за Crux VPN";
+/* Button action text which will bring user to Brave VPN web page for more information. */
+"paywall.braveVPNLearnMoreButtonTitle" = "Научете повече за Brave VPN";
 
 /* Title label text for entering a promo code. */
 "paywall.havePromoCodeTitle" = "Имаш ли код за промоция?";
@@ -89,7 +89,7 @@
 "searchResultAdClickedInfoBarLearnMoreOptOutChoices" = "Научете повече / варианти за отписване";
 
 /* The text label of creative search result ad infobar message. */
-"searchResultAdClickedInfoBarMessage" = "Благодарим, че подкрепихте Crux Search, като кликнахте върху частна реклама. За разлика от големите технологични компании, ние измерваме ефективността на рекламите анонимно, за да запазим поверителността ви.";
+"searchResultAdClickedInfoBarMessage" = "Благодарим, че подкрепихте Brave Search, като кликнахте върху частна реклама. За разлика от големите технологични компании, ние измерваме ефективността на рекламите анонимно, за да запазим поверителността ви.";
 
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "SelectLocationBarTitle" = "Избор на лента за местоположение";
@@ -109,8 +109,8 @@
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "ShowPreviousTabTitle" = "Показване на предишния раздел";
 
-/* Label to display in the Discoverability overlay for keyboard shortcuts which is for Showing Crux Shields */
-"showShieldsTitle" = "Отваряне на Crux Защити";
+/* Label to display in the Discoverability overlay for keyboard shortcuts which is for Showing Brave Shields */
+"showShieldsTitle" = "Отваряне на Brave Защити";
 
 /* Hardware shortcut to open the tab tray from a tab. Shown in the Discoverability overlay when the hardware Command Key is held down. */
 "ShowTabTrayFromTabKeyCodeTitle" = "Показване на всички раздели";
@@ -119,16 +119,16 @@
 "storekitReceiptViewer.applicationVersionTitle" = "Версия на приложението";
 
 /* The title of the product subscription the user purchased (Monthly subscription) */
-"storekitReceiptViewer.leoMonthlySubscriptionName" = "Crux Лио за месец";
+"storekitReceiptViewer.leoMonthlySubscriptionName" = "Brave Лио за месец";
 
 /* The title of the product subscription the user purchased (Yearly subscription) */
-"storekitReceiptViewer.leoYearlySubscriptionName" = "Crux Лио за година";
+"storekitReceiptViewer.leoYearlySubscriptionName" = "Brave Лио за година";
 
 /* The error message when the App Store Receipt was not found in the Application Bundle */
 "storekitReceiptViewer.noReceiptFoundTitle" = "Съжаляваме, не намерихме разписки от App Store";
 
-/* The title of the Crux Origin product */
-"storekitReceiptViewer.originPurchaseName" = "Crux Origin";
+/* The title of the Brave Origin product */
+"storekitReceiptViewer.originPurchaseName" = "Brave Origin";
 
 /* The title of the label that shows the date when the product subscription was cancelled */
 "storekitReceiptViewer.receiptCancellationDate" = "Дата на отмяна";
@@ -167,10 +167,10 @@
 "storekitReceiptViewer.shareReceiptTitle" = "Споделяне на разписка";
 
 /* The title of the product subscription the user purchased (Monthly subscription) */
-"storekitReceiptViewer.vpnMonthlySubscriptionName" = "Crux VPN за месец";
+"storekitReceiptViewer.vpnMonthlySubscriptionName" = "Brave VPN за месец";
 
 /* The title of the product subscription the user purchased (Yearly subscription) */
-"storekitReceiptViewer.vpnYearlySubscriptionName" = "Crux VPN за година";
+"storekitReceiptViewer.vpnYearlySubscriptionName" = "Brave VPN за година";
 
 /* Hardware shortcut for non-private tab or tab. Shown in the Discoverability overlay when the hardware Command Key is held down. */
 "SwitchToNonPBMKeyCodeTitle" = "Режим на нормално сърфиране";

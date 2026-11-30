@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -23,8 +23,8 @@ void MaybeBuildAndSaveCampaignConversion(
   const bool user_has_joined_rewards = UserHasJoinedBraveRewards();
 
   // Save only if:
-  // - User has joined Crux Rewards and a viewed impression event was fired.
-  // - User has not joined Crux Rewards and a clicked impression event was
+  // - User has joined Brave Rewards and a viewed impression event was fired.
+  // - User has not joined Brave Rewards and a clicked impression event was
   //   fired.
 
   const bool fired_view_event_for_rewards_user =

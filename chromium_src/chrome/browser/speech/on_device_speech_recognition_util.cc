@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -20,9 +20,9 @@ media::mojom::AvailabilityStatus GetBraveOnDeviceSpeechAvailability(
 
 namespace {
 
-// Crux's answer to `GetOnDeviceSpeechRecognitionAvailabilityStatus`. It
+// Brave's answer to `GetOnDeviceSpeechRecognitionAvailabilityStatus`. It
 // answers every quality on every build, because upstream's answer consults SODA
-// and the optimization guide and would report a model Crux cannot deliver as
+// and the optimization guide and would report a model Brave cannot deliver as
 // downloadable.
 media::mojom::AvailabilityStatus
 GetBraveOnDeviceSpeechRecognitionAvailabilityStatus(

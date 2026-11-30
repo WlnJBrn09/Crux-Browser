@@ -1,4 +1,4 @@
-// Copyright (c) 2022 The Crux Authors. All rights reserved.
+// Copyright (c) 2022 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at https://mozilla.org/MPL/2.0/.
@@ -315,13 +315,13 @@ describe('removeDoubleSpaces', () => {
 })
 
 describe('getIsBraveWalletOrigin', () => {
-  it('should return `false` if it is not a Crux Wallet origin', () => {
+  it('should return `false` if it is not a Brave Wallet origin', () => {
     expect(getIsBraveWalletOrigin(mockUniswapOriginInfo)).toBe(false)
     expect(
       getIsBraveWalletOrigin({ originSpec: 'chrome://wallet@newtab' }),
     ).toBe(false)
   })
-  it('should return `true` if it is a Crux Wallet origin', () => {
+  it('should return `true` if it is a Brave Wallet origin', () => {
     expect(getIsBraveWalletOrigin(mockBraveWalletOrigin)).toBe(true)
   })
 })

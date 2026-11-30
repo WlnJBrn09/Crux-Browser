@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -68,7 +68,7 @@ class OnboardingTest : public testing::Test {
     first_run::ResetCachedSentinelDataForTesting();
   }
 
-  // Creates the first run sentinel, which dates Crux's install to now.
+  // Creates the first run sentinel, which dates Brave's install to now.
   void CreateSentinel() {
     ASSERT_TRUE(
         base::WriteFile(base::PathService::CheckedGet(chrome::DIR_USER_DATA)

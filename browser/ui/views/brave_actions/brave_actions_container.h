@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -65,7 +65,7 @@ class BraveActionsContainer : public views::View {
 
   bool ShouldShowBraveRewardsAction() const;
   void AddActionViewForRewards();
-  // Crux Rewards preferences change observers callback.
+  // Brave Rewards preferences change observers callback.
   void OnBraveRewardsPreferencesChanged();
 #endif
   void AddActionViewForShields();
@@ -84,7 +84,7 @@ class BraveActionsContainer : public views::View {
 #if BUILDFLAG(ENABLE_BRAVE_REWARDS)
   raw_ptr<BraveRewardsActionView> rewards_action_btn_ = nullptr;
 
-  // Listen for Crux Rewards preferences changes.
+  // Listen for Brave Rewards preferences changes.
   BooleanPrefMember show_brave_rewards_button_;
   BooleanPrefMember rewards_disabled_by_policy_;
 #endif

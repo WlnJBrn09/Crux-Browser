@@ -26,10 +26,10 @@
 <translation id="985862351129593673">Prilagodi kontrolnu tablu</translation>
 <translation id="7180865173735832675">Prilagodi</translation>
 <translation id="8522669544471808198">Prikaži slike pozadine</translation>
-<translation id="5801450813341024983">Crux pozadine</translation>
+<translation id="4855950053557865866">Crux pozadine</translation>
 <translation id="1416884769823233410">Koristite sopstvenu</translation>
 <translation id="6246790815526961700">Otpremite sa uređaja</translation>
-<translation id="7275773481201277457">Prikaži Crux statistiku</translation>
+<translation id="3367962392568737420">Prikaži Crux statistiku</translation>
 <translation id="6836061097810262923">Prikaži sat</translation>
 <translation id="5912396950572065471">Formatiraj</translation>
 <translation id="604124094241169006">Automatski</translation>
@@ -64,10 +64,10 @@
 <translation id="780301667611848630">Ne, hvala</translation>
 <translation id="1230746063445072175">Želite li još bolju privatnost?</translation>
 <translation id="6699628638740071563">Vreme je da batalite Google.</translation>
-<translation id="5588534392045217394">Crux pretraga ne favorizuje niti cenzuriše rezultate i ne profiliše vas.</translation>
-<translation id="6811221529729056895">Probajte Crux pretragu</translation>
+<translation id="5588534392045217394">Brave pretraga ne favorizuje niti cenzuriše rezultate i ne profiliše vas.</translation>
+<translation id="6811221529729056895">Probajte Brave pretragu</translation>
 <translation id="5525668735313040116">Pretražujte veb privatno</translation>
-<translation id="3446024864193919737">Prikaži Crux nagrade</translation>
+<translation id="3446024864193919737">Prikaži Brave nagrade</translation>
 <translation id="5585019845078534178">Kartice</translation>
 <translation id="3870475560794762985">Prikaži sponzorisane slike</translation>
 <translation id="5684562942023496754">Zarađujete gledajući sponzorisane slike</translation>
@@ -75,15 +75,15 @@
 <translation id="6165508094623778733">Saznajte više</translation>
 <translation id="2414654907269324670">Zarađujete BAT za sponzorisane slike.</translation>
 <translation id="4942016616604700968">Aktiviraj nagrade</translation>
-<translation id="8934374643857605034">Kao korisnik Crux nagrada, možete zaraditi BAT gledajući sponzorisane slike.</translation>
-<translation id="1570714748649804013">Kao korisnik Crux nagrada, možete zaraditi BAT za sponzorisane slike koje vidite. Ako isključite sponzorisane slike, smanjiće se vaša zarada.</translation>
-<translation id="8998727244653964783">Možete zaraditi BAT gledajući sponzorisane slike kada povežete starateljski nalog sa Crux nagradama. U međuvremenu doprinosite podršci autorima pomoću sponzorisanih slika.</translation>
-<translation id="5512383650263136662">Možete zaraditi BAT gledajući sponzorisane slike pomoću Crux nagrada. Niste korisnik nagrada? Uključene sponzorisane slike i dalje pružaju podršku misiji Crux-a.</translation>
+<translation id="8934374643857605034">Kao korisnik Brave nagrada, možete zaraditi BAT gledajući sponzorisane slike.</translation>
+<translation id="1570714748649804013">Kao korisnik Brave nagrada, možete zaraditi BAT za sponzorisane slike koje vidite. Ako isključite sponzorisane slike, smanjiće se vaša zarada.</translation>
+<translation id="8998727244653964783">Možete zaraditi BAT gledajući sponzorisane slike kada povežete starateljski nalog sa Brave nagradama. U međuvremenu doprinosite podršci autorima pomoću sponzorisanih slika.</translation>
+<translation id="7508601756509474786">Možete zaraditi BAT gledajući sponzorisane slike pomoću Crux nagrada. Niste korisnik nagrada? Uključene sponzorisane slike i dalje pružaju podršku misiji Crux-a.</translation>
 <translation id="2875302873837723333">omiljeni sajtovi</translation>
-<translation id="8173998484743827990">Crux statistika</translation>
+<translation id="4330605812917587572">Crux statistika</translation>
 <translation id="383680190590774040">sat</translation>
 <translation id="1383876407941801731">Pretraga</translation>
-<translation id="3333887201479867589">Crux nagrade</translation>
+<translation id="3333887201479867589">Brave nagrade</translation>
 <translation id="3159285901314605198">Slika pozadine</translation>
 <translation id="385051799172605136">Nazad</translation>
 <translation id="4225429340218993596">Pune boje</translation>
@@ -95,13 +95,13 @@
 <translation id="4108314971463891922">Zaprati</translation>
 <translation id="3861486700625780712">Prekini praćenje</translation>
 <translation id="8909741410750517071">Pratite ovaj izvor u jednom kliku</translation>
-<translation id="1982678174789043774">Saznajte najnovije informacije u Crux vestima.</translation>
+<translation id="1982678174789043774">Saznajte najnovije informacije u Brave vestima.</translation>
 <translation id="7894417427965898400">Upravljanje fidovima</translation>
 <translation id="9164544612367905452">Preuzimamo…</translation>
 <translation id="1276592121036104130">Učitaj novi sadržaj</translation>
-<translation id="2875288128871360696">Skrolujte da vidite Crux vesti</translation>
-<translation id="8510120023634509743">Resetuj izvore za Crux vesti</translation>
-<translation id="75825199302994272">Želite li da resetujete izbore autora za Crux vesti na njihove podrazumevane vrednosti?</translation>
+<translation id="2875288128871360696">Skrolujte da vidite Brave vesti</translation>
+<translation id="8510120023634509743">Resetuj izvore za Brave vesti</translation>
+<translation id="75825199302994272">Želite li da resetujete izbore autora za Brave vesti na njihove podrazumevane vrednosti?</translation>
 <translation id="954001034349395856">Svi izvori</translation>
 <translation id="8890516388109605451">Izvori</translation>
 <translation id="5158129253322921540">Isključi sadržaj autora <ph name="PUBLISHER_NAME"/></translation>
@@ -110,12 +110,12 @@
 <translation id="7791543448312431591">Dodaj</translation>
 <translation id="6216996674668969227">Zaradite tokene tako što ćete gledati oglase kojima se poštuje privatnost.</translation>
 <translation id="7191394989411626168">Ako isključite kartice, sve kartice koje su trenutno vidljive biće skrivene. Ali ćete možda i dalje primati obaveštenja o novim karticama.</translation>
-<translation id="6820526586005233839">Crux oglasi su pauzirani</translation>
-<translation id="5190407395832551012">Da bismo Crux nagrade zaštitili od zloupotrebe, nasumično ćemo tražiti od korisnika da reše test captcha. Kliknite na „Reši“ da biste nastavili sa oglasima.</translation>
+<translation id="6820526586005233839">Brave oglasi su pauzirani</translation>
+<translation id="5190407395832551012">Da bismo Brave nagrade zaštitili od zloupotrebe, nasumično ćemo tražiti od korisnika da reše test captcha. Kliknite na „Reši“ da biste nastavili sa oglasima.</translation>
 <translation id="1693773514029371138">Reši</translation>
 <translation id="6991128190741664836">Kasnije</translation>
-<translation id="8112367589167674370">Crux razgovor</translation>
-<translation id="8488282162676695335">Crux novčanik</translation>
+<translation id="8112367589167674370">Brave razgovor</translation>
+<translation id="8488282162676695335">Brave novčanik</translation>
 <translation id="8820817407110198400">Obeleživači</translation>
 <translation id="1644574205037202324">Istorija</translation>
 <translation id="2702801445560668637">Lista za čitanje</translation>
@@ -124,23 +124,23 @@
 <translation id="8730621377337864115">Gotovo</translation>
 <translation id="730042046912793465">Ovo je</translation>
 <translation id="2055363275850890030">Privatni prozor</translation>
-<translation id="9133213713928851646">Crux ne pamti šta radite u privatnom prozoru. Sajtovi koje posećujete neće se pojaviti u vašoj istoriji, a kolačići nestaju kada završite. Imajte u vidu da vas privatni prozori ne čine potpuno anonimnim onlajn.</translation>
-<translation id="5280085559200511517">Crux nikad ne pamti šta radite u privatnom prozoru. Saajtovi koje posećujete neće se pojaviti u vašoj istoriji. Kolačići, podaci sa formi i podaci sa sajtova nestaju čim zatvorite sve otvorene privatne prozore. Imajte na umu da vaša aktivnost i dalje može biti vidljiva vašem internet provajderu, pasivnim posmatračima mreže ili vašem poslodavcu (ako koristite radnu mašinu ili mrežu).</translation>
+<translation id="9133213713928851646">Brave ne pamti šta radite u privatnom prozoru. Sajtovi koje posećujete neće se pojaviti u vašoj istoriji, a kolačići nestaju kada završite. Imajte u vidu da vas privatni prozori ne čine potpuno anonimnim onlajn.</translation>
+<translation id="5280085559200511517">Brave nikad ne pamti šta radite u privatnom prozoru. Saajtovi koje posećujete neće se pojaviti u vašoj istoriji. Kolačići, podaci sa formi i podaci sa sajtova nestaju čim zatvorite sve otvorene privatne prozore. Imajte na umu da vaša aktivnost i dalje može biti vidljiva vašem internet provajderu, pasivnim posmatračima mreže ili vašem poslodavcu (ako koristite radnu mašinu ili mrežu).</translation>
 <translation id="2517912602053665378">Za još veću privatnost, otvorite privatni prozor uz Tor.</translation>
 <translation id="8759753423332885148">Saznajte više.</translation>
 <translation id="8611976753572844841">Privatni prozor uz povezivanje sa Tor pregledačem</translation>
-<translation id="1645589858096839236">Crux ne čuva aktivnost pregledanja u privatnom proyoru. Uz povezivanje sa Tor pregledačem, sajtovima postaje teže da vide vašu pravu IP adresu, a posmatračima mreže da vide koje sajtove posećujete. Međutim, ako vaša lična bezbednost zavisi od toga da ostanete anonimni, umesto toga koristite Tor pregledač.</translation>
+<translation id="1645589858096839236">Brave ne čuva aktivnost pregledanja u privatnom proyoru. Uz povezivanje sa Tor pregledačem, sajtovima postaje teže da vide vašu pravu IP adresu, a posmatračima mreže da vide koje sajtove posećujete. Međutim, ako vaša lična bezbednost zavisi od toga da ostanete anonimni, umesto toga koristite Tor pregledač.</translation>
 <translation id="7919374705736538787">Pretražujte privatno pomoću pretraživača</translation>
 <translation id="3135655280958284640">DuckDuckGo</translation>
-<translation id="218839872518145456">Uz privatnu pretragu, Crux će koristiti DuckDuckGo za pretrage u privatnim prozorima. DuckDuckGo ne prati vašu istoriju pretrage, tako da možete da pretražujete privatno.</translation>
+<translation id="218839872518145456">Uz privatnu pretragu, Brave će koristiti DuckDuckGo za pretrage u privatnim prozorima. DuckDuckGo ne prati vašu istoriju pretrage, tako da možete da pretražujete privatno.</translation>
 <translation id="1925197199485958903">U privatnom prozoru pomoću Tor pregledača, DuckDuckGo je podrazumevani pretraživač. Neke druge popularne pretraživače teže je koristiti uz Tor. DuckDuckGo ne prati vašu istoriju pretrage – uz Tor, oni čak ne znaju ni vašu IP adresu.</translation>
 <translation id="4371533307685765155">Pretražujte pomoću pretraživača DuckDuckGo</translation>
 <translation id="548478195417408221">Neka privatni prozor bude još privatniji</translation>
 <translation id="3294503279952534143">Ovaj privatni prozor je još privatniji</translation>
 <translation id="6126226144537295436">uz povezivanje sa Tor pregledačem</translation>
 <translation id="8541421872680304667">Tor sakriva vašu IP adresu od sajtova koje posećujete tako što preusmerava vaše podatke pregledanja veba pomoću nekoliko Tor servera pre nego što stigne do vaše destinacije. Tor može da uspori pregledanje veba i neki sajtovi možda uopšte neće raditi.</translation>
-<translation id="8897548669448660973">Korišćenje privatnih prozora menja samo ono što Crux radi na vašem uređaju – ne menja ničije ponašanje. Tor skriva vašu IP adresu na sajtovima koje posećujete i donekle otežava, ali ne i onemogućava, da vaš pružalac internet usluga ili poslodavac vide koje sajtove posećujete. Otvorite privatni prozor pomoću Tor pregledača iz menija ili pomoću [[ key ]].</translation>
-<translation id="6975708438781948564">Saznajte više o Tor pregledatču u Crux-u</translation>
+<translation id="8897548669448660973">Korišćenje privatnih prozora menja samo ono što Brave radi na vašem uređaju – ne menja ničije ponašanje. Tor skriva vašu IP adresu na sajtovima koje posećujete i donekle otežava, ali ne i onemogućava, da vaš pružalac internet usluga ili poslodavac vide koje sajtove posećujete. Otvorite privatni prozor pomoću Tor pregledača iz menija ili pomoću [[ key ]].</translation>
+<translation id="6975708438781948564">Saznajte više o Tor pregledatču u Brave-u</translation>
 <translation id="4712050378540986986">Status Tor pregledača</translation>
 <translation id="1939334281379458295">Tor je uspešno povezan</translation>
 <translation id="8030169304546394654">Nije povezan</translation>
@@ -149,7 +149,7 @@
 <translation id="2795840524629682765">Tor veza nije uspela</translation>
 <translation id="9102894004288640876">Tor se povezuje... <ph name="PERCENTAGE"/>%</translation>
 <translation id="3651192084771403430">Imate problema sa povezivanjem? Probajte <ph name="BEGIN_LINK"/>da isključite<ph name="END_LINK"/> privatni prozor pomoću Tor pregledača i ponovo ga uključite u podešavanjima.</translation>
-<translation id="8834376622642889380">Otvorite <ph name="BEGIN_LINK"/>podešavanja Crux-a<ph name="END_LINK"/>, isključite privatni prozor pomoću Tor pregledača, a zatim ga ponovo uključite.</translation>
+<translation id="708832152393955660">Otvorite <ph name="BEGIN_LINK"/>podešavanja Crux-a<ph name="END_LINK"/>, isključite privatni prozor pomoću Tor pregledača, a zatim ga ponovo uključite.</translation>
 <translation id="1576202729986800142"><ph name="BEGIN_BOLD"/>Još uvek imate problema?<ph name="END_BOLD"/> Probajte da koristite <ph name="BEGIN_BRIDGES_LINK"/>mostove<ph name="END_BRIDGES_LINK"/> ili se <ph name="BEGIN_SUPPORT_LINK"/>obratite podršci<ph name="END_SUPPORT_LINK"/>.</translation>
 <translation id="8388043004918289671">Obratite se podršci.</translation>
 <translation id="4272382368346338917">Dodatni filteri</translation>
@@ -169,12 +169,12 @@
 <translation id="5334844597069022743">Prikaži izvor</translation>
 <translation id="4720556299488643018">Odjava</translation>
 <translation id="1209739344687072997">Prijavite da sajt ne funkcioniše</translation>
-<translation id="2961941250324390287">Obavestite razvojne programere Crux-a da ovaj sajt ne funkcioniše kako je očekivano:</translation>
+<translation id="7293061327513941159">Obavestite razvojne programere Crux-a da ovaj sajt ne funkcioniše kako je očekivano:</translation>
 <translation id="3110968385867124099">Ovu stranicu nije moguće prijaviti jer nije prikazana preko HTTP/HTTPS.</translation>
 <translation id="7907023135990310743">Ovaj sajt je lokalna veb-stranica i ne ispunjava uslove za prijavu.</translation>
 <translation id="8740275226259417070">Ova stranica je stranica sa greškom. Ona se ne može prijaviti kao sajt koji ne funkcioniše.</translation>
 <translation id="6367576083705149078">Ako date informacije za kontakt, one će biti sačuvane za buduće prijave.</translation>
-<translation id="6806248680442980382">Hvala što doprinosite tome da Crux bude bolji za sve. Ova prijava će sadržati samo informacije koje su neophodne da bismo ispravili problem na ovom sajtu.</translation>
+<translation id="9003124357686267072">Hvala što doprinosite tome da Crux bude bolji za sve. Ova prijava će sadržati samo informacije koje su neophodne da bismo ispravili problem na ovom sajtu.</translation>
 <translation id="8731661215617360873">Izaberite jednu opciju</translation>
 <translation id="2805770823691782631">Dodatni detalji</translation>
 <translation id="8447940165862889275">(opciono)</translation>
@@ -183,7 +183,7 @@
 <translation id="721949491455392748">Pošaljite i snimak ekrana trenutne stranice</translation>
 <translation id="8459191579769999214">Prikaži snimak ekrana</translation>
 <translation id="5299848999918506028">Hvala!</translation>
-<translation id="76550953340008122">Hvala što ste obavestili razvojne programere Crux-a da nešto nije u redu sa ovim sajtom. Daćemo sve od sebe da to ispravimo!</translation>
+<translation id="7118276740312031795">Hvala što ste obavestili razvojne programere Crux-a da nešto nije u redu sa ovim sajtom. Daćemo sve od sebe da to ispravimo!</translation>
 <translation id="3037432377946455872">Koji je glavni problem koji vidite?</translation>
 <translation id="9133645617402992550">Oglasi su i dalje vidljivi</translation>
 <translation id="4784626332068555349">Stranica je prazna ili nedostaje sadržaj</translation>
@@ -197,24 +197,24 @@
 <translation id="6657720240983439091">Vidžet za ćaskanje</translation>
 <translation id="3597441883564676263">Pregledač nije podržan</translation>
 <translation id="7138678301420049075">Drugo</translation>
-<translation id="4046860372562593546">Upravljanje Crux oglasima</translation>
-<translation id="5136973036012418831">Kontrolišite koju vrstu Crux oglasa ćete videti i koliko često.</translation>
+<translation id="4046860372562593546">Upravljanje Brave oglasima</translation>
+<translation id="5136973036012418831">Kontrolišite koju vrstu Brave oglasa ćete videti i koliko često.</translation>
 <translation id="4759608598194750161">Što više gledate, više ćete moći da zaradite.</translation>
 <translation id="7526443283522395161">Oglasi na stranici nove kartice</translation>
 <translation id="7968650944098083708">Oglasi u obaveštenju</translation>
 <translation id="8289546216379862569">Oglasi u pretrazi</translation>
-<translation id="4758111936363146244">Oglasi u Crux pretrazi pojavljuju se u <ph name="BEGIN_LINK"/>Crux pretrazi<ph name="END_LINK"/>.</translation>
-<translation id="7596536223419118193">Još uvek ne možete da zarađujete BAT za oglase u Crux pretrazi, ali pružate podršku Crux-u ako ih uključite.</translation>
-<translation id="6390952132783970876">Oglasi u Crux vestima</translation>
-<translation id="7516281787184495886">Crux vesti sadrže oglase koji ne mogu nezavisno da se isključe.</translation>
-<translation id="8008378848677625233">Crux vesti su trenutno isključene.</translation>
+<translation id="4758111936363146244">Oglasi u Brave pretrazi pojavljuju se u <ph name="BEGIN_LINK"/>Brave pretrazi<ph name="END_LINK"/>.</translation>
+<translation id="4184821737823360361">Još uvek ne možete da zarađujete BAT za oglase u Crux pretrazi, ali pružate podršku Crux-u ako ih uključite.</translation>
+<translation id="6390952132783970876">Oglasi u Brave vestima</translation>
+<translation id="7516281787184495886">Brave vesti sadrže oglase koji ne mogu nezavisno da se isključe.</translation>
+<translation id="8008378848677625233">Brave vesti su trenutno isključene.</translation>
 <translation id="6112368337882254910">Automatski doprinos</translation>
 <translation id="557705068184766514">Automatski način podrške autorima sajtova i sadržaja. Podesite mesečni doprinos i normalno pregledajte veb. <ph name="BEGIN_LINK"/>Verifikovani sajtovi i autori<ph name="END_LINK"/> koje posetite dobiće doprinos od vas svakog meseca na osnovu dužine vremena koje provedete na njihovom sadržaju.</translation>
 <translation id="6688567880783357035">Dosadašnja zarada ovog meseca</translation>
 <translation id="949044897316791211">Sledeći datum isplate zarade</translation>
 <translation id="2211646556917925490">Ukupno primljenih oglasa ovog meseca</translation>
 <translation id="4229016885653790965">Nažalost, oglasi još uvek nisu dostupni u vašem regionu.</translation>
-<translation id="2539279826042558064">Crux nagrade i oglasi trenutno nisu dostupni na vašem uređaju.</translation>
+<translation id="2539279826042558064">Brave nagrade i oglasi trenutno nisu dostupni na vašem uređaju.</translation>
 <translation id="5736977383725358876">Učestalost oglasa u obaveštenju</translation>
 <translation id="7701040980221191251">Nijedan</translation>
 <translation id="480668534656787076">Najviše 1 za sat vremena</translation>
@@ -224,7 +224,7 @@
 <translation id="7136536490586989815">Najviše 5 za sat vremena</translation>
 <translation id="5751102711563374080">Najviše 10 za sat vremena</translation>
 <translation id="2356652719351432565">Regionalna relevantnost oglasa</translation>
-<translation id="3216275550298493597">Time omogućavate da vam Crux prikaže oglase koji su posebno namenjeni za vaš region.</translation>
+<translation id="6388384577049721339">Time omogućavate da vam Crux prikaže oglase koji su posebno namenjeni za vaš region.</translation>
 <translation id="8446884382197647889">Saznajte više</translation>
 <translation id="3783399046165388366">Automatski otkriveno kao <ph name="SUBDIVISION"/></translation>
 <translation id="8010081455002666927">Automatsko otkrivanje</translation>
@@ -260,7 +260,7 @@
 <translation id="6805660603861526473">Pregledano</translation>
 <translation id="8167256685618982116">Ako uključite <ph name="TITLE"/>, saglasni ste sa <ph name="BEGIN_LINK1"/>Uslovima korišćenja usluge<ph name="END_LINK1"/> i <ph name="BEGIN_LINK2"/>Pravilima za za zaštitu privatnosti<ph name="END_LINK2"/>.</translation>
 <translation id="1892970806832316900">Na čekanju do: <ph name="DATE"/></translation>
-<translation id="7849926087559412554">Vaš pregledaš ne može da primi Crux privatne oglase.</translation>
+<translation id="7849926087559412554">Vaš pregledaš ne može da primi Brave privatne oglase.</translation>
 <translation id="5177429570315095022">Da biste mogli da vidite oglase, morate da ažurirate pregledač.</translation>
 <translation id="752216563428219524">Oglasni nisu pokrenuti, osvežite stranicu.</translation>
 <translation id="7422678632904904341">Iznos:</translation>
@@ -324,8 +324,8 @@
 <translation id="3368922792935385530">Povezano</translation>
 <translation id="5058161306698404465">Okruženje kreiranja:</translation>
 <translation id="5856438412804207598">Trenutno okruženje:</translation>
-<translation id="5916290544882167205">Crux Browser Project. Crux je registrovani žig kompanije Crux Browser Project. Nazivi sajtova mogu biti žigovi ili registrovani žigovi vlasnika sajta.</translation>
-<translation id="9026369588205476247">Da bismo zaštitili vašu privatnost, ovaj izvod iz Crux nagrada nije sačuvan, snimljen ili evidentiran nigde osim na vašem uređaju (ovom računaru). Ne može se dobiti od Crux-a u slučaju da dođe do gubitka podataka na vašem uređaju.</translation>
+<translation id="1135116584925797603">Brave Software. Crux je registrovani žig kompanije Brave Software. Nazivi sajtova mogu biti žigovi ili registrovani žigovi vlasnika sajta.</translation>
+<translation id="3076704922199834820">Da bismo zaštitili vašu privatnost, ovaj izvod iz Crux nagrada nije sačuvan, snimljen ili evidentiran nigde osim na vašem uređaju (ovom računaru). Ne može se dobiti od Crux-a u slučaju da dođe do gubitka podataka na vašem uređaju.</translation>
 <translation id="1919345977826869612">Oglasi</translation>
 <translation id="3587482841069643663">Sve</translation>
 <translation id="4241224519481557898">Kategorija</translation>
@@ -335,7 +335,7 @@
 <translation id="8863685593846905344">Istorija oglasa</translation>
 <translation id="5212777575344695266">Označi kao neprikladno</translation>
 <translation id="2111256234277361810">Označi kao neprikladno ✓</translation>
-<translation id="8988332871810963281">Trenutno nema istorije Crux oglasa</translation>
+<translation id="8988332871810963281">Trenutno nema istorije Brave oglasa</translation>
 <translation id="5345727496083327478">Više nećete primati oglase iz ove kategorije</translation>
 <translation id="2631006050119455616">Sačuvano</translation>
 <translation id="3671566813999349838">Iznos</translation>
@@ -349,7 +349,7 @@
 <translation id="4932733599132424254">Datum</translation>
 <translation id="3552003743293281224">Depoziti</translation>
 <translation id="3866249974567520381">Opis</translation>
-<translation id="8605272644314973683">Crux nagrade su</translation>
+<translation id="8605272644314973683">Brave nagrade su</translation>
 <translation id="298067735430872465">Zarade od oglasa</translation>
 <translation id="1418534671788496616">Prikaži istoriju depozita</translation>
 <translation id="3412655388715513818">Izuzmi ovaj sajt</translation>
@@ -394,13 +394,13 @@
 <translation id="1634828734222219955">Ukupno</translation>
 <translation id="3535654229833214438">Transakcije</translation>
 <translation id="2448312741937722512">Tip</translation>
-<translation id="8772672608371898774">Autor kojeg je verifikovao Crux</translation>
+<translation id="4105964828863285003">Autor kojeg je verifikovao Crux</translation>
 <translation id="5050370287908180130">Vidite mesečni izvod ako vam je potrebno više pojedinosti</translation>
 <translation id="7853202427316060426">Aktivnost</translation>
 <translation id="7232682712743566408">Iznos od nagrada</translation>
-<translation id="4258022280942725182">Vaše Crux nagrade</translation>
+<translation id="4258022280942725182">Vaše Brave nagrade</translation>
 <translation id="6727483290601442544">Prikaži detalje</translation>
-<translation id="4206899127409458763">Kreiranje profila za Crux nagrade</translation>
+<translation id="4206899127409458763">Kreiranje profila za Brave nagrade</translation>
 <translation id="8706157865312453070">Izuzeti sajtovi</translation>
 <translation id="2501059654604370822">Ukloni iz izuzetih sajtova</translation>
 <translation id="9075700728717335924">Izuzeli ste</translation>
@@ -409,60 +409,60 @@
 <translation id="5113531205597573951">Posećeni sajtovi</translation>
 <translation id="4450893287417543264">Ne prikazuj ponovo</translation>
 <translation id="7642372245223412840">Povežite na bitFlier</translation>
-<translation id="6143701117592994599">Povezivanje Crux nagrada sa nalogom na bitFlier-u omogućiće vam da zaradite BAT i povučete svoju zaradu u BAT-u sa Crux nagrada.</translation>
-<translation id="4354564238172327160">Postanite Crux autor!</translation>
-<translation id="4639659520811817892">Postetite creators.crux.browser da biste se prijavili i počeli da zarađujete BAT od svojih podržavalaca i pratilaca.</translation>
-<translation id="4816455138209470435">Crux podržava YouTube, Twitch, Vimeo i druge platforme!</translation>
+<translation id="6143701117592994599">Povezivanje Brave nagrada sa nalogom na bitFlier-u omogućiće vam da zaradite BAT i povučete svoju zaradu u BAT-u sa Brave nagrada.</translation>
+<translation id="6618428964948838234">Postanite Crux autor!</translation>
+<translation id="4639659520811817892">Postetite creators.brave.com da biste se prijavili i počeli da zarađujete BAT od svojih podržavalaca i pratilaca.</translation>
+<translation id="2475906605370272419">Crux podržava YouTube, Twitch, Vimeo i druge platforme!</translation>
 <translation id="7404779623219601861">Zamenite BAT za poklon-kartice</translation>
 <translation id="6215565499749144110">Pomoću mreže TAP, možete zameniti BAT poklon-kartice popularnih brendova.</translation>
 <translation id="6074001074364432111">* Neophodan je nalog na Uphold-u.</translation>
 <translation id="7703007724342399482">Dobijate 2% povraćaja kriptovalute pomoću kartice Uphold</translation>
 <translation id="1109729143147368573">Koristite svoju kriptovalutu i druga sredstva u skoro 50 miliona prodavnica i bankomata širom sveta. Trošite kriptovalute da biste dobili kriptovalute!</translation>
 <translation id="3787061634640932557">Izmenite kartice</translation>
-<translation id="2070991379950719711">Počnite da koristite Crux nagrade</translation>
+<translation id="2070991379950719711">Počnite da koristite Brave nagrade</translation>
 <translation id="6297791103122079275">Govor</translation>
 <translation id="5977237145327845546">Započnite privatni video poziv sa prijateljima i kolegama.</translation>
 <translation id="8863928195533744356">Započni poziv</translation>
 <translation id="3651550649176056334">O vašim podacima</translation>
 <translation id="1544192797660353713">Novčanik</translation>
-<translation id="616639131065447379">Dobro došli u Crux kripto novčanike</translation>
-<translation id="1740464057879304704">Kripto novčanici vam omogućavaju da radite sa kriptovalutama i povezanim sredstvima u Crux-u. Kripto novčanici podržavaju Ethereum tokene kao što su ETH i BAT, kao i kolekcionarske predmete, i omogućavaju vam da radite sa decentralizovanim aplikacijama i drugim pametnim ugovorima. Sve to je namenjeno ljudima koji su upoznati sa Ethereum-om i drugim sistemima lanaca blokova — ili žele da nauče.</translation>
-<translation id="4855440621031541830">Koristite kripto novčanike samo ako prihvatate da ste sami odgovorni za sav rizik povezan sa tim korišćenjem i da Crux Browser Project ne snosi nikakvu odgovornost ni za kakve gubitke, uključujući slučajne ili posledične gubitke koje biste mogli da pretrpite usled tog korišćenja.</translation>
+<translation id="3097014895505532502">Dobro došli u Crux kripto novčanike</translation>
+<translation id="7755111903009592062">Kripto novčanici vam omogućavaju da radite sa kriptovalutama i povezanim sredstvima u Crux-u. Kripto novčanici podržavaju Ethereum tokene kao što su ETH i BAT, kao i kolekcionarske predmete, i omogućavaju vam da radite sa decentralizovanim aplikacijama i drugim pametnim ugovorima. Sve to je namenjeno ljudima koji su upoznati sa Ethereum-om i drugim sistemima lanaca blokova — ili žele da nauče.</translation>
+<translation id="4855440621031541830">Koristite kripto novčanike samo ako prihvatate da ste sami odgovorni za sav rizik povezan sa tim korišćenjem i da Brave Software ne snosi nikakvu odgovornost ni za kakve gubitke, uključujući slučajne ili posledične gubitke koje biste mogli da pretrpite usled tog korišćenja.</translation>
 <translation id="3187473319809074178">Sve to je potpuno odvojeno od</translation>
 <translation id="8327818101454798856">Ako želite da podržite svoje omiljene sajtove, idite tamo.</translation>
 <translation id="412480955826088549">Komponenta se preuzima…</translation>
 <translation id="4894106830958548828">Razumem</translation>
 <translation id="2729085694451916573">Probna niska za <ph name="PART_ONE"/>rezervisana polja<ph name="PART_ONE_END"/>. <ph name="PART_TWO"/>Saznajte više<ph name="PART_TWO_END"/></translation>
 <translation id="7534079972563542000">Unstoppable Domains</translation>
-<translation id="4492298165410552103">Želite li da aktivirate Unstoppable Domains u Crux-u?</translation>
-<translation id="5015092481905019948">Crux će koristiti <ph name="PROVIDER_NAME"/> za rešavanje naziva domena <ph name="DOMAIN_LIST"/> koji su na: <ph name="DOMAIN_PROVIDER_NAME"/>. Crux sakriva vašu IP adresu. Ako aktivirate, <ph name="PROVIDER_NAME"/> će videti da neko pokušava da poseti te domene, ali ništa više od toga. Pogledajte<ph name="BEGIN_PROVIDER_TOU_LINK"/>uslove korišćenja<ph name="END_PROVIDER_TOU_LINK"/> i <ph name="BEGIN_PROVIDER_PRIVACY_LINK"/>pravila za zaštitu privatnosti<ph name="END_PROVIDER_PRIVACY_LINK"/> provajdera <ph name="PROVIDER_NAME"/>.</translation>
+<translation id="4428748713363772654">Želite li da aktivirate Unstoppable Domains u Crux-u?</translation>
+<translation id="182295669970494014">Crux će koristiti <ph name="PROVIDER_NAME"/> za rešavanje naziva domena <ph name="DOMAIN_LIST"/> koji su na: <ph name="DOMAIN_PROVIDER_NAME"/>. Crux sakriva vašu IP adresu. Ako aktivirate, <ph name="PROVIDER_NAME"/> će videti da neko pokušava da poseti te domene, ali ništa više od toga. Pogledajte<ph name="BEGIN_PROVIDER_TOU_LINK"/>uslove korišćenja<ph name="END_PROVIDER_TOU_LINK"/> i <ph name="BEGIN_PROVIDER_PRIVACY_LINK"/>pravila za zaštitu privatnosti<ph name="END_PROVIDER_PRIVACY_LINK"/> provajdera <ph name="PROVIDER_NAME"/>.</translation>
 <translation id="6513892817556267573">Ethereum Name Service</translation>
 <translation id="2789190492285945209">Ethereum Name Service (ENS)</translation>
-<translation id="4335039108389860301">Želite li da aktivirate Ethereum Name Service (ENS) u Crux-u?</translation>
+<translation id="4036042773367171164">Želite li da aktivirate Ethereum Name Service (ENS) u Crux-u?</translation>
 <translation id="807404806385418949">Pretraga van blokčejna pomoću servisa Ethereum Name Service</translation>
-<translation id="4049590838234508776">Želite li da aktivirate pretragu van blokčejna pomoću servisa Ethereum Name Service (ENS) u Crux-u?</translation>
+<translation id="5341076542635962495">Želite li da aktivirate pretragu van blokčejna pomoću servisa Ethereum Name Service (ENS) u Crux-u?</translation>
 <translation id="5944991147217767764">Ovaj naziv domena .eth sačuvan je van blokčejna i biće rešen pomoću mrežnog prolaza treće strane. Ako aktivirate pretragu van blokčejna pomoću servisa ENS, mrežni prolaz treće strane će videti da pokušavate da posetite domen .eth. <ph name="BEGIN_BRAVE_LEARN_MORE_LINK"/>Saznajte više<ph name="END_BRAVE_LEARN_MORE_LINK"/></translation>
 <translation id="4047002754575891955">Nastavi na pretragu van blokčejna</translation>
 <translation id="531747189990625622">Solana Name Service</translation>
-<translation id="1090584614351290462">Želite li da aktivirate Solana Name Service (SNS) u Crux-u?</translation>
-<translation id="7769345036263036863">Crux će koristiti treću stranu da reši nazive domena <ph name="DOMAIN_LIST"/>. Crux skriva vašu IP adresu. Ako aktivirate, treća strana će vdeti da neko pokušava da poseti te domene <ph name="DOMAIN_LIST"/>, ali ništa više od toga. Za više informacija o tome koje treće strane koristimo i njihova pravila za zaštitu privatnosti, posetite <ph name="BEGIN_SNS_WIKI_LINK"/>stranicu za pomoć<ph name="END_SNS_WIKI_LINK"/>.</translation>
+<translation id="6149456210913833617">Želite li da aktivirate Solana Name Service (SNS) u Crux-u?</translation>
+<translation id="8687424635946444141">Crux će koristiti treću stranu da reši nazive domena <ph name="DOMAIN_LIST"/>. Crux skriva vašu IP adresu. Ako aktivirate, treća strana će vdeti da neko pokušava da poseti te domene <ph name="DOMAIN_LIST"/>, ali ništa više od toga. Za više informacija o tome koje treće strane koristimo i njihova pravila za zaštitu privatnosti, posetite <ph name="BEGIN_SNS_WIKI_LINK"/>stranicu za pomoć<ph name="END_SNS_WIKI_LINK"/>.</translation>
 <translation id="884864496166128252">Nastavi koristeći server <ph name="PROVIDER_NAME"/></translation>
 <translation id="4388873516324656141">Nastavi koristeći server SNS</translation>
 <translation id="2356070529366658676">Pitaj</translation>
 <translation id="59174027418879706">Uključeno</translation>
 <translation id="2468755552460246661">Domen je blokiran</translation>
 <translation id="6393849031898466746">Ovaj sajt možda može pokušati da vas prati na drugim sajtovima</translation>
-<translation id="983774928604730749">Crux je sprečio učitavanje sledećeg sajta:</translation>
-<translation id="8629537573456243518">Pošto ste tražili agresivno blokiranje praćenja i oglasa, Crux blokira ovaj sajt pre prve veze sa mrežom.</translation>
+<translation id="3860146302346200927">Crux je sprečio učitavanje sledećeg sajta:</translation>
+<translation id="7937957729971521078">Pošto ste tražili agresivno blokiranje praćenja i oglasa, Crux blokira ovaj sajt pre prve veze sa mrežom.</translation>
 <translation id="2459038234784107183">Nemoj više da me upozoravaš za ovaj sajt</translation>
 <translation id="8242426110754782860">Nastavi</translation>
 <translation id="2501278716633472235">Nazad</translation>
 <translation id="8377779554871767775">Osetljiv veb-sajt</translation>
 <translation id="5396996252458181259">Ovaj sajt možda sadrži osetljive podatke.</translation>
 <translation id="8415427685483394219">Želite li da posetite ovaj sajt u poverljivom režimu?</translation>
-<translation id="5754874269349119401">Crux želi da vas zaštiti kada posećujete osetljive sajtove. Sajtovi koje posećujete u poverljivom režimu neće se prikazati u vašoj istoriji pregledanja i kolačići neće biti sačuvani.</translation>
+<translation id="7200202165597843118">Crux želi da vas zaštiti kada posećujete osetljive sajtove. Sajtovi koje posećujete u poverljivom režimu neće se prikazati u vašoj istoriji pregledanja i kolačići neće biti sačuvani.</translation>
 <translation id="1307431692088049276">Ne pitaj me ponovo</translation>
-<translation id="6329829767845427007">To kasnije možete promeniti u podešavanjima Crux-a u odeljku „Privatnost i bezbednost“</translation>
+<translation id="6349206733329290359">To kasnije možete promeniti u podešavanjima Crux-a u odeljku „Privatnost i bezbednost“</translation>
 <translation id="951201617124425694">Nastavi u poverljivom režimu</translation>
 <translation id="4087894168792701548">Nastavi normalno</translation>
 <translation id="5874287397425241890">Pregledate ovaj veb-sajt u poverljivom režimu.</translation>
@@ -474,29 +474,29 @@
 <translation id="6318437367327684789">zauvek</translation>
 <translation id="8797999629784150206">Možete da promenite <ph name="SITE_PERMISSIONS"/> u bilo kom trenutku. <ph name="LEARN_MORE"/></translation>
 <translation id="581582843259146919">dozvole za sajt</translation>
-<translation id="7222371875290545057">Želite li da dozvolite otvaranje razgovora sa asistentom Leo AI u Crux-u?</translation>
-<translation id="1518915449477235311">Želite li da dozvolite da <ph name="URL"/> otvori razgovor sa asistentom Leo AI u Crux-u?</translation>
+<translation id="2114055099079177113">Želite li da dozvolite otvaranje razgovora sa asistentom Leo AI u Crux-u?</translation>
+<translation id="6374093364512075191">Želite li da dozvolite da <ph name="URL"/> otvori razgovor sa asistentom Leo AI u Crux-u?</translation>
 <translation id="4355784577209159847">Dozvoli korišćenje kolačića trećih strana za zastarelu prijavu na Google</translation>
 <translation id="5770656036486891920"><ph name="URL"/> želi da koristi kolačiće trećih strana za zasteralu prijavu na Google</translation>
 <translation id="5582087890067572966">🎉 Sada zarađujete!</translation>
 <translation id="4364336119478610380">Zarađujete kada god se ovakvo obaveštenje pojavi na vašem ekranu. Ne morate da kliknete da biste zaradili.</translation>
-<translation id="5893017172751072752">Zarađujete kada se pojavi Crux oglas u obaveštenju</translation>
+<translation id="5893017172751072752">Zarađujete kada se pojavi Brave oglas u obaveštenju</translation>
 <translation id="3447730462826640312">Ne morate da kliknete da biste zaradili, ali kliknite ako ste zainteresovani!</translation>
 <translation id="2104347391516032700">Usluga Bat nagrađivanja</translation>
 <translation id="5939518447894949180">Resetuj</translation>
-<translation id="3349204812119681938">Resetuj Crux nagrade</translation>
-<translation id="4915997950539925115">Ako resetujete, vaš trenutni profil na Crux nagradama biće izbrisan i Crux nagrade više neće biti uključene. Ako kasnije ponovo uključite Crux nagrade, počećete sa novim profilom. Pročitajte naš <ph name="LINK_BEGIN"/>članak za podršku u pogledu resetovanja<ph name="LINK_END"/> ako vam je potrebno više detalja.</translation>
-<translation id="4806029412510565611">Razumem da će moj trenutni profil na Crux nagradama i podaci sa Crux nagrada biti izbrisani sa mog uređaja i pročitao/-la sam <ph name="LINK_BEGIN"/>članak za podršku u pogledu resetovanja<ph name="LINK_END"/>.</translation>
+<translation id="3349204812119681938">Resetuj Brave nagrade</translation>
+<translation id="4915997950539925115">Ako resetujete, vaš trenutni profil na Brave nagradama biće izbrisan i Brave nagrade više neće biti uključene. Ako kasnije ponovo uključite Brave nagrade, počećete sa novim profilom. Pročitajte naš <ph name="LINK_BEGIN"/>članak za podršku u pogledu resetovanja<ph name="LINK_END"/> ako vam je potrebno više detalja.</translation>
+<translation id="4806029412510565611">Razumem da će moj trenutni profil na Brave nagradama i podaci sa Brave nagrada biti izbrisani sa mog uređaja i pročitao/-la sam <ph name="LINK_BEGIN"/>članak za podršku u pogledu resetovanja<ph name="LINK_END"/>.</translation>
 <translation id="8835777704176513489">Isključi i resetuj nagrade</translation>
 <translation id="1570055891464728855">Resetuj sada</translation>
 <translation id="6431824580671230473">Ne brinite: bilo koji BAT koji je već na vašem <ph name="PROVIDER"/> nalogu neće biti pogođen resetovanjem.</translation>
-<translation id="2881473942058010900">Nećete zarađivati za oglase dok ste povezani sa <ph name="PROVIDER"/>. Resetujte Crux Rewards i povežite drugi nalog za isplate da biste nastavili da zarađujete. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
+<translation id="2881473942058010900">Nećete zarađivati za oglase dok ste povezani sa <ph name="PROVIDER"/>. Resetujte Brave Rewards i povežite drugi nalog za isplate da biste nastavili da zarađujete. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
 <translation id="5803444802570526678"><ph name="PROVIDER"/> nalog više nije podržan.</translation>
 <translation id="3794463124070392793">Potvrdite svoj region</translation>
 <translation id="4620879582500359234">Svi BAT tokeni koji su već na vašem <ph name="PROVIDER"/> nalogu ostaće tamo.</translation>
-<translation id="935303782545595866">Vaša 30-dnevna istorija oglasa i ostala Crux Rewards podešavanja biće resetovana.</translation>
+<translation id="935303782545595866">Vaša 30-dnevna istorija oglasa i ostala Brave Rewards podešavanja biće resetovana.</translation>
 <translation id="6279637499952804615">Možete izabrati drugi nalog za isplatu nakon ovog koraka.</translation>
-<translation id="5419770758409992826">Vaš <ph name="PROVIDER"/> nalog će biti isključen i vaš Crux Rewards profil resetovan.</translation>
+<translation id="5419770758409992826">Vaš <ph name="PROVIDER"/> nalog će biti isključen i vaš Brave Rewards profil resetovan.</translation>
 <translation id="7717357606512850995">Proveri status</translation>
 <translation id="6473937687348632190">Završena je isplata nagrada za <ph name="MONTH"/>.</translation>
 <translation id="1711367267038576241">Isplata nagrada za <ph name="MONTH"/> započeće sa obradom do: <ph name="DATE"/>.</translation>
@@ -513,11 +513,11 @@
 <translation id="1848737374354350807">Stanje</translation>
 <translation id="6516984207843289176">Poveži nalog</translation>
 <translation id="1150455801874605865"><ph name="BOLD_BEGIN"/>Jeste li spremni da počnete da zarađujete?<ph name="BOLD_END"/> Povežite nalog kako bismo imali gde da vam šaljemo zaradu.</translation>
-<translation id="902298128239575729">Šaljite doprinose preko Crux nagrada</translation>
-<translation id="6276721355724491595">Moći ćete da šaljete doprinose na zahtev svojim omiljenim autorima preko svog iznosa na Crux nagradama nakon što povežete starateljski nalog.</translation>
+<translation id="902298128239575729">Šaljite doprinose preko Brave nagrada</translation>
+<translation id="6276721355724491595">Moći ćete da šaljete doprinose na zahtev svojim omiljenim autorima preko svog iznosa na Brave nagradama nakon što povežete starateljski nalog.</translation>
 <translation id="2584752537998444309">{PUBLISHER_COUNT, plural,
-      =1 {Ovog meseca ste posetili # autora kojeg podržavaju Crux nagrade}
-      other {Ovog meseca ste posetili # autora koje podržavaju Crux nagrade}
+      =1 {Ovog meseca ste posetili # autora kojeg podržavaju Brave nagrade}
+      other {Ovog meseca ste posetili # autora koje podržavaju Brave nagrade}
     }</translation>
 <translation id="3264975266761862670">Jeste li spremni da počnete da zarađujete?</translation>
 <translation id="2784412028126205842">Povežite nalog za isplatu</translation>
@@ -530,18 +530,18 @@
 =1 {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglas<ph name="COUNT_END"/> ovog meseca}
 few {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_END"/> ovog meseca}
 other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_END"/> ovog meseca}}</translation>
-<translation id="6067959437127691361">Korišćenje Crux nagrada doprinosi podršci autora sadržaja i omogućava vam da zaradite BAT.</translation>
+<translation id="6067959437127691361">Korišćenje Brave nagrada doprinosi podršci autora sadržaja i omogućava vam da zaradite BAT.</translation>
 <translation id="2359808026110333948">Nastavi</translation>
 <translation id="3863981251715594911">Kako funkcioniše?</translation>
-<translation id="7931127789630755251">Zaradite tokene za privatne oglase koje vidite u Crux-u</translation>
+<translation id="6381882854216110147">Zaradite tokene za privatne oglase koje vidite u Crux-u</translation>
 <translation id="2278423362884506724">Podržite autore sadržaja i koristite svoje tokene za kupovinu poklon-kartica, razmenu za druge valute i još toga.</translation>
 <translation id="6278643716658443228">Podešavanja nagrada</translation>
 <translation id="2862978891748913252">Izaberite zemlju</translation>
-<translation id="3717922248131893262">Da biste nastavili da koristite Crux nagrade, izaberite zemlju da bismo mogli da vam pokažemo odovarajuće opcije i oglase za vaš region. <ph name="LINK_BEGIN"/>Pravila za zaštitu privatnosti<ph name="LINK_END"/></translation>
+<translation id="3717922248131893262">Da biste nastavili da koristite Brave nagrade, izaberite zemlju da bismo mogli da vam pokažemo odovarajuće opcije i oglase za vaš region. <ph name="LINK_BEGIN"/>Pravila za zaštitu privatnosti<ph name="LINK_END"/></translation>
 <translation id="2965798296974325760">Počnite da koristite nagrade</translation>
 <translation id="2956070106555335453">Rezime</translation>
 <translation id="2369994359029526515">Neverifikovan autor</translation>
-<translation id="3984338085370091436">Ovaj autor još uvek nije verifikovan kao Crux autor. Moći ćete da mu šaljete doprinose kada bude verifikovan.</translation>
+<translation id="3984338085370091436">Ovaj autor još uvek nije verifikovan kao Brave autor. Moći ćete da mu šaljete doprinose kada bude verifikovan.</translation>
 <translation id="6020176662032623904">Verifikovan autor</translation>
 <translation id="8635423276837443905">Osveži status verifikacije autora</translation>
 <translation id="6633436087937398390"><ph name="NAME"/> na: <ph name="PLATFORM"/></translation>
@@ -550,7 +550,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6965382102122355670">U redu</translation>
 <translation id="6727102863431372879">Podesi</translation>
 <translation id="8853725596990766789">Izmeni iznos</translation>
-<translation id="5899814466108868020">Podržavate Crux i BAT zajednicu</translation>
+<translation id="4628717318117918818">Podržavate Crux i BAT zajednicu</translation>
 <translation id="654447476965480878">Saznajte više o zarađivanju BAT-a</translation>
 <translation id="4105212447337987768">Na dan <ph name="DATE"/> ukidamo podršku za postojeće iznose virtuelnog BAT-a. Povežite starateljski nalog pre tog datuma kako bismo mogli da prenesemo vaš zarađeni iznos na vaš starateljski nalog, inače će vaš iznos biti izgubljen.</translation>
 <translation id="707569835145765061">Potrebno je reagovati: Povežite starateljski nalog, inače će vaš vBAT biti izgubljen</translation>
@@ -565,21 +565,21 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="2429828319207652823">Došlo je do problema prilikom obrade vašeg doprinosa.</translation>
 <translation id="6390041270339783491">Mesečni doprinos nije uspeo</translation>
 <translation id="7047578174221019462">Vaši mesečni doprinosi su obrađeni.</translation>
-<translation id="2529827670795983639">Izgleda da nije uspelo i Crux oglasi će ostati pauzirani. Obratite nam se ako vam je potrebna pomoć sa testom captcha.</translation>
+<translation id="567422401020176089">Izgleda da nije uspelo i Crux oglasi će ostati pauzirani. Obratite nam se ako vam je potrebna pomoć sa testom captcha.</translation>
 <translation id="261607053214862521">Prekoračen je maksimalni broj pokušaja</translation>
 <translation id="2323171459178104277">Rešeno!</translation>
-<translation id="1565888393553870503">Crux oglasi će nastaviti. Hvala vam što nam pomažete da zaštitimo Crux nagrade.</translation>
+<translation id="1565888393553870503">Brave oglasi će nastaviti. Hvala vam što nam pomažete da zaštitimo Brave nagrade.</translation>
 <translation id="3247549836099021862">Obratite se podršci</translation>
 <translation id="5234764350956374838">Odbaci</translation>
 <translation id="7859066142771796818">Koristite tokene za kupovinu poklon-kartica, zamenu za druge valute, podršku autorima sadržaja i još toga.</translation>
 <translation id="7352651011704765696">Nešto nije u redu</translation>
-<translation id="5425006356459378415">Crux nagrade nisu dostupne</translation>
-<translation id="909076461795862330">Nažalost, došlo je do greške prilikom podešavanja Crux nagrada. Probajte ponovo.</translation>
+<translation id="5425006356459378415">Brave nagrade nisu dostupne</translation>
+<translation id="909076461795862330">Nažalost, došlo je do greške prilikom podešavanja Brave nagrada. Probajte ponovo.</translation>
 <translation id="3180990265682133881">Nažalost, došlo je do greške prilikom podešavanja zemlje. Probajte ponovo.</translation>
-<translation id="5931798071481566121">Nove prijave za Crux nagrade trenutno nisu moguće u vašem regionu. Uvek možete da probate ponovo kasnije. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
+<translation id="5931798071481566121">Nove prijave za Brave nagrade trenutno nisu moguće u vašem regionu. Uvek možete da probate ponovo kasnije. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
 <translation id="6439128034594289376">Spremni ste!</translation>
 <translation id="6136350726756049410">Sada možete dobiti nagradu za gledanje oglasa. Pomažete da veb postane bolje mesto za sve. I to je sjajno!</translation>
-<translation id="5547108999862247665">Kako funkcionišu Crux nagrade?</translation>
+<translation id="5547108999862247665">Kako funkcionišu Brave nagrade?</translation>
 <translation id="3970520675790340955">Izaberite zemlju da bismo mogli da vam pokažemo odgovarajuće opcije i oglase za vaš region.</translation>
 <translation id="6945221475159498467">Izaberi</translation>
 <translation id="3279158300746391749">Pritisnite <ph name="BAT_ICON"/> ikonu BAT u traci za URL da započnete.</translation>
@@ -587,11 +587,11 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="8981626318554555706">Izaberite region</translation>
 <translation id="6923445315496949274">Izaberite region da bismo mogli da vam pokažemo odgovarajuće opcije i oglase za vaš region.</translation>
 <translation id="840952951051929644">Ako aktivirate nagrade, saglasni ste sa <ph name="TOS_LINK_BEGIN"/>Uslovima korišćenja<ph name="TOS_LINK_END"/> i <ph name="PP_LINK_BEGIN"/>Pravilima za zaštitu privatnosti<ph name="PP_LINK_END"/>.</translation>
-<translation id="5259608623172605993">Budite plaćeni za privatne oglase koje vidite u Crux-u</translation>
+<translation id="5353103637578567594">Budite plaćeni za privatne oglase koje vidite u Crux-u</translation>
 <translation id="3099020087817489135">Ostvarite posebne pogodnosti i popuste</translation>
-<translation id="3991575120992914717">Uključite Crux nagrade</translation>
-<translation id="1015443539415537847">Nažalost, Crux nagrade nisu dostupne</translation>
-<translation id="5007776270364097327">Nažalost, izgleda da Crux nagrade nisu dostupne u vašem regionu.</translation>
+<translation id="3991575120992914717">Uključite Brave nagrade</translation>
+<translation id="1015443539415537847">Nažalost, Brave nagrade nisu dostupne</translation>
+<translation id="5007776270364097327">Nažalost, izgleda da Brave nagrade nisu dostupne u vašem regionu.</translation>
 <translation id="4934459911359992410"><ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/></translation>
 <translation id="4214852687527104244">Ne brinite.</translation>
 <translation id="5027616819996705541">Svakako možete da privatno pregledate veb!</translation>
@@ -605,18 +605,18 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="4185473179105062442">Primajte BAT direktno na kripto adresu koju samostalno vodite</translation>
 <translation id="5802986777701714573">Uveli smo novi način za primanje mesečnih nagrada u BAT-u. Povežite nalog jednog od naših partnera ili koristite novu opciju za samostalno vođenje naloga da biste počeli da zarađujete.</translation>
 <translation id="3251885322612056119">Ažurirani Uslovi korišćenja usluge</translation>
-<translation id="7454675823870922788">Ažurirali smo Uslove korišćenja usluge za Crux nagrade. To smo uradili da bi uslovi bili jasniji i da bi pokrivali nove funkcije. Ako nastavite da koristite Crux nagrade, saglasni ste sa ažuriranim Uslovima korišićenja usluge. Ako niste saglasni, možete <ph name="LINK_BEGIN"/>resetovati<ph name="LINK_END"/> Crux nagrade, čime ćete isključiti tu funkciju.</translation>
-<translation id="616595399243298960">Ažurirali smo naše Uslove korišćenja. Da biste nastavili da koristite Crux Rewards, pregledajte i prihvatite ažurirane uslove.</translation>
-<translation id="5192526308598085294">Pročitajte <ph name="LINK_BEGIN"/>Uslove korišćenja usluge za Crux nagrade<ph name="LINK_END"/></translation>
+<translation id="7454675823870922788">Ažurirali smo Uslove korišćenja usluge za Brave nagrade. To smo uradili da bi uslovi bili jasniji i da bi pokrivali nove funkcije. Ako nastavite da koristite Brave nagrade, saglasni ste sa ažuriranim Uslovima korišićenja usluge. Ako niste saglasni, možete <ph name="LINK_BEGIN"/>resetovati<ph name="LINK_END"/> Brave nagrade, čime ćete isključiti tu funkciju.</translation>
+<translation id="616595399243298960">Ažurirali smo naše Uslove korišćenja. Da biste nastavili da koristite Brave Rewards, pregledajte i prihvatite ažurirane uslove.</translation>
+<translation id="5192526308598085294">Pročitajte <ph name="LINK_BEGIN"/>Uslove korišćenja usluge za Brave nagrade<ph name="LINK_END"/></translation>
 <translation id="4130750466177569591">Slažem se</translation>
 <translation id="343114360276812078">Prikaži uslove</translation>
 <translation id="86107454835395919">Podesi kao mesečni doprinos</translation>
-<translation id="6621880242105464352">Crux zadržava <ph name="FEE_PCT"/> poslatog iznosa kao naknadu za obradu.</translation>
+<translation id="3588966100000693704">Crux zadržava <ph name="FEE_PCT"/> poslatog iznosa kao naknadu za obradu.</translation>
 <translation id="1420756770787071946">Podržite ovog autora</translation>
 <translation id="1483493594462132177">Pošalji</translation>
 <translation id="6632987674051304487">Pošalji preko: <ph name="PROVIDER"/></translation>
 <translation id="4319632089378796037">Koristi Web3 novčanik</translation>
-<translation id="4530198836725543997">Ovaj autor se registrovao na Crux i može da prima doprinose od korisnika Crux nagrada.</translation>
+<translation id="6105377749885229553">Ovaj autor se registrovao na Crux i može da prima doprinose od korisnika Crux nagrada.</translation>
 <translation id="4529874892536380156">Podesi da ovo bude mesečni periodični doprinos. Možete ga otkazati u bilo kom trenutku.</translation>
 <translation id="1177863135347784049">Prilagođeno</translation>
 <translation id="5907051927340164207">Već šaljete mesečne doprinose ovom autoru</translation>
@@ -626,18 +626,18 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="8379442066667303579">I dalje možete da šaljete doprinose u kriptovaluti ovom autoru pomoću svog Web3 novčanika.</translation>
 <translation id="5738476099155572155">Pošaljite kripto doprinose</translation>
 <translation id="1162617592412598913">Odjavljeni ste sa: <ph name="PROVIDER"/>.</translation>
-<translation id="1782485249139199535">Izgleda da ste se odjavili sa naloga na <ph name="PROVIDER"/>-u za Crux nagrade. Prijavite se ponovo da biste nastavili.</translation>
+<translation id="1782485249139199535">Izgleda da ste se odjavili sa naloga na <ph name="PROVIDER"/>-u za Brave nagrade. Prijavite se ponovo da biste nastavili.</translation>
 <translation id="4379244534135194459">Takođe možete da šaljete doprinose u kriptovaluti ovom autoru pomoću svog Web3 novčanika.</translation>
 <translation id="2718860759172031728">Prijavite se na <ph name="PROVIDER"/></translation>
 <translation id="6268134562674951939">Nemate dovoljno tokena</translation>
-<translation id="5562948772940025260">Možete poslati samo do <ph name="AMOUNT"/> BAT koristeći iznos od Crux nagrada.</translation>
+<translation id="5562948772940025260">Možete poslati samo do <ph name="AMOUNT"/> BAT koristeći iznos od Brave nagrada.</translation>
 <translation id="4827581232860040208">Došlo je do problema prilikom slanja vašeg doprinosa</translation>
 <translation id="3259723213051400722">Probajte ponovo.</translation>
 <translation id="8725066075913043281">Probaj ponovo</translation>
 <translation id="5379685283876547860">Doprinos je poslat!</translation>
 <translation id="7063168612616047608">Hvala vam što podržavate svoje omiljene autore</translation>
 <translation id="1041398280582063935">Pružite podršku</translation>
-<translation id="4001190813297686107">Upravo šaljem doprinos od <ph name="AMOUNT"/> BAT pomoću Crux pregledača. Vidite i vi kako možete da podržite svoje omiljene autore i sajtove: https://crux.browser/rewards</translation>
+<translation id="1917060555187445381">Upravo šaljem doprinos od <ph name="AMOUNT"/> BAT pomoću Crux pregledača. Vidite i vi kako možete da podržite svoje omiljene autore i sajtove: https://brave.com/rewards</translation>
 <translation id="1950340257946519340">Došlo je do neočekivane greške</translation>
 <translation id="2605703631071131439">Ponovo otvorite panel za doprinose da biste probali ponovo.</translation>
 <translation id="8855543392451028706">Dobro došli! Korisnici mogu podržati ovog autora sadržaja slanjem doprinosa. Na taj način im se zahvaljujemo što su napravili odličan sadržaj.</translation>
@@ -663,33 +663,33 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="756341217015623253">Prijavite se ili se registrujte</translation>
 <translation id="2653844658857826081">NOVO</translation>
 <translation id="1165039591588034296">Greška</translation>
-<translation id="8673410329158754690">Povezali ste maksimalan broj profila za Crux nagrade sa ovim nalogom na <ph name="PROVIDER"/>-u.</translation>
+<translation id="8673410329158754690">Povezali ste maksimalan broj profila za Brave nagrade sa ovim nalogom na <ph name="PROVIDER"/>-u.</translation>
 <translation id="8385898883512695376">Dostignuto je ograničenje na nalogu za isplatu</translation>
-<translation id="6895088073061692390">Nažalost, vaš profil za Crux nagrade je označen zato što su naše automatske provere otkrile neke neočekivane aktivnosti Crux oglasa.</translation>
-<translation id="4229056297802204697">Dok vam je profil označen, možete nastaviti da gledate oglase, ali nećete ispunjavati uslove za primanje isplata. Takođe nećete moći da povežete starateljski nalog sa Crux nagradama.</translation>
+<translation id="6895088073061692390">Nažalost, vaš profil za Brave nagrade je označen zato što su naše automatske provere otkrile neke neočekivane aktivnosti Brave oglasa.</translation>
+<translation id="4229056297802204697">Dok vam je profil označen, možete nastaviti da gledate oglase, ali nećete ispunjavati uslove za primanje isplata. Takođe nećete moći da povežete starateljski nalog sa Brave nagradama.</translation>
 <translation id="5124846913141379164">Moguće je da je vaš profil greškom označen i nije potrebna hitna radnja sa vaše strane. Oznaka sa vašeg profila može biti uklonjena u budućnosti.</translation>
-<translation id="8947002243324362172">Saznajte više o Crux-ovom procesu označavanja profila za nagrade.</translation>
-<translation id="4699218748197721830">Profil za Crux nagrade je označen</translation>
+<translation id="4531853703349483810">Saznajte više o Crux-ovom procesu označavanja profila za nagrade.</translation>
+<translation id="4699218748197721830">Profil za Brave nagrade je označen</translation>
 <translation id="2607420597216860026">Probajte ponovo nakon što obavite verifikaciju identiteta na: <ph name="PROVIDER"/>.</translation>
 <translation id="5037332159336402972">Za prijavu vam je potreban verifikovan nalog</translation>
-<translation id="1859789048900659918">Izgleda da se vaša zemlja za Crux nagrade ne poklapa sa zemljom naloga na <ph name="PROVIDER"/>-u koji pokušavate da povežete.</translation>
+<translation id="1859789048900659918">Izgleda da se vaša zemlja za Brave nagrade ne poklapa sa zemljom naloga na <ph name="PROVIDER"/>-u koji pokušavate da povežete.</translation>
 <translation id="3080649636035373911">Nepoklapanje zemalja</translation>
-<translation id="5260522591743022748">Izgleda da je vaš profil za Crux nagrade već verifikovan na drugom nalogu na <ph name="PROVIDER"/>-u. Probajte ponovo da verifikujete pomoću svog prethodnog naloga.</translation>
+<translation id="5260522591743022748">Izgleda da je vaš profil za Brave nagrade već verifikovan na drugom nalogu na <ph name="PROVIDER"/>-u. Probajte ponovo da verifikujete pomoću svog prethodnog naloga.</translation>
 <translation id="6408621361472415607">Različiti nalog</translation>
-<translation id="5225019866741699134">Izgleda da povezivanje naloga na <ph name="PROVIDER"/>-u sa Crux nagradama trenutno nije dostupno. Probajte ponovo kasnije.</translation>
+<translation id="5225019866741699134">Izgleda da povezivanje naloga na <ph name="PROVIDER"/>-u sa Brave nagradama trenutno nije dostupno. Probajte ponovo kasnije.</translation>
 <translation id="6105073131081187815">Možete da vidite <ph name="BEGIN_LINK"/>status usluge ovde<ph name="END_LINK"/>.</translation>
 <translation id="3969419585013689529">Povezivanje sa izabranim starateljskim nalogom trenutno nije dostupno</translation>
-<translation id="1024520300696337331">Vaš nalog na <ph name="PROVIDER"/>-u trenutno ne može da se poveže sa vašim profilom za Crux nagrade. Vaš nalog na <ph name="PROVIDER"/>-u je registrovan u zemlji koja trenutno nije podržana za povezivanje sa Crux nagradama.</translation>
-<translation id="619384413404021992">Pogledajte <ph name="LINK_BEGIN"/>trenutnu listu podržanih regiona i saznajte više<ph name="END_LINK"/> o povezivanju starateljskog naloga sa Crux nagradama.</translation>
+<translation id="1024520300696337331">Vaš nalog na <ph name="PROVIDER"/>-u trenutno ne može da se poveže sa vašim profilom za Brave nagrade. Vaš nalog na <ph name="PROVIDER"/>-u je registrovan u zemlji koja trenutno nije podržana za povezivanje sa Brave nagradama.</translation>
+<translation id="619384413404021992">Pogledajte <ph name="LINK_BEGIN"/>trenutnu listu podržanih regiona i saznajte više<ph name="END_LINK"/> o povezivanju starateljskog naloga sa Brave nagradama.</translation>
 <translation id="7933193151688235283">Region trenutno nije podržan</translation>
 <translation id="5376524136040178759">Prema Uphold-u, trenutno postoje određena ograničenja vašeg naloga na Uphold-u. Prijavite se na svoj nalog na Uphold-u i proverite da li ima nekih obaveštenja ili preostalih zahteva za nalog koje treba ispuniti, a zatim probajte ponovo. Na primer, možda morate da pružite više informacija Uphold-u.</translation>
 <translation id="6349168810769273818">Ograničena funkcionalnost naloga na Uphold-u</translation>
-<translation id="1279668677171152085">Došlo je do problema prilikom verifikovanja vašeg zahteva za povezivanje naloga na <ph name="PROVIDER"/>-u sa Crux nagradama. Možete se <ph name="BEGIN_LINK"/>obratiti podršci<ph name="END_LINK"/> ako vam je potrebna dodatna pomoć.</translation>
+<translation id="1279668677171152085">Došlo je do problema prilikom verifikovanja vašeg zahteva za povezivanje naloga na <ph name="PROVIDER"/>-u sa Brave nagradama. Možete se <ph name="BEGIN_LINK"/>obratiti podršci<ph name="END_LINK"/> ako vam je potrebna dodatna pomoć.</translation>
 <translation id="8761736799800527591">Potvrda zahteva nije uspela</translation>
 <translation id="8285276813470932793">Nismo uspeli da ispunimo vaš zahtev. Pobajte ponovo i <ph name="LINK_BEGIN"/>obratite se podršci<ph name="LINK_END"/> ako se problem i dalje bude pojavljivao.</translation>
 <translation id="135956957367307069">Vaš zahtev se i dalje obrađuje, sačekajte.</translation>
 <translation id="9033500121333471466">Označi kao neprikladno</translation>
-<translation id="4477865412359526485">Trenutno nema istorije Crux oglasa</translation>
+<translation id="4477865412359526485">Trenutno nema istorije Brave oglasa</translation>
 <translation id="4256040774643144761">Istorija oglasa</translation>
 <translation id="1188389905162088150">Oglasi koje ste primili u proteklih 30 dana</translation>
 <translation id="4296467068886908539">Maksimalno <ph name="NUM"/> na sat</translation>
@@ -697,8 +697,8 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="8706824117053903390">Pregleda ovog meseca</translation>
 <translation id="5105890735834548623">Podešavanja oglasa</translation>
 <translation id="3138160233953903250">Podešavanja oglasa</translation>
-<translation id="2446517297521536638">Kontrolišite koju vrstu Crux oglasa ćete videti i koliko često. Što više gledate to više zarađujete.</translation>
-<translation id="3479272537858623647">Prikazuje broj Crux oglasa koje ste videli ovog meseca, a koji se kvalifikuju za zarađivanje BAT-a.</translation>
+<translation id="2446517297521536638">Kontrolišite koju vrstu Brave oglasa ćete videti i koliko često. Što više gledate to više zarađujete.</translation>
+<translation id="3479272537858623647">Prikazuje broj Brave oglasa koje ste videli ovog meseca, a koji se kvalifikuju za zarađivanje BAT-a.</translation>
 <translation id="5860033963881614850">Isključeno</translation>
 <translation id="5916664084637901428">Uključeno</translation>
 <translation id="3977723631999461201">Oglasa primljenih ovog meseca: <ph name="NUM"/></translation>
@@ -709,8 +709,8 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="8414447476773253869">Prijavite se na: <ph name="PROVIDER"/> da biste videli stanje</translation>
 <translation id="615483366383024791">Nalog za isplatu</translation>
 <translation id="1060062421977823695">Vaša zarada BAT biće plaćena na ovaj nalog za isplatu.</translation>
-<translation id="2310070536993781610">Koristite promotivni kod BRAVEREWARDS da dobijete 10% popusta na sve artikle u Crux prodavnici robe.</translation>
-<translation id="1170674812179664523">Crux prodavnica robe</translation>
+<translation id="5623777571671433642">Koristite promotivni kod BRAVEREWARDS da dobijete 10% popusta na sve artikle u Crux prodavnici robe.</translation>
+<translation id="7335295601993072269">Crux prodavnica robe</translation>
 <translation id="8673202990286883068">Vaše pogodnosti</translation>
 <translation id="957921474773060718">Sledeći doprinos:</translation>
 <translation id="351973834053818251">Periodični doprinosi</translation>
@@ -720,19 +720,19 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="2628057126110572782">Ovaj autor trenutno prima doprinose samo na sledeće načine:</translation>
 <translation id="7396847690567283204">Iznos od nagrada</translation>
 <translation id="3253225298092156258">Nije dostupno</translation>
-<translation id="8028314716653189513">Izaberite način na koji želite da doprinesete radu kompanije Crux Browser Project:</translation>
+<translation id="8028314716653189513">Izaberite način na koji želite da doprinesete radu kompanije Brave Software:</translation>
 <translation id="4094286757932277327">Starateljski nalog</translation>
 <translation id="1511998469385905184">Možete da probate ponovo kasnije</translation>
 <translation id="7550470870580166294">Nedovoljno sredstava</translation>
-<translation id="7020972866926315918">Izgleda da ste se odjavili sa naloga na <ph name="PROVIDER"/>-u za Crux nagrade. Prijavite se ponovo da biste nastavili.</translation>
+<translation id="7020972866926315918">Izgleda da ste se odjavili sa naloga na <ph name="PROVIDER"/>-u za Brave nagrade. Prijavite se ponovo da biste nastavili.</translation>
 <translation id="1166682575529520472">Mesečno</translation>
 <translation id="2134931506717037391">Pošalji <ph name="AMOUNT"/> BAT</translation>
 <translation id="4791565605790056151">Slanje doprinosa</translation>
 <translation id="8251969358165471584">Web3 novčanik</translation>
 <translation id="7160424977552599351">Koristite svoj Web3 novčanik</translation>
-<translation id="6369571967625114920">Crux privatni oglasi još nisu dostupni u vašem regionu.</translation>
-<translation id="5309155375926073606">Da, takođe želim da doprinesem usluzi Crux Search i da se uključim u <ph name="LINK_BEGIN"/>Web Discovery Project<ph name="LINK_END"/>.</translation>
-<translation id="4622826307953794521">Doprinesite anonimnim podacima o pretrazi i pregledanju kako biste poboljšali Crux Search uz Web Discovery Project. Potpuno je otvorenog koda.</translation>
+<translation id="6369571967625114920">Brave privatni oglasi još nisu dostupni u vašem regionu.</translation>
+<translation id="5309155375926073606">Da, takođe želim da doprinesem usluzi Brave Search i da se uključim u <ph name="LINK_BEGIN"/>Web Discovery Project<ph name="LINK_END"/>.</translation>
+<translation id="4622826307953794521">Doprinesite anonimnim podacima o pretrazi i pregledanju kako biste poboljšali Brave Search uz Web Discovery Project. Potpuno je otvorenog koda.</translation>
 <translation id="4174337572777167894">Web Discovery Project</translation>
 <translation id="9034669711835382440">Zajednica</translation>
 <translation id="845020633253356720">Vidi prodavnicu</translation>
@@ -752,12 +752,12 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="1128992132632883337">Došlo je do greške prilikom raščlanjivanja odgovora</translation>
 <translation id="5382339341735118861">Došlo je do generičke greške prilikom obrade zahteva</translation>
 <translation id="7123780456696055383">Traženi resurs nije dostupan</translation>
-<translation id="1680597601664421644">Mnemonik koij se uvozi nije važeći za Crux novčanik</translation>
+<translation id="1680597601664421644">Mnemonik koij se uvozi nije važeći za Brave novčanik</translation>
 <translation id="372898731091371291">Koji tip novčanika želite da uvezete?</translation>
 <translation id="1430728084670406473">Ethereum/Solana/Filecoin novčanik</translation>
 <translation id="8659668419772278776">Uvezite matičnu frazu postojećeg novčanika</translation>
 <translation id="8110492767853188065">Hardverski novčanik</translation>
-<translation id="7437218084485869007">Povežite hardverski novčanik sa Crux-om</translation>
+<translation id="8221804414780218159">Povežite hardverski novčanik sa Crux-om</translation>
 <translation id="4641919696349069826">Zahtev je već u toku</translation>
 <translation id="872806943696014633">Nedostaju podaci o transakciji</translation>
 <translation id="7068183357903252127">Podaci o transakciji „to“ ili „data“ moraju da budu navedeni</translation>
@@ -819,7 +819,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="9021834401351805394">Pretražite po nazivu ili nalepite adresu</translation>
 <translation id="5009335307032488349">Pretražite NFT po nazivu, identifikacionom broju</translation>
 <translation id="8667560635828712526">Izaberite sredstvo</translation>
-<translation id="4853960199138416955">Crux trenutno ne podržava Bitcoin NFT-ove (redne brojeve). Slanje BTC-a sa adrese koja ima redne brojeve može dovesti do nenamernog prenosa njenih rednih brojeva.</translation>
+<translation id="4853960199138416955">Brave trenutno ne podržava Bitcoin NFT-ove (redne brojeve). Slanje BTC-a sa adrese koja ima redne brojeve može dovesti do nenamernog prenosa njenih rednih brojeva.</translation>
 <translation id="29976300677902325">Izaberite primaoca</translation>
 <translation id="7231620608040154667">Moje adrese</translation>
 <translation id="4504682768625050939">Unesite javnu adresu ili domen.</translation>
@@ -876,17 +876,17 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6728663400147327751">Primalac</translation>
 <translation id="9209024278910716955">Kupovina nije podržana za izabranu mrežu</translation>
 <translation id="4982630604810554641">Tražimo domen…</translation>
-<translation id="5467044307473123584">Crux podržava korišćenje mrežnih prolaza van blokčejna za rešavanje domena .eth</translation>
+<translation id="6300376015472598639">Crux podržava korišćenje mrežnih prolaza van blokčejna za rešavanje domena .eth</translation>
 <translation id="4896417414446851895">Izgleda da se uneli ENS adresu. Moraćemo da koristimo razrešivač treće strane da bismo rešili ovaj zahtev, koji će možda moći da vidi vašu IP adresu i domen.</translation>
 <translation id="8646078615727397565">Koristi ENS domen</translation>
 <translation id="1191686659164947414">Moguće je da je neko pretekao transakciju</translation>
 <translation id="4500473291496079954">Ističe za</translation>
 <translation id="2236833281018938257">Adresa novčanika ili URL</translation>
 <translation id="928500657730628112">Adresa novčanika</translation>
-<translation id="6812967455478797345">Crux koristi <ph name="LINK_BEFORE"/><ph name="SWAP_PROVIDER"/><ph name="LINK_AFTER"/> kao DEX agregator.</translation>
+<translation id="5600300686091786762">Crux koristi <ph name="LINK_BEFORE"/><ph name="SWAP_PROVIDER"/><ph name="LINK_AFTER"/> kao DEX agregator.</translation>
 <translation id="151946611346774041">0x će obraditi Ethereum adresu i IP adresu da bi izvršio transakciju (uključujući dobijanje ponuda). 0x će koristiti te podatke samo u svrhe obrade transakcija.</translation>
 <translation id="7465227658364622464">Jupiter će obraditi Solana adresu i IP adresu da bi izvršio transakciju (uključujući dobijanje ponuda). Jupiter će koristiti te podatke samo u svrhe obrade transakcija.</translation>
-<translation id="712738518060477110">Ponuda obuhvata Crux-ovu naknadu od <ph name="SWAP_FEE_PERCENTAGE"/>.</translation>
+<translation id="4348149867835170256">Ponuda obuhvata Crux-ovu naknadu od <ph name="SWAP_FEE_PERCENTAGE"/>.</translation>
 <translation id="8368540604723748428">Previše decimalnih mesta</translation>
 <translation id="4797709125717981664">Minimum je 1 ADA</translation>
 <translation id="3826737479910350533">Iznos je premali za slanje</translation>
@@ -900,12 +900,12 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6518133107902771759">Verifikuj</translation>
 <translation id="3157931365184549694">Ponovo otvori</translation>
 <translation id="414070570958255222">Ugrađen u pregledač, sa samostalnim vođenjem naloga i sa više lanaca.</translation>
-<translation id="1350120992777389959">Preuzmite kontrolu nad svojim kriptovalutama i NFT-ovima. Crux novčanik podržava Ethereum, EVM lance, Solana, Filecoin, Bitcoin i još toga.</translation>
+<translation id="1350120992777389959">Preuzmite kontrolu nad svojim kriptovalutama i NFT-ovima. Brave novčanik podržava Ethereum, EVM lance, Solana, Filecoin, Bitcoin i još toga.</translation>
 <translation id="165255193061631296">Treba vam novi novčanik?</translation>
-<translation id="1939235910515558387">Podesite Crux novačanik za nekoliko minuta</translation>
+<translation id="1939235910515558387">Podesite Brave novačanik za nekoliko minuta</translation>
 <translation id="5844138175312846408">Već imate novčanik?</translation>
 <translation id="772643556080081594">Treba mi novčanik samo za gledanje</translation>
-<translation id="5324869722853875525">©2025 Crux Browser Project. Crux i logotip Crux-a su registrovani žigovi kompanije Crux Browser Project, Inc. Ostali nazivi proizvoda i logotipi mogu biti žigovi njihovih kompanija. Sva prava su zadržana.</translation>
+<translation id="5324869722853875525">©2025 Brave Software Inc. Brave i logotip Brave-a su registrovani žigovi kompanije Brave Software, Inc. Ostali nazivi proizvoda i logotipi mogu biti žigovi njihovih kompanija. Sva prava su zadržana.</translation>
 <translation id="7501957181231305652">ili</translation>
 <translation id="375882617301124395">Napravite rezervnu kopiju svog kripto novčanika</translation>
 <translation id="5024543173656851695">Razumem da neću moći da pristupim svom kripto novčaniku ako izgubim reči za oporavak.</translation>
@@ -944,18 +944,18 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="352407037922720467">Kartica NFT-ova</translation>
 <translation id="163697698769819510">Kreirajte rezervnu kopiju svog novčanika da biste zaštitili svoja sredstva i obezbedili da nikada ne izgubite pristup.</translation>
 <translation id="1018806299114415224">Kreiraj rezervnu kopiju</translation>
-<translation id="1400709719911593089">Crux novčanik nije podešen kao podrazumevani novčanik i neće odgovarati na decentralizovane aplikacije Web3. Idite na podešavnja da biste promenili podrazumevani novčanik.</translation>
+<translation id="1400709719911593089">Brave novčanik nije podešen kao podrazumevani novčanik i neće odgovarati na decentralizovane aplikacije Web3. Idite na podešavnja da biste promenili podrazumevani novčanik.</translation>
 <translation id="4362717653795263052">Vrati primarne kripto naloge</translation>
-<translation id="3038077262567136741">Unesite frazu za oporavak da biste vratili svoj kripto nalog na Crux novčaniku.</translation>
+<translation id="3594720078521585496">Unesite frazu za oporavak da biste vratili svoj kripto nalog na Crux novčaniku.</translation>
 <translation id="955918646509748368">Uneta fraza za oporavak je nevažeća.</translation>
 <translation id="7496330898672236908">Ova fraza za oporavak ne odgovara vašem novčaniku. Proverite frazu i pokušajte ponovo.</translation>
 <translation id="3798792138617904098">Ukloniti uvezene naloge?</translation>
-<translation id="2960631345291747230">Vaša fraza za oporavak ne obuhvata rezervnu kopiju uvezenih naloga. Biće uklonjeni iz Crux novčanika, a možete trajno izgubiti pristup njihovim sredstvima ako niste sačuvali rezervnu kopiju njihovih privatnih ključeva.</translation>
+<translation id="2960631345291747230">Vaša fraza za oporavak ne obuhvata rezervnu kopiju uvezenih naloga. Biće uklonjeni iz Brave novčanika, a možete trajno izgubiti pristup njihovim sredstvima ako niste sačuvali rezervnu kopiju njihovih privatnih ključeva.</translation>
 <translation id="8898583604592472741">Ukloni naloge</translation>
 <translation id="1577629163207045190">Ukucajte „<ph name="CONFIRMATION_PHRASE"/>“ da biste potvrdili.</translation>
 <translation id="8107437138787377150">Nalepi frazu za oporavak iz privremene memorije</translation>
 <translation id="4811736040444856406">Prikaži frazu za oporavak</translation>
-<translation id="4359319875297001084">Želite li da uvezete iz zastarelih Crux kripto novčanika?</translation>
+<translation id="2638003229473174412">Želite li da uvezete iz zastarelih Crux kripto novčanika?</translation>
 <translation id="3331452756822160641">Nova lozinka</translation>
 <translation id="8624315169751085215">Kopiraj u privremenu memoriju</translation>
 <translation id="2598171223363459366">Možete preskočiti ovaj korak sada, ali ćete ipak morati da napravite rezervnu kopiju fraze za oporavak da biste osigurali bezbednost naloga.</translation>
@@ -1010,7 +1010,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6892232036314454524">Ova greška se može dogoditi kada je pogrešna aplikacija otvorena na uređaju Ledger.</translation>
 <translation id="6598291715079540080">Trezor</translation>
 <translation id="5605670050355397069">Ledger</translation>
-<translation id="8012452656725205792">Dozvolite Crux-u pristup vašem uređaju <ph name="HARDWARE_DEVICE"/>.</translation>
+<translation id="2077636659653440211">Dozvolite Crux-u pristup vašem uređaju <ph name="HARDWARE_DEVICE"/>.</translation>
 <translation id="4378551569595875038">Povezuje se…</translation>
 <translation id="1943188256166395881">Dodaj proverene naloge</translation>
 <translation id="8554010658308662631">Učitaj još</translation>
@@ -1024,9 +1024,9 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="7261362517244085362">Dozvolite pristup novčaniku</translation>
 <translation id="7150150391368236519">Povežite hardverski novčanik</translation>
 <translation id="5400782314657008092">Trenutno podržavamo uređaje <ph name="HARDWARE_DEVICE"/> i <ph name="HARDWARE_DEVICE1"/>.</translation>
-<translation id="8144305264680648043">Povežite svoj hardverski novčanik da biste upravljali sredstvima direktno u Crux novčaniku</translation>
+<translation id="8144305264680648043">Povežite svoj hardverski novčanik da biste upravljali sredstvima direktno u Brave novčaniku</translation>
 <translation id="1329837291200753515">Izaberite lanac blokova da biste uvezli hardverski novčanik</translation>
-<translation id="6983390509997396124">Povežite uređaj <ph name="HARDWARE_DEVICE"/> sa Crux novčanikom</translation>
+<translation id="6983390509997396124">Povežite uređaj <ph name="HARDWARE_DEVICE"/> sa Brave novčanikom</translation>
 <translation id="5149944858285555235">Došlo je do nepoznate greške. Ponovo povežite hardverski novčanik i probajte ponovo.</translation>
 <translation id="9220525904950070496">Ukloni nalog</translation>
 <translation id="8574289650879708853">Dodaj prilagođena sredstava</translation>
@@ -1084,7 +1084,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="59223531494896848">Limit</translation>
 <translation id="8569380433211549748">Cena u</translation>
 <translation id="8009571545960303544">Potreban je vaš potpis</translation>
-<translation id="5294062982587710720">Imajte u vidu da Crux ne može da potvrdi šta će se dogoditi nakon vašeg potpisivanja. Potpis bi mogao da omogući skoro svaku operaciju na vašem nalogu ili u vaše ime, uključujući (između ostalog) davanje potpune kontrole nad vašim nalogom i kripto sredstvima veb-sajtu koji to traži. Potpišite samo ako ste sigurni da to želite i ako imate poverenja u veb-sajt koji upućuje zahtev.</translation>
+<translation id="7476385258196845629">Imajte u vidu da Crux ne može da potvrdi šta će se dogoditi nakon vašeg potpisivanja. Potpis bi mogao da omogući skoro svaku operaciju na vašem nalogu ili u vaše ime, uključujući (između ostalog) davanje potpune kontrole nad vašim nalogom i kripto sredstvima veb-sajtu koji to traži. Potpišite samo ako ste sigurni da to želite i ako imate poverenja u veb-sajt koji upućuje zahtev.</translation>
 <translation id="3474375934783434676">Potpisujete na sopstvenu odgovornost</translation>
 <translation id="5488357322146334497">Poruka</translation>
 <translation id="3586931643579894722">Sakrij detalje</translation>
@@ -1113,7 +1113,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="772196962479335292">Trenutni limit odobravanja</translation>
 <translation id="8215431557133305629">Predloženi limit odobravanja</translation>
 <translation id="4717431746210146708">Želite li da dozvolite ovom sajtu da doda mrežu?</translation>
-<translation id="2521480044079508357">Time će se biti omogućeno da se ova mreža koristi u okviru Crux novčanika.</translation>
+<translation id="2521480044079508357">Time će se biti omogućeno da se ova mreža koristi u okviru Brave novčanika.</translation>
 <translation id="1982257600591932657">Naziv mreže</translation>
 <translation id="5052727830821470769">URL mreže</translation>
 <translation id="427875364838253580">Prikaži sve detalje</translation>
@@ -1253,7 +1253,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="8380483120683767377">Deo „Orchard“ nedostaje</translation>
 <translation id="1536211570215515174">Transparentni deo nedostaje</translation>
 <translation id="8585995109882455949">Kako da pronađem ispravnu adresu?</translation>
-<translation id="105524480632150318">Crux sprečava korisnike da šalju sredstva na pogrešnu adresu zbog netačne upotrebe velikih i malih slova. Pratite uputstva u nastavku da biste proverili da li je adresa tačna.</translation>
+<translation id="3451221575981667">Crux sprečava korisnike da šalju sredstva na pogrešnu adresu zbog netačne upotrebe velikih i malih slova. Pratite uputstva u nastavku da biste proverili da li je adresa tačna.</translation>
 <translation id="4583433813614292221">1. Posetite</translation>
 <translation id="8061317754447191238">Posetite Etherscan i nalepite adresu novčanika na koju želite da pošaljete tokene. Pritisnite taster Enter.</translation>
 <translation id="5393164213211430081">2. Kopirajte i unesite adresu za ETH</translation>
@@ -1319,7 +1319,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="2962388922926051374">Zahtev za metod „eth_chainId“ na: <ph name="URL"/> nije uspeo</translation>
 <translation id="8325036459845654666">Ova mreža je već dodata.</translation>
 <translation id="554350381160981853">Potpisivanje unetih podataka podržano je samo na uređaju Trezor Model One sa firmverom 1.10.5 ili novijim</translation>
-<translation id="1752214435563414457">Nagradna igra Crux razmene</translation>
+<translation id="880759339287422052">Nagradna igra Crux razmene</translation>
 <translation id="7829441065063984927">7 dana kripto poklona, oko 500 hiljada dolara u nagradama.</translation>
 <translation id="8292716346768453265">Priključite se!</translation>
 <translation id="1935944189549132903">Sva sredstva</translation>
@@ -1331,7 +1331,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="5133421763709317473">Nisu pronađena sredstva koja odgovaraju pretrazi ili filteru</translation>
 <translation id="6423985584914773314">Adresa za FIL nije važeća</translation>
 <translation id="5795821518596541838">Partner za transakcije</translation>
-<translation id="1916136859742693273">Crux Wallet koristi Meld.io da bi se lakše prikupili i prikazali različiti kripto provajderi za vaš region. Delićemo informacije sa kompanijom Meld.io da bismo obavili transakciju, uključujući adresu vašeg novčanika i poštanski broj. Ako vam je potrebno više informacija, pročitajte Meld-ove uslove korišćenja.</translation>
+<translation id="1916136859742693273">Brave Wallet koristi Meld.io da bi se lakše prikupili i prikazali različiti kripto provajderi za vaš region. Delićemo informacije sa kompanijom Meld.io da bismo obavili transakciju, uključujući adresu vašeg novčanika i poštanski broj. Ako vam je potrebno više informacija, pročitajte Meld-ove uslove korišćenja.</translation>
 <translation id="245827814248186739">Pročitao/-la sam <ph name="LINK_BEFORE"/>Meld-ove Uslove korićenja<ph name="LINK_AFTER"/> i saglasan/-na sam sa njima</translation>
 <translation id="2050829168433446009">Najbolja opcija</translation>
 <translation id="2803020719327054687">Devizni kurs sa naknadama</translation>
@@ -1442,8 +1442,8 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="1748114617341025015">Kreiranje povezanog naloga za tokene</translation>
 <translation id="4418115887224983240">Nismo uspeli da kreiramo povezani nalog za tokene</translation>
 <translation id="7165697599360786670">Kreiran je povezani nalog za tokene</translation>
-<translation id="8613144770663526433">Prijavite se pomoću Crux novčanika</translation>
-<translation id="8813165409788097898">Prijavljujete se na <ph name="ORIGIN"/>. Crux novčanik će podeliti vašu adresu novčanika sa: <ph name="ORIGIN"/>.</translation>
+<translation id="8613144770663526433">Prijavite se pomoću Brave novčanika</translation>
+<translation id="8813165409788097898">Prijavljujete se na <ph name="ORIGIN"/>. Brave novčanik će podeliti vašu adresu novčanika sa: <ph name="ORIGIN"/>.</translation>
 <translation id="1028781062521375153">Prikaži detalje</translation>
 <translation id="3950820424414687140">Prijava</translation>
 <translation id="4530494379350999373">Poreklo</translation>
@@ -1541,22 +1541,22 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="4412698727486357573">Centar za pomoć</translation>
 <translation id="2095142195578664632">Da li vam treba pomoć? Posetite</translation>
 <translation id="3253669416991680932">Ovaj hardverski novčanik ne podržava ovu operaciju.</translation>
-<translation id="7457027586454688423">Unesite lozinku za Crux novčanik</translation>
+<translation id="7457027586454688423">Unesite lozinku za Brave novčanik</translation>
 <translation id="7553242001898162573">Unesite lozinku</translation>
-<translation id="4903322403594141291">Saznajte više o Crux novčaniku</translation>
+<translation id="4903322403594141291">Saznajte više o Brave novčaniku</translation>
 <translation id="4427684901715566795">Lozinka treba da sadrži:</translation>
 <translation id="8521329076169776625">Najmanje 8 znakova</translation>
 <translation id="3665035348242240953">Lozinke se poklapaju</translation>
 <translation id="8918368616587206671">Jaka!</translation>
 <translation id="574392208103952083">Srednja</translation>
 <translation id="8297006494302853456">Slaba</translation>
-<translation id="3282258437441351851">Crux novčanik će se automatski zaključati nakon</translation>
+<translation id="3282258437441351851">Brave novčanik će se automatski zaključati nakon</translation>
 <translation id="114276356113671828"><ph name="VALUE"/> min</translation>
 <translation id="5408337686677411363"><ph name="VALUE"/> h</translation>
 <translation id="7084181009966710506">Novčanik se kreira…</translation>
 <translation id="3259102562570606417">Sačuvajte frazu za oporavak</translation>
 <translation id="7119749028647909394">Fraza za oporavak od 12–24 reči predstavlja privatni ključ koji možete da koristite da biste vratili pristup svom novčaniku u slučaju da izgubite povezane uređaje. Čuvajte ga na bezbednom mestu i u tačnom redosledu prikazanim u nastavku.</translation>
-<translation id="3259018319025894691">Crux nema pristup vašoj tajnoj frazi za oporavak. Čuvajte je i nikada je ne dajte nikome.</translation>
+<translation id="6219588451618731898">Crux nema pristup vašoj tajnoj frazi za oporavak. Čuvajte je i nikada je ne dajte nikome.</translation>
 <translation id="426648489149930289">Čuvajte je na bezbednom mestu koje nije dostupno drugima i nemojte je davati nikome.</translation>
 <translation id="119185410022731300">Unesite reč koja se nalazi na <ph name="VALUE"/> mestu u frazi za oporavak.</translation>
 <translation id="2193954488469999829">Zaboravili ste da sačuvate? Vratite se nazad</translation>
@@ -1579,7 +1579,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="7992766987062040279">.</translation>
 <translation id="2295726992010694229">.</translation>
 <translation id="1148624853678088576">Spremni ste!</translation>
-<translation id="1656439328205762155">Vaš Crux novčanik je sada podešen i spreman za upotrebu.</translation>
+<translation id="1656439328205762155">Vaš Brave novčanik je sada podešen i spreman za upotrebu.</translation>
 <translation id="3342494025742308764">Idi na portfolio</translation>
 <translation id="396152018598329740">Kako se koristi kripto novčanik?</translation>
 <translation id="7512061585041489067">Koji je najbolji kripto novčanik?</translation>
@@ -1609,7 +1609,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6260144012548445299">Saznajte više o novom novčaniku</translation>
 <translation id="2502258949541727762">Pre nego što počnemo</translation>
 <translation id="5333225216561354793">Neophodno je da potvrdite dolenavedene stavke</translation>
-<translation id="4284971227128011550">Razumem da ovaj novčanik samostalno vodim i da je isključivo na meni odgovornost za sva povezana sredstva, imovinu ili naloge, kao i za preduzimanje odgovarajućih radnji za obezbeđenje, zaštitu i kreiranje rezervne kopije mog novčanika. Razumem da Crux ne može da pristupi mom novčaniku niti da poništi transakcije u moje ime, kao i da je moja fraza za oporavak JEDINI način na koji mogu da vratim pristup u slučaju izgubljene lozinke, ukradenog uređaja ili sličnih okolnosti.</translation>
+<translation id="9064689277732198289">Razumem da ovaj novčanik samostalno vodim i da je isključivo na meni odgovornost za sva povezana sredstva, imovinu ili naloge, kao i za preduzimanje odgovarajućih radnji za obezbeđenje, zaštitu i kreiranje rezervne kopije mog novčanika. Razumem da Crux ne može da pristupi mom novčaniku niti da poništi transakcije u moje ime, kao i da je moja fraza za oporavak JEDINI način na koji mogu da vratim pristup u slučaju izgubljene lozinke, ukradenog uređaja ili sličnih okolnosti.</translation>
 <translation id="3604445540387095708">Pročitao/-la sam <ph name="LINK_BEFORE"/>Uslove korićenja<ph name="LINK_AFTER"/> i saglasan/-na sam sa njima</translation>
 <translation id="7298195798382681320">Preporučeno</translation>
 <translation id="5261730884092815272">12 reči</translation>
@@ -1671,13 +1671,13 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="434502623875309667">Za rešavanje adrese neophodni su mrežni zahtevi van blokčejna. Želite li da nastavite?</translation>
 <translation id="2779500703989728346">NFT</translation>
 <translation id="1893207255459018302">Nema istorije transakcija</translation>
-<translation id="5356382676355994980">Transakcije izvršene pomoću vašeg Crux novčanika pojaviće se ovde.</translation>
+<translation id="5356382676355994980">Transakcije izvršene pomoću vašeg Brave novčanika pojaviće se ovde.</translation>
 <translation id="3033638954295674319">Došlo je do greške prilikom preuzimanja detalja o NFT-u. Probajte ponovo kasnije.</translation>
 <translation id="5964615240954462738">Izmeni token</translation>
 <translation id="2612436523196658045">Adresa za ETH biće prevedena u adresu za Filecoin.</translation>
 <translation id="3282354360699748542">Adresa <ph name="FILECOIN_ADDRESS"/> u imenskom prostoru Filecoin-a biće korišćena za transakciju.</translation>
 <translation id="2540568096903252632">Unesite lozinku da biste nastavili</translation>
-<translation id="3356580495013324916">Unesite lozinku za Crux novčanik da biste započeli sa kreiranjem rezervne kopije novčanika.</translation>
+<translation id="3356580495013324916">Unesite lozinku za Brave novčanik da biste započeli sa kreiranjem rezervne kopije novčanika.</translation>
 <translation id="7545441766078366279">Odobri <ph name="TOKEN"/></translation>
 <translation id="3115303896544539834">Nedovoljno stanje <ph name="TOKEN"/></translation>
 <translation id="6612125470074657311">Iznos je premali</translation>
@@ -1702,7 +1702,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="2538996898605796431">Uticaj na cenu</translation>
 <translation id="8007404171238546456">Minimalno primnjeno nakon odstupanja</translation>
 <translation id="767199001998615704">Mrežna naknada</translation>
-<translation id="28584716826670202">Uključena je Crux naknada</translation>
+<translation id="4657705198578743187">Uključena je Crux naknada</translation>
 <translation id="3624518972158401291">Besplatno</translation>
 <translation id="8450638959928932199">Razmeni i pošalji</translation>
 <translation id="476816352791390168">BEZ dodatnih naknada!</translation>
@@ -1719,7 +1719,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6778140392042462129">Razmene</translation>
 <translation id="6173494033320397682">Samo direktne rute</translation>
 <translation id="2440960581098655899">Osigurava samo direktno rutiranje i takođe onemogućava trgovinu podeljenim transakcijama</translation>
-<translation id="6245314729809503023">Crux koristi 60 najboljih tokena za posrednično rutiranje radi optimizacije performansi</translation>
+<translation id="8207384418638637448">Crux koristi 60 najboljih tokena za posrednično rutiranje radi optimizacije performansi</translation>
 <translation id="2379187373676242615"><ph name="VALUE"/>% jeftinije nego CoinGecko</translation>
 <translation id="5351867352310722022"><ph name="VALUE"/>% u odnosu na CoinGecko</translation>
 <translation id="7695501918490163821"><ph name="VALUE"/>% skuplje nego CoinGecko</translation>
@@ -1727,7 +1727,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="7561262633951061138">Najbolje</translation>
 <translation id="8060029310790625334">Centar za pomoć</translation>
 <translation id="3143110700666266545">Ova aplikacija koristi sledeće API-je treće strane:</translation>
-<translation id="163536108506359457">Crux razmena koristi <ph name="AGGREGATOR"/> kao agregator DEX-a za podržane mreže <ph name="NETWORKS"/>. <ph name="AGGREGATOR"/> će obraditi adresu i IP adresu novčanika <ph name="NETWORK"/> da bi ispunio transakciju (uključujući dobijanje ponuda). <ph name="AGGREGATOR"/> će koristiti te podatke SAMO za potrebe obrada transakcija.</translation>
+<translation id="610692501199388419">Crux razmena koristi <ph name="AGGREGATOR"/> kao agregator DEX-a za podržane mreže <ph name="NETWORKS"/>. <ph name="AGGREGATOR"/> će obraditi adresu i IP adresu novčanika <ph name="NETWORK"/> da bi ispunio transakciju (uključujući dobijanje ponuda). <ph name="AGGREGATOR"/> će koristiti te podatke SAMO za potrebe obrada transakcija.</translation>
 <translation id="1847885264294023691">Kliknte ovde da otvorite <ph name="AGGREGATOR"/>-ova Pravila u pogledu privatnosti.</translation>
 <translation id="644984757357042735">Mreža je neophodna</translation>
 <translation id="132243864024778443">Naziv tokena je neophodan</translation>
@@ -1752,11 +1752,11 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="5810047320613496595">Nepoželjno</translation>
 <translation id="7257605968082307175">Označi da je nepoželjno</translation>
 <translation id="1255896809210433555">Dodaj NFT</translation>
-<translation id="7600335727434653744">Želite li da ga uklonite Crux novčanika?</translation>
-<translation id="6657860743511185539">NFT će biti uklonjen iz Crux novčanika, ali će ostati na lancu blokova. Ako ga uklonite, a zatim se predomislite, moraćete ponovo da ga uvezete ručno.</translation>
+<translation id="7600335727434653744">Želite li da ga uklonite Brave novčanika?</translation>
+<translation id="6657860743511185539">NFT će biti uklonjen iz Brave novčanika, ali će ostati na lancu blokova. Ako ga uklonite, a zatim se predomislite, moraćete ponovo da ga uvezete ručno.</translation>
 <translation id="849880459530751909">Izmeni NFT</translation>
 <translation id="5925465310724910998">Želite li da se vaši NFT-ovi automatski prikazuju?</translation>
-<translation id="5400791731776892411">Crux novčanik može da koristi uslugu treće strane za automatski prikaz vaših NFT-ova. Crux će podeliti vaše adrese novčanika sa <ph name="BEFORE_UNDERLINE"/>SimpleHash-om<ph name="AFTER_UNDERLINE"/> da bi pružio tu uslugu. <ph name="BEFORE_URL"/>Saznajte više.<ph name="AFTER_URL"/></translation>
+<translation id="7111854878073790442">Crux novčanik može da koristi uslugu treće strane za automatski prikaz vaših NFT-ova. Crux će podeliti vaše adrese novčanika sa <ph name="BEFORE_UNDERLINE"/>SimpleHash-om<ph name="AFTER_UNDERLINE"/> da bi pružio tu uslugu. <ph name="BEFORE_URL"/>Saznajte više.<ph name="AFTER_URL"/></translation>
 <translation id="7661959661113971834">Da, nastavi</translation>
 <translation id="4733761855978444079">Ne, uradiću to ručno</translation>
 <translation id="353620741952662530">Nema NFT-ova za prikaz</translation>
@@ -1779,7 +1779,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="8533411848724153701">Gemini</translation>
 <translation id="4265415116535094892">ZebPay</translation>
 <translation id="3026353765778463291">Nalog na <ph name="PROVIDER"/>-u</translation>
-<translation id="5360752485622434494">BAT od Crux nagrada na <ph name="PROVIDER"/>-u</translation>
+<translation id="5360752485622434494">BAT od Brave nagrada na <ph name="PROVIDER"/>-u</translation>
 <translation id="429061011725027672">Trenutno ste odjavljeni sa: <ph name="PROVIDER"/>. Prijavite se da vidite stanje.</translation>
 <translation id="4611292653554630842">Prijava</translation>
 <translation id="1132794822159463424">Prikaži na <ph name="PROVIDER"/>-u</translation>
@@ -1809,7 +1809,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="1913853014470037784">Sakrij NFT-ove koji nisu u vlasništvu</translation>
 <translation id="6722771294390991852">Grupiši po kolekciji</translation>
 <translation id="8775144690796719618">Nevažeći URL</translation>
-<translation id="8892896831704748782">Ako ne možete da vidite NFT koji je Crux automatski otkrio ili želite da pratite neki koji drugi poseduju, možete ga ručno uvesti.</translation>
+<translation id="9145947649883240926">Ako ne možete da vidite NFT koji je Crux automatski otkrio ili želite da pratite neki koji drugi poseduju, možete ga ručno uvesti.</translation>
 <translation id="6301982082639804892">Adresa ugovora prilikom dodavanja NFT-a u novčanik je jedinstvena adresa u lancu blokova na kom se nalazi pametni ugovor za kolekciju NFT-ova. Adresu ugovora možete pronaći na tržištu, u istraživačima lanaca blokova itd.</translation>
 <translation id="9033155463293614176">Jedinstveni identifikator za specifični NFT unutar kolekcije.</translation>
 <translation id="2483152581664459180">Preuzimanje metapodataka NFT-a nije uspelo</translation>
@@ -1820,7 +1820,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="3212749868469431851">Simbol NFT-a ukazuje na jedinstveni identifikator koji se koristi za razlikovanje kolekcije i projekta NFT-a.</translation>
 <translation id="8198838794018761504">Samo za gledanje</translation>
 <translation id="4522570452068850558">Detalji</translation>
-<translation id="7417602392941345608">Crux trenutno vrši migraciju na Zcash NU6.3. Tokom ove migracije, Zcash funkcionalnost će biti ograničena na unshielding i transparentno-ka-transparentnom slanju.</translation>
+<translation id="4392206499619349733">Crux trenutno vrši migraciju na Zcash NU6.3. Tokom ove migracije, Zcash funkcionalnost će biti ograničena na unshielding i transparentno-ka-transparentnom slanju.</translation>
 <translation id="8713438253026855351">Pređite na zaštićeni nalog</translation>
 <translation id="3526789880090101085">Zaštiti nalog</translation>
 <translation id="3155166394760577549">Aktvirajte zaštitu da poboljšate privatnost transakcije.</translation>
@@ -1883,14 +1883,14 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="1788572014530152502">Došlo je do greške pri obradi vaše transakcije. U mnogim slučajevima, to znači da nema dovoljno <ph name="SYMBOL"/> da pokrijete mrežnu naknadu. Umesto toga, pokušajte sa manjom sumom.</translation>
 <translation id="2737084171727561244">Idi na portfolio</translation>
 <translation id="3499452861061048987">Dodaj token</translation>
-<translation id="5046066249040287308">Pomoćna usluga Crux novačanika</translation>
+<translation id="5046066249040287308">Pomoćna usluga Brave novačanika</translation>
 <translation id="8767749833522980474">Kripto</translation>
 <translation id="4509084261025090951">Preuzmite svoju karticu</translation>
 <translation id="3624463584770657372">Verifikujte svoj identitet da biste videli brojeve kartice i počeli da trošite.</translation>
 <translation id="2508337767012636987">Dodirnite za verifikaciju</translation>
 <translation id="703964541421486259">Sakrij iznose</translation>
 <translation id="302114796458112924">Prikaži iznose</translation>
-<translation id="9083210401924577263">Crux nagrade kartica</translation>
+<translation id="9083210401924577263">Brave nagrade kartica</translation>
 <translation id="2433507940547922241">Izgled</translation>
 <translation id="3435738964857648380">Bezbednost</translation>
 <translation id="6700561332544287722">Zahtevaj otključavanje sledeći put</translation>
@@ -1912,11 +1912,11 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6951743416068151209">URI proksija Tor-a</translation>
 <translation id="1671503397662036257">Status veze Tor-a</translation>
 <translation id="6024292492796847324">Napredak inicijalizacije Tor-a</translation>
-<translation id="8300751939969131609">Uključite Crux vesti i nikada ne propustite najnovije informacije</translation>
-<translation id="7758665172236842395">Pratite omiljene izvore u jednom fidu. Samo otvorite karticu u Crux-u, skrolujte nadole i to je to!</translation>
-<translation id="1765217911817124376">Uključi Crux vesti</translation>
-<translation id="1772301834467143364">Crux vesti</translation>
-<translation id="1717242776111689224">Aktivirajte Crux News</translation>
+<translation id="8300751939969131609">Uključite Brave vesti i nikada ne propustite najnovije informacije</translation>
+<translation id="5868483680976261554">Pratite omiljene izvore u jednom fidu. Samo otvorite karticu u Crux-u, skrolujte nadole i to je to!</translation>
+<translation id="1765217911817124376">Uključi Brave vesti</translation>
+<translation id="1772301834467143364">Brave vesti</translation>
+<translation id="1717242776111689224">Aktivirajte Brave News</translation>
 <translation id="3169472444629675720">Otkrijte</translation>
 <translation id="8981973962043893066">Pretražujte sajtove, teme ili RSS fidove</translation>
 <translation id="1498364270401875204">Kanali</translation>
@@ -1935,11 +1935,11 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="4750394297954878236">Predlozi</translation>
 <translation id="7436846601026966360">Evo nekih izvora koji vam se mogu svideti. Predlozi su anonimni i odgovaraju samo vašem uređaju.</translation>
 <translation id="7950715913905993008">Ups…</translation>
-<translation id="7158100730468448581">Crux vesti nisu uspele da preuzmu sadržaj.</translation>
+<translation id="7158100730468448581">Brave vesti nisu uspele da preuzmu sadržaj.</translation>
 <translation id="2665462122884195298">Vaš fid je prazan</translation>
 <translation id="8461269982440806387">Pratite autore i kanale da biste ih videli u svom fidu.</translation>
 <translation id="1685574186123115251">Dodajte izvore sadržaja</translation>
-<translation id="939305735877869636">Crux</translation>
+<translation id="1455131355111792032">Crux</translation>
 <translation id="6261915643960475695">Biznis</translation>
 <translation id="8265589281845759879">Automobili</translation>
 <translation id="7726519849288907308">Poznate ličnosti</translation>
@@ -2068,7 +2068,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="4276265845501430443">Prikaži pomoć</translation>
 <translation id="8104889575691864804">Prikaži meni aplikacije</translation>
 <translation id="3215896810006717687">Ispitivanje pomoću alatki za razvojne programere</translation>
-<translation id="1761865962743604547">Nadogradi Crux</translation>
+<translation id="1417956622721251371">Nadogradi Crux</translation>
 <translation id="7012611213801651252">Prikaži meni avatara</translation>
 <translation id="6263048902976129908">Uključi/isključi alatke za razvojne programere</translation>
 <translation id="1386786836007298307">Uključi/isključi traku sa alatkama preko celog ekrana</translation>
@@ -2100,27 +2100,27 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="5854741377790551127">Otklanjanje grešaka – ispisivanje stabla prikaza</translation>
 <translation id="8199130368328220410">Uključi/isključi automatske titlove</translation>
 <translation id="5509712368473990741">Uključi/isključi Leo AI</translation>
-<translation id="9055778350624039365">Prikaži panel Crux novčanika</translation>
-<translation id="2548853975094084059">Zatvori panel Crux novčanika</translation>
-<translation id="3765209580429944524">Prikaži panel Crux VPN-a</translation>
-<translation id="5989009326527614692">Uključi/isključi dugme za Crux VPN u traci sa alatkama</translation>
-<translation id="7334332308395652803">Uključi/isključi ikonu Crux VPN-a za panel</translation>
-<translation id="4326011033480357140">Pošaljite povratne informacije o Crux VPN-u</translation>
-<translation id="2345974803401546682">O Crux VPN-u</translation>
-<translation id="8934783170241943640">Upravljanje paketom za Crux VPN</translation>
-<translation id="6332027154313182926">Uključi/isključi Crux VPN</translation>
+<translation id="9055778350624039365">Prikaži panel Brave novčanika</translation>
+<translation id="2548853975094084059">Zatvori panel Brave novčanika</translation>
+<translation id="3765209580429944524">Prikaži panel Brave VPN-a</translation>
+<translation id="5989009326527614692">Uključi/isključi dugme za Brave VPN u traci sa alatkama</translation>
+<translation id="7334332308395652803">Uključi/isključi ikonu Brave VPN-a za panel</translation>
+<translation id="4326011033480357140">Pošaljite povratne informacije o Brave VPN-u</translation>
+<translation id="2345974803401546682">O Brave VPN-u</translation>
+<translation id="8934783170241943640">Upravljanje paketom za Brave VPN</translation>
+<translation id="6332027154313182926">Uključi/isključi Brave VPN</translation>
 <translation id="6539014233195996894">Uključi/isključi zvuk na kartici</translation>
 <translation id="2682865834956428001">Promeni položaj bočne trake</translation>
 <translation id="7095235686444800565">Uključi/isključi trenutni bočni panel</translation>
 <translation id="6330741325040551950">Uključi/isključi bočni panel sa obeleživačima</translation>
 <translation id="1973174482432326058">Uključi/isključi bočni panel liste za čitanje</translation>
 <translation id="14910687022901840">Uključi/isključi bočni panel Playlist-e</translation>
-<translation id="3195191401552731345">Uključi/isključi bočni panel Crux News-a</translation>
+<translation id="3195191401552731345">Uključi/isključi bočni panel Brave News-a</translation>
 <translation id="3488252265135539275">Uključi/isključi vertikalne kartice</translation>
 <translation id="7134064542341959603">Uključi/isključi naslov prozora vertikalnih kartica</translation>
-<translation id="3067105725259639716">Konfiguriši Crux vesti</translation>
+<translation id="3067105725259639716">Konfiguriši Brave vesti</translation>
 <translation id="6286510487460330478">Konfiguriši prečice</translation>
-<translation id="9214819486716388964">Prikaži Crux razgovor</translation>
+<translation id="9214819486716388964">Prikaži Brave razgovor</translation>
 <translation id="9079813619990532635">Izvezi sve oznake</translation>
 <translation id="134184943774258988">Uključi/isključi vidljivost dugmeta za sve obeleživače</translation>
 <translation id="2158862020143233462">Uključi/isključi štitove</translation>
@@ -2205,9 +2205,9 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6129027151000961048">Leo</translation>
 <translation id="8637805148029768813">Funkcija sažimanja trenutno je dostupna samo za odabrane članke i druge veb-stranice dugog formata.</translation>
 <translation id="7491773233732232424">O asistentu Leo</translation>
-<translation id="4611072979071082355">Crux Leo je privatni pametni asistent zasnovan na veštačkoj inteligenciji koji poboljšava vaše korišćenje veba. Leo je besplatan za korišćenje uz ograničen pristup. Crux Leo Premium nudi više modela, veće limite i daje pretplatnicima rani pristup novim funkcijama. Podrazumevani model će se povremeno menjati. Posetite <ph name="LINK_BEFORE"/>Crux-ov Centar za pomoć<ph name="LINK_AFTER"/> da pročitate više detalja.</translation>
-<translation id="7297056998057521697">Podrazumevano, kada postavite asistentu Leo pitanje o veb-sajtu ili stranici koju pregledate, sadržaj veb-stranice koju pregledate ili bilo koji tekst koji označite na stranici, kao i vaš upit za pretragu, biće poslati Crux serverima kako bi Leo mogao da pruži odgovor. U nekim slučajevima, Leo će poslati upite izvedene iz vašeg unosa u Crux pretragu i koristiti rezultate pretrage da bi bolje odgovorio na vaše pitanje. Crux ne garantuje tačnost odgovora i odgovori mogu sadržati netačne, obmanjujuće ili lažne informacije. Ne šaljite osetljive ili privatne informacije asistentu Crux Leo i budite oprezni sa svim odgovorima koji se odnose na zdravlje, finansije, ličnu bezbednost i slično. Opcije za asistenta Leo možete izmeniti u podešavanjima u bilo kom trenutku. Idite na Podešavanja &gt; Leo.</translation>
-<translation id="6644545214304085600">Leo ne prikuplja identifikatore, kao što je vaša IP adresa koja se može povezati sa vama. Ne treniramo naše modele na osnovu vaših podataka, uključujući vaše upite za pretragu ili odgovore asistenta Crux Leo. Nijedan podatak o ličnosti se ne čuva na našim serverima, niti ih Crux zadržava. Pogledajte <ph name="LINK_BEFORE"/>Pravila za zaštitu privatnisti<ph name="LINK_AFTER"/> ako vam je potrebno više informacija.</translation>
+<translation id="4611072979071082355">Brave Leo je privatni pametni asistent zasnovan na veštačkoj inteligenciji koji poboljšava vaše korišćenje veba. Leo je besplatan za korišćenje uz ograničen pristup. Brave Leo Premium nudi više modela, veće limite i daje pretplatnicima rani pristup novim funkcijama. Podrazumevani model će se povremeno menjati. Posetite <ph name="LINK_BEFORE"/>Brave-ov Centar za pomoć<ph name="LINK_AFTER"/> da pročitate više detalja.</translation>
+<translation id="7932102506583529821">Podrazumevano, kada postavite asistentu Leo pitanje o veb-sajtu ili stranici koju pregledate, sadržaj veb-stranice koju pregledate ili bilo koji tekst koji označite na stranici, kao i vaš upit za pretragu, biće poslati Crux serverima kako bi Leo mogao da pruži odgovor. U nekim slučajevima, Leo će poslati upite izvedene iz vašeg unosa u Crux pretragu i koristiti rezultate pretrage da bi bolje odgovorio na vaše pitanje. Crux ne garantuje tačnost odgovora i odgovori mogu sadržati netačne, obmanjujuće ili lažne informacije. Ne šaljite osetljive ili privatne informacije asistentu Brave Leo i budite oprezni sa svim odgovorima koji se odnose na zdravlje, finansije, ličnu bezbednost i slično. Opcije za asistenta Leo možete izmeniti u podešavanjima u bilo kom trenutku. Idite na Podešavanja &gt; Leo.</translation>
+<translation id="70564268722360540">Leo ne prikuplja identifikatore, kao što je vaša IP adresa koja se može povezati sa vama. Ne treniramo naše modele na osnovu vaših podataka, uključujući vaše upite za pretragu ili odgovore asistenta Brave Leo. Nijedan podatak o ličnosti se ne čuva na našim serverima, niti ih Crux zadržava. Pogledajte <ph name="LINK_BEFORE"/>Pravila za zaštitu privatnisti<ph name="LINK_AFTER"/> ako vam je potrebno više informacija.</translation>
 <translation id="4348006373172097089">{PAGE_COUNT, plural,
       =1 {Postavite pitanje u vezi sa sadržajem ove stranice}
       other {Postavite pitanja u vezi sa sadržajem ove stranice}
@@ -2241,20 +2241,20 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="7905602379229309187">Kraja tačka je trenutno preopterećena. Probajte ponovo kasnije.</translation>
 <translation id="8151638057146502721">Konfiguriši</translation>
 <translation id="999273441077650169">Model se dinamički menja kako bi se koristio najbolji model za zadatak.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="8218534413919828549">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Qwen 3,6 35B, model koji je kreirala kompanija Alibaba Cloud kako bih bio efikasan i primenljiv na mnoge slučajeve upotrebe. Qwen se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="8659225822055186905">Zdravo, ja sam Leo. Ja sam AI asistent kompanije Crux. Pokreće me GLM-5.3 Flash, model koji je kreirao Zhipu AI da bude performantan i primenljiv na mnoge slučajeve upotrebe. GLM-5.3 Flash se hostuje putem NEAR-a preko njihove sopstvene proverljivo privatne bezbedne infrastrukture.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="8932568551552504373">Zdravo, ja sam Leo. Ja sam AI asistent kompanije Crux. Pokreće me Claude Instant, model koji je kreirala kompanija Anthropic za potrebe konverzacije i obrade teksta. Claude Instant se hostuje preko Crux infrastrukture.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="1778885220602472158">Zdravo, zovem se Leo. Crux mi je proksi, a pokreće me Claude Sonnet, model koji je kreirala kompanija Anthropic kako bi omogućila razgovorne zadatke i zadatke obrade teksta. Claude Sonnet se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi. <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="3934503473603661122">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Grok 4.7, xAI-jev vrhunski model rezonovanja na Amazon Bedrock-u. Grok 4.7 se poslužuje preko Crux-ove bezbedne AWS infrastrukture.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="8983215701788462580">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me GPT Luna, OpenAI-jev brz model sa niskom latencijom na Amazon Bedrock-u. GPT Luna se poslužuje preko Crux-ove bezbedne AWS infrastrukture.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="5278969721580944810">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me GPT 5.6 Terra, OpenAI-jev uravnoteženi produkcioni model na Amazon Bedrock Mantle. GPT 5.6 Terra se poslužuje preko Crux-ove bezbedne AWS infrastrukture.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="3789772321824682783">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Claude Haiku, model koji je kreirala kompanija Anthropic kako bi omogućila razgovorne zadatke i zadatke obrade teksta. Claude Haiku se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="5475035333915581972">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Qwen 3.8 Flash Next, model koji je kreirala kompanija Alibaba Cloud kako bih bio efikasan i primenljiv na mnoge slučajeve upotrebe. Qwen 3.8 Flash Next se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="4193502496998779919">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me GLM 5.3, model koji je kreirala kompanija Z.ai kako bi bio efikasan i primenljiv na mnoge slučajeve upotrebe. GLM 5.3 se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="3369866806475938617">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Claude Opus, model koji je kreirala kompanija Anthropic kako bi omogućila razgovorne zadatke i zadatke obrade teksta. Claude Opus se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="7238858567393403597">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me GLM-4-7-Flash, model koji je kreirala kompanija Zhipu AI kako bih bio efikasan i primenljiv na mnoge slučajeve upotrebe. GLM-4-7-Flash se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="6983410749026920122">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Kimi K2.5, model koji je kreirala kompanija Moonshot AI kako bih bio efikasan i primenljiv na mnoge slučajeve upotrebe. Kimi K2.5 se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="2965634373697869601">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Crux Ocelot, model koji je kreirala kompanija Crux kako bih rezimirao veb stranice. Crux Ocelot se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="6087729557225067662">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Qwen 3,6 35B, model koji je kreirala kompanija Alibaba Cloud kako bih bio efikasan i primenljiv na mnoge slučajeve upotrebe. Qwen se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="5884318250925943667">Zdravo, ja sam Leo. Ja sam AI asistent kompanije Crux. Pokreće me GLM-5.3 Flash, model koji je kreirao Zhipu AI da bude performantan i primenljiv na mnoge slučajeve upotrebe. GLM-5.3 Flash se hostuje putem NEAR-a preko njihove sopstvene proverljivo privatne bezbedne infrastrukture.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="5797595816431780896">Zdravo, ja sam Leo. Ja sam AI asistent kompanije Crux. Pokreće me Claude Instant, model koji je kreirala kompanija Anthropic za potrebe konverzacije i obrade teksta. Claude Instant se hostuje preko Crux infrastrukture.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="2486966133468457375">Zdravo, zovem se Leo. Crux mi je proksi, a pokreće me Claude Sonnet, model koji je kreirala kompanija Anthropic kako bi omogućila razgovorne zadatke i zadatke obrade teksta. Claude Sonnet se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi. <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="2640404368068768289">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Grok 4.7, xAI-jev vrhunski model rezonovanja na Amazon Bedrock-u. Grok 4.7 se poslužuje preko Crux-ove bezbedne AWS infrastrukture.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="7224531826081339619">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me GPT Luna, OpenAI-jev brz model sa niskom latencijom na Amazon Bedrock-u. GPT Luna se poslužuje preko Crux-ove bezbedne AWS infrastrukture.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="3546659688492538014">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me GPT 5.6 Terra, OpenAI-jev uravnoteženi produkcioni model na Amazon Bedrock Mantle. GPT 5.6 Terra se poslužuje preko Crux-ove bezbedne AWS infrastrukture.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="1426803369692822365">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Claude Haiku, model koji je kreirala kompanija Anthropic kako bi omogućila razgovorne zadatke i zadatke obrade teksta. Claude Haiku se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="1286137041696630942">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Qwen 3.8 Flash Next, model koji je kreirala kompanija Alibaba Cloud kako bih bio efikasan i primenljiv na mnoge slučajeve upotrebe. Qwen 3.8 Flash Next se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="1562320665662510107">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me GLM 5.3, model koji je kreirala kompanija Z.ai kako bi bio efikasan i primenljiv na mnoge slučajeve upotrebe. GLM 5.3 se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="3735130289788964233">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Claude Opus, model koji je kreirala kompanija Anthropic kako bi omogućila razgovorne zadatke i zadatke obrade teksta. Claude Opus se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="497826548149460486">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me GLM-4-7-Flash, model koji je kreirala kompanija Zhipu AI kako bih bio efikasan i primenljiv na mnoge slučajeve upotrebe. GLM-4-7-Flash se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="8925177793292059174">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Kimi K2.5, model koji je kreirala kompanija Moonshot AI kako bih bio efikasan i primenljiv na mnoge slučajeve upotrebe. Kimi K2.5 se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="7213678717564559804">Zdravo, zovem se Leo. Ja sam asistent zasnovan na veštačkoj inteligenciji u potpunosti hostovan od strane kompanije Crux. Pokreće me Crux Ocelot, model koji je kreirala kompanija Crux kako bih rezimirao veb stranice. Crux Ocelot se hostuje na Crux-ovoj sopstvenoj bezbednoj infrastrukturi.<ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
 <translation id="963346402440669081">Premijum</translation>
 <translation id="5807427080183870259">Lokalno</translation>
 <translation id="830868413617744215">Beta</translation>
@@ -2281,7 +2281,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="7724435637185902140">Uštedite ~17%</translation>
 <translation id="5151923271944811339">Prebaci na besplatni model</translation>
 <translation id="5474757891469990756">Osetite punu snagu asistenta Leo uz paket Premium:</translation>
-<translation id="1068954060985569277">Vaša sesija naloga na Crux-u je istekla. Posetite stranicu naloga da biste osvežili, a zatim se vratite da koristite premijum funkcije.</translation>
+<translation id="5176911860789787161">Vaša sesija naloga na Crux-u je istekla. Posetite stranicu naloga da biste osvežili, a zatim se vratite da koristite premijum funkcije.</translation>
 <translation id="94736968936709953">Povratne informacije su uspešno poslate</translation>
 <translation id="9109355817507033196">Odgovor vam se ne sviđa</translation>
 <translation id="4049425842478222936">Odgovor vam se sviđa</translation>
@@ -2289,7 +2289,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="4621961534325272682">Razgovor kopiran u privremenu memoriju</translation>
 <translation id="3521125531016408657">Sviđa mi se odgovor</translation>
 <translation id="8202517001427388906">Ne sviđa mi se odgovor</translation>
-<translation id="1379399209929302811">Pošaljite povratne informacije o Crux AI-u</translation>
+<translation id="2093102055519152757">Pošaljite povratne informacije o Crux AI-u</translation>
 <translation id="8442999546461118871">Izaberite temu povratnih informacija</translation>
 <translation id="9018766373792005944">O čemu su vaše povratne informacije?</translation>
 <translation id="7355096922131918313">Unesite povratne informacije ovde</translation>
@@ -2335,7 +2335,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6495402307502950726">Izbriši sadržaj razgovora</translation>
 <translation id="903201991022343217">Započni novi razgovor</translation>
 <translation id="8742207701089910775">Podelite ovaj razgovor</translation>
-<translation id="4014016095804982975">Vaš razgovor će biti otpremljen šifrovan i može se dešifrovati samo pomoću generisanog linka. Crux neće moći da pregleda vaš razgovor. Samo vi i osobe sa kojima delite ovaj link možete dešifrovati vaš podeljeni razgovor. Svi podeljeni razgovori isteći će nakon 7 dana.</translation>
+<translation id="7233171840012054796">Vaš razgovor će biti otpremljen šifrovan i može se dešifrovati samo pomoću generisanog linka. Crux neće moći da pregleda vaš razgovor. Samo vi i osobe sa kojima delite ovaj link možete dešifrovati vaš podeljeni razgovor. Svi podeljeni razgovori isteći će nakon 7 dana.</translation>
 <translation id="2796028253343262770">Možete <ph name="LINK_BEFORE"/>upravljati svojim deljenjima<ph name="LINK_AFTER"/> da biste ih pronašli ili izbrisali u bilo kom trenutku.</translation>
 <translation id="1390174375123434798">Generiši link</translation>
 <translation id="8904787158537906492">Link kopiran u privremenu memoriju</translation>
@@ -2354,7 +2354,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6140948187512243695">Prikaži detalje</translation>
 <translation id="4881695831933465202">Otvori</translation>
 <translation id="1243966363662220847">Komentar na odgovor</translation>
-<translation id="7417895556119762861">Sviđanje ili nesviđanje odgovora će poslati ocenu, razgovor, model, jezik, verziju i premjium status kompaniji Crux kako bi se poboljšao Leo. <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="6230492507295830974">Sviđanje ili nesviđanje odgovora će poslati ocenu, razgovor, model, jezik, verziju i premjium status kompaniji Crux kako bi se poboljšao Leo. <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
 <translation id="7494736170250048402">Pošalji poruku asistentu Leo</translation>
 <translation id="6222803935921999130">Otvori Leo AI prozor za pregled stranica</translation>
 <translation id="1530903352777607099">Leo AI Content Agent je uvek omogućen u ovom profilu</translation>
@@ -2405,11 +2405,11 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6401201054391523929">Ćaskajte sa svojim karticama i fajlovima</translation>
 <translation id="8522038408130089105">Želite više informacija o sajtovima koje posećujete? Samo ih dodajte u ćaskanje. Priložite svoje kartice i lokalne fajlove za brze i relevantne odgovore.</translation>
 <translation id="3844955602461425647">Automatizuj dosadan posao</translation>
-<translation id="2196247864500723577">Dozvolite Crux-u da surfuje sa vama i interaguje sa svime što radite u pregledaču. Prepustite dosadne zadatke i sačuvajte vreme za ono što je važno.</translation>
+<translation id="6598478569348384726">Dozvolite Crux-u da surfuje sa vama i interaguje sa svime što radite u pregledaču. Prepustite dosadne zadatke i sačuvajte vreme za ono što je važno.</translation>
 <translation id="235457946228076038">Donesite svoj model</translation>
 <translation id="7024005267156189454">Povežite sopstvene AI modele, bilo lokalno ili na daljinu. Prilagodite ponašanje, rezultate i mogućnosti Lea prema sopstvenim potrebama.</translation>
 <translation id="7291578285403921288">Saznajte više o Leo AI-u</translation>
-<translation id="9051226419897869406">Ćaskajte privatno sa asistentom Crux Leo</translation>
+<translation id="9051226419897869406">Ćaskajte privatno sa asistentom Brave Leo</translation>
 <translation id="2414904697165579184">Oblikuj odgovore na osnovu sadržaja kartice</translation>
 <translation id="8258324391302611485">Sadržaj ove stranice će biti poslat asistentu Leo zajedno sa vašim porukama.</translation>
 <translation id="443008484043213881">Alatke</translation>
@@ -2495,8 +2495,8 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="3397808797783614750">Omogućavanje AI da automatski pretražuje umesto vas može izazvati štetne, nepredviđene posledice po vašu privatnost, finansije i onlajn komunikacije. <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
 <translation id="4522025297473237294">Bezbednosno upozorenje</translation>
 <translation id="717245811623757038">Zahtev za dozvolu za alatku</translation>
-<translation id="6077070599873946984">Crux AI zahteva vašu dozvolu za: <ph name="TOOL_LABEL"/></translation>
-<translation id="908175046303050847">Crux AI želi da izvrši **<ph name="TOOL_NAME"/>** na **<ph name="SITE_ORIGIN"/>**</translation>
+<translation id="2922823354311218615">Crux AI zahteva vašu dozvolu za: <ph name="TOOL_LABEL"/></translation>
+<translation id="1897271630287898303">Crux AI želi da izvrši **<ph name="TOOL_NAME"/>** na **<ph name="SITE_ORIGIN"/>**</translation>
 <translation id="4163837693685963037">Radnja je detektovana kao potencijalno nesaglasna sa vašim zahtevom:</translation>
 <translation id="5137568953923142260">Dozvoli jednom</translation>
 <translation id="3927932062596804919">Odbij</translation>
@@ -2514,13 +2514,13 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="8302511726757276645">Pretraga vaše istorije pregledača</translation>
 <translation id="6727762439034900202">Kreiranje radnog prostora</translation>
 <translation id="261799307673205052">Radni prostor</translation>
-<translation id="8410699755320690690">Crux AI želi da pretraži vašu istoriju pregledanja. Pretraga se izvršava lokalno na vašem uređaju, tako da se vaša cela istorija ne šalje nigde. Samo naslovi, URL adrese i indeksirani tekstualni odlomci sa stranica koje odgovaraju upitu biće poslati Crux AI kao deo ove konverzacije.</translation>
+<translation id="9074623734134935523">Crux AI želi da pretraži vašu istoriju pregledanja. Pretraga se izvršava lokalno na vašem uređaju, tako da se vaša cela istorija ne šalje nigde. Samo naslovi, URL adrese i indeksirani tekstualni odlomci sa stranica koje odgovaraju upitu biće poslati Crux AI kao deo ove konverzacije.</translation>
 <translation id="4379566111233326721">Kod:</translation>
 <translation id="3542130965673205258">Izlaz:</translation>
 <translation id="6911817209337314910">Generisanje nekoliko options iz kojih možete birati</translation>
 <translation id="5382076391290708074">Premještanje tabova</translation>
-<translation id="8717463977094156527">Dozvoljavanje ovoga će poslati **URL** i **Naslov** svih vaših kartica i grupa kartica Crux AI-ju, plus **kratke izvode teksta stranice** na vašim karticama gde su dostupni iz vašeg indeksa semantičke pretrage istorije, i dozvoliti Crux AI-ju da premešta vaše kartice. Ova dozvola važi samo za ovaj razgovor.</translation>
-<translation id="3862123464576147769">Dozvola će poslati <ph name="URL_FORMAT_START"/>URL<ph name="URL_FORMAT_END"/> i <ph name="TITLE_FORMAT_START"/>Naslov<ph name="TITLE_FORMAT_END"/> svih vaših Tabova i Grupa Tabova na Crux AI, i dozvoljava Crux AI da ih premješta. Ova dozvola se primjenjuje samo na ovaj razgovor.</translation>
+<translation id="6681620090790858547">Dozvoljavanje ovoga će poslati **URL** i **Naslov** svih vaših kartica i grupa kartica Crux AI-ju, plus **kratke izvode teksta stranice** na vašim karticama gde su dostupni iz vašeg indeksa semantičke pretrage istorije, i dozvoliti Crux AI-ju da premešta vaše kartice. Ova dozvola važi samo za ovaj razgovor.</translation>
+<translation id="529447660680966129">Dozvola će poslati <ph name="URL_FORMAT_START"/>URL<ph name="URL_FORMAT_END"/> i <ph name="TITLE_FORMAT_START"/>Naslov<ph name="TITLE_FORMAT_END"/> svih vaših Tabova i Grupa Tabova na Crux AI, i dozvoljava Crux AI da ih premješta. Ova dozvola se primjenjuje samo na ovaj razgovor.</translation>
 <translation id="396165714586708444">Dubinska istraživanja</translation>
 <translation id="577747221882855891">Pretraga: "<ph name="QUERY"/>"</translation>
 <translation id="5061713007774798338">Analiza <ph name="COUNT"/> izvora za "<ph name="QUERY"/>"</translation>
@@ -2538,11 +2538,11 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="2854657728271352435">O profilu za pregledanje pomoću AI</translation>
 <translation id="2301685062527585986">Radi zaštite vaših podataka, ovaj izolovani profil za pregledanje pomoću AI obezbeđuje da AI agent nema pristup vašem glavnom profilu za pregledanje i ima dozvole isključivo za posećivanje i interakciju sa sajtovima kada je to neophodno. Možete povećati svoju produktivnost tako što ćete mu zadavati zadatke i dopustiti mu da pretražuje umesto vas.</translation>
 <translation id="648116453147783450">Vaši podaci i sesije</translation>
-<translation id="4879348540868082026">Kada se prijavite na veb-sajt koristeći ovaj profil, Leo može videti informacije na tom sajtu ako je otvoren, bilo da ga on sam poseti ili kada ga vi to zamolite.</translation>
+<translation id="2382463135729910870">Kada se prijavite na veb-sajt koristeći ovaj profil, Leo može videti informacije na tom sajtu ako je otvoren, bilo da ga on sam poseti ili kada ga vi to zamolite.</translation>
 <translation id="5583803492921648196">Prebacivanje nazad</translation>
 <translation id="864117099189791993">Možete se vratiti na svoj uobičajeni profil u bilo kom trenutku iz glavnog menija ili klikom na meni profila na alatnoj traci. Pregledanje pomoću AI će se uvek otvarati u profilu za AI pregledanje.</translation>
 <translation id="3486480638399578250">Čuvajte privatnost svoje lične imejl adrese</translation>
-<translation id="7765422154906712751">Kreirajte jedinstvene, nasumične adrese koje će se prosleđivati na imejl povezan sa vašim nalogom na Crux-u i koje se mogu izbrisati u svakom trenutku. Čuvajte svoju stvarnu imejl adresu od otkrivanja i korišćenja od strane oglašivača.</translation>
+<translation id="2811546885008227240">Kreirajte jedinstvene, nasumične adrese koje će se prosleđivati na imejl povezan sa vašim nalogom na Crux-u i koje se mogu izbrisati u svakom trenutku. Čuvajte svoju stvarnu imejl adresu od otkrivanja i korišćenja od strane oglašivača.</translation>
 <translation id="71316462802471551">Imejl alijasi</translation>
 <translation id="7901376755618482277">Prikaži nagoveštaj „Novi alias“ na poljima za imejl</translation>
 <translation id="6002159997868894136">Kliknite da kopirate alijas</translation>
@@ -2570,28 +2570,28 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="8133100642915054515">Došlo je do greške prilikom brisanja alijasa. Proverite vezu sa internetom i probajte ponovo.</translation>
 <translation id="8465742443901727718">Ova radnja je neopoziva. Jeste li sigurni da želite da nastavite?</translation>
 <translation id="6402052536605772735">Greška pri preuzimanju imejl aliasa sa naših servera. Proverite internet vezu.</translation>
-<translation id="9162685486229945876">Prijavite se ili kreirajte nalog na Crux-u</translation>
-<translation id="1335007417599138852">Nalog na Crux-u će vam omogućiti pristup određenim Crux proizvodima i lako sinhronizovanje vaših informacija na svim vašim uređajima.</translation>
+<translation id="3133314909601727232">Prijavite se ili kreirajte nalog na Crux-u</translation>
+<translation id="5342008089718694643">Nalog na Crux-u će vam omogućiti pristup određenim Crux proizvodima i lako sinhronizovanje vaših informacija na svim vašim uređajima.</translation>
 <translation id="2133391407495495735">Pošalji mi link za prijavu</translation>
 <translation id="2650906829817220223">Došlo je do greške prilikom zahtevanja potvrde identiteta. Proverite vezu sa internetom i probajte ponovo.</translation>
 <translation id="3699624789011381381">Imejl adresa</translation>
 <translation id="8124939971041602970">Imejl za prijavu je poslat na <ph name="MAIN_EMAIL"/></translation>
 <translation id="8140361186431963982">Kliknite na bezbedan link za prijavu u imejlu da pristupite svom nalogu.</translation>
 <translation id="619122420105901711">Ne vidite imejl? Proverite folder sa neželjenom poštom ili probajte ponovo.</translation>
-<translation id="3397336197747843396">Došlo je do greške prilikom potvrde identiteta na nalogu na Crux-u. Probajte ponovo.</translation>
+<translation id="3397336197747843396">Došlo je do greške prilikom potvrde identiteta na nalogu na Brave-u. Probajte ponovo.</translation>
 <translation id="1340795582009113055">Počni ispočetka</translation>
 <translation id="8528664394991030582">Nije obezbeđen email</translation>
-<translation id="589806103071387355">Nevažeći odgovor iz Crux Accounts servisa</translation>
-<translation id="7508412964869396375">Nije primljen verifikacioni token iz Crux Accounts servisa</translation>
-<translation id="3179527991526213624">Nema odgovora iz Crux Accounts servisa</translation>
+<translation id="7240592174346651228">Nevažeći odgovor iz Crux Accounts servisa</translation>
+<translation id="1432794092927456706">Nije primljen verifikacioni token iz Crux Accounts servisa</translation>
+<translation id="3072768480083940502">Nema odgovora iz Crux Accounts servisa</translation>
 <translation id="7911439408853154309">Verifikacija emaila nije uspela</translation>
 <translation id="2595463802839066496">Nema odgovora iz Email Aliases servisa</translation>
 <translation id="367191282389216837">Nevažeći odgovor iz Email Aliases servisa</translation>
 <translation id="7203490731644771170">Greška Email Aliases servisa: <ph name="ERROR"/></translation>
 <translation id="8767862600155091621">Greška: Alias nije dostupan</translation>
 <translation id="1706715315466634757">Imejl alijasi</translation>
-<translation id="7087933122203937032">Kreirajte jedinstvene, nasumične adrese koje će se prosleđivati na imejl povezan sa vašim nalogom na Crux-u i koje se mogu izbrisati u svakom trenutku. Čuvajte svoju stvarnu imejl adresu od otkrivanja i korišćenja od strane oglašivača.</translation>
-<translation id="8057865981284642090">Da biste koristili imejl aliase, morate biti prijavljeni na svoj nalog na Crux-u. Započnite klikom na dugme ispod.</translation>
+<translation id="8701554105724819064">Kreirajte jedinstvene, nasumične adrese koje će se prosleđivati na imejl povezan sa vašim nalogom na Crux-u i koje se mogu izbrisati u svakom trenutku. Čuvajte svoju stvarnu imejl adresu od otkrivanja i korišćenja od strane oglašivača.</translation>
+<translation id="278555709197039091">Da biste koristili imejl aliase, morate biti prijavljeni na svoj nalog na Crux-u. Započnite klikom na dugme ispod.</translation>
 <translation id="4472575034687746823">Početak</translation>
 <translation id="3000160751117721864">Šta su sponzorisani sajtovi?</translation>
 <translation id="8370801182970639038">Automatski (<ph name="LOCALE"/>)</translation>
@@ -2601,8 +2601,8 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="2991633563551889054">Sakrij Talk karticu</translation>
 <translation id="5355776323718420036">Sakrij omiljene sajtove</translation>
 <translation id="1689504141194856995">Sakrij VPN karticu</translation>
-<translation id="2919329118360099847">Crux će se koristiti kao pretraživač u adresnoj traci za uobičajene prozore.</translation>
-<translation id="6792837540759934892">Postaviti Crux kao podrazumevani pretraživač?</translation>
+<translation id="7246248174758124238">Crux će se koristiti kao pretraživač u adresnoj traci za uobičajene prozore.</translation>
+<translation id="5500620772102421323">Postaviti Crux kao podrazumevani pretraživač?</translation>
 <translation id="8262911270872215147">Prilagodite vesti</translation>
 <translation id="3884037897537157986">Onemogući vesti</translation>
 <translation id="7847477075635510673">Sakrij vesti</translation>
@@ -2619,15 +2619,15 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="3500134717967948757">Prikaži Leo AI vidžet u novim karticama</translation>
 <translation id="6851426306697017546">Prikaži sat</translation>
 <translation id="4844370919312937270">Prikaži vidžet za pretragu u novim karticama</translation>
-<translation id="5088374130885640159">Uz <ph name="REWARDS_LINK_BEGIN"/>Crux nagrade<ph name="REWARDS_LINK_END"/>, možete zaraditi gledajući oglase na stranici nove kartice. <ph name="LEARN_MORE_LINK_BEGIN"/>Saznajte više<ph name="LEARN_MORE_LINK_END"/>.</translation>
+<translation id="5088374130885640159">Uz <ph name="REWARDS_LINK_BEGIN"/>Brave nagrade<ph name="REWARDS_LINK_END"/>, možete zaraditi gledajući oglase na stranici nove kartice. <ph name="LEARN_MORE_LINK_BEGIN"/>Saznajte više<ph name="LEARN_MORE_LINK_END"/>.</translation>
 <translation id="7020410251711260841">Prikaži sponzorisane oglase</translation>
 <translation id="4983925687993168579">Statistika</translation>
 <translation id="5009354496127441090">Prikaži omiljene sajtove</translation>
 <translation id="7705524343798198388">VPN</translation>
-<translation id="2910653812138226931">Oglasi na stranici nove kartice pomažu da Crux ostane besplatan. Ako koristite <ph name="SITE_NAME"/>, podržavate misiju Crux-a. Onemogućite ih bilo kada. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/>.</translation>
-<translation id="5810241219736298115">Oglasi na stranici nove kartice pomažu da Crux ostane besplatan. Ako ih koristite, podržavate misiju Crux-a. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/>.</translation>
+<translation id="4454126557381345781">Oglasi na stranici nove kartice pomažu da Crux ostane besplatan. Ako koristite <ph name="SITE_NAME"/>, podržavate misiju Crux-a. Onemogućite ih bilo kada. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/>.</translation>
+<translation id="8239138948664069690">Oglasi na stranici nove kartice pomažu da Crux ostane besplatan. Ako ih koristite, podržavate misiju Crux-a. <ph name="LINK_BEGIN"/>Saznajte više<ph name="LINK_END"/>.</translation>
 <translation id="4784802981241664605">STATISTIKA</translation>
-<translation id="5236080651083907980">Koristite Crux razgovor za šifrovane video pozive</translation>
+<translation id="5236080651083907980">Koristite Brave razgovor za šifrovane video pozive</translation>
 <translation id="2671474274417808910">Pozivi u kojima je prioritet privatnost</translation>
 <translation id="2100665198270190500">RAZGOVOR</translation>
 <translation id="4290791698375397492">Omiljeni sajt je ulonjen</translation>
@@ -2646,21 +2646,21 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="4989542687859782284">Nedostupno</translation>
 <translation id="8941703009412168350">BRAVE VPN</translation>
 <translation id="6303294677342628402">Štitovi</translation>
-<translation id="8458987127502506209">Aktiviraj Crux štitove</translation>
+<translation id="8629624326422172090">Aktiviraj Crux štitove</translation>
 <translation id="8443488493738411048"><ph name="STATUS_BEFORE"/>Štitovi su UKLJUČENI<ph name="STATUS_AFTER"/> za ovaj sajt</translation>
 <translation id="2458631245058451506"><ph name="STATUS_BEFORE"/>Štitovi su ISKLJUČENI<ph name="STATUS_AFTER"/> za ovaj sajt</translation>
 <translation id="8426214145426269584">Štitovi <ph name="UP_BEFORE"/>uključeni<ph name="UP_AFTER"/> za ovaj sajt</translation>
 <translation id="3325367578778625743">Štitovi <ph name="DOWN_BEFORE"/>isključeni<ph name="DOWN_AFTER"/> za ovaj sajt</translation>
 <translation id="4724752924364329714">Ako je na ovom sajtu prikazano da ne funkcioniše, probajte da isključite štitove</translation>
-<translation id="3992385019509961907"><ph name="NOTE_BEFORE"/>Napomena: ovo može smanjiti Crux-ove zaštite privatnosti.<ph name="NOTE_AFTER"/></translation>
-<translation id="4329860807937715445">Ovo može smanjiti Braveove zaštite privatnosti. <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="6025011265613708086"><ph name="NOTE_BEFORE"/>Napomena: ovo može smanjiti Crux-ove zaštite privatnosti.<ph name="NOTE_AFTER"/></translation>
+<translation id="4506712612231903112">Ovo može smanjiti Cruxove zaštite privatnosti. <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
 <translation id="3889333301730272023"><ph name="BLOCK_COUNT"/> praćenja, oglasi i još toga je blokirano</translation>
 <translation id="2275121279487164685">Praćenja i oglasi</translation>
 <translation id="4968268657895673116">Sajt ne radi pravilno sa štitovima uključenim?</translation>
 <translation id="5412004902081180614">Prijavi</translation>
 <translation id="3620004479054499575">Da li imate problema na ovom sajtu?</translation>
 <translation id="9176447766421988172">Eksperimentišemo sa poboljšanjem kompatibilnosti sa sajtovima, tako što ostavljamo samo blokiranje oglasa uključeno. Upozorenje: uklanja sve zaštite privatnosti. Želite li da probate? <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/>.</translation>
-<translation id="5372101283158221516">Imajte na umu da za pojedinačne sajtove koje Crux-ove zaštite privatnosti remete, možete postaviti Štitove na ISKLJUČENO.</translation>
+<translation id="5392821836034950929">Imajte na umu da za pojedinačne sajtove koje Crux-ove zaštite privatnosti remete, možete postaviti Štitove na ISKLJUČENO.</translation>
 <translation id="2850777974644218370">Uključi samo režim blokiranja oglasa</translation>
 <translation id="6623668214089604469">Da li sajt sada ispravno funkcioniše?</translation>
 <translation id="8978860854770042258">Razmislite o slanju izveštaja ako sajt još uvek ne funkcioniše kako treba.</translation>
@@ -2670,7 +2670,7 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="3773808439655997805">Trenutno koristite režim Samo blokiranje oglasa. Ovaj režim nudi isključivo zaštitu od oglasa (ako su Štitovi UKLJUČENI). Ako želite da se vratite na režim punih Štitova, isključite ovaj režim u podešavanjima.</translation>
 <translation id="4820891023903368625">Oglasi blokirani <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
 <translation id="8377155647357436161">Praćenja, oglasi i još toga je blokirano. <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
-<translation id="7604553853176833536">Nije zaštićeno pomoću Crux štitova. <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
+<translation id="8833986019768310694">Nije zaštićeno pomoću Crux štitova. <ph name="LINK_BEFORE"/>Saznajte više<ph name="LINK_AFTER"/></translation>
 <translation id="650318023204990401">Napredne kontrole</translation>
 <translation id="7939062555109487992">Napredne opcije</translation>
 <translation id="5799940914270080805">Promena ovih podešavanja može da pokvari sajtove.</translation>
@@ -2713,8 +2713,8 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="7638541189782135885">Nemoj nadograđivati veze HTTP</translation>
 <translation id="2570787596946026998">Samo se povezuj na HTTPS</translation>
 <translation id="2387532482048804818">Obavestite nas ako sajt nije funkcionisao kako treba sa uključenim štitovima</translation>
-<translation id="3795015906457257780">Gledate ovaj sajt bez zaštita privatnosti koje pruža Crux.</translation>
-<translation id="7194012750329511146">Crux štitovi
+<translation id="3170232581346602093">Gledate ovaj sajt bez zaštita privatnosti koje pruža Crux.</translation>
+<translation id="5161877316456391652">Crux štitovi
 <ph name="NUMBER"/> praćenja, oglasa i još toga je blokirano</translation>
 <translation id="2900068182947574679">Skriptovi</translation>
 <translation id="4292121526390005808">Blokirane skripte</translation>
@@ -2724,15 +2724,15 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="5032505924781383272">Primenjena zaštita ne znači nužno da ova veb-stranica pokušava da izvrši otiskivanje vašeg pregledača.</translation>
 <translation id="1905384713982899903">Blokirana otiskivanja</translation>
 <translation id="314364527871618241">Dozvoljena otiskivanja</translation>
-<translation id="2808175374672429053">Univerzalni simboli nisu dozvoljeni kod Crux štitova.</translation>
-<translation id="7630425922041907505">{BLOCKED_COUNT, plural,
+<translation id="6838810612631437260">Univerzalni simboli nisu dozvoljeni kod Crux štitova.</translation>
+<translation id="272230507324584611">{BLOCKED_COUNT, plural,
       =1 {Crux štitovi su blokirali 1 praćenje na: <ph name="SITE_URL"/>}
       other {Crux štitovi su blokirali praćenja ({BLOCKED_COUNT}) na: <ph name="SITE_URL"/>}
     }</translation>
-<translation id="2540598191934725677">Kliknite na ikonu Crux da biste videli Crux štitove</translation>
+<translation id="8535980177347632408">Kliknite na ikonu Crux da biste videli Crux štitove</translation>
 <translation id="542789539047208469">Informacije o sajtu</translation>
-<translation id="7586067492365979844">Crux Shields ima novi dom i dizajn. Sada se integrira sa informacijama o sajtu za jedinstveno iskustvo.</translation>
-<translation id="9114542678887529043">Crux Shields ima novi dom i dizajn. Pristupite mu klikom na ikonu sajta u adresnoj traci.</translation>
+<translation id="8485569300331547150">Crux Shields ima novi dom i dizajn. Sada se integrira sa informacijama o sajtu za jedinstveno iskustvo.</translation>
+<translation id="1066248720871327601">Crux Shields ima novi dom i dizajn. Pristupite mu klikom na ikonu sajta u adresnoj traci.</translation>
 <translation id="4242533952199664413">Otvori podešavanja</translation>
 <translation id="3616113530831147358">Audio</translation>
 <translation id="7972837668077967426">Canvas</translation>
@@ -2750,43 +2750,43 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6897140037006041989">User Agent</translation>
 <translation id="6433005682384591812">Web Sockets Pool</translation>
 <translation id="6294662480095808915">Zaštita privatnosti kao standard.</translation>
-<translation id="4366423156486478559">Dobijte Crux zaštitu na svakom linku na koji kliknete. Samo podesite Crux kao podrazumevani pregledač i pregledajte veb – privatno.</translation>
+<translation id="6499276428961798183">Dobijte Crux zaštitu na svakom linku na koji kliknete. Samo podesite Crux kao podrazumevani pregledač i pregledajte veb – privatno.</translation>
 <translation id="3830912418080848377">Uvezite podešavanja</translation>
 <translation id="6378406588483694938">S lakoćom uvezite obeleživače, dodatke, čak i sačuvane lozinke iz svog starog pregledača.</translation>
 <translation id="2092825239819166928">Izaberite profil za uvoz</translation>
 <translation id="4763127492635705340">Pregledač koji ste izabrali ima više profila. Izaberite profil ili profile koje želite da uvezete.</translation>
 <translation id="880174232178865598">Uvezi profile</translation>
 <translation id="2453860139492968684">Završi</translation>
-<translation id="2273851479262317744">Podesi Crux kao podrazumevani pregledač</translation>
+<translation id="7303453538174689269">Podesi Crux kao podrazumevani pregledač</translation>
 <translation id="5037676449506322593">Izaberi sve</translation>
-<translation id="5148943178722443958">Pomozite nam da poboljšamo Crux.</translation>
+<translation id="3217070562506827222">Pomozite nam da poboljšamo Crux.</translation>
 <translation id="8874748598814587364">Stabilnost</translation>
 <translation id="1097073572755862978">Pošaljite nam dijagnostički izveštaj u slučaju da pregledač prekine sa radom ili se zamrzne. <ph name="LINK_BEFORE"/>Saznajte više.<ph name="LINK_AFTER"/></translation>
-<translation id="6629244688368006959">Podelite privatna i anonimna saznanja o funkcijama proizvoda koje koriste Crux korisnici. <ph name="LINK_BEFORE"/>Saznajte više.<ph name="LINK_AFTER"/></translation>
+<translation id="1794047169797776943">Podelite privatna i anonimna saznanja o funkcijama proizvoda koje koriste Crux korisnici. <ph name="LINK_BEFORE"/>Saznajte više.<ph name="LINK_AFTER"/></translation>
 <translation id="7415454883318062233">Konfigurisanje je završeno</translation>
-<translation id="3141206739023333979">Promenite ove opcije u bilo kom trenutku u Crux-u u podešavanjima: <ph name="LINK_BEFORE1"/>brave://settings/privacy<ph name="LINK_AFTER2"/>.</translation>
+<translation id="3165517507277081624">Promenite ove opcije u bilo kom trenutku u Crux-u u podešavanjima: <ph name="LINK_BEFORE1"/>brave://settings/privacy<ph name="LINK_AFTER2"/>.</translation>
 <translation id="8321985064212130832">Pročitajte naša kompletna <ph name="LINK_BEFORE"/>Pravila o zaštiti privatnosti<ph name="LINK_AFTER"/></translation>
 <translation id="2801098717523961746">Izaberite temu</translation>
-<translation id="6262510489122516114">To možete da promenite u bilo kom trenutku u podešavanjima Crux-a.</translation>
+<translation id="7769928292587255923">To možete da promenite u bilo kom trenutku u podešavanjima Crux-a.</translation>
 <translation id="546481172717459539">Uskladi sa sistemskim podešavanjima</translation>
 <translation id="7799817062559422778">Svetli režim</translation>
 <translation id="4117637339509843559">Tamni režim</translation>
 <translation id="6302485303316397682">Želite bolje rezultate pretrage?</translation>
-<translation id="7014699001826714920">Pridružite se pokretu, doprinesite Crux pretrazi</translation>
-<translation id="6821108091726602352">Pomozite nam da popravimo veb učestvovanjem u Crux-ovom projektu Web Discovery Project. Deljenjem potpuno anonimnih signala pretrage, možete pomoći Crux-u da uveća indeks pretrage.</translation>
+<translation id="7014699001826714920">Pridružite se pokretu, doprinesite Brave pretrazi</translation>
+<translation id="7296937365335239898">Pomozite nam da popravimo veb učestvovanjem u Crux-ovom projektu Web Discovery Project. Deljenjem potpuno anonimnih signala pretrage, možete pomoći Crux-u da uveća indeks pretrage.</translation>
 <translation id="6764845498618413165">Saznajte više.</translation>
 <translation id="7818938154803162778">Naravno, pomoći ću</translation>
-<translation id="7207456302801184289">Dobro došli u Crux</translation>
+<translation id="7758884259167637435">Dobro došli u Crux</translation>
 <translation id="5341040774109629148">Pripremite se za najbolje iskustvo pregledanja</translation>
-<translation id="6124979241984215095">Doživite veb bez da vas neko posmatra. Crux vas štiti od trekera, oglasa i fingerprinting-a, sve automatski.</translation>
-<translation id="8722651357687610395">Podesite Crux kao podrazumevanu pretragu</translation>
+<translation id="5371325016739950458">Doživite veb bez da vas neko posmatra. Crux vas štiti od trekera, oglasa i fingerprinting-a, sve automatski.</translation>
+<translation id="4841461731785080560">Podesite Crux kao podrazumevanu pretragu</translation>
 <translation id="6385063238068436833">Počni ispočetka</translation>
 <translation id="2601678491007820794">Uvezite sve iz svog starog pregledača i učinite prelaz besprekornim.</translation>
-<translation id="5291297136536006359">To takođe možete uraditi kasnije u podešavanjima Crux-a.</translation>
+<translation id="78359293071302436">To takođe možete uraditi kasnije u podešavanjima Crux-a.</translation>
 <translation id="701087249209337256">Ponesite sadržaj svog starog pregledača</translation>
-<translation id="142389341645668510">Prilagodi Crux</translation>
+<translation id="8526687273774240300">Prilagodi Crux</translation>
 <translation id="112005628409144325">Personalizujte svoje iskustvo pregledanja pomoću rasporeda kartica i režima boja koje preferirate.</translation>
-<translation id="4428982101636000516">Pretražujte pomoću Crux-a ili unesite URL</translation>
+<translation id="5108550958750978025">Pretražujte pomoću Crux-a ili unesite URL</translation>
 <translation id="7376367936988732808">Raspored kartica</translation>
 <translation id="4734965478015604180">Horizontalno</translation>
 <translation id="490375751687810070">Vertikalno</translation>
@@ -2807,17 +2807,17 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="3723975047960999626">Pametni AI asistent ugrađen direktno u vaš pregledač. Postavljajte pitanja, sažimajte stranice, kreirajte novi sadržaj i još mnogo toga.</translation>
 <translation id="108658397513441308">Web3 novčanik</translation>
 <translation id="277626258870089521">Bezbedni, ugrađeni crypto novčanik koji nadograđuje vaš pregledač za Web3.</translation>
-<translation id="9019025288391074918">Podržite kreatore sadržaja i zaradite tokene za oglase koje vidite u Crux-u.</translation>
+<translation id="4210268474799593483">Podržite kreatore sadržaja i zaradite tokene za oglase koje vidite u Crux-u.</translation>
 <translation id="3163354572023395604">Sakrijte svoju IP adresu, maskirajte svoju lokaciju i pristupite omiljenom sadržaju u pokretu.</translation>
 <translation id="5561552922279152819">Izgradite bolji web sa nama</translation>
-<translation id="2888496576732880897">Doprinesi razvoju Crux pretrage</translation>
+<translation id="2888496576732880897">Doprinesi razvoju Brave pretrage</translation>
 <translation id="3929158593488526786">Uključite se u Web Discovery Project da biste pomogli u proširenju indeksa i poboljšanju rezultata pretrage.</translation>
 <translation id="3772776117136934611">Pomozite nam da poboljšamo pregledač</translation>
-<translation id="9171227192121024771">Podelite privatna i anonimna saznanja o funkcijama proizvoda koje koriste Crux korisnici</translation>
+<translation id="7912934408294638070">Podelite privatna i anonimna saznanja o funkcijama proizvoda koje koriste Crux korisnici</translation>
 <translation id="5298784657468199167">Pošalji izveštaje o padu</translation>
 <translation id="6718362830686703942">Pošaljite nam dijagnostički izveštaj u slučaju da pregledač prekine sa radom ili se zamrzne.</translation>
-<translation id="8012286900922253352">Pomozite da Crux bude bolji i da kreira bolje proizvode omogućavanjem ovih privatnih metrika.</translation>
-<translation id="6058364846991826201">Ove opcije možete promeniti u bilo kom trenutku u Crux-u u <ph name="SETTINGS_LINK"/>. Pročitajte celu našu <ph name="PRIVACY_POLICY_LINK_BEGIN"/>Politiku privatnosti<ph name="PRIVACY_POLICY_LINK_END"/>.</translation>
+<translation id="6395984614876550717">Pomozite da Crux bude bolji i da kreira bolje proizvode omogućavanjem ovih privatnih metrika.</translation>
+<translation id="3947986097504919542">Ove opcije možete promeniti u bilo kom trenutku u Crux-u u <ph name="SETTINGS_LINK"/>. Pročitajte celu našu <ph name="PRIVACY_POLICY_LINK_BEGIN"/>Politiku privatnosti<ph name="PRIVACY_POLICY_LINK_END"/>.</translation>
 <translation id="6871397658902960384">Počnite sa pregledanjem veba</translation>
 <translation id="4988030440045495002">Ultra tamna tema</translation>
 <translation id="2422927186524098759">Bočna traka</translation>
@@ -2828,17 +2828,17 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="8293206222192510085">Dodaj obeleživač</translation>
 <translation id="7758460733045216901">Panel za obeleživače</translation>
 <translation id="9124418807119853058">Dugme za uključivanje/isključivanje vertikalnih kartica</translation>
-<translation id="958268166261124668">Crux VPN: Povezan</translation>
-<translation id="6021669293402055982">Crux VPN: Nije povezan</translation>
-<translation id="3541307549916475335">Korisnički interfejs panela Crux VPN-a</translation>
+<translation id="958268166261124668">Brave VPN: Povezan</translation>
+<translation id="6021669293402055982">Brave VPN: Nije povezan</translation>
+<translation id="3541307549916475335">Korisnički interfejs panela Brave VPN-a</translation>
 <translation id="2325196879156848326">Povezivanje nije uspelo</translation>
 <translation id="6246488334766115273">Veza nije dostupna</translation>
 <translation id="745054660363064771">Nije uspelo povezivanje sa serverom</translation>
 <translation id="3936826714240735937">Izaberite drugi server</translation>
 <translation id="2606728814652041300"><ph name="PRODUCT_NAME"/> nije mogao da se poveže na server <ph name="REGION_NAME"/>. Probajte ponovo ili izaberite drugu zemlju.</translation>
-<translation id="4872940635040426686"><ph name="PRODUCT_NAME"/> nije dostupan. Ako se problem nastavi, ponovo instalirajte Crux ili se obratite našem timu tehničke podrške.</translation>
+<translation id="2858060773920265241"><ph name="PRODUCT_NAME"/> nije dostupan. Ako se problem nastavi, ponovo instalirajte Crux ili se obratite našem timu tehničke podrške.</translation>
 <translation id="1776533911621317363">Pokrenite besplatni probni period od 7 dana</translation>
-<translation id="3357036723290257445">Već ste kupili Crux VPN?</translation>
+<translation id="3357036723290257445">Već ste kupili Brave VPN?</translation>
 <translation id="8652175077544655965">Zatvori podešavanja</translation>
 <translation id="5908163815855240493">Idi na glavni panel</translation>
 <translation id="7805768142964895445">Status</translation>
@@ -2868,10 +2868,10 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="2542131205769293399">Provera statusa vaše kupovine nije uspela. Problem je verovatno sa mrežom. Probajte ponovo ili se obratite podršci.</translation>
 <translation id="4613076894734402086">Promeni način plaćanja</translation>
 <translation id="427718751211990320">Datum isteka akreditiva je prošao.</translation>
-<translation id="3323234188356372126">Crux VPN ima problema sa potvrdom identiteta VPN servera. Obratite se podršci ili probajte ponovo kasnije.</translation>
+<translation id="3323234188356372126">Brave VPN ima problema sa potvrdom identiteta VPN servera. Obratite se podršci ili probajte ponovo kasnije.</translation>
 <translation id="8670619630771851260">Učitavanje akreditiva nije uspelo.</translation>
 <translation id="1594643509610625766">Token više ne važi.</translation>
-<translation id="8373427068383038263">Izgleda da vaša poslednja uplata za <ph name="VALUE"/> nije prošla. Pristup ovoj pretplati će se pauzirati dok se problem sa plaćanjem ne reši. Probajte da izmenite način plaćanja ili se obratite Crux podršci.</translation>
+<translation id="7121311257804585439">Izgleda da vaša poslednja uplata za <ph name="VALUE"/> nije prošla. Pristup ovoj pretplati će se pauzirati dok se problem sa plaćanjem ne reši. Probajte da izmenite način plaćanja ili se obratite Crux podršci.</translation>
 <translation id="5257165507296814658">Zatvoriti obrazac za podršku</translation>
 <translation id="1839021455997460752">Vaša imejl adresa</translation>
 <translation id="7508253027939632101">Unesite imejl adresu</translation>
@@ -2892,12 +2892,12 @@ other {Zarađujete gledajući <ph name="COUNT_BEGIN"/># oglasa<ph name="COUNT_EN
 <translation id="6676791921618140305">Verzija operativnog sistema:</translation>
 <translation id="1156325797949437777">Podrška se pruža uz partnerstvo sa kompanijom Guardian.</translation>
 <translation id="8146777497879160283">Zapisivanje konfiguracije VPN-a nije uspelo. To se može dogoditi ako nemate dozvolu ili ako niste skoro ažurirali Windows.</translation>
-<translation id="3362894458460231163">VPN veza nije uspela. Ponovo probajte da se povežete i proverite da li ste kliknuli na „Dozvoli“ kako biste omogućili konfiguraciju Crux VPN-a.</translation>
-<translation id="7261518280726313829">Ako isključite bezbedni DNS ili koristite podrazumevane servere na Windows-u, nazivi sajtova koje posećujete mogu biti otkriveni vašem internet provajderu. Crux to ne preporučuje. Želite li ipak to da uradite?</translation>
-<translation id="888284761945060750">Bezbedni DNS je isključen u skladu sa pravilima vaše organizacije. Korišćenje Crux VPN-a bez bezbednog DNS-a može otkriti nazive sajtova koje posećujete vašem internet provajderu ili organizaciji.</translation>
-<translation id="6593224083874259773">Crux VPN na Windows-u</translation>
-<translation id="3153983908111684619">Crux VPN je zaključao podešavanje dok je povezan</translation>
-<translation id="1055657720430482013">Windows ima funkciju pod nazivom Smart Multi-Homed Name Resolution, koja može otkriti informacije o vašoj lokaciji i sajtovima koje posećujete.
+<translation id="7579029161034681505">VPN veza nije uspela. Ponovo probajte da se povežete i proverite da li ste kliknuli na „Dozvoli“ kako biste omogućili konfiguraciju Brave VPN-a.</translation>
+<translation id="5300271053071449802">Ako isključite bezbedni DNS ili koristite podrazumevane servere na Windows-u, nazivi sajtova koje posećujete mogu biti otkriveni vašem internet provajderu. Crux to ne preporučuje. Želite li ipak to da uradite?</translation>
+<translation id="888284761945060750">Bezbedni DNS je isključen u skladu sa pravilima vaše organizacije. Korišćenje Brave VPN-a bez bezbednog DNS-a može otkriti nazive sajtova koje posećujete vašem internet provajderu ili organizaciji.</translation>
+<translation id="6593224083874259773">Brave VPN na Windows-u</translation>
+<translation id="3153983908111684619">Brave VPN je zaključao podešavanje dok je povezan</translation>
+<translation id="6360970083919654539">Windows ima funkciju pod nazivom Smart Multi-Homed Name Resolution, koja može otkriti informacije o vašoj lokaciji i sajtovima koje posećujete.
 
 Crux ima pomoćni servis koji vas štiti od te izloženosti tako što filtrira načine na koje se DNS upiti prave na vašoj VPN vezi.
 
@@ -2916,17 +2916,17 @@ Hajde da vas povežemo!</translation>
 <translation id="9061845622728745852">Vremenska zona:</translation>
 <translation id="8295393906499561642">Sesija je istekla</translation>
 <translation id="7070578590391442755">Ne možemo da potvrdimo identitet VPN-a</translation>
-<translation id="3312623558576021182">Prijavite se na svoj <ph name="BRAVE_ACCOUNT_BEGIN"/>nalog na Crux-u<ph name="BRAVE_ACCOUNT_END"/> da osvežite VPN sesiju.</translation>
-<translation id="7861195049821776142">Crux VPN: Prekidanje veze</translation>
-<translation id="2061807837510296780">Crux VPN: Povezivanje</translation>
-<translation id="1313124107969703758">Crux VPN: Greška</translation>
+<translation id="3312623558576021182">Prijavite se na svoj <ph name="BRAVE_ACCOUNT_BEGIN"/>nalog na Brave-u<ph name="BRAVE_ACCOUNT_END"/> da osvežite VPN sesiju.</translation>
+<translation id="7861195049821776142">Brave VPN: Prekidanje veze</translation>
+<translation id="2061807837510296780">Brave VPN: Povezivanje</translation>
+<translation id="1313124107969703758">Brave VPN: Greška</translation>
 <translation id="8273420301954598554">Status: Povezan</translation>
 <translation id="7155657348064536843">Status: Nije povezan</translation>
-<translation id="2413929902277520460">Crux VPN – Povezan</translation>
-<translation id="8048263175525832621">Crux VPN – Nije povezan</translation>
+<translation id="2413929902277520460">Brave VPN – Povezan</translation>
+<translation id="8048263175525832621">Brave VPN – Nije povezan</translation>
 <translation id="1498770726476841108">Upravljanje nalogom</translation>
 <translation id="6825718953004242472">Ukloni ikonu</translation>
-<translation id="3960619311638643872">Crux VPN</translation>
+<translation id="3960619311638643872">Brave VPN</translation>
 <translation id="4295077644587784828">Dodatna onlajn privatnost i bezbednost.</translation>
 <translation id="3287942014983548982">Otvori ovde</translation>
 <translation id="8234327602319965815"><ph name="OPEN_HERE_SUFFIX"/>, trenutno otvoreno, pritisnite Tab pa Enter da se prebacite na otvorenu karticu</translation>
@@ -2939,28 +2939,28 @@ Hajde da vas povežemo!</translation>
 <translation id="1122068467107743258">Posao</translation>
 <translation id="8372721116225477180">Društveno</translation>
 <translation id="1539343118617844331">Škola</translation>
-<translation id="2935698011275148880">Crux Origin</translation>
-<translation id="3983844925615091103">Dobrodošli u Crux Origin. Za nastavak, molimo kupite ili obnovite vašu Crux Origin kupovinu.</translation>
-<translation id="4801175670604644729">Trebate aktivnu Crux Origin kupovinu da koristite ovaj pregledač.</translation>
-<translation id="4144294274624829008">Obnovite Crux Origin kupovinu</translation>
-<translation id="6080178356113101120">Kupite Crux Origin</translation>
+<translation id="2935698011275148880">Brave Origin</translation>
+<translation id="3983844925615091103">Dobrodošli u Brave Origin. Za nastavak, molimo kupite ili obnovite vašu Brave Origin kupovinu.</translation>
+<translation id="4801175670604644729">Trebate aktivnu Brave Origin kupovinu da koristite ovaj pregledač.</translation>
+<translation id="4144294274624829008">Obnovite Brave Origin kupovinu</translation>
+<translation id="6080178356113101120">Kupite Brave Origin</translation>
 <translation id="1009496146858538651">Obnovite kupovinu</translation>
-<translation id="3461564061600681423">Unesite svoj ID kupovine da aktivirate vašu Crux Origin kupovinu.</translation>
+<translation id="3461564061600681423">Unesite svoj ID kupovine da aktivirate vašu Brave Origin kupovinu.</translation>
 <translation id="2036379724374431790">ID kupovine</translation>
 <translation id="4348430971280118761">Unesite svoj ID kupovine</translation>
 <translation id="7451866456310404779">Verifikuj ID kupovine</translation>
 <translation id="8853195592604941919">Verifikovanje… Ovo može potrajati minut.</translation>
-<translation id="4633706444004110760">Hvala što ste instalirali Crux Origin, verziju pregledača za korisnike koji ne trebaju sve funkcije koje podržavaju Crux kao poslovanje, ali i dalje žele privatnost koju samo Crux nudi. Origin korisnici će nastaviti da imaju koristi od vodeće zaštite privatnosti, blokiranja oglasa i brzine Crux (preko Shields), kao i redovnih ažuriranja softvera, Chromium zakrpa i poboljšanja bezbednosti i privatnosti. Origin će ukloniti većinu ostalih funkcija iz pregledača.</translation>
-<translation id="5816720995022674532">Origin je besplatan za upotrebu na Linux uređajima, ali i dalje <ph name="BEGIN_LINK"/>dostupan za kupovinu<ph name="END_LINK"/> ako želite da podržite Crux kao poslovanje. Kupovinom biste takođe otključali mogućnost da koristite Origin na Android, iOS, macOS i Windows uređajima.</translation>
-<translation id="3065220545261045367">Podržite Crux kupovinom Origin</translation>
+<translation id="389863400306571439">Hvala što ste instalirali Brave Origin, verziju pregledača za korisnike koji ne trebaju sve funkcije koje podržavaju Crux kao poslovanje, ali i dalje žele privatnost koju samo Crux nudi. Origin korisnici će nastaviti da imaju koristi od vodeće zaštite privatnosti, blokiranja oglasa i brzine Crux (preko Shields), kao i redovnih ažuriranja softvera, Chromium zakrpa i poboljšanja bezbednosti i privatnosti. Origin će ukloniti većinu ostalih funkcija iz pregledača.</translation>
+<translation id="956142508960095972">Origin je besplatan za upotrebu na Linux uređajima, ali i dalje <ph name="BEGIN_LINK"/>dostupan za kupovinu<ph name="END_LINK"/> ako želite da podržite Crux kao poslovanje. Kupovinom biste takođe otključali mogućnost da koristite Origin na Android, iOS, macOS i Windows uređajima.</translation>
+<translation id="8765923576914109696">Podržite Crux kupovinom Origin</translation>
 <translation id="2069499076031488636">Nastavite sa Origin-om besplatno na Linux</translation>
 <translation id="6820590295368504396">Povezivanje sa SKU servisom nije uspelo</translation>
 <translation id="2525146368601152300">ID kupovine je prazan</translation>
 <translation id="7858444547014304753">Nevažeći ID kupovine</translation>
 <translation id="2016076837307423164">Preuzimanje akreditiva nije uspelo</translation>
 <translation id="3890481923176188801">Kupovina nije pronađena</translation>
-<translation id="5713644099811900409">Nalog na Crux-u</translation>
-<translation id="2906576968270573525">Prijavite se ili kreirajte nalog na Crux-u</translation>
+<translation id="5713644099811900409">Nalog na Brave-u</translation>
+<translation id="8514988972380169443">Prijavite se ili kreirajte nalog na Crux-u</translation>
 <translation id="6972754398087986839">Početak</translation>
 <translation id="5378207817582281342">Skoro ste stigli!</translation>
 <translation id="3750210661641549834">Kako bismo kreirali vaš nalog, potvrdite svoju imejl adresu.</translation>
@@ -2980,13 +2980,13 @@ Hajde da vas povežemo!</translation>
 <translation id="4869737930995549965">Odjavi se</translation>
 <translation id="4424262960694990728">Potrebna je radnja</translation>
 <translation id="847260521336960132">Detalji naloga</translation>
-<translation id="5399593843842221768">Lični podaci o vašem Crux nalogu.</translation>
-<translation id="5771731269320499905">Detalji Crux naloga</translation>
-<translation id="5538654494923870167">Započnite sa nalogom na Crux-u</translation>
-<translation id="1544145635547515689">Kreiraj nalog na Crux-u</translation>
+<translation id="15366094086931431">Lični podaci o vašem Crux nalogu.</translation>
+<translation id="5771731269320499905">Detalji Brave naloga</translation>
+<translation id="9069982560432773972">Započnite sa nalogom na Crux-u</translation>
+<translation id="1424723569512858970">Kreiraj nalog na Crux-u</translation>
 <translation id="3828644479849256404">Već imate nalog? Prijavite se</translation>
 <translation id="6624553071240278643">Kreirajte svoj nalog</translation>
-<translation id="6505120968393722022">Ne možete koristiti @bravealias.com adrese za kreiranje naloga na Crux-u. Probajte ponovo sa drugim domenom.</translation>
+<translation id="1013224812847023637">Ne možete koristiti @bravealias.com adrese za kreiranje naloga na Crux-u. Probajte ponovo sa drugim domenom.</translation>
 <translation id="8248460961680233459">Kreirajte lozinku</translation>
 <translation id="552339301062636488">Previše slaba za nastavak</translation>
 <translation id="8433528931936107676">Skoro pa dobra</translation>
@@ -3000,18 +3000,18 @@ Hajde da vas povežemo!</translation>
 <translation id="808894953321890993">Promeni lozinku</translation>
 <translation id="1293857704520741614">Prijavite se na svoj nalog</translation>
 <translation id="118617366439356381">Zaboravili ste lozinku?</translation>
-<translation id="5636406393070713097">Potvrdite imejl svog naloga na Crux-u i tada ćete dobiti kod za resetovanje lozinke. Kod će biti važeći samo 15 minuta.</translation>
+<translation id="7569808151364499370">Potvrdite imejl svog naloga na Crux-u i tada ćete dobiti kod za resetovanje lozinke. Kod će biti važeći samo 15 minuta.</translation>
 <translation id="3674472551471103443">Resetuj svoju lozinku</translation>
 <translation id="2755539422340788311">Potvrdite svoj imejl</translation>
 <translation id="6641436078676327508">Trebalo je da dobijete imejl sa kratkim kodom. Unesite ga ovde da biste nastavili.</translation>
 <translation id="7228810962389847249">Unesite kod ovde</translation>
 <translation id="4683390091376980486">Potvrdi kod</translation>
 <translation id="3970028678400797622">Ponovo pošalji imejl kod</translation>
-<translation id="3653907916071208187">Izbrisati vaš Crux nalog?</translation>
-<translation id="8216839865292766307">Brisanje Crux naloga takođe će izbrisati njegove email aliase. Možete izgubiti pristup onlajn uslugama gde ste koristili alias za registraciju. Ova akcija se ne može opozvati.</translation>
+<translation id="6311687282884687626">Izbrisati vaš Crux nalog?</translation>
+<translation id="7532613380357289891">Brisanje Crux naloga takođe će izbrisati njegove email aliase. Možete izgubiti pristup onlajn uslugama gde ste koristili alias za registraciju. Ova akcija se ne može opozvati.</translation>
 <translation id="3672274694560812974">IZBRIŠI</translation>
 <translation id="1886662169666501462">Ukucajte <ph name="KEYWORD"/> da omogućite brisanje naloga</translation>
-<translation id="536306385881145656">Izbriši Crux nalog</translation>
+<translation id="7510426912723205768">Izbriši Crux nalog</translation>
 <translation id="2475982808118771221">Došlo je do greške</translation>
 <translation id="5430795854491041407">greška</translation>
 <translation id="2232323423357029857">Browser je naišao na neočekivanu grešku<ph name="ERROR_CODE"/>. Ponovo pokrenite browser i probajte ponovo.</translation>
@@ -3027,9 +3027,9 @@ Hajde da vas povežemo!</translation>
 <translation id="4776810543245166572">Nije pronađen nalog za ovu imejl adresu.</translation>
 <translation id="1542836798393843657">Previše pokušaja verifikacije za ovu imejl adresu. Pokušajte ponovo za 24 sata.</translation>
 <translation id="7572012011062736429">Interna greška. Zatvorite dijalog, otkažite verifikaciju i pokušajte ponovo.</translation>
-<translation id="7502408214945538786">Nalog na Crux-u vam omogućava da kreirate i upravljate svojim imejl aliasima.</translation>
-<translation id="237081360011331787">Nalog na Crux-u vam omogućava da kreirate i upravljate svojim imejl aliasima. <ph name="BEGIN_LINK"/>Saznajte više<ph name="END_LINK"/></translation>
-<translation id="4178004989875422946">Nalog na Crux-u omogućiće vam jednostavan pristup uslugama Crux-a.</translation>
+<translation id="7502408214945538786">Nalog na Brave-u vam omogućava da kreirate i upravljate svojim imejl aliasima.</translation>
+<translation id="7325655558272188579">Nalog na Crux-u vam omogućava da kreirate i upravljate svojim imejl aliasima. <ph name="BEGIN_LINK"/>Saznajte više<ph name="END_LINK"/></translation>
+<translation id="6031252770954562595">Nalog na Crux-u omogućiće vam jednostavan pristup uslugama Crux-a.</translation>
 <translation id="4902897635127068510">Da li ste mislili <ph name="SUGGESTION"/>?</translation>
 <translation id="8314772463905284467">Caps Lock je uključen</translation>
 <translation id="7044608453949401443">Razmaci nisu dozvoljeni na početku ili kraju lozinke.</translation>
@@ -3040,12 +3040,12 @@ Hajde da vas povežemo!</translation>
 <translation id="1054874027734589261">Uneli ste previše netačnih kodova. Otkažite verifikaciju i pokušajte ponovo.</translation>
 <translation id="1353061468772282268">Verifikacioni kod je istekao. Otkažite verifikaciju i pokušajte ponovo.</translation>
 <translation id="3353844160742960162">Podešavanje postavki privatnosti</translation>
-<translation id="528205534230423181">Ovaj website nudi postavke privatnosti koje Crux može automatski da podesi za vas. Evo šta preporučujemo:</translation>
+<translation id="4195371214620147881">Ovaj website nudi postavke privatnosti koje Crux može automatski da podesi za vas. Evo šta preporučujemo:</translation>
 <translation id="1063227610401477317">Primeni izmene</translation>
 <translation id="5539769255716491933">Prijavi neuspele korake</translation>
 <translation id="7562163394445060270">Završetak zadatka nije uspeo</translation>
 <translation id="691082536326552372">Prijavi neuspele korake</translation>
-<translation id="2731141092023803480">Pošaljite izveštaj o neuspelim koracima Crux timu. Ovaj izveštaj će sadržati informacije potrebne da rešimo problem. <ph name="LINK_BEFORE"/>Saznajte više.<ph name="LINK_AFTER"/></translation>
+<translation id="1079445513910319751">Pošaljite izveštaj o neuspelim koracima Crux timu. Ovaj izveštaj će sadržati informacije potrebne da rešimo problem. <ph name="LINK_BEFORE"/>Saznajte više.<ph name="LINK_AFTER"/></translation>
 <translation id="6439064699013106117">Trenutni URL</translation>
 <translation id="4739707522207259415">Neuspeli korak(ci)</translation>
 <translation id="1767991048059195456">Pošalji izveštaj</translation>

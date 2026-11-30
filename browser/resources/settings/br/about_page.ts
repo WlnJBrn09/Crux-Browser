@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -30,7 +30,7 @@ const buildBraveVersionLink = (braveVersion: string, build: string) => {
   wrapper.setAttribute('target', '_blank')
   wrapper.setAttribute('rel', 'noopener noreferrer')
   wrapper.setAttribute('href', 'https://brave.com/latest/')
-  wrapper.textContent = `Crux ${braveVersion} ${build}`
+  wrapper.textContent = `Brave ${braveVersion} ${build}`
 
   return wrapper
 }
@@ -79,7 +79,7 @@ const modifyAboutPage = (root: ShadowRoot) => {
   if (updateStatusMessageLink) {
     // <if expr="is_win">
     updateStatusMessageLink.href =
-      'https://support.brave.app/hc/en-us/articles/360042816611-Why-isn-t-Crux-updating-automatically-on-Windows-'
+      'https://support.brave.app/hc/en-us/articles/360042816611-Why-isn-t-Brave-updating-automatically-on-Windows-'
     // </if>
 
     // <if expr="not is_win">

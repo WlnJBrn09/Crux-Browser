@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -86,7 +86,7 @@ std::optional<tabs::TabData> MaybeGetSharedPinnedTabData(
   return std::nullopt;
 }
 
-// Overrides favicon theming for Crux WebUIs and surfaces unloaded-tab status.
+// Overrides favicon theming for Brave WebUIs and surfaces unloaded-tab status.
 // Returning value so thate it can be moved from outer function, instead of
 // copying.
 tabs::TabData MaybeApplyBraveTabDataOverrides(tabs::TabInterface* tab,

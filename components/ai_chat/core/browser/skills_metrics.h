@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -22,21 +22,21 @@ class PrefService;
 namespace ai_chat {
 
 inline constexpr char kSkillsWeeklySessionsHistogramName[] =
-    "Crux.AIChat.SkillsWeeklySessions";
+    "Brave.AIChat.SkillsWeeklySessions";
 inline constexpr char kSkillsEntryPointHistogramName[] =
-    "Crux.AIChat.SkillsEntryPoint";
+    "Brave.AIChat.SkillsEntryPoint";
 inline constexpr char kSkillAvgPromptsHistogramName[] =
-    "Crux.AIChat.SkillAvgPrompts";
+    "Brave.AIChat.SkillAvgPrompts";
 inline constexpr char kPercentChatsWithSkillHistogramName[] =
-    "Crux.AIChat.PercentChatsWithSkill";
+    "Brave.AIChat.PercentChatsWithSkill";
 inline constexpr char kSkillMonthlyPromptsHistogramName[] =
-    "Crux.AIChat.SkillMonthlyPrompts";
+    "Brave.AIChat.SkillMonthlyPrompts";
 inline constexpr char kSessionDurationWithSkillHistogramName[] =
-    "Crux.AIChat.SessionDurationWithSkill";
+    "Brave.AIChat.SessionDurationWithSkill";
 inline constexpr char kSkillsLastEngagementTimeHistogramName[] =
-    "Crux.AIChat.SkillsLastEngagementTime";
-inline constexpr char kSkillsCountHistogramName[] = "Crux.AIChat.SkillsCount";
-inline constexpr char kSkillsUsedHistogramName[] = "Crux.AIChat.SkillsUsed";
+    "Brave.AIChat.SkillsLastEngagementTime";
+inline constexpr char kSkillsCountHistogramName[] = "Brave.AIChat.SkillsCount";
+inline constexpr char kSkillsUsedHistogramName[] = "Brave.AIChat.SkillsUsed";
 
 class SkillsMetrics {
  public:

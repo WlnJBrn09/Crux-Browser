@@ -17,7 +17,7 @@ export const defaultTopSitesData = [
     background: 'rgba(255,255,255,0.8)'
   },
   {
-    name: 'Crux Browser Project',
+    name: 'Brave Software',
     url: 'https://brave.com',
     favicon: BraveFavicon,
     background: 'rgba(255,255,255,0.8)'

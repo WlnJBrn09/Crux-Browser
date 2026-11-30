@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -181,7 +181,7 @@ class AdblockCnameResolveHostClient : public network::mojom::ResolveHostClient {
       const net::ResolveErrorInfo& resolve_error_info,
       const net::AddressList& resolved_addresses,
       const net::HostResolverEndpointResults& alternative_endpoints) override {
-    UMA_HISTOGRAM_TIMES("Crux.ShieldsCNAMEBlocking.TotalResolutionTime",
+    UMA_HISTOGRAM_TIMES("Brave.ShieldsCNAMEBlocking.TotalResolutionTime",
                         elapsed_timer_.Elapsed());
     if (result == net::OK) {
       DCHECK(!resolved_addresses.empty());
@@ -228,7 +228,7 @@ ShouldBlockRequestResult ShouldBlockRequestOnTaskRunner(
       url::Origin::CreateFromNormalizedTuple("https", "youtube.com", 443),
       net::registry_controlled_domains::INCLUDE_PRIVATE_REGISTRIES);
 
-  SCOPED_UMA_HISTOGRAM_TIMER("Crux.Adblock.ShouldBlockRequest");
+  SCOPED_UMA_HISTOGRAM_TIMER("Brave.Adblock.ShouldBlockRequest");
   auto adblock_result = engine_wrapper->ShouldStartRequest(
       url_to_check, brave_shields::ToAdBlockRequestType(input.resource_type),
       input.request_initiator, input.method,

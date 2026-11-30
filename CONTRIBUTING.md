@@ -18,7 +18,7 @@ Table of contents
   - [Triage help](#triage-help)
 
 ## How can you contribute?
-Crux welcomes contributions of all kinds! You can make a huge impact without writing a single line of code
+Brave welcomes contributions of all kinds! You can make a huge impact without writing a single line of code
 
 ### Help triage issues
 One of the easiest ways to help is to [look through our issues tab](https://github.com/brave/brave-browser/issues)
@@ -31,28 +31,28 @@ One of the easiest ways to help is to [look through our issues tab](https://gith
 ### Updating documentation
 Documentation is extremely important. There are lots of areas we can improve:
 * Having more clear or up-to-date instructions in the README for both [`brave-browser`](https://github.com/brave/brave-browser/blob/master/README.md) and [`brave-core`](https://github.com/brave/brave-core/blob/master/README.md).
-* Capturing/updating helpful information [in our wiki](https://github.com/brave/brave-browser/wiki). You'll need to reach out to a Crux team member to request permission - you can do this by creating a new issue or tagging a Crux team member in an existing issue.
+* Capturing/updating helpful information [in our wiki](https://github.com/brave/brave-browser/wiki). You'll need to reach out to a Brave team member to request permission - you can do this by creating a new issue or tagging a Brave team member in an existing issue.
 * Helping to propose a way to bring documentation to other languages. Right now, everything is in English
 * Improving this document :smile:
 
 ### Help with translations and localization efforts :earth_africa::earth_asia::earth_americas:
-All of the user interface text and strings added to Crux are written initially in English (en-US) and then are localized by real people into other languages. Crux supports many languages already. Though, the languages that Crux supports may vary by platform.
+All of the user interface text and strings added to Brave are written initially in English (en-US) and then are localized by real people into other languages. Brave supports many languages already. Though, the languages that Brave supports may vary by platform.
 
-Crux is constantly analyzing their language support to see if new languages are necessary. We pride ourselves on being a global company and want to include as many language communities as we can. Our aim is to make web privacy accessible to everyone regardless of their language. However, it is not possible to support all languages on all platforms.
+Brave is constantly analyzing their language support to see if new languages are necessary. We pride ourselves on being a global company and want to include as many language communities as we can. Our aim is to make web privacy accessible to everyone regardless of their language. However, it is not possible to support all languages on all platforms.
 
-If you find that we are missing your preferred language or you see missing, incomplete, or poor quality translations, please [email us](mailto:localization@crux.browser).
+If you find that we are missing your preferred language or you see missing, incomplete, or poor quality translations, please [email us](mailto:localization@brave.com).
 
-Crux does consider volunteer translators on a case-by-case basis. If you represent a language community or are interested in collaborating with our team for specific projects, then please [reach out](mailto:localization@crux.browser).
+Brave does consider volunteer translators on a case-by-case basis. If you represent a language community or are interested in collaborating with our team for specific projects, then please [reach out](mailto:localization@brave.com).
 
 ### Work on the code
 * The [repo's wiki](https://github.com/brave/brave-browser/wiki) has instructions for cloning the repo and getting setup on your platform of choice
 * Check out the [troubleshooting page](https://github.com/brave/brave-browser/wiki/Troubleshooting) if you get stuck
 * Once you're up and running, find an interesting issue to fix. Check out issues labelled with [good first issue](https://github.com/brave/brave-browser/labels/good%20first%20issue)
-  - other issues may require C++ changes in either the Crux code or in Chromium
+  - other issues may require C++ changes in either the Brave code or in Chromium
 
 ## Getting started
 * Make sure you have a [GitHub account](https://github.com/join).
-* Submit a [ticket](https://github.com/brave/brave-browser/issues) for your issue if one does not already exist. Please include the Crux version, operating system, and steps to reproduce the issue.
+* Submit a [ticket](https://github.com/brave/brave-browser/issues) for your issue if one does not already exist. Please include the Brave version, operating system, and steps to reproduce the issue.
 * Fork the repository on GitHub.
 * For changes to JavaScript files, we recommend installing a [Standard](http://standardjs.com/) plugin for your preferred text editor in order to ensure code style consistency.
 * For C++ changes, you can consider setting up [clang-format](https://chromium.googlesource.com/chromium/src/+/master/docs/sublime_ide.md#Format-Selection-with-Clang_Format-Chromium-only) for your editor.
@@ -117,10 +117,10 @@ AI tools (e.g., Copilot, Claude, ChatGPT) may be used to assist with contributio
 
 * You must understand the changes you are proposing — not just relay AI output
 * All changes must be manually built, tested, and verified by you on the relevant platform(s) before submitting a PR, exactly as any other contribution
-* Do not add AI-generated bot reviews (e.g., Copilot reviewer) to your PRs — code reviews are done by Crux maintainers
+* Do not add AI-generated bot reviews (e.g., Copilot reviewer) to your PRs — code reviews are done by Brave maintainers
 * Be transparent about AI involvement when it played a significant role in identifying the issue or generating the fix
 
-Using AI does not change the expectations for quality, testing, or PR volume. AI makes it easy to generate many changes quickly, but the review burden still falls on Crux's team. Contributors are expected to be thoughtful about what they submit and to not externalize work onto maintainers.
+Using AI does not change the expectations for quality, testing, or PR volume. AI makes it easy to generate many changes quickly, but the review burden still falls on Brave's team. Contributors are expected to be thoughtful about what they submit and to not externalize work onto maintainers.
 
 #### Considerations before submitting a pull request
 Some helpful things to consider before submitting your work
@@ -138,7 +138,7 @@ Some helpful things to consider before submitting your work
 * evidence of manual testing (platforms tested, steps taken, screenshots or logs)
 * for design-related changes, it is helpful to include screenshots
 
-Once you submit a pull request, you should tag reviewers and add labels if needed. If you do not have the necessary GitHub permissions to do so, a Crux member will take care of this for you.
+Once you submit a pull request, you should tag reviewers and add labels if needed. If you do not have the necessary GitHub permissions to do so, a Brave member will take care of this for you.
 
 #### Employees should
 * Ensure the owner is tagged using the `Assignees` field
@@ -163,7 +163,7 @@ Once you submit a pull request, you should tag reviewers and add labels if neede
 * Improving steps to reproduce is helpful.
 * Testing and adding a comment with "Could not reproduce" if an issue seems obscure is helpful.
 * Testing open pull requests.
-* You can be granted write permission if you've helped a lot with triage by pinging @bbondy, @bsclifton, @kjozwiak, or another Crux team member.
-* Helping make sure issues have a clear and understandable name (ex: not something like "Crux is broken").
+* You can be granted write permission if you've helped a lot with triage by pinging @bbondy, @bsclifton, @kjozwiak, or another Brave team member.
+* Helping make sure issues have a clear and understandable name (ex: not something like "Brave is broken").
 * The first comment in an issue ideally would have a clear description of the issue and describe the impact to users. Asking folks for screenshots, steps to reproduce, and more information is highly recommended so that the issue is as clear as possible.
 * If the issue is a duplicate, please let the issue creator know in a polite way how they can follow and track progress of the parent issue (including an ETA if it's marked with a milestone).

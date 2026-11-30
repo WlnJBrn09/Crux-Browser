@@ -1,4 +1,4 @@
-// Copyright (c) 2019 The Crux Authors. All rights reserved.
+// Copyright (c) 2019 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -245,7 +245,7 @@ void BraveProfileManager::DoFinalInitForServices(Profile* profile,
   MigrateHttpsUpgradeSettings(profile);
 
   ProfileManager::DoFinalInitForServices(profile, go_off_the_record);
-  // Mirror the upstream guard so Crux services aren't created for profiles
+  // Mirror the upstream guard so Brave services aren't created for profiles
   // that have keyed services disabled (System Profile).
   if (!do_final_services_init_ ||
       AreKeyedServicesDisabledForProfileByDefault(profile)) {

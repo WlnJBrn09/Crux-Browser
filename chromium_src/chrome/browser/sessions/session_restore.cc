@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -23,7 +23,7 @@
 // cleanup, in which case the tab should not be restored.
 // Implemented in
 // browser/ephemeral_storage/ephemeral_storage_session_restore_helpers.cc so
-// that the upstream sessions target does not depend on Crux ephemeral storage.
+// that the upstream sessions target does not depend on Brave ephemeral storage.
 bool BraveIsScheduledForCleanup(const GURL& url, Profile* profile);
 
 namespace {

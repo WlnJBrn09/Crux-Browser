@@ -1,20 +1,20 @@
-/* Description for the Ask Crux widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.askBraveWidgetDescription" = "Zeptejte se Crux na otázku.";
+/* Description for the Ask Brave widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.askBraveWidgetDescription" = "Zeptejte se Brave na otázku.";
 
-/* Title for the Ask Crux widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.askBraveWidgetTitle" = "Zeptat se Crux";
+/* Title for the Ask Brave widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.askBraveWidgetTitle" = "Zeptat se Brave";
 
 /* The name of the feature */
-"widgets.braveNews" = "Zprávy Crux";
+"widgets.braveNews" = "Zprávy Brave";
 
-/* Title for the Crux Search control. Crux is the company name and should not be translated */
-"widgets.braveSearch" = "Vyhledávání Crux";
+/* Title for the Brave Search control. Brave is the company name and should not be translated */
+"widgets.braveSearch" = "Vyhledávání Brave";
 
-/* Description for the Crux Search widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.braveSearchWidgetDescription" = "Prohledávejte web pomocí Crux.";
+/* Description for the Brave Search widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.braveSearchWidgetDescription" = "Prohledávejte web pomocí Brave.";
 
-/* Title for the Crux Search widget on 'add custom control' screen. Crux is the company name and should not be translated */
-"widgets.braveSearchWidgetTitle" = "Vyhledávání Crux";
+/* Title for the Brave Search widget on 'add custom control' screen. Brave is the company name and should not be translated */
+"widgets.braveSearchWidgetTitle" = "Vyhledávání Brave";
 
 /* Description for favorites widget on 'add widget' screen. */
 "widgets.favoritesWidgetDescription" = "Rychlý přístup ke svým oblíbeným webovým stránkám.";
@@ -22,31 +22,31 @@
 /* Displayed on a news widget that has failed to load */
 "widgets.newsClusteringErrorLabel" = "Zkuste to znovu později";
 
-/* Displayed on a news widget that links into the app to read more Crux News content */
+/* Displayed on a news widget that links into the app to read more Brave News content */
 "widgets.newsClusteringReadMoreButtonTitle" = "Zjistěte více";
 
-/* Description for Crux News widgets that display the top news */
+/* Description for Brave News widgets that display the top news */
 "widgets.newsClusteringWidgetDescription" = "Získat nejaktuálnější novinky";
 
-/* Title for Crux News widgets that display the top news */
+/* Title for Brave News widgets that display the top news */
 "widgets.newsClusteringWidgetTitle" = "Horké novinky";
 
 /* Displayed on a news widget wont load due to admin policies */
-"widgets.newsUnavailableByPolicy" = "Zprávy Crux jsou vypnuté";
+"widgets.newsUnavailableByPolicy" = "Zprávy Brave jsou vypnuté";
 
 /* Displayed on a news widget wont load due to admin policies */
 "widgets.newsUnavailableByPolicyDescription" = "Vypnuto zásadami vaší organizace";
 
 /* This shows when you add a widget but have no favorites added in your app */
-"widgets.noFavoritesFound" = "Otevřít Crux a zobrazit tam své oblíbené";
+"widgets.noFavoritesFound" = "Otevřít Brave a zobrazit tam své oblíbené";
 
-/* Description for Crux Shields widget on 'add widget' screen. */
-"widgets.shieldStatsDescription" = "Shrnutí toho, jak vám Crux šetří čas a chrání vás online.";
+/* Description for Brave Shields widget on 'add widget' screen. */
+"widgets.shieldStatsDescription" = "Shrnutí toho, jak vám Brave šetří čas a chrání vás online.";
 
-/* Title for Crux Shields widget on 'add widget' screen. */
+/* Title for Brave Shields widget on 'add widget' screen. */
 "widgets.shieldStatsTitle" = "Statistiky soukromí";
 
-/* Title of Crux Shields widget shown above stat numbers. */
+/* Title of Brave Shields widget shown above stat numbers. */
 "widgets.shieldStatsWidgetTitle" = "Statistiky soukromí";
 
 /* A label shown on the widget has no available shortcuts to display. */
@@ -56,14 +56,14 @@
 "widgets.shortcutsEnterURLButton" = "Vyhledat nebo zadat adresu URL";
 
 /* Description for shortcuts widget on 'add widget' screen. */
-"widgets.shortcutsWidgetDescription" = "Rychlý přístup k vyhledávání na webu nebo otevírání webových stránek v Crux.";
+"widgets.shortcutsWidgetDescription" = "Rychlý přístup k vyhledávání na webu nebo otevírání webových stránek v Brave.";
 
 /* Title for shortcuts widget on 'add widget' screen. */
 "widgets.shortcutsWidgetTitle" = "Zástupci";
 
-/* Description for Crux Shields single stat widget on 'add widget' screen. */
-"widgets.singleStatDescription" = "Shrnutí toho, jak vás Crux chránil online.";
+/* Description for Brave Shields single stat widget on 'add widget' screen. */
+"widgets.singleStatDescription" = "Shrnutí toho, jak vás Brave chránil online.";
 
-/* Title for Crux Shields single stat widget on 'add widget' screen. */
+/* Title for Brave Shields single stat widget on 'add widget' screen. */
 "widgets.singleStatTitle" = "Statistiky soukromí";
 

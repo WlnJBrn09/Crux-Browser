@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -121,18 +121,18 @@ class BraveCaptchaPageLoadMetricsObserver
  private:
   ObservePolicy OnPrerenderStart(content::NavigationHandle*,
                                  const GURL&) override {
-    // Crux disables prerender. If this runs, captcha metrics need a real
+    // Brave disables prerender. If this runs, captcha metrics need a real
     // prerender policy instead of ignoring the page.
-    DCHECK(false) << "OnPrerenderStart called; prerender is disabled in Crux.";
+    DCHECK(false) << "OnPrerenderStart called; prerender is disabled in Brave.";
     return STOP_OBSERVING;
   }
 
   ObservePolicy OnFencedFramesStart(content::NavigationHandle*,
                                     const GURL&) override {
-    // Crux disables fenced frames. If this runs, captcha metrics need a real
+    // Brave disables fenced frames. If this runs, captcha metrics need a real
     // fenced-frame policy instead of ignoring the page.
     DCHECK(false)
-        << "OnFencedFramesStart called; fenced frames are disabled in Crux.";
+        << "OnFencedFramesStart called; fenced frames are disabled in Brave.";
     return STOP_OBSERVING;
   }
 
@@ -316,7 +316,7 @@ void CaptchaMetrics::EnsureDefaultCaptchaProviders() {
   if (!manager->empty()) {
     return;
   }
-  // List taken from Chromium's Captcha Providers component. Crux blocks that
+  // List taken from Chromium's Captcha Providers component. Brave blocks that
   // CRX, so load the same URL patterns locally.
   //
   // Note, we differ from the upstream by not intercepting the bframe for

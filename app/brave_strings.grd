@@ -276,8 +276,8 @@ If you update this file, be sure also to update google_chrome_strings.grd. -->
       </if>
 
       <!--
-        Even though Crux for Testing is a separate brand, there is
-        no separate file for it. Instead, we use the same file as Crux, with
+        Even though Brave for Testing is a separate brand, there is
+        no separate file for it. Instead, we use the same file as Brave, with
         a few select overrides for the most prominent end-user strings.
 
         Rationale: https://goo.gle/chrome-for-testing#bookmark=id.n1rat320av91
@@ -523,7 +523,7 @@ New bookmarks can’t be saved in your account until you delete some. If you sig
         </then>
         <else>
           <message name="IDS_ABOUT_VERSION_COMPANY_NAME" desc="Company name on the about pages">
-            Crux Browser Project
+            Brave Software Inc
           </message>
           <message name="IDS_ABOUT_VERSION_COPYRIGHT" desc="Copyright information on the about pages">
             Copyright © <ph name="YEAR">{0,date,y}<ex>2016</ex></ph> The Crux Authors. All rights reserved.
@@ -1006,7 +1006,7 @@ Crux is unable to recover your settings.
         </message>
       </if>
 
-      <!-- Crux API keys info bar -->
+      <!-- Brave API keys info bar -->
       <message name="IDS_MISSING_GOOGLE_API_KEYS" desc="Message shown when Crux API keys are missing. This message is followed by a 'Learn more' link.">
         Crux API keys are missing. Some functionality of Crux will be disabled.
       </message>
@@ -1044,7 +1044,7 @@ Crux is unable to recover your settings.
           }
         </message>
         <message name="IDS_EXTENSIONS_MV2_DEPRECATION_PANEL_REMOVE_BUTTON_ACC_LABEL" desc="The (accessible) label for the button to remove an extension.">
-          Remove <ph name="EXTENSION_NAME">$1<ex>Crux Translate</ex></ph> from Crux
+          Remove <ph name="EXTENSION_NAME">$1<ex>Brave Translate</ex></ph> from Crux
         </message>
         <message name="IDS_EXTENSIONS_MENU_ZERO_STATE_DESC" desc="Description in the Extensions Menu when there are no extensions installed." formatter_data="android_java">
           Extensions are add-ons that let you customize Crux. From staying organized, to simplifying everyday tasks, extensions help you make Crux your own.
@@ -1119,7 +1119,7 @@ Crux is unable to recover your settings.
         More options
       </message>
 
-      <!-- Main Crux menu -->
+      <!-- Main Brave menu -->
       <message name="IDS_APPMENU_TOOLTIP" desc="The tooltip to show for the browser menu">
         Customize and control Crux
       </message>
@@ -1208,7 +1208,7 @@ Crux is unable to recover your settings.
         P&amp;assword Manager
       </message>
 
-      <!-- Crux sign-in page -->
+      <!-- Brave sign-in page -->
       <message name="IDS_CHROME_SIGNIN_TITLE" desc="Title on the about:chrome-signin page" translateable="false">
         Crux
       </message>
@@ -1291,7 +1291,7 @@ Crux is unable to recover your settings.
        To continue, sign in to Crux as <ph name="EMAIL">$1<ex>user@example.com</ex></ph>. This makes sure that you've got your organization's policies.
       </message>
 
-      <!-- Extension requests sign in to Crux through chrome.identity API -->
+      <!-- Extension requests sign in to Brave through chrome.identity API -->
       <if expr="enable_extensions">
         <message name="IDS_EXTENSION_ASKS_IDENTITY_WHILE_SIGNED_IN_WEB_ONLY_TITLE" desc="This string is the heading of a dialog intended to inform the user that one of their installed extensions wants them to sign in to Crux to be able to use their Crux sync chain.">
           The extension "<ph name="EXTENSION_NAME">$1<ex>Screencast</ex></ph>" wants you to sign in to Crux
@@ -1350,7 +1350,7 @@ Crux is unable to recover your settings.
         </message>
       </if>
 
-      <!-- Customize Crux Auto Promo Strings -->
+      <!-- Customize Brave Auto Promo Strings -->
       <message name="IDS_IPH_CUSTOMIZE_CHROME_AUTO_OPEN_BODY" desc="The description of the IPH to auto open Customize Crux">
         Customize Crux to give it a new look
       </message>
@@ -2098,61 +2098,61 @@ Crux is unable to recover your settings.
         <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH" desc="The body text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Contextual Tasks.">
           You can reopen Contextual Tasks to ask questions while you browse
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SIDE_PANEL" desc="The body text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Crux Search side panel.">
+        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SIDE_PANEL" desc="The body text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Brave Search side panel.">
           You can reopen Search side panel to ask questions while you browse
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_IN_SIDE_PANEL" desc="The body text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Crux Search in side panel.">
+        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_IN_SIDE_PANEL" desc="The body text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Brave Search in side panel.">
           You can reopen Search in side panel to ask questions while you browse
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_IN_CHROME" desc="The body text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Crux Search in Crux.">
+        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_IN_CHROME" desc="The body text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Brave Search in Crux.">
           You can reopen Search in Crux to ask questions while you browse
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_PANEL" desc="The body text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Crux Search panel.">
+        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_PANEL" desc="The body text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Brave Search panel.">
           You can reopen Search panel to ask questions while you browse
         </message>
         <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER" desc="The screen reader text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Contextual Tasks." is_accessibility_with_no_ui="true">
           From the "Contextual Tasks" button on the toolbar, you can reopen Contextual Tasks to ask questions while you browse
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_SIDE_PANEL" desc="The screen reader text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Crux Search side panel." is_accessibility_with_no_ui="true">
+        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_SIDE_PANEL" desc="The screen reader text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Brave Search side panel." is_accessibility_with_no_ui="true">
           From the "Search side panel" button on the toolbar, you can reopen Search side panel to ask questions while you browse
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_IN_SIDE_PANEL" desc="The screen reader text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Crux Search in side panel." is_accessibility_with_no_ui="true">
+        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_IN_SIDE_PANEL" desc="The screen reader text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Brave Search in side panel." is_accessibility_with_no_ui="true">
           From the "Search in side panel" button on the toolbar, you can reopen Search in side panel to ask questions while you browse
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_IN_CHROME" desc="The screen reader text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Crux Search in Crux." is_accessibility_with_no_ui="true">
+        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_IN_CHROME" desc="The screen reader text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Brave Search in Crux." is_accessibility_with_no_ui="true">
           From the "Search in Crux" button on the toolbar, you can reopen Search in Crux to ask questions while you browse
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_PANEL" desc="The screen reader text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Crux Search panel." is_accessibility_with_no_ui="true">
+        <message name="IDS_CONTEXTUAL_TASKS_EPHEMERAL_TOOLBAR_BUTTON_IPH_SCREENREADER_PANEL" desc="The screen reader text of the IPH describing that the Contextual Tasks ephemeral toolbar button can be used to reopen Brave Search panel." is_accessibility_with_no_ui="true">
           From the "Search panel" button on the toolbar, you can reopen Search panel to ask questions while you browse
         </message>
         <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH" desc="The body text of the one-time toast IPH informing users who previously pinned the Contextual Tasks shortcut that its toolbar icon has been updated.">
           New icon, same shortcut: Click to ask questions as you browse with Contextual Tasks.
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SIDE_PANEL" desc="The body text of the one-time toast IPH informing users who previously pinned the Crux Search side panel shortcut that its toolbar icon has been updated.">
+        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SIDE_PANEL" desc="The body text of the one-time toast IPH informing users who previously pinned the Brave Search side panel shortcut that its toolbar icon has been updated.">
           New icon, same shortcut: Click to ask questions as you browse with Search side panel.
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_IN_SIDE_PANEL" desc="The body text of the one-time toast IPH informing users who previously pinned the Crux Search in side panel shortcut that its toolbar icon has been updated.">
+        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_IN_SIDE_PANEL" desc="The body text of the one-time toast IPH informing users who previously pinned the Brave Search in side panel shortcut that its toolbar icon has been updated.">
           New icon, same shortcut: Click to ask questions as you browse with Search in side panel.
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_IN_CHROME" desc="The body text of the one-time toast IPH informing users who previously pinned the Crux Search in Crux shortcut that its toolbar icon has been updated.">
+        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_IN_CHROME" desc="The body text of the one-time toast IPH informing users who previously pinned the Brave Search in Crux shortcut that its toolbar icon has been updated.">
           New icon, same shortcut: Click to ask questions as you browse with Search in Crux.
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_PANEL" desc="The body text of the one-time toast IPH informing users who previously pinned the Crux Search panel shortcut that its toolbar icon has been updated.">
+        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_PANEL" desc="The body text of the one-time toast IPH informing users who previously pinned the Brave Search panel shortcut that its toolbar icon has been updated.">
           New icon, same shortcut: Click to ask questions as you browse with Search panel.
         </message>
         <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER" desc="The screen reader text of the one-time toast IPH informing users who previously pinned the Contextual Tasks shortcut that its toolbar icon has been updated." is_accessibility_with_no_ui="true">
           The "Contextual Tasks" button on the toolbar has a new icon. Click it to ask questions as you browse with Contextual Tasks.
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_SIDE_PANEL" desc="The screen reader text of the one-time toast IPH informing users who previously pinned the Crux Search side panel shortcut that its toolbar icon has been updated." is_accessibility_with_no_ui="true">
+        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_SIDE_PANEL" desc="The screen reader text of the one-time toast IPH informing users who previously pinned the Brave Search side panel shortcut that its toolbar icon has been updated." is_accessibility_with_no_ui="true">
           The "Search side panel" button on the toolbar has a new icon. Click it to ask questions as you browse with Search side panel.
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_IN_SIDE_PANEL" desc="The screen reader text of the one-time toast IPH informing users who previously pinned the Crux Search in side panel shortcut that its toolbar icon has been updated." is_accessibility_with_no_ui="true">
+        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_IN_SIDE_PANEL" desc="The screen reader text of the one-time toast IPH informing users who previously pinned the Brave Search in side panel shortcut that its toolbar icon has been updated." is_accessibility_with_no_ui="true">
           The "Search in side panel" button on the toolbar has a new icon. Click it to ask questions as you browse with Search in side panel.
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_IN_CHROME" desc="The screen reader text of the one-time toast IPH informing users who previously pinned the Crux Search in Crux shortcut that its toolbar icon has been updated." is_accessibility_with_no_ui="true">
+        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_IN_CHROME" desc="The screen reader text of the one-time toast IPH informing users who previously pinned the Brave Search in Crux shortcut that its toolbar icon has been updated." is_accessibility_with_no_ui="true">
           The "Search in Crux" button on the toolbar has a new icon. Click it to ask questions as you browse with Search in Crux.
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_PANEL" desc="The screen reader text of the one-time toast IPH informing users who previously pinned the Crux Search panel shortcut that its toolbar icon has been updated." is_accessibility_with_no_ui="true">
+        <message name="IDS_CONTEXTUAL_TASKS_PINNED_ICON_CHANGED_IPH_SCREENREADER_PANEL" desc="The screen reader text of the one-time toast IPH informing users who previously pinned the Brave Search panel shortcut that its toolbar icon has been updated." is_accessibility_with_no_ui="true">
           The "Search panel" button on the toolbar has a new icon. Click it to ask questions as you browse with Search panel.
         </message>
         <message name="IDS_TUTORIAL_CONTEXTUAL_TASKS_STEP1" desc="The body text of the first step of the Contextual Tasks tutorial.">
@@ -2179,7 +2179,7 @@ Crux is unable to recover your settings.
         <message name="IDS_TUTORIAL_CONTEXTUAL_TASKS_SUCCESS" desc="The body text of the tutorial completion bubble shown after the Contextual Tasks shortcut is pinned to the toolbar.">
           Search in Crux pinned to toolbar!
         </message>
-        <message name="IDS_CONTEXTUAL_TASKS_OPEN_GOOGLE_SEARCH_IN_CHROME" desc="Label for an action that opens Crux Search in Crux (the Contextual Tasks side panel).">
+        <message name="IDS_CONTEXTUAL_TASKS_OPEN_GOOGLE_SEARCH_IN_CHROME" desc="Label for an action that opens Brave Search in Crux (the Contextual Tasks side panel).">
           Open Search in Crux
         </message>
         <!-- Overlay WebUI Strings -->
@@ -2585,7 +2585,7 @@ Crux is unable to recover your settings.
           </message>
         </if>
       </if>
-      <!-- Crux launch blocking dialog. -->
+      <!-- Brave launch blocking dialog. -->
       <if expr="not is_android and not is_chromeos">
          <message name="IDS_ENTERPRISE_STARTUP_CLOUD_POLICY_ENROLLMENT_TOOLTIP" desc="The information message of Crux launch blocking dialog for machine level user cloud policy enrollment.">
           Launching Crux...
@@ -2659,7 +2659,7 @@ Crux is unable to recover your settings.
         </message>
       </if>
 
-      <!-- Crux parent extension/app install blocking dialog. -->
+      <!-- Brave parent extension/app install blocking dialog. -->
       <if expr="enable_extensions_core">
         <message name="IDS_EXTENSION_PERMISSIONS_BLOCKED_BY_PARENT_PROMPT_MESSAGE" desc="Text for the dialog indicating that a parent has blocked extensions and apps.">
          Your parent has turned off "Permissions for sites, apps and extensions" for Crux
@@ -3239,7 +3239,7 @@ Crux is unable to recover your settings.
         </message>
       </if>
 
-      <!-- GEiC (Gemini Enterprise in Crux) settings -->
+      <!-- GEiC (Gemini Enterprise in Brave) settings -->
       <message name="IDS_SETTINGS_GEIC_SECTION_TITLE" desc="Text of the Gemini Enterprise section header on the AI settings page. Also used as the label of the row button leading to the Gemini Enterprise subpage, and as the title of that subpage.">
         Gemini Enterprise in Crux
       </message>

@@ -32,7 +32,7 @@
 "AGMpus" = "捷徑組態";
 
 /* (No Comment) */
-"bUHTuL" = "詢問 Crux";
+"bUHTuL" = "詢問 Brave";
 
 /* (No Comment) */
 "bUXzTx" = "統計資料種類";
@@ -47,16 +47,16 @@
 "e13lS3-0W40Cl" = "您要的是「新分頁」，對嗎？";
 
 /* (No Comment) */
-"e13lS3-bUHTuL" = "您要的是「詢問 Crux」，對嗎？";
+"e13lS3-bUHTuL" = "您要的是「詢問 Brave」，對嗎？";
 
 /* (No Comment) */
 "e13lS3-crhbMy" = "您要的是「書籤」，對嗎？";
 
 /* (No Comment) */
-"e13lS3-FGO5qW" = "您要的是「Crux 播放清單」，對嗎？";
+"e13lS3-FGO5qW" = "您要的是「Brave 播放清單」，對嗎？";
 
 /* (No Comment) */
-"e13lS3-jXiFQY" = "您要的是「Crux 錢包」，對嗎？";
+"e13lS3-jXiFQY" = "您要的是「Brave 錢包」，對嗎？";
 
 /* (No Comment) */
 "e13lS3-nthxSL" = "您要的是「下載」，對嗎？";
@@ -77,7 +77,7 @@
 "e13lS3-vs094F" = "您要的是「新隱私分頁」，對嗎？";
 
 /* (No Comment) */
-"e13lS3-XCyA8c" = "您要的是「Crux 新聞」，對嗎？";
+"e13lS3-XCyA8c" = "您要的是「Brave 新聞」，對嗎？";
 
 /* (No Comment) */
 "e13lS3-Y7TWy8" = "您要的是「搜尋」，對嗎？";
@@ -89,16 +89,16 @@
 "EvESs0-0W40Cl" = "您要的是「新分頁」，對嗎？";
 
 /* (No Comment) */
-"EvESs0-bUHTuL" = "您要的是「詢問 Crux」，對嗎？";
+"EvESs0-bUHTuL" = "您要的是「詢問 Brave」，對嗎？";
 
 /* (No Comment) */
 "EvESs0-crhbMy" = "您要的是「書籤」，對嗎？";
 
 /* (No Comment) */
-"EvESs0-FGO5qW" = "您要的是「Crux 播放清單」，對嗎？";
+"EvESs0-FGO5qW" = "您要的是「Brave 播放清單」，對嗎？";
 
 /* (No Comment) */
-"EvESs0-jXiFQY" = "您要的是「Crux 錢包」，對嗎？";
+"EvESs0-jXiFQY" = "您要的是「Brave 錢包」，對嗎？";
 
 /* (No Comment) */
 "EvESs0-nthxSL" = "您要的是「下載」，對嗎？";
@@ -119,13 +119,13 @@
 "EvESs0-vs094F" = "您要的是「新隱私分頁」，對嗎？";
 
 /* (No Comment) */
-"EvESs0-XCyA8c" = "您要的是「Crux 新聞」，對嗎？";
+"EvESs0-XCyA8c" = "您要的是「Brave 新聞」，對嗎？";
 
 /* (No Comment) */
 "EvESs0-Y7TWy8" = "您要的是「搜尋」，對嗎？";
 
 /* (No Comment) */
-"FGO5qW" = "Crux 播放清單";
+"FGO5qW" = "Brave 播放清單";
 
 /* (No Comment) */
 "gpCwrM" = "統計資料組態";
@@ -140,22 +140,22 @@
 "joEZJM" = "#2";
 
 /* (No Comment) */
-"jXiFQY" = "Crux 錢包";
+"jXiFQY" = "Brave 錢包";
 
 /* (No Comment) */
 "L1fziM-0W40Cl" = "有 ${count} 個選項符合「新分頁」。";
 
 /* (No Comment) */
-"L1fziM-bUHTuL" = "有 ${count} 個選項符合「詢問 Crux」。";
+"L1fziM-bUHTuL" = "有 ${count} 個選項符合「詢問 Brave」。";
 
 /* (No Comment) */
 "L1fziM-crhbMy" = "有 ${count} 個選項符合「書籤」。";
 
 /* (No Comment) */
-"L1fziM-FGO5qW" = "有 ${count} 個選項符合「Crux 播放清單」。";
+"L1fziM-FGO5qW" = "有 ${count} 個選項符合「Brave 播放清單」。";
 
 /* (No Comment) */
-"L1fziM-jXiFQY" = "有 ${count} 個選項符合「Crux 錢包」。";
+"L1fziM-jXiFQY" = "有 ${count} 個選項符合「Brave 錢包」。";
 
 /* (No Comment) */
 "L1fziM-nthxSL" = "有 ${count} 個選項符合「下載」。";
@@ -176,7 +176,7 @@
 "L1fziM-vs094F" = "有 ${count} 個選項符合「新隱私分頁」。";
 
 /* (No Comment) */
-"L1fziM-XCyA8c" = "有 ${count} 個符合「Crux 新聞」的選項。";
+"L1fziM-XCyA8c" = "有 ${count} 個符合「Brave 新聞」的選項。";
 
 /* (No Comment) */
 "L1fziM-Y7TWy8" = "有 ${count} 個選項符合「搜尋」。";
@@ -197,16 +197,16 @@
 "r2EI05-0W40Cl" = "您要的是「新分頁」，對嗎？";
 
 /* (No Comment) */
-"r2EI05-bUHTuL" = "您要的是「詢問 Crux」，對嗎？";
+"r2EI05-bUHTuL" = "您要的是「詢問 Brave」，對嗎？";
 
 /* (No Comment) */
 "r2EI05-crhbMy" = "您要的是「書籤」，對嗎？";
 
 /* (No Comment) */
-"r2EI05-FGO5qW" = "您要的是「Crux 播放清單」，對嗎？";
+"r2EI05-FGO5qW" = "您要的是「Brave 播放清單」，對嗎？";
 
 /* (No Comment) */
-"r2EI05-jXiFQY" = "您要的是「Crux 錢包」，對嗎？";
+"r2EI05-jXiFQY" = "您要的是「Brave 錢包」，對嗎？";
 
 /* (No Comment) */
 "r2EI05-nthxSL" = "您要的是「下載」，對嗎？";
@@ -227,7 +227,7 @@
 "r2EI05-vs094F" = "您要的是「新隱私分頁」，對嗎？";
 
 /* (No Comment) */
-"r2EI05-XCyA8c" = "您要的是「Crux 新聞」，對嗎？";
+"r2EI05-XCyA8c" = "您要的是「Brave 新聞」，對嗎？";
 
 /* (No Comment) */
 "r2EI05-Y7TWy8" = "您要的是「搜尋」，對嗎？";
@@ -245,16 +245,16 @@
 "tNCrcE-0W40Cl" = "有 ${count} 個選項符合「新分頁」。";
 
 /* (No Comment) */
-"tNCrcE-bUHTuL" = "有 ${count} 個選項符合「詢問 Crux」。";
+"tNCrcE-bUHTuL" = "有 ${count} 個選項符合「詢問 Brave」。";
 
 /* (No Comment) */
 "tNCrcE-crhbMy" = "有 ${count} 個選項符合「書籤」。";
 
 /* (No Comment) */
-"tNCrcE-FGO5qW" = "有 ${count} 個選項符合「Crux 播放清單」。";
+"tNCrcE-FGO5qW" = "有 ${count} 個選項符合「Brave 播放清單」。";
 
 /* (No Comment) */
-"tNCrcE-jXiFQY" = "有 ${count} 個選項符合「Crux 錢包」。";
+"tNCrcE-jXiFQY" = "有 ${count} 個選項符合「Brave 錢包」。";
 
 /* (No Comment) */
 "tNCrcE-nthxSL" = "有 ${count} 個選項符合「下載」。";
@@ -275,7 +275,7 @@
 "tNCrcE-vs094F" = "有 ${count} 個選項符合「新隱私分頁」。";
 
 /* (No Comment) */
-"tNCrcE-XCyA8c" = "有 ${count} 個符合「Crux 新聞」的選項。";
+"tNCrcE-XCyA8c" = "有 ${count} 個符合「Brave 新聞」的選項。";
 
 /* (No Comment) */
 "tNCrcE-Y7TWy8" = "有 ${count} 個選項符合「搜尋」。";
@@ -287,16 +287,16 @@
 "TxuMja-0W40Cl" = "有 ${count} 個選項符合「新分頁」。";
 
 /* (No Comment) */
-"TxuMja-bUHTuL" = "有 ${count} 個選項符合「詢問 Crux」。";
+"TxuMja-bUHTuL" = "有 ${count} 個選項符合「詢問 Brave」。";
 
 /* (No Comment) */
 "TxuMja-crhbMy" = "有 ${count} 個選項符合「書籤」。";
 
 /* (No Comment) */
-"TxuMja-FGO5qW" = "有 ${count} 個選項符合「Crux 播放清單」。";
+"TxuMja-FGO5qW" = "有 ${count} 個選項符合「Brave 播放清單」。";
 
 /* (No Comment) */
-"TxuMja-jXiFQY" = "有 ${count} 個選項符合「Crux 錢包」。";
+"TxuMja-jXiFQY" = "有 ${count} 個選項符合「Brave 錢包」。";
 
 /* (No Comment) */
 "TxuMja-nthxSL" = "有 ${count} 個選項符合「下載」。";
@@ -317,7 +317,7 @@
 "TxuMja-vs094F" = "有 ${count} 個選項符合「新隱私分頁」。";
 
 /* (No Comment) */
-"TxuMja-XCyA8c" = "有 ${count} 個符合「Crux 新聞」的選項。";
+"TxuMja-XCyA8c" = "有 ${count} 個符合「Brave 新聞」的選項。";
 
 /* (No Comment) */
 "TxuMja-Y7TWy8" = "有 ${count} 個選項符合「搜尋」。";
@@ -344,7 +344,7 @@
 "xcI3h9" = "已封鎖廣告";
 
 /* (No Comment) */
-"XCyA8c" = "Crux News";
+"XCyA8c" = "Brave News";
 
 /* (No Comment) */
 "XkwBGY" = "螢幕鎖定捷徑組態";
@@ -356,16 +356,16 @@
 "YQiQuz-0W40Cl" = "您要的是「新分頁」，對嗎？";
 
 /* (No Comment) */
-"YQiQuz-bUHTuL" = "您要的是「詢問 Crux」，對嗎？";
+"YQiQuz-bUHTuL" = "您要的是「詢問 Brave」，對嗎？";
 
 /* (No Comment) */
 "YQiQuz-crhbMy" = "您要的是「書籤」，對嗎？";
 
 /* (No Comment) */
-"YQiQuz-FGO5qW" = "您要的是「Crux 播放清單」，對嗎？";
+"YQiQuz-FGO5qW" = "您要的是「Brave 播放清單」，對嗎？";
 
 /* (No Comment) */
-"YQiQuz-jXiFQY" = "您要的是「Crux 錢包」，對嗎？";
+"YQiQuz-jXiFQY" = "您要的是「Brave 錢包」，對嗎？";
 
 /* (No Comment) */
 "YQiQuz-nthxSL" = "您要的是「下載」，對嗎？";
@@ -386,7 +386,7 @@
 "YQiQuz-vs094F" = "您要的是「新隱私分頁」，對嗎？";
 
 /* (No Comment) */
-"YQiQuz-XCyA8c" = "您要的是「Crux 新聞」，對嗎？";
+"YQiQuz-XCyA8c" = "您要的是「Brave 新聞」，對嗎？";
 
 /* (No Comment) */
 "YQiQuz-Y7TWy8" = "您要的是「搜尋」，對嗎？";
@@ -395,16 +395,16 @@
 "z517nu-0W40Cl" = "有 ${count} 個選項符合「新分頁」。";
 
 /* (No Comment) */
-"z517nu-bUHTuL" = "有 ${count} 個選項符合「詢問 Crux」。";
+"z517nu-bUHTuL" = "有 ${count} 個選項符合「詢問 Brave」。";
 
 /* (No Comment) */
 "z517nu-crhbMy" = "有 ${count} 個選項符合「書籤」。";
 
 /* (No Comment) */
-"z517nu-FGO5qW" = "有 ${count} 個選項符合「Crux 播放清單」。";
+"z517nu-FGO5qW" = "有 ${count} 個選項符合「Brave 播放清單」。";
 
 /* (No Comment) */
-"z517nu-jXiFQY" = "有 ${count} 個選項符合「Crux 錢包」。";
+"z517nu-jXiFQY" = "有 ${count} 個選項符合「Brave 錢包」。";
 
 /* (No Comment) */
 "z517nu-nthxSL" = "有 ${count} 個選項符合「下載」。";
@@ -425,7 +425,7 @@
 "z517nu-vs094F" = "有 ${count} 個選項符合「新隱私分頁」。";
 
 /* (No Comment) */
-"z517nu-XCyA8c" = "有 ${count} 個符合「Crux 新聞」的選項。";
+"z517nu-XCyA8c" = "有 ${count} 個符合「Brave 新聞」的選項。";
 
 /* (No Comment) */
 "z517nu-Y7TWy8" = "有 ${count} 個選項符合「搜尋」。";

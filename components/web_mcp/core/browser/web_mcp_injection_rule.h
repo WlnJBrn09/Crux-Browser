@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -15,10 +15,10 @@ class GURL;
 
 namespace web_mcp {
 
-// A single WebMCP tool that Crux injects into pages whose URL matches one of
+// A single WebMCP tool that Brave injects into pages whose URL matches one of
 // `url_patterns`. The injected tool is registered on the page via
 // `document.modelContext.registerTool(...)` and is then discovered by the
-// existing ContentTool pipeline, so Crux's AI Chat can use it like any
+// existing ContentTool pipeline, so Brave's AI Chat can use it like any
 // page-registered tool.
 //
 // Each rule is parsed from one `.js` file shipped in the WebMCP component (see

@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -137,7 +137,7 @@ class FileUploadControllerPrimaryPageChangedTest
     ASSERT_TRUE(source_dir_.CreateUniqueTempDir());
 
     // The harness WebContents already has a primary page. Navigating here goes
-    // through Crux's WebUI factory, which requires a Profile.
+    // through Brave's WebUI factory, which requires a Profile.
     ON_CALL(tab_, GetContents()).WillByDefault(testing::Return(web_contents()));
     ON_CALL(tab_, RegisterWillDiscardContents(testing::_))
         .WillByDefault([](tabs::TabInterface::WillDiscardContentsCallback) {

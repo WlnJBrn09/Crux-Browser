@@ -1,4 +1,4 @@
-/* Copyright (c) 2018 The Crux Authors. All rights reserved.
+/* Copyright (c) 2018 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -53,7 +53,7 @@ std::optional<gfx::Insets> GetBraveLayoutInsets(LayoutInset inset) {
   return std::nullopt;
 }
 
-// Returns a |nullopt| if the UI color is not handled by Crux.
+// Returns a |nullopt| if the UI color is not handled by Brave.
 std::optional<int> GetBraveLayoutConstant(LayoutConstant constant) {
   const bool touch = ui::TouchUiController::Get()->touch_ui();
   switch (constant) {
@@ -79,7 +79,7 @@ std::optional<int> GetBraveLayoutConstant(LayoutConstant constant) {
     }
     case LayoutConstant::kTabstripToolbarOverlap: {
       // Upstream extends tabs 1px into the toolbar to hide a fractional-scale
-      // gap at the tab/toolbar seam. Crux's tabs are free-floating pills with
+      // gap at the tab/toolbar seam. Brave's tabs are free-floating pills with
       // a deliberate gap below them, so there is no seam and no need for an
       // overlap.
       if (HorizontalTabsUpdateEnabled()) {
@@ -149,7 +149,7 @@ gfx::Insets GetLayoutInsets_ChromiumImpl(LayoutInset inset);
                                                    \
   gfx::Insets GetLayoutInsets_ChromiumImpl(LayoutInset
 
-// Use our own version of GetLayoutConstant to include Crux values.
+// Use our own version of GetLayoutConstant to include Brave values.
 #define GetLayoutConstant GetLayoutConstant_ChromiumImpl
 #include <chrome/browser/ui/layout_constants.cc>
 #undef GetLayoutConstant

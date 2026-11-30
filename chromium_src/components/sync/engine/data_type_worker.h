@@ -1,4 +1,4 @@
-/* Copyright (c) 2021 The Crux Authors. All rights reserved.
+/* Copyright (c) 2021 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -8,7 +8,7 @@
 
 #include "base/gtest_prod_util.h"
 
-// These forward declarations for the Crux test fixtures must precede the
+// These forward declarations for the Brave test fixtures must precede the
 // upstream header so its (plaster-inserted) FRIEND_TEST_ALL_PREFIXES entries
 // resolve. The `virtual` and `friend` changes themselves live in the plaster
 // at brave/rewrite/components/sync/engine/data_type_worker.h.yaml.

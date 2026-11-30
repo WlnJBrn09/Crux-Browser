@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -159,7 +159,7 @@ constexpr auto kBraveOriginProfileMetadata =
              /*user_settable=*/true)},
 
 #if BUILDFLAG(ENABLE_BRAVE_REWARDS)
-        // Crux Rewards preferences
+        // Brave Rewards preferences
         {brave_rewards::prefs::kDisabledByPolicy,
          BraveOriginServiceFactory::BraveOriginPrefMetadata(
              true,
@@ -167,7 +167,7 @@ constexpr auto kBraveOriginProfileMetadata =
 #endif
 
 #if BUILDFLAG(ENABLE_BRAVE_WALLET)
-        // Crux Wallet preferences
+        // Brave Wallet preferences
         {brave_wallet::kBraveWalletDisabledByPolicy,
          BraveOriginServiceFactory::BraveOriginPrefMetadata(
              true,
@@ -199,7 +199,7 @@ constexpr auto kBraveOriginProfileMetadata =
 #endif
 
 #if BUILDFLAG(ENABLE_BRAVE_NEWS)
-        // Crux News preferences
+        // Brave News preferences
         {brave_news::prefs::kBraveNewsDisabledByPolicy,
          BraveOriginServiceFactory::BraveOriginPrefMetadata(
              true,
@@ -207,7 +207,7 @@ constexpr auto kBraveOriginProfileMetadata =
 #endif  // BUILDFLAG(ENABLE_BRAVE_NEWS)
 
 #if BUILDFLAG(ENABLE_BRAVE_VPN)
-        // Crux VPN preferences
+        // Brave VPN preferences
         {brave_vpn::prefs::kManagedBraveVPNDisabled,
          BraveOriginServiceFactory::BraveOriginPrefMetadata(
              true,
@@ -215,7 +215,7 @@ constexpr auto kBraveOriginProfileMetadata =
 #endif
 
 #if BUILDFLAG(ENABLE_BRAVE_TALK)
-        // Crux Talk preferences
+        // Brave Talk preferences
         {brave_talk::prefs::kDisabledByPolicy,
          BraveOriginServiceFactory::BraveOriginPrefMetadata(
              true,
@@ -273,7 +273,7 @@ BraveOriginServiceFactory::BraveOriginServiceFactory()
   // `BraveProvider`'s first `RefreshPolicies` (triggered by
   // `AdBlockOnlyModePolicyManager`'s `OnBravePoliciesReady`, which fires at
   // process start) would flip `first_policies_loaded_` to true with an
-  // empty Crux Origin bundle, and consumers of
+  // empty Brave Origin bundle, and consumers of
   // `PolicyService::OnPolicyServiceInitialized` (notably
   // `AdsServiceImpl::MaybeStartBatAdsService`) would evaluate against a
   // managed pref store that does not yet reflect `BraveRewardsDisabled`.

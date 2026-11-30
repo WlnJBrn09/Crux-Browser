@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -186,7 +186,7 @@ void BraveTabFeatures::Init(TabInterface& tab, Profile* profile) {
 
   brave::AttachTabHelpers(tab.GetContents());
   // Upstream's discard path does not run `AttachTabHelpers` on the replacement
-  // contents, so Crux's helpers are re-attached to it on discard.
+  // contents, so Brave's helpers are re-attached to it on discard.
   will_discard_contents_subscription_ =
       tab.RegisterWillDiscardContents(base::BindRepeating(
           &BraveTabFeatures::OnWillDiscardContents, base::Unretained(this)));
@@ -209,7 +209,7 @@ void BraveTabFeatures::Init(TabInterface& tab, Profile* profile) {
   if (ai_chat::IsAllowedForContext(profile)) {
     tab_data_observer_ = std::make_unique<ai_chat::TabDataWebContentsObserver>(
         tab.GetHandle().raw_value(), tab);
-    // Injects Crux-provided WebMCP tools into matching pages; see
+    // Injects Brave-provided WebMCP tools into matching pages; see
     // WebMcpInjector. Null when WebMCP is disabled or has no rules.
     web_mcp_injector_ = ai_chat::WebMcpInjector::MaybeCreate(tab);
   }

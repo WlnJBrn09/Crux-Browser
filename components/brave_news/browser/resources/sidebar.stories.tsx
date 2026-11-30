@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -12,7 +12,7 @@ import { BraveNewsContextProvider } from './shared/Context'
 import { Sidebar } from './sidebar'
 
 export default {
-  title: 'Crux News/Sidebar',
+  title: 'Brave News/Sidebar',
 }
 
 export const Default = () => (

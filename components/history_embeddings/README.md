@@ -1,16 +1,16 @@
-# History Embeddings in Crux
+# History Embeddings in Brave
 
-Semantic history search. User types a natural-language query; Crux returns
+Semantic history search. User types a natural-language query; Brave returns
 previously visited pages whose content is semantically close to the query, even
 when no keyword matches.
 
 Built on top of Chromium's `history_embeddings` + `passage_embeddings`
-components, but Crux swaps the embedder for a local **EmbeddingGemma** model
+components, but Brave swaps the embedder for a local **EmbeddingGemma** model
 run natively through LiteRT, and disables the upstream visibility filter that
 depends on remote classification.
 
-This doc is the big-picture overview of the whole feature — upstream + Crux.
-For the Crux embedder's internals (the sandboxed utility, the LiteRT runner,
+This doc is the big-picture overview of the whole feature — upstream + Brave.
+For the Brave embedder's internals (the sandboxed utility, the LiteRT runner,
 component model delivery), see
 [`//brave/browser/history_embeddings/README.md`](../../browser/history_embeddings/README.md).
 
@@ -23,7 +23,7 @@ component model delivery), see
 | Min words per passage             | 5        | `//components/passage_embeddings/core/passage_embeddings_features.cc` — `kMinWordsPerPassage`                 |
 | Min query word count              | 2        | `//components/history_embeddings/core/history_embeddings_features.cc` — `kSearchQueryMinimumWordCount`        |
 | Min passage word count for search | 5        | `//components/history_embeddings/core/history_embeddings_features.cc` — `kSearchPassageMinimumWordCount`      |
-| Cosine score threshold (Crux)    | **0.45** | `//brave/browser/history_embeddings/brave_passage_embeddings_service_controller.cc` — `GetEmbedderMetadata()` |
+| Cosine score threshold (Brave)    | **0.45** | `//brave/browser/history_embeddings/brave_passage_embeddings_service_controller.cc` — `GetEmbedderMetadata()` |
 | Embedding output size             | 768      | `//brave/browser/history_embeddings/brave_passage_embeddings_service_controller.cc` — `GetEmbedderMetadata()` |
 | Per-passage score aggregation     | **max**  | `//components/history_embeddings/core/vector_database.cc` — `UrlData::BestScoreWith()`                        |
 | Word-match boost                  | additive | `//components/history_embeddings/core/vector_database.cc` — capped at 5 matched terms, factor 0.2             |
@@ -31,7 +31,7 @@ component model delivery), see
 `kSearchScoreThreshold` (also in
 `//components/history_embeddings/core/history_embeddings_features.cc`) defaults
 to `-1`, meaning the runtime falls back to the embedder metadata threshold —
-i.e., Crux's 0.45.
+i.e., Brave's 0.45.
 
 ### Finch overrides (brave-variations)
 
@@ -41,7 +41,7 @@ word-match path for users who have force-enabled `HistoryEmbeddings` (flag/CLI).
 The study is currently set up with `probability_weight: 0` on the `Tuned` arm —
 wired in but not rolled out.
 
-| Param                        | Upstream default | Crux Tuned | What it gates                                                                |
+| Param                        | Upstream default | Brave Tuned | What it gates                                                                |
 | ---------------------------- | ---------------- | ----------- | ---------------------------------------------------------------------------- |
 | `WordMatchMinEmbeddingScore` | 0.7              | **0.4**     | Min cosine score below which the word-match path is allowed to surface a hit |
 | `WordMatchRequiredTermRatio` | 1.0              | **0.8**     | Fraction of query terms that must appear in the passage for word-match       |
@@ -50,7 +50,7 @@ Both loosen the word-match path so it can rescue results that the pure cosine
 score would have dropped: a passage with ~0.4 cosine can still surface if 80% of
 the query terms appear in it.
 
-Crux-variations PR: <https://github.com/brave/brave-variations/pull/1687>.
+Brave-variations PR: <https://github.com/brave/brave-variations/pull/1687>.
 
 ---
 
@@ -92,7 +92,7 @@ nav finishes
                   scheduling_embedder.{h,cc}
    │
    ▼
-[Crux]     BravePassageEmbeddingsServiceController (base GetEmbeddings)
+[Brave]     BravePassageEmbeddingsServiceController (base GetEmbeddings)
             • resolves the EmbeddingGemma model from the component's litert/
               subdir (set in OnLocalModelsReady)
             • launches the sandboxed Passage Embeddings utility via
@@ -200,7 +200,7 @@ visibility filter
      (ads / paywalls / etc.) and drops low-visibility hits
      └─ //components/page_content_annotations/core/
            page_content_annotations_service.{h,cc}
-   • Crux: BraveHistoryEmbeddingsService overrides this and
+   • Brave: BraveHistoryEmbeddingsService overrides this and
      synthesizes 1.0 visibility for every url (no remote
      classification, no filtering)
      └─ //brave/browser/history_embeddings/
@@ -242,12 +242,12 @@ bonus added on top of the cosine score, with three gates:
    (default 10) terms, word-match is disabled entirely for this URL.
 2. **Per-passage cosine gate** — a passage only gets its terms counted if its
    own cosine score is ≥ `WordMatchMinEmbeddingScore` (upstream default **0.7**,
-   Crux's tuned study sets this to **0.4**). Passages below the gate contribute
+   Brave's tuned study sets this to **0.4**). Passages below the gate contribute
    0 to the term tally.
 3. **Required-term-ratio gate** — after summing term counts across **all
    eligible passages** of the URL, if the fraction of query terms that appeared
    at least once is below `WordMatchRequiredTermRatio` (upstream default
-   **1.0**, Crux's study **0.8**), the boost is zeroed.
+   **1.0**, Brave's study **0.8**), the boost is zeroed.
 
 If all gates pass, the boost is built additively from per-term contributions:
 
@@ -269,16 +269,16 @@ word_match_boost = sum(per_term_boost over query terms)
 Practical bounds: each term contributes at most `0.2 * 5 / 5 = 0.2`. After
 normalization by query length, the total boost is at most `0.2` regardless of
 query size. So word-match can lift a borderline 0.4-cosine passage to ~0.6 —
-enough to clear Crux's 0.45 threshold and surface the result.
+enough to clear Brave's 0.45 threshold and surface the result.
 
 Note: term counts are accumulated **across all of the URL's eligible passages**,
 not just the best one. So a URL where the query terms are sprinkled across
 several passages still gets credit, even if no single passage is a strong cosine
 match.
 
-#### What Crux's tuning changes
+#### What Brave's tuning changes
 
-| Knob                         | Upstream | Crux Tuned | Effect                                                                                                   |
+| Knob                         | Upstream | Brave Tuned | Effect                                                                                                   |
 | ---------------------------- | -------- | ----------- | -------------------------------------------------------------------------------------------------------- |
 | `WordMatchMinEmbeddingScore` | 0.7      | 0.4         | More passages qualify for term scanning, so word-match can rescue moderately-relevant pages              |
 | `WordMatchRequiredTermRatio` | 1.0      | 0.8         | Partial-term-match queries (e.g. 4 of 5 terms found) still receive the boost instead of being zeroed out |
@@ -288,18 +288,18 @@ semantically but contain most of the query words can still surface.
 
 ---
 
-## How Crux differs from upstream
+## How Brave differs from upstream
 
-| Upstream                                                                  | Crux                                                                                                                                    |
+| Upstream                                                                  | Brave                                                                                                                                    |
 | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | TFLite model delivered via OptimizationGuide (server fetch)               | **EmbeddingGemma** `.tflite` delivered via component updater, run natively through LiteRT                                                |
-| Embedder runs in a sandboxed utility process, talks mojo                  | Same sandboxed utility; Crux only swaps the executor inside it (LiteRT `CompiledModel` instead of upstream's TFLite executor)           |
+| Embedder runs in a sandboxed utility process, talks mojo                  | Same sandboxed utility; Brave only swaps the executor inside it (LiteRT `CompiledModel` instead of upstream's TFLite executor)           |
 | PageContentAnnotationsService filters low-visibility pages out of results | Visibility filter bypassed — `SynthesizePassingVisibilityResults()` returns 1.0 for everything                                           |
 | `kHistoryEmbeddings` / `kPassageEmbedder` enabled by Finch                | Both DISABLED_BY_DEFAULT; user opts in via `chrome://flags`. brave-variations study tunes word-match params for opt-in users (see above) |
 | `search_score_threshold` from model metadata, fallback 0.9                | Hardcoded **0.45** in `GetEmbedderMetadata()`                                                                                            |
 | Answerer uses OptimizationGuide-delivered model                           | Same plumbing, but gated behind the flag                                                                                                 |
 
-### Crux-side code
+### Brave-side code
 
 - [`//brave/browser/history_embeddings/`](../../browser/history_embeddings/README.md)
   — the local embedder: the controller that launches the sandboxed utility and
@@ -314,7 +314,7 @@ semantically but contain most of the query words can still surface.
     `SynthesizePassingVisibilityResults()`.
 - `//brave/chromium_src/`
   - Shims that inject `virtual` and `friend` declarations into upstream headers
-    so the Crux singleton can subclass cleanly without patches.
+    so the Brave singleton can subclass cleanly without patches.
   - Injects `LitertModelRunner` into `PassageEmbedderImpl::BuildExecutionTask`
     so the utility runs EmbeddingGemma on LiteRT.
   - Default-disables the upstream feature flags; the Semantic history search
@@ -345,7 +345,7 @@ semantically but contain most of the query words can still surface.
   passage hits 0.7 cosine, the page is in regardless of the other nine.
 - 0.45 is the entire gate. Tuning it is the most direct lever for
   precision/recall.
-- Visibility is not a factor in Crux — anything indexed can be returned.
+- Visibility is not a factor in Brave — anything indexed can be returned.
 - The query path uses the **same LiteRT embedder** as indexing, just at
   `UserInitiated` priority. First search after launch can be slow because the
   utility has to launch and compile the model.

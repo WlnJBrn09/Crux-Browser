@@ -4,11 +4,11 @@
 /* The title for the header for adjusting leo ai settings */
 "aichat.advancedSettingsHeaderTitle" = "Leo adalah asisten pintar yang didukung AI, dan dibangun tepat di dalam peramban.";
 
-/* The subtitle for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Tautkan pembelian App Store Anda ke akun Crux Anda untuk menggunakan Leo pada perangkat lain.";
+/* The subtitle for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionSubTitle" = "Tautkan pembelian App Store Anda ke akun Brave Anda untuk menggunakan Leo pada perangkat lain.";
 
-/* The title for the button which links purchase to Crux Account */
-"aichat.advancedSettingsLinkPurchaseActionTitle" = "Tautkan pembelian ke akun Crux Anda";
+/* The title for the button which links purchase to Brave Account */
+"aichat.advancedSettingsLinkPurchaseActionTitle" = "Tautkan pembelian ke akun Brave Anda";
 
 /* The description for the settings to show Leo in Quick Search Engines Bar. */
 "aichat.advancedSettingsShowInQSEBarDescription" = "Aktifkan pintasan untuk meluncurkan Leo dari bilah mesin penelusuran cepat.";
@@ -44,7 +44,7 @@
 "aichat.byomEmptyStateTitle" = "Anda belum menghubungkan model";
 
 /* The section header description explaining the Bring Your Own Model feature with a link to learn more. The text inside square brackets should be translated. */
-"aichat.byomSectionHeaderDescription" = "Hubungkan LLM yang Anda hosting sendiri atau hosting pihak ketiga ke Leo dan gunakan dalam browser. Gunakan framework yang kompatibel dengan OpenAI Chat Protocol seperti Ollama. [Pelajari selengkapnya](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Crux-Leo)";
+"aichat.byomSectionHeaderDescription" = "Hubungkan LLM yang Anda hosting sendiri atau hosting pihak ketiga ke Leo dan gunakan dalam browser. Gunakan framework yang kompatibel dengan OpenAI Chat Protocol seperti Ollama. [Pelajari selengkapnya](https://support.brave.app/hc/en-us/articles/34070140231821-How-do-I-use-the-Bring-Your-Own-Model-BYOM-with-Brave-Leo)";
 
 /* The section header title for the Bring Your Own Model feature */
 "aichat.byomSectionHeaderTitle" = "Bawa Model Anda Sendiri";
@@ -92,7 +92,7 @@
 "aichat.customModelFormLabelFieldTitle" = "Label";
 
 /* The error message shown when trying to use a private network address, explaining why it's blocked and how to enable it */
-"aichat.customModelFormPrivateEndpointErrorMessage" = "Alamat yang Anda masukkan tampaknya berasal dari jaringan pribadi—seperti router atau server lokal Anda. Crux memblokir ini secara otomatis untuk menjaga keamanan Anda, tetapi Anda dapat mengaktifkannya jika Anda yakin itu aman.\n\nUntuk melanjutkan, kunjungi brave://flags/, cari \"brave-ai-chat-allow-private-ips,\" dan aktifkan fitur. Setelah diaktifkan, Anda dapat menggunakan alamat jaringan pribadi dalam pengaturan Leo.";
+"aichat.customModelFormPrivateEndpointErrorMessage" = "Alamat yang Anda masukkan tampaknya berasal dari jaringan pribadi—seperti router atau server lokal Anda. Brave memblokir ini secara otomatis untuk menjaga keamanan Anda, tetapi Anda dapat mengaktifkannya jika Anda yakin itu aman.\n\nUntuk melanjutkan, kunjungi brave://flags/, cari \"brave-ai-chat-allow-private-ips,\" dan aktifkan fitur. Setelah diaktifkan, Anda dapat menggunakan alamat jaringan pribadi dalam pengaturan Leo.";
 
 /* The footer text explaining what the model request name is used for and providing an example */
 "aichat.customModelFormRequestNameFieldFooter" = "Nama model sebagaimana yang seharusnya muncul dalam permintaan ke kerangka kerja pelayanan, yaitu phi-3 (perhatikan bahwa jika nama ini tidak sesuai dengan yang diharapkan oleh kerangka kerja pelayanan, integrasi tidak akan berhasil).";
@@ -110,7 +110,7 @@
 "aichat.customModelFormSaveButtonTitle" = "Simpan";
 
 /* The footer text explaining what the server endpoint is and providing an example URL for Ollama */
-"aichat.customModelFormServerEndpointFieldFooter" = "URL tempat kerangka kerja pelayanan Anda mendengarkan permintaan. Jika tidak yakin, periksa dokumentasi kerangka kerja pelayanan. Misalnya, untuk Ollama, ini selalu `http://localhost:11434/v1/chat/completions`. Crux tidak memproksikan permintaan ini, silakan baca syarat privasi penyedia yang dipilih.";
+"aichat.customModelFormServerEndpointFieldFooter" = "URL tempat kerangka kerja pelayanan Anda mendengarkan permintaan. Jika tidak yakin, periksa dokumentasi kerangka kerja pelayanan. Misalnya, untuk Ollama, ini selalu `http://localhost:11434/v1/chat/completions`. Brave tidak memproksikan permintaan ini, silakan baca syarat privasi penyedia yang dipilih.";
 
 /* The label for the server endpoint URL field */
 "aichat.customModelFormServerEndpointFieldTitle" = "Titik akhir peladen";

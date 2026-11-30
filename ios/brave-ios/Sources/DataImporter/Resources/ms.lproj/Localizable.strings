@@ -17,7 +17,7 @@
 "importDataFileSelectorButtonTitle" = "Pilih fail...";
 
 /* The message of a Text on screen that explains to the user what type of data can be imported. */
-"importDataFileSelectorMessage" = "Bawa penanda halaman, sejarah, dan data penyemak imbas anda yang lain ke dalam Crux.";
+"importDataFileSelectorMessage" = "Bawa penanda halaman, sejarah, dan data penyemak imbas anda yang lain ke dalam Brave.";
 
 /* The title of the main screen that lets the user import data. The title is shown in the navigation bar. */
 "importDataFileSelectorNavigationTitle" = "Import Data Penyemakan Imbas";
@@ -34,8 +34,8 @@
 /* The title shown on the import data screen when importing the data from the browser profile failed. */
 "importStateFailureTitle" = "Import Gagal";
 
-/* The title of the button on the import error screen when there is a conflict, that lets the user keep your existing Crux passwords. */
-"importStatePasswordConflictKeepExistingPasswordsTitle" = "Simpan kata laluan daripada Crux";
+/* The title of the button on the import error screen when there is a conflict, that lets the user keep your existing Brave passwords. */
+"importStatePasswordConflictKeepExistingPasswordsTitle" = "Simpan kata laluan daripada Brave";
 
 /* The title of the button on the import error screen when there is a conflict, that lets the user use the passwords that were imported, overwriting your existing passwords. */
 "importStatePasswordConflictKeepImportedPasswordsTitle" = "Gunakan kata laluan daripada Safari";
@@ -50,7 +50,7 @@
 "importStateSuccessContinueTitle" = "Teruskan";
 
 /* The message shown on the import data screen when importing the data from the browser profile succeeded. */
-"importStateSuccessMessage" = "Data anda telah berjaya diimport.\nAnda sudah bersedia untuk mula menyemak imbas dengan Crux.";
+"importStateSuccessMessage" = "Data anda telah berjaya diimport.\nAnda sudah bersedia untuk mula menyemak imbas dengan Brave.";
 
 /* The title shown on the import data screen when importing the data from the browser profile succeeded. */
 "importStateSuccessTitle" = "Berjaya!";

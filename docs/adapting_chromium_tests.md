@@ -1,6 +1,6 @@
-# Adapting Chromium tests for the Crux codebase
+# Adapting Chromium tests for the Brave codebase
 
-To make Chromium tests work properly in the Crux codebase, you may need to
+To make Chromium tests work properly in the Brave codebase, you may need to
 modify either the test logic or the production logic. This document explains the
 available mechanisms in the `check_is_test.h` and `chrome_test_suite.cc` files
 to accomplish this.
@@ -23,7 +23,7 @@ void SomeFunction() {
   if (base::CurrentTestVendor::Get() == base::TestVendor::kChromium) {
     // Alter logic for Chromium tests.
   } else {
-    // Default Crux logic.
+    // Default Brave logic.
   }
 }
 ```

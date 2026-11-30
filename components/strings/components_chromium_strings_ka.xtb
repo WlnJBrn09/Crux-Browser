@@ -2,29 +2,29 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="ka">
 <translation id="130631256467250065">ცვლილებები გააქტიურდება მოწყობილობის შემდეგი გადატვირთვისას.</translation>
-<translation id="2470048290583727811">Crux მინიშნება: პაროლების შენახვა</translation>
+<translation id="7989899092388527706">Crux მინიშნება: პაროლების შენახვა</translation>
 <translation id="6451924152958941455">გახსენით:
-          Crux-ის მენიუ &gt;
+          Brave-ის მენიუ &gt;
           <ph name="SETTINGS_TITLE"/>
           &gt;
           <ph name="SYSTEM_TITLE"/>
           &gt;
           <ph name="PROXIES_TITLE"/>
           და დარწმუნდით, რომ თქვენი კონფიგურაცია შეიცავს შემდეგი პარამეტრებიდან ერთ-ერთს: „პროქსი-სერვერის გარეშე“ ან „პირდაპირი“.</translation>
-<translation id="7999989146447764333">ჩაშლის ანგარიშები ხელმისაწვდომი არ არის Crux-ზე.</translation>
-<translation id="1953231710324290369">თქვენ ათვალიერებთ Crux-ის დაცულ გვერდს</translation>
-<translation id="907470742420136113">Crux ცდილობს პარამეტრების შეცვლას, გადახდის მეთოდების შესავსებად.</translation>
-<translation id="4847979153841887006">Crux-ის ლოგო</translation>
-<translation id="6093965249696204223">Crux მინიშნება: გაძლიერებული Safe Browsing</translation>
-<translation id="336808635693308470">Crux ცდილობს გადახდის მეთოდების რედაქტირებას.</translation>
-<translation id="7932149101545999102">Crux არსებობს <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/> ღია წყაროს პროექტის და სხვა <ph name="BEGIN_LINK_OSS"/>ღია წყაროს პროგრამული უზრუნველყოფის<ph name="END_LINK_OSS"/> წყალობით.</translation>
-<translation id="303960458633076466">ეს გვერდი დაბლოკილია Crux-ის მიერ</translation>
-<translation id="2017237562285586622">თქვენი ქსელის დაცვის ან ანტივირუსის პარამეტრებში, მიეცით Crux-ს ქსელზე წვდომის
+<translation id="7999989146447764333">ჩაშლის ანგარიშები ხელმისაწვდომი არ არის Brave-ზე.</translation>
+<translation id="1953231710324290369">თქვენ ათვალიერებთ Brave-ის დაცულ გვერდს</translation>
+<translation id="6458068234559791074">Crux ცდილობს პარამეტრების შეცვლას, გადახდის მეთოდების შესავსებად.</translation>
+<translation id="4847979153841887006">Brave-ის ლოგო</translation>
+<translation id="8963517180757193837">Crux მინიშნება: გაძლიერებული Safe Browsing</translation>
+<translation id="854886415241484411">Crux ცდილობს გადახდის მეთოდების რედაქტირებას.</translation>
+<translation id="7932149101545999102">Brave არსებობს <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/> ღია წყაროს პროექტის და სხვა <ph name="BEGIN_LINK_OSS"/>ღია წყაროს პროგრამული უზრუნველყოფის<ph name="END_LINK_OSS"/> წყალობით.</translation>
+<translation id="4908110646649947266">ეს გვერდი დაბლოკილია Crux-ის მიერ</translation>
+<translation id="2517102480066817692">თქვენი ქსელის დაცვის ან ანტივირუსის პარამეტრებში, მიეცით Crux-ს ქსელზე წვდომის
           უფლება.</translation>
 <translation id="4949828774841497663">გახსენით: აპები &gt; სისტემის პარამეტრები &gt; ქსელი, აირჩიეთ
           აქტიური ქსელი, დააწკაპუნეთ ღილაკზე „დეტალები...“ და გააუქმეთ ნებისმიერი პროქსი-სერვერის
           არჩევა.</translation>
-<translation id="3269554930871094325">გახსენით:
+<translation id="802502505281758504">გახსენით:
           Crux-ის მენიუ &gt;
           <ph name="SETTINGS_TITLE"/>
           &gt;
@@ -34,12 +34,12 @@
           &gt;
           ქსელი და ინტერნეტი &gt; პროქსი-სერვერი
           და გააუქმეთ არჩევა „პარამეტრების ავტომატური ამოცნობა“.</translation>
-<translation id="6159073403999048272">ეს გვერდები განკუთვნილია Crux დეველოპერების მიერ გამოყენებისთვის და მათი აქტიურად შენარჩუნება ან ტესტირება დაუშვებელია. მათ ჩასართავად გახსენით <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/>, დააწკაპუნეთ ღილაკზე გვერდების გამართვის ჩასართავად და შემდეგ ისევ გადადით ამ გვერდზე.</translation>
-<translation id="2765022094254723779">Crux, ასევე, მუშაობს <ph name="BEGIN_LINK_OSS"/>ღია კოდის სხვა პროგრამული უზრუნველყოფის<ph name="END_LINK_OSS"/> დამსახურებით.</translation>
-<translation id="9156965752763025780">თქვენი ცვლილებები გააქტიურდება Crux-ის შემდეგი გაშვებისას.</translation>
-<translation id="8828443087767259398">დაწყვილების გასაგრძელებლად Crux საჭიროებს Bluetooth-ზე წვდომას. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
-<translation id="6477625882876869143">Crux არსებობს <ph name="BEGIN_LINK_CHROMIUM"/>Crux<ph name="END_LINK_CHROMIUM"/>-ის ღია კოდის პროექტის წყალობით.</translation>
-<translation id="4068928808254189629">გახსენით
+<translation id="5148704806740709456">ეს გვერდები განკუთვნილია Crux დეველოპერების მიერ გამოყენებისთვის და მათი აქტიურად შენარჩუნება ან ტესტირება დაუშვებელია. მათ ჩასართავად გახსენით <ph name="BEGIN_LINK"/>chrome://chrome-urls<ph name="LINK_END"/>, დააწკაპუნეთ ღილაკზე გვერდების გამართვის ჩასართავად და შემდეგ ისევ გადადით ამ გვერდზე.</translation>
+<translation id="2765022094254723779">Brave, ასევე, მუშაობს <ph name="BEGIN_LINK_OSS"/>ღია კოდის სხვა პროგრამული უზრუნველყოფის<ph name="END_LINK_OSS"/> დამსახურებით.</translation>
+<translation id="9156965752763025780">თქვენი ცვლილებები გააქტიურდება Brave-ის შემდეგი გაშვებისას.</translation>
+<translation id="22397090332129629">დაწყვილების გასაგრძელებლად Crux საჭიროებს Bluetooth-ზე წვდომას. <ph name="IDS_BLUETOOTH_DEVICE_CHOOSER_AUTHORIZE_BLUETOOTH_LINK"/></translation>
+<translation id="6477625882876869143">Brave არსებობს <ph name="BEGIN_LINK_CHROMIUM"/>Brave<ph name="END_LINK_CHROMIUM"/>-ის ღია კოდის პროექტის წყალობით.</translation>
+<translation id="3030372426400920695">გახსენით
          Crux-ის მენიუ &gt;
           <ph name="SETTINGS_TITLE"/>
           &gt;
@@ -47,7 +47,7 @@
           და მოხსენით მონიშვნა ელემენტიდან „<ph name="NO_PREFETCH_DESCRIPTION"/>“.
           თუ პრობლემა ვერ გადაწყდა, გირჩევთ ხელახლა აირჩიოთ
           ეს პარამეტრი, გაუმჯობესებული ეფექტურობისთვის.</translation>
-<translation id="4159376633403260073">თქვენი უყურებთ Crux for Testing-ის დაცულ გვერდს</translation>
-<translation id="88187049159266777">Crux სწორად ვერ გაითიშა.</translation>
-<translation id="8208548103319284047">მინიშნება Crux-ისთვის: Lens-ით ძიება</translation>
+<translation id="4159376633403260073">თქვენი უყურებთ Brave for Testing-ის დაცულ გვერდს</translation>
+<translation id="88187049159266777">Brave სწორად ვერ გაითიშა.</translation>
+<translation id="8646367710398206124">მინიშნება Crux-ისთვის: Lens-ით ძიება</translation>
 </translationbundle>

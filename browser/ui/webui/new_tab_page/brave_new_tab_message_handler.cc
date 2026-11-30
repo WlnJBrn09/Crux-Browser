@@ -1,4 +1,4 @@
-// Copyright (c) 2019 The Crux Authors. All rights reserved.
+// Copyright (c) 2019 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -156,7 +156,7 @@ enum class NTPCustomizeUsage { kNeverOpened, kOpened, kOpenedAndEdited, kSize };
 constexpr char kNTPCustomizeUsageStatus[] =
     "brave.new_tab_page.customize_p3a_usage";
 constexpr char kCustomizeUsageHistogramName[] =
-    "Crux.NTP.CustomizeUsageStatus.2";
+    "Brave.NTP.CustomizeUsageStatus.2";
 
 constexpr char kNeedsBrowserUpgradeToServeAds[] =
     "needsBrowserUpgradeToServeAds";

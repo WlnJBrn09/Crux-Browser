@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -165,7 +165,7 @@ bool IsAvatarButtonHideable(Profile* profile) {
          !profile->IsEnterpriseIsolatedModeProfile();
 }
 
-// Crux-specific optional toolbar buttons should hide before the location bar
+// Brave-specific optional toolbar buttons should hide before the location bar
 // is forced to shrink. The location bar uses flex order 1001
 // (kLocationBarFlexOrder in toolbar_view.cc); assigning a higher order makes
 // these buttons the first to be evicted when horizontal space is tight.
@@ -583,7 +583,7 @@ void BraveToolbarView::UpdateHorizontalPadding() {
 
 void BraveToolbarView::ShowBookmarkBubble(const GURL& url,
                                           bool already_bookmarked) {
-  // Show BookmarkBubble attached to Crux's bookmark button
+  // Show BookmarkBubble attached to Brave's bookmark button
   // or the location bar if there is no bookmark button
   // (i.e. in non-normal display mode).
   views::View* anchor_view = location_bar_view_;
@@ -656,7 +656,7 @@ void BraveToolbarView::ResetLocationBarBounds() {
   // SetBoundsRect() exits early without calling LayoutImmediately(). In that
   // case BraveLocationBarView::Layout() is never called in this pass and
   // children keep stale positions from a previous wider layout, which can
-  // place Crux-specific views outside the bar's bounds.
+  // place Brave-specific views outside the bar's bounds.
   // Only call InvalidateLayout() in that zero-margin case; calling it
   // unconditionally causes spurious re-layouts on every hover/paint pass,
   // which moves anchor views and makes anchored bubbles flicker.

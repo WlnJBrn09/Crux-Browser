@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -33,7 +33,7 @@ struct ConversationShareResult {
   std::string deletion_id;
 };
 
-// Uploads client-encrypted conversation contents to the Crux sharing server
+// Uploads client-encrypted conversation contents to the Brave sharing server
 // and builds the shareable viewer URL from the returned share id. The key used
 // to encrypt the contents never reaches this class or the server; the UI keeps
 // it and appends it to the returned URL as a fragment.

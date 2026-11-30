@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -1011,7 +1011,7 @@ BraveContentBrowserClient::GetAsrSession() {
 
 std::unique_ptr<optimization_guide::ModelBrokerClient>
 BraveContentBrowserClient::CreateModelBrokerClient(content::BrowserContext*) {
-  // Crux does not use optimization guide models.
+  // Brave does not use optimization guide models.
   return nullptr;
 }
 
@@ -1395,7 +1395,7 @@ void BraveContentBrowserClient::WillCreateURLLoaderFactory(
       factory_override, navigation_response_task_runner,
       is_for_network_service);
 
-  // Crux's proxy sits outside upstream ones, so it must honor their
+  // Brave's proxy sits outside upstream ones, so it must honor their
   // authorization of otherwise-unsafe redirects, as downstream loaders do.
   if (set_bypass_redirect_checks && bypass_redirect_checks) {
     std::move(set_bypass_redirect_checks).Run(*bypass_redirect_checks);
@@ -1421,7 +1421,7 @@ BraveContentBrowserClient::GetWebSocketOptions(
   return options;
 }
 
-// Intercept frame and worker handshakes so they go through Crux's network
+// Intercept frame and worker handshakes so they go through Brave's network
 // request handling (e.g. ad blocking). Shared and service workers have no
 // RenderFrameHost; see crbug.com/40195467.
 bool BraveContentBrowserClient::WillInterceptWebSocket(

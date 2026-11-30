@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -49,7 +49,7 @@ std::vector<ContentSettingsType> GetVisiblePermissionCategories(
     Profile* profile) {
   auto types = GetVisiblePermissionCategories_ChromiumImpl(origin, profile);
 
-  // Add Crux-specific content settings types
+  // Add Brave-specific content settings types
   types.push_back(ContentSettingsType::AUTOPLAY);
   types.push_back(ContentSettingsType::BRAVE_GOOGLE_SIGN_IN);
   types.push_back(ContentSettingsType::BRAVE_OPEN_AI_CHAT);

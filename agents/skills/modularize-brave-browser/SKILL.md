@@ -1,9 +1,9 @@
 ---
 name: modularize-brave-browser
 description:
-  'Modularize Crux browser code: move a //brave/browser directory out of the
+  'Modularize Brave browser code: move a //brave/browser directory out of the
   brave_chrome_browser_sources monolith into its own headers/impl/test targets,
-  or remove an allow_circular_includes_from entry from Crux GN files. Triggers
+  or remove an allow_circular_includes_from entry from Brave GN files. Triggers
   on: modularize, componentize, Project Bedrock, split into header/impl targets,
   move out of sources.gni, remove circular includes,
   allow_circular_includes_from, break circular dependency,
@@ -12,7 +12,7 @@ argument-hint: '[directory | target ...]'
 disable-model-invocation: true
 ---
 
-# Modularize Crux browser code
+# Modularize Brave browser code
 
 Two workflows for the same goal, small GN targets with no circular includes:
 
@@ -70,7 +70,7 @@ These apply to every change made with this skill.
 | `brave_chrome_browser_allow_circular_includes_from` (`browser/sources.gni`) | declared on `//brave/browser:core`                                                                                                                                                                           |
 | `brave_ui_allow_circular_includes_from` (`browser/ui/config.gni`)           | declared on `//brave/browser/ui:ui`, which also takes every entry as a dep                                                                                                                                   |
 | `[ ":brave_prefs_util_impl" ]` (`browser/extensions/BUILD.gn`)              | declared on `//brave/browser/extensions:extensions`                                                                                                                                                          |
-| `build/circular_includes_brave.gni`                                         | the Crux targets allowed to declare the key (`//.gn` fails `gn gen` for any other); it does not list entries                                                                                                |
+| `build/circular_includes_brave.gni`                                         | the Brave targets allowed to declare the key (`//.gn` fails `gn gen` for any other); it does not list entries                                                                                                |
 
 Because `//brave/browser/ui:ui` also depends on every entry in
 `brave_ui_allow_circular_includes_from`, removing an entry can drop its target
@@ -137,7 +137,7 @@ Split headers from implementation. Consumers depend on the headers target
 consumers.
 
 ```gn
-# Copyright (c) <year> The Crux Authors. All rights reserved.
+# Copyright (c) <year> The Brave Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -243,7 +243,7 @@ source_set("browser_tests") {
      include `A`. Run `gn check --fix`.
    - **Header in a monolith**: `B` includes a header that is in `A` only because
      `A` is a monolith (`brave_chrome_browser_sources`, `//brave/browser/ui:ui`,
-     `//chrome/browser:core`). For a Crux header, run [A] on its directory and
+     `//chrome/browser:core`). For a Brave header, run [A] on its directory and
      retry. For an upstream header, restore the entry, keep or add a comment
      naming the header, and report it to the user as blocked.
    - **Real cycle**: `A` includes `B` and `B` includes `A`. Fix the design first
@@ -282,9 +282,9 @@ Prefer fixing the cause over relocating files:
   (`BraveTabFeatures`, `BrowserWindowFeatures`).
 - **Push vs pull**: a coordinator that both queries its children and is called
   back by them forms a cycle. Pick one direction.
-- **Subclassing an upstream class from `//brave`**: make the Crux class a
-  template over its base, so the Crux target does not depend on the upstream
-  target. Only the upstream target depends on the Crux one, through the
+- **Subclassing an upstream class from `//brave`**: make the Brave class a
+  template over its base, so the Brave target does not depend on the upstream
+  target. Only the upstream target depends on the Brave one, through the
   `chromium_src` override that swaps the class in:
 
   ```cpp

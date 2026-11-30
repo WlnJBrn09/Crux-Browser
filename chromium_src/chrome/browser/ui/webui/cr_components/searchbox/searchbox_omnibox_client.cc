@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -15,8 +15,8 @@
 
 namespace {
 
-// When `match` is a keyword search against Crux Search, tag the destination
-// URL with `source=newtab` so Crux Search can distinguish NTP searchbox
+// When `match` is a keyword search against Brave Search, tag the destination
+// URL with `source=newtab` so Brave Search can distinguish NTP searchbox
 // traffic. Plumbing the source through upstream's `{source}` replacement isn't
 // viable: it only works for Google Search, and it can't tell the NTP realbox
 // and the omnibox apart. The accompanying plaster wraps the `OpenURL()` params

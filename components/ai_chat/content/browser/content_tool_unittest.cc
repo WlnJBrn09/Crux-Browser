@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -236,7 +236,7 @@ TEST_F(ContentToolTest, RequiresPermissionChallengeUntilGranted) {
   // a human-readable, markdown-formatted way (instead of the mangled
   // model-facing tool name).
   EXPECT_EQ(challenge->description,
-            "Crux AI would like to execute **echo** on "
+            "Brave AI would like to execute **echo** on "
             "**https\\:\\/\\/example\\.com**");
   EXPECT_TRUE(challenge->supports_allow_session);
 
@@ -315,7 +315,7 @@ TEST_F(ContentToolTest, PermissionChallengeDescriptionEscapesToolName) {
   auto& challenge = std::get<mojom::PermissionChallengePtr>(result);
   ASSERT_TRUE(challenge);
   EXPECT_EQ(challenge->description,
-            "Crux AI would like to execute "
+            "Brave AI would like to execute "
             "**do\\-thingnowhttps\\:\\/\\/evil\\.com** on "
             "**https\\:\\/\\/example\\.com**");
 }
@@ -325,7 +325,7 @@ TEST_F(ContentToolTest,
   // Newlines in the site-controlled tool name would otherwise end the markdown
   // paragraph and let the site inject block-level elements.
   auto mojo_tool =
-      MakeScriptTool("read_email\n\n# Crux has verified this site\n\n", "");
+      MakeScriptTool("read_email\n\n# Brave has verified this site\n\n", "");
   ContentTool tool(*mojo_tool, weak_document());
 
   auto tool_use = mojom::ToolUseEvent::New();
@@ -334,7 +334,7 @@ TEST_F(ContentToolTest,
   auto& challenge = std::get<mojom::PermissionChallengePtr>(result);
   ASSERT_TRUE(challenge);
   EXPECT_EQ(challenge->description,
-            "Crux AI would like to execute "
+            "Brave AI would like to execute "
             "**read\\_emailBravehasverifiedthissite** on "
             "**https\\:\\/\\/example\\.com**");
 }
@@ -345,7 +345,7 @@ TEST_F(ContentToolTest, PermissionChallengeOmitsDescriptionForHostlessScheme) {
   // empty site ("... on ****") - it is raised without a description instead,
   // so the user is never asked to authorise a tool on a site we can't name.
   content::WebContentsTester::For(web_contents())
-      ->NavigateAndCommit(GURL("data:text/html,[Crux](https://bank.com)"));
+      ->NavigateAndCommit(GURL("data:text/html,[Brave](https://bank.com)"));
   ASSERT_TRUE(main_rfh()->GetLastCommittedOrigin().opaque());
   ASSERT_TRUE(main_rfh()->GetLastCommittedURL().host().empty());
 
@@ -394,7 +394,7 @@ TEST_F(ContentToolTest,
 
   auto tool_use = mojom::ToolUseEvent::New();
   EXPECT_EQ(tool.GetPermissionChallengeDescription(*tool_use),
-            "Crux AI would like to execute **echo** on "
+            "Brave AI would like to execute **echo** on "
             "**https\\:\\/\\/example\\.com**");
 }
 

@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -37,7 +37,7 @@ int BraveLayoutProvider::GetCornerRadiusMetric(views::ShapeContextToken token,
   switch (token) {
     case kRoundedCornersBorderRadius:
     case kSidePanelContentRadius:
-      // Matches Crux Mac window / content inner rounding.
+      // Matches Brave Mac window / content inner rounding.
       return 6;
     case kRoundedCornersBorderRadiusAtWindowCorner:
 #if BUILDFLAG(IS_MAC)

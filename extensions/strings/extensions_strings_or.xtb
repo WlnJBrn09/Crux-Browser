@@ -2,13 +2,13 @@
 <!DOCTYPE translationbundle>
 <translationbundle lang="or">
 <translation id="10146536653536065">"<ph name="EXTENSION_NAME"/>" ଇନଷ୍ଟଲ କରନ୍ତୁ</translation>
-<translation id="6654312501894761082">ଆପଣଙ୍କର କମ୍ପ୍ୟୁଟର୍‌ରେ ଥିବା ପ୍ରୋଗ୍ରାମ୍ ଅନ୍ୟ ଏକ ଏକ୍ସଟେନ୍‌ସନ୍‌ ଯୋଗ କରିଥାଏ, ଯାହା Braveର କାର୍ଯ୍ୟ କରିବା ମାର୍ଗକୁ ପରିବର୍ତ୍ତନ କରିପାରେ।
+<translation id="4060000472131076198">ଆପଣଙ୍କର କମ୍ପ୍ୟୁଟର୍‌ରେ ଥିବା ପ୍ରୋଗ୍ରାମ୍ ଅନ୍ୟ ଏକ ଏକ୍ସଟେନ୍‌ସନ୍‌ ଯୋଗ କରିଥାଏ, ଯାହା Cruxର କାର୍ଯ୍ୟ କରିବା ମାର୍ଗକୁ ପରିବର୍ତ୍ତନ କରିପାରେ।
 
 <ph name="EXTENSION_NAME"/></translation>
 <translation id="1076698951459398590">ଥିମ୍ ସକ୍ଷମ କରନ୍ତୁ</translation>
 <translation id="1135328998467923690">ପ୍ୟାକେଜ୍ ଅବୈଧ ଅଟେ: '<ph name="ERROR_CODE"/>'।</translation>
 <translation id="1140871961407805696">ପଛପଟ କ୍ୟାମେରା</translation>
-<translation id="7813580490378477695"><ph name="PARTNER_NAME"/> ଏକ ଏକ୍ସଟେନସନ ଯୋଗ କରିଛନ୍ତି ଯାହା Crux କାର୍ଯ୍ୟ କରିବାର ଉପାୟକୁ ପରିବର୍ତ୍ତନ କରିପାରେ।
+<translation id="1304024384020108574"><ph name="PARTNER_NAME"/> ଏକ ଏକ୍ସଟେନସନ ଯୋଗ କରିଛନ୍ତି ଯାହା Crux କାର୍ଯ୍ୟ କରିବାର ଉପାୟକୁ ପରିବର୍ତ୍ତନ କରିପାରେ।
 
 <ph name="EXTENSION_NAME"/></translation>
 <translation id="1196338895211115272">ବ୍ୟକ୍ତିଗତ କୀ ଏକ୍ସପୋର୍ଟ କରିବାରେ ବିଫଳ ହେଲା।</translation>
@@ -19,7 +19,7 @@
 <translation id="1483493594462132177">ପଠାନ୍ତୁ</translation>
 <translation id="1485015260175968628">ବର୍ତ୍ତମାନ ଏହା କରିପାରିବ:</translation>
 <translation id="1556537182262721003">ପ୍ରୋଫାଇଲ୍‌କୁ ଏକ୍ସଟେନ୍‌ସନ୍ ଡିରେକ୍ଟୋରୀ ପଠାଯାଇପାରିଲାନାହିଁ।</translation>
-<translation id="3225882094369124157">ଆପଣଙ୍କର କମ୍ପ୍ୟୁଟର୍‌ରେ ଥିବା ଅନ୍ୟ ଏକ ପ୍ରୋଗ୍ରାମ୍ ଏକ ଥିମ୍ ଯୋଗ କରିଛି ଯାହା Braveର କାର୍ଯ୍ୟ କରିବା ପଦ୍ଧତିକୁ ପରିବର୍ତ୍ତନ କରିପାରେ।
+<translation id="3843142227356353479">ଆପଣଙ୍କର କମ୍ପ୍ୟୁଟର୍‌ରେ ଥିବା ଅନ୍ୟ ଏକ ପ୍ରୋଗ୍ରାମ୍ ଏକ ଥିମ୍ ଯୋଗ କରିଛି ଯାହା Cruxର କାର୍ଯ୍ୟ କରିବା ପଦ୍ଧତିକୁ ପରିବର୍ତ୍ତନ କରିପାରେ।
 
 <ph name="EXTENSION_NAME"/></translation>
 <translation id="1610570795592207282">ସ୍କ୍ରିପ୍ଟ ପାଇଁ css '<ph name="RELATIVE_PATH"/>'କୁ ଲୋଡ କରାଯାଇପାରିଲା ନାହିଁ।</translation>
@@ -37,7 +37,7 @@
 <translation id="2327492829706409234">ଆପ୍‍କୁ ସକ୍ଷମ କରନ୍ତୁ</translation>
 <translation id="2350172092385603347">ସ୍ଥାନୀୟକରଣ ବ୍ୟବହାର କରାଯାଇଛି, କିନ୍ତୁ ମାନିଫେଷ୍ଟରେ default_locale ନିର୍ଦ୍ଦିଷ୍ଟ କରାଯାଇନାହିଁ।</translation>
 <translation id="2576842806987913196">ପୂର୍ବରୁ ଏହି ନାମରେ ଏକ CRX ଫାଇଲ୍‌ ଅଛି।</translation>
-<translation id="8808478386290700967">Crux ୱେବ୍ ଷ୍ଟୋର୍</translation>
+<translation id="8808478386290700967">Brave ୱେବ୍ ଷ୍ଟୋର୍</translation>
 <translation id="2678063897982469759">ପୁନଃ-ସକ୍ଷମ କରନ୍ତୁ</translation>
 <translation id="2743583586211388067">ଆପଣଙ୍କ ସଂସ୍ଥାର ଏକ୍ସଟେନସନ ରିସ୍କ ନୀତି ଅଧୀନରେ ଏହି ଏକ୍ସଟେନସନକୁ ଆକ୍ସେସ ବ୍ଲକ କରାଯାଇଛି।</translation>
 <translation id="2766161002040448006">ଜଣେ ବାପା କିମ୍ବା ମା'ଙ୍କୁ ପଚାରନ୍ତୁ</translation>
@@ -73,7 +73,7 @@
 <translation id="4633003931260532286">ଏକ ନ୍ୟୁନତମ ସଂସ୍କରଣ "<ph name="IMPORT_VERSION"/>" ସହିତ ଏକ୍ସଟେନ୍‍ସନ୍‍ "<ph name="IMPORT_NAME"/>" ଆବଶ୍ୟକ କରିଥାଏ, କିନ୍ତୁ କେବଳ "<ph name="INSTALLED_VERSION"/>" ସଂସ୍କରଣ ଇନ୍‌ଷ୍ଟଲ୍ କରାଯାଇଛି</translation>
 <translation id="4660476621274971848">ଆଶା କରାଯାଉଥିବା ସଂସ୍କରଣ "<ph name="EXPECTED_VERSION"/>" ଅଛି, କିନ୍ତୁ ସଂସ୍କରଣ "<ph name="NEW_ID"/>" ଥିଲା</translation>
 <translation id="471800408830181311">ବ୍ୟକ୍ତିଗତ କୀ ଆଉଟ୍‍ପୁଟ୍ କରିବାରେ ବିଫଳ ହେଲା।</translation>
-<translation id="5792597703870189834">ଉପଯୋଗିତା ପ୍ରକ୍ରିୟା କ୍ରାସ୍ ହୋଇଯାଇଥିବା ଯୋଗୁଁ ପ୍ୟାକେଜ୍ ଇନ୍‌ଷ୍ଟଲ୍ କରିହେଲା ନାହିଁ। Braveକୁ ରିଷ୍ଟାର୍ଟ କରିବାକୁ ଚେଷ୍ଟା କରି ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ।</translation>
+<translation id="4697713332140986770">ଉପଯୋଗିତା ପ୍ରକ୍ରିୟା କ୍ରାସ୍ ହୋଇଯାଇଥିବା ଯୋଗୁଁ ପ୍ୟାକେଜ୍ ଇନ୍‌ଷ୍ଟଲ୍ କରିହେଲା ନାହିଁ। Cruxକୁ ରିଷ୍ଟାର୍ଟ କରିବାକୁ ଚେଷ୍ଟା କରି ପୁନର୍ବାର ଚେଷ୍ଟା କରନ୍ତୁ।</translation>
 <translation id="4988792151665380515">ସାର୍ବଜନିକ କୀ'କୁ ଏକ୍ସପୋର୍ଟ କରିବାରେ ବିଫଳ ହେଲା।</translation>
 <translation id="501057610015570208">'kiosk_only' ମାନିଫେଷ୍ଟ ଆଟ୍ରିବ୍ୟୁଟ ଥିବା ଆପ ChromeOS Flex କିଓସ୍କ ମୋଡରେ ଇନଷ୍ଟଲ କରାଯିବା ଉଚିତ</translation>
 <translation id="5026754133087629784">ୱେବ୍‌ଭ୍ୟୁ: <ph name="WEBVIEW_TAG_NAME"/></translation>
@@ -84,7 +84,7 @@
 <translation id="5185386675596372454">"<ph name="EXTENSION_NAME"/>"ର ନବୀନତମ ସଂସ୍କରଣ ଅକ୍ଷମ କରାଯାଇଛି କାରଣ ଏହା ଅଧିକ ଅନୁମତି ଆବଶ୍ୟକ କରେ।</translation>
 <translation id="5242724311594467048">"<ph name="EXTENSION_NAME"/>"କୁ ସକ୍ଷମ କରିବେ କି?</translation>
 <translation id="5356315618422219272">Appview: <ph name="APPVIEW_TAG_NAME"/></translation>
-<translation id="5267531627648004734">Braveରୁ କାଢ଼ି ଦିଅନ୍ତୁ</translation>
+<translation id="5886267760260165836">Cruxରୁ କାଢ଼ି ଦିଅନ୍ତୁ</translation>
 <translation id="5456409301717116725">ଏହି ଏକ୍ସଟେସନ୍‌ରେ କୀ ଫାଇଲ୍ '<ph name="KEY_PATH"/>' ଅନ୍ତର୍ଭୁକ୍ତ ଅଛି। ସମ୍ଭବତଃ ଆପଣ ତାହା କରିବାକୁ ଚାହାଁନ୍ତି ନାହିଁ।</translation>
 <translation id="5485102783864353244">ଆପ୍‌ ଯୋଗ କରନ୍ତୁ</translation>
 <translation id="5486326529110362464">ବ୍ୟକ୍ତିଗତ କୀ ପାଇଁ ଇନ୍‍ପୁଟ୍ ମୂଲ୍ୟ ପୂର୍ବରୁ ରହିବା ଉଚିତ।</translation>
@@ -94,7 +94,7 @@
 <translation id="5972529113578162692">ଏହି ମେସିନ୍‌ର ବ୍ୟବସ୍ଥାପକ <ph name="EXTENSION_NAME"/>ର ଇନ୍‍ଷ୍ଟଲ୍‍ କରିବା ଆବଶ୍ୟକ କରୁଛନ୍ତି। ଏହାକୁ ଅନ୍‍ଇନ୍‍ଷ୍ଟଲ୍‍ କରାଯାଇପାରିବ ନାହିଁ</translation>
 <translation id="6027032947578871493"><ph name="VENDOR_NAME"/> ତରଫରୁ ଅଜଣା ପ୍ରଡକ୍ଟ <ph name="PRODUCT_ID"/> (କ୍ରମିକ ସଂଖ୍ୟା <ph name="SERIAL_NUMBER"/>)</translation>
 <translation id="6068932090455285721"><ph name="VENDOR_ID"/> ବିକ୍ରେତାଙ୍କ ତରଫରୁ <ph name="PRODUCT_NAME"/></translation>
-<translation id="3038354906709778538">ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରରେ ଥିବା ଅନ୍ୟ ଏକ ପ୍ରୋଗ୍ରାମ ଏକ ଆପ ଯୋଗ କରିଛି ଯାହା Braveର କାର୍ଯ୍ୟ କରିବାର ଉପାୟକୁ ପରିବର୍ତ୍ତନ କରିପାରେ।
+<translation id="107190881526096622">ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରରେ ଥିବା ଅନ୍ୟ ଏକ ପ୍ରୋଗ୍ରାମ ଏକ ଆପ ଯୋଗ କରିଛି ଯାହା Cruxର କାର୍ଯ୍ୟ କରିବାର ଉପାୟକୁ ପରିବର୍ତ୍ତନ କରିପାରେ।
 
 <ph name="EXTENSION_NAME"/></translation>
 <translation id="6220413761270491930">ଏକ୍ସଟେନ୍‌ସନ୍ ଲୋଡ୍ ହେବା ସମୟରେ ତ୍ରୁଟି</translation>
@@ -121,7 +121,7 @@
 <translation id="8030852056903932865">ଅନୁମୋଦନ କରନ୍ତୁ</translation>
 <translation id="8035920974645200807">ଫ୍ରଣ୍ଟ କ୍ୟାମେରା</translation>
 <translation id="8047248493720652249">ଏହି ଏକ୍ସଟେନ୍‍ସନ୍‍ ଡାଇନ୍‌ଲୋଡ୍‌ ହୋ‍ଇଥିବା "<ph name="ATTEMPTED_FILENAME"/>"ର ନାମ ଦେବାକୁ ବିଫଳ ହେଲା କାରଣ ଅନ୍ୟ ଏକ ଏକ୍ସଟେନ୍‍ସନ୍‍ (<ph name="EXTENSION_NAME"/>) ଏକ ଅଲଗା ଫାଇଲ୍‍ ନାମ "<ph name="ACTUAL_FILENAME"/>" ନିର୍ଦ୍ଧାରିତ କରିଛି।</translation>
-<translation id="3009487527589249344">Crux "<ph name="EXTENSION_NAME"/>"କୁ କ୍ଷତିକାରକ ରୂପେ ଫ୍ଲାଗ୍ କରିଛି ଏବଂ ଇନ୍‌ଷ୍ଟଲେସନ୍ ବାଧିତ ହୋଇଛି</translation>
+<translation id="5020222997502215330">Crux "<ph name="EXTENSION_NAME"/>"କୁ କ୍ଷତିକାରକ ରୂପେ ଫ୍ଲାଗ୍ କରିଛି ଏବଂ ଇନ୍‌ଷ୍ଟଲେସନ୍ ବାଧିତ ହୋଇଛି</translation>
 <translation id="8284835137979141223"><ph name="VENDOR_NAME"/>ରୁ <ph name="PRODUCT_NAME"/></translation>
 <translation id="8353683614194668312">ଏହା କରିପାରେ:</translation>
 <translation id="8517576857589387417">ମାନିଫେଷ୍ଟ ଫାଇଲ୍‌ ନାହିଁ କିମ୍ବା ପଢ଼ିବାଯୋଗ୍ୟ ନୁହେଁ</translation>

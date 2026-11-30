@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Crux Authors. All rights reserved.
+// Copyright (c) 2021 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -16,7 +16,7 @@ class Value;
 
 namespace brave_news {
 
-// Convert from the "combined feed" hosted remotely to Crux News mojom items.
+// Convert from the "combined feed" hosted remotely to Brave News mojom items.
 std::vector<mojom::FeedItemPtr> ParseFeedItems(const base::Value& value);
 
 }  // namespace brave_news

@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -59,7 +59,7 @@ GetBraveChain(
   }
 
   // Meld's chainId is only cross-checked for EVM chains, as Meld's ids of other
-  // chains don't follow Crux's format.
+  // chains don't follow Brave's format.
   if (coin == brave_wallet::mojom::CoinType::ETH && currency.chain_id) {
     uint64_t meld_chain_id = 0;
     if (!base::StringToUint64(*currency.chain_id, &meld_chain_id) ||

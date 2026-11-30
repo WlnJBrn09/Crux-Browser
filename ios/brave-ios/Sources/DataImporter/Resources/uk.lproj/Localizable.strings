@@ -17,7 +17,7 @@
 "importDataFileSelectorButtonTitle" = "Вибрати файл...";
 
 /* The message of a Text on screen that explains to the user what type of data can be imported. */
-"importDataFileSelectorMessage" = "Перенесіть закладки, історію та інші дані браузера до Crux.";
+"importDataFileSelectorMessage" = "Перенесіть закладки, історію та інші дані браузера до Brave.";
 
 /* The title of the main screen that lets the user import data. The title is shown in the navigation bar. */
 "importDataFileSelectorNavigationTitle" = "Імпорт даних перегляду";
@@ -34,8 +34,8 @@
 /* The title shown on the import data screen when importing the data from the browser profile failed. */
 "importStateFailureTitle" = "Не вдалось імпортувати";
 
-/* The title of the button on the import error screen when there is a conflict, that lets the user keep your existing Crux passwords. */
-"importStatePasswordConflictKeepExistingPasswordsTitle" = "Зберігайте паролі від Crux";
+/* The title of the button on the import error screen when there is a conflict, that lets the user keep your existing Brave passwords. */
+"importStatePasswordConflictKeepExistingPasswordsTitle" = "Зберігайте паролі від Brave";
 
 /* The title of the button on the import error screen when there is a conflict, that lets the user use the passwords that were imported, overwriting your existing passwords. */
 "importStatePasswordConflictKeepImportedPasswordsTitle" = "Використовуйте паролі від Safari";
@@ -50,7 +50,7 @@
 "importStateSuccessContinueTitle" = "Продовжити";
 
 /* The message shown on the import data screen when importing the data from the browser profile succeeded. */
-"importStateSuccessMessage" = "Ваші дані успішно імпортовано.\nВи готові розпочати роботу з браузером Crux.";
+"importStateSuccessMessage" = "Ваші дані успішно імпортовано.\nВи готові розпочати роботу з браузером Brave.";
 
 /* The title shown on the import data screen when importing the data from the browser profile succeeded. */
 "importStateSuccessTitle" = "Успішно!";

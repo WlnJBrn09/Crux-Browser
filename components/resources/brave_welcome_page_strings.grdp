@@ -161,19 +161,19 @@
     The secure, built-in crypto wallet that supercharges your browser for Web3.
   </message>
 
-  <message name="IDS_WELCOME_PAGE_PRODUCT_REWARDS_TITLE" desc="Title of the Crux Rewards product card" formatter_data="webui=BraveWelcomePage">
+  <message name="IDS_WELCOME_PAGE_PRODUCT_REWARDS_TITLE" desc="Title of the Brave Rewards product card" formatter_data="webui=BraveWelcomePage">
     Rewards
   </message>
 
-  <message name="IDS_WELCOME_PAGE_PRODUCT_REWARDS_DESCRIPTION" desc="Description of the Crux Rewards product card" formatter_data="webui=BraveWelcomePage">
+  <message name="IDS_WELCOME_PAGE_PRODUCT_REWARDS_DESCRIPTION" desc="Description of the Brave Rewards product card" formatter_data="webui=BraveWelcomePage">
     Support content creators and earn tokens for ads you see in Crux.
   </message>
 
-  <message name="IDS_WELCOME_PAGE_PRODUCT_VPN_TITLE" desc="Title of the Crux VPN product card" formatter_data="webui=BraveWelcomePage">
+  <message name="IDS_WELCOME_PAGE_PRODUCT_VPN_TITLE" desc="Title of the Brave VPN product card" formatter_data="webui=BraveWelcomePage">
     VPN
   </message>
 
-  <message name="IDS_WELCOME_PAGE_PRODUCT_VPN_DESCRIPTION" desc="Description of the Crux VPN product card" formatter_data="webui=BraveWelcomePage">
+  <message name="IDS_WELCOME_PAGE_PRODUCT_VPN_DESCRIPTION" desc="Description of the Brave VPN product card" formatter_data="webui=BraveWelcomePage">
     Hide your IP address, mask your location, and access your favorite content on the go.
   </message>
 
@@ -182,7 +182,7 @@
   </message>
 
   <message name="IDS_WELCOME_PAGE_PRODUCT_WDP_TITLE" desc="Title of the Web Discovery Project opt-in card" formatter_data="webui=BraveWelcomePage">
-    Help Crux Search grow
+    Help Brave Search grow
   </message>
 
   <message name="IDS_WELCOME_PAGE_PRODUCT_WDP_DESCRIPTION" desc="Description of the Web Discovery Project opt-in card" formatter_data="webui=BraveWelcomePage">

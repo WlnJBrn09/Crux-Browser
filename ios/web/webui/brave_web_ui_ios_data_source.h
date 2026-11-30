@@ -1,4 +1,4 @@
-// Copyright (c) 2024 The Crux Authors. All rights reserved.
+// Copyright (c) 2024 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -28,7 +28,7 @@ class BraveWebUIIOSDataSource : public web::WebUIIOSDataSourceImpl {
   BraveWebUIIOSDataSource(const BraveWebUIIOSDataSource&) = delete;
   BraveWebUIIOSDataSource& operator=(const BraveWebUIIOSDataSource&) = delete;
 
-  // Crux CSP's & Security implementation:
+  // Brave CSP's & Security implementation:
   virtual void SetSupportedScheme(std::string_view scheme);
 
   virtual void OverrideContentSecurityPolicy(
@@ -49,7 +49,7 @@ class BraveWebUIIOSDataSource : public web::WebUIIOSDataSourceImpl {
 
   explicit BraveWebUIIOSDataSource(std::string_view source_name);
 
-  // Crux CSP's & Security variables:
+  // Brave CSP's & Security variables:
   base::flat_map<network::mojom::CSPDirectiveName, std::string> csp_overrides_;
   std::set<GURL> frame_ancestors_;
 

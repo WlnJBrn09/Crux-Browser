@@ -1,11 +1,11 @@
 # Test-quality audit brief
 
-Audit Crux's **{TYPE_NAME}** for weak tests. This is a READ-ONLY audit.
+Audit Brave's **{TYPE_NAME}** for weak tests. This is a READ-ONLY audit.
 
 - Do NOT modify any repo file, build, run tests, use `gh`, or post anything.
 - Your only writes are to `{DIR}/audit/results/shard-NN.jsonl`.
 
-Repo root (cwd): `{REPO_ROOT}` (Crux customizations). Chromium is the parent
+Repo root (cwd): `{REPO_ROOT}` (Brave customizations). Chromium is the parent
 dir `src/`. Your file list is `{DIR}/audit/shards/shard-NN.txt` (tab-separated:
 path relative to the repo root, line count, test count). Review **every** file
 in it.

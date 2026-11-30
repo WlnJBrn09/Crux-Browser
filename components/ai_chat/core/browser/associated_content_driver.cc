@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -151,7 +151,7 @@ void AssociatedContentDriver::SignalPageTextFetchComplete() {
 void AssociatedContentDriver::GetStagedEntriesFromContent(
     GetStagedEntriesCallback callback) {
   // At the moment we only know about staged entries from:
-  // - Crux Search results page
+  // - Brave Search results page
   if (!IsBraveSearchSERP(url())) {
     std::move(callback).Run(std::nullopt);
     return;

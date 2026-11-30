@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -515,11 +515,11 @@ TEST(RewardsMediaYouTubeTest, GetChannelId) {
   EXPECT_TRUE(channel_id.empty());
 
   data =
-      "<div id=\"microformat\"><title>Crux</title><link rel=\"canonical\" h"
+      "<div id=\"microformat\"><title>Brave</title><link rel=\"canonical\" h"
       "ref=\"https://www.youtube.com/channel/UCFNTTISby1c_H-rm5Ww5rZg\"><met"
       "a property=\"og:site_name\" content=\"YouTube\"><meta property=\"og:u"
       "rl\" content=\"https://www.youtube.com/channel/UCFNTTISby1c_H-rm5Ww5r"
-      "Zg\"><meta property=\"og:title\" content=\"Crux\"><meta property=\"o"
+      "Zg\"><meta property=\"og:title\" content=\"Brave\"><meta property=\"o"
       "g:description\" content=\"\">";
   channel_id = YouTube::GetChannelId(data);
   std::string expected_channel_id("UCFNTTISby1c_H-rm5Ww5rZg");

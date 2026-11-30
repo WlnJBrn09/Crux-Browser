@@ -89,15 +89,15 @@
     Hide VPN card
   </message>
 
-  <message name="IDS_NEW_TAB_MAKE_SEARCH_DEFAULT_CONFIRM_LABEL" desc="Label for the confirm button on the Make Crux Search Default dialog" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_MAKE_SEARCH_DEFAULT_CONFIRM_LABEL" desc="Label for the confirm button on the Make Brave Search Default dialog" formatter_data="webui=BraveNewTabPage">
     Set as default
   </message>
 
-  <message name="IDS_NEW_TAB_MAKE_SEARCH_DEFAULT_TEXT" desc="Body text of the Make Crux Search Default dialog" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_MAKE_SEARCH_DEFAULT_TEXT" desc="Body text of the Make Brave Search Default dialog" formatter_data="webui=BraveNewTabPage">
     Crux will be used as the search engine in the address bar for normal windows.
   </message>
 
-  <message name="IDS_NEW_TAB_MAKE_SEARCH_DEFAULT_TITLE" desc="Title of the Make Crux Search Default dialog" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_MAKE_SEARCH_DEFAULT_TITLE" desc="Title of the Make Brave Search Default dialog" formatter_data="webui=BraveNewTabPage">
     Set Crux as the default search engine?
   </message>
 
@@ -113,7 +113,7 @@
     Hide News
   </message>
 
-  <message name="IDS_NEW_TAB_NEWS_WIDGET_TITLE" desc="Title for Crux News widget" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_NEWS_WIDGET_TITLE" desc="Title for Brave News widget" formatter_data="webui=BraveNewTabPage">
     NEWS
   </message>
 
@@ -170,7 +170,7 @@
   </message>
 
   <message name="IDS_NEW_TAB_REWARDS_ONBOARDING_BUTTON_LABEL" desc="Label for the Rewards onboarding button" formatter_data="webui=BraveNewTabPage">
-    Start using Crux Rewards
+    Start using Brave Rewards
   </message>
 
   <message name="IDS_NEW_TAB_REWARDS_ONBOARDING_LINK" desc="Text for Rewards onboarding link" formatter_data="webui=BraveNewTabPage">
@@ -269,7 +269,7 @@
     Show clock
   </message>
 
-  <message name="IDS_NEW_TAB_SHOW_NEWS_WIDGET_LABEL" desc="Label for showing or hiding the Crux News widget on the NTP" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_SHOW_NEWS_WIDGET_LABEL" desc="Label for showing or hiding the Brave News widget on the NTP" formatter_data="webui=BraveNewTabPage">
     News
   </message>
 
@@ -282,7 +282,7 @@
   </message>
 
   <message name="IDS_NEW_TAB_SHOW_SPONSORED_IMAGES_EARNING_TEXT" desc="Text describing earning for new tab page ads" formatter_data="webui=BraveNewTabPage">
-    With <ph name="REWARDS_LINK_BEGIN">$1</ph>Crux Rewards<ph name="REWARDS_LINK_END">/$1</ph>, you can earn for seeing New Tab Page ads. <ph name="LEARN_MORE_LINK_BEGIN">$2</ph>Learn more<ph name="LEARN_MORE_LINK_END">/$2</ph>.
+    With <ph name="REWARDS_LINK_BEGIN">$1</ph>Brave Rewards<ph name="REWARDS_LINK_END">/$1</ph>, you can earn for seeing New Tab Page ads. <ph name="LEARN_MORE_LINK_BEGIN">$2</ph>Learn more<ph name="LEARN_MORE_LINK_END">/$2</ph>.
   </message>
 
   <message name="IDS_NEW_TAB_SHOW_SPONSORED_IMAGES_LABEL" desc="Text for setting to opt-in to Branded Wallpapers on New Tab Page" formatter_data="webui=BraveNewTabPage">
@@ -297,7 +297,7 @@
     Stats
   </message>
 
-  <message name="IDS_NEW_TAB_SHOW_TALK_WIDGET_LABEL" desc="Label for showing or hiding the Crux Talk widget on the NTP" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_SHOW_TALK_WIDGET_LABEL" desc="Label for showing or hiding the Brave Talk widget on the NTP" formatter_data="webui=BraveNewTabPage">
     Talk
   </message>
 
@@ -305,7 +305,7 @@
     Show top sites
   </message>
 
-  <message name="IDS_NEW_TAB_SHOW_VPN_WIDGET_LABEL" desc="Label for showing or hiding the Crux VPN NTP widget" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_SHOW_VPN_WIDGET_LABEL" desc="Label for showing or hiding the Brave VPN NTP widget" formatter_data="webui=BraveNewTabPage">
     VPN
   </message>
 
@@ -345,15 +345,15 @@
     Help support Crux's mission to build an independent, user-first Web with Sponsored Ads. We measure ad performance privately, without identifying you. <ph name="LINK_BEGIN">$1</ph>Learn more/Opt-out choices<ph name="LINK_END">/$1</ph>.
   </message>
 
-  <message name="IDS_NEW_TAB_TALK_ABOUT_DATA_LINK" desc="Text for link to page describing Crux Talk data policies" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_TALK_ABOUT_DATA_LINK" desc="Text for link to page describing Brave Talk data policies" formatter_data="webui=BraveNewTabPage">
     About your data
   </message>
 
-  <message name="IDS_NEW_TAB_TALK_DESCRIPTION_TEXT" desc="Description text for Crux Talk widget" formatter_data="webui=BraveNewTabPage">
-    Encrypted video calls with Crux Talk
+  <message name="IDS_NEW_TAB_TALK_DESCRIPTION_TEXT" desc="Description text for Brave Talk widget" formatter_data="webui=BraveNewTabPage">
+    Encrypted video calls with Brave Talk
   </message>
 
-  <message name="IDS_NEW_TAB_TALK_DESCRIPTION_TITLE" desc="Description title for Crux Talk widget" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_TALK_DESCRIPTION_TITLE" desc="Description title for Brave Talk widget" formatter_data="webui=BraveNewTabPage">
     Privacy-First Calls
   </message>
 
@@ -361,7 +361,7 @@
     Start call
   </message>
 
-  <message name="IDS_NEW_TAB_TALK_WIDGET_TITLE" desc="Title for Crux Talk NTP widget" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_TALK_WIDGET_TITLE" desc="Title for Brave Talk NTP widget" formatter_data="webui=BraveNewTabPage">
     TALK
   </message>
 
@@ -425,15 +425,15 @@
     Change
   </message>
 
-  <message name="IDS_NEW_TAB_VPN_FEATURE_TEXT1" desc="Crux VPN product feature text item 1" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_VPN_FEATURE_TEXT1" desc="Brave VPN product feature text item 1" formatter_data="webui=BraveNewTabPage">
     Extra privacy &amp; security online
   </message>
 
-  <message name="IDS_NEW_TAB_VPN_FEATURE_TEXT2" desc="Crux VPN product feature text item 2" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_VPN_FEATURE_TEXT2" desc="Brave VPN product feature text item 2" formatter_data="webui=BraveNewTabPage">
     Hide your IP &amp; change your location
   </message>
 
-  <message name="IDS_NEW_TAB_VPN_FEATURE_TEXT3" desc="Crux VPN product feature text item 3" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_VPN_FEATURE_TEXT3" desc="Brave VPN product feature text item 3" formatter_data="webui=BraveNewTabPage">
     Protect every app on your device
   </message>
 
@@ -441,7 +441,7 @@
     Already purchased?
   </message>
 
-  <message name="IDS_NEW_TAB_VPN_START_TRIAL_LABEL" desc="Label for button to start a Crux VPN free trial" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_VPN_START_TRIAL_LABEL" desc="Label for button to start a Brave VPN free trial" formatter_data="webui=BraveNewTabPage">
     Start free trial
   </message>
 
@@ -473,7 +473,7 @@
     Unavailable
   </message>
 
-  <message name="IDS_NEW_TAB_VPN_WIDGET_TITLE" desc="Title of the Crux VPN NTP widget" formatter_data="webui=BraveNewTabPage">
+  <message name="IDS_NEW_TAB_VPN_WIDGET_TITLE" desc="Title of the Brave VPN NTP widget" formatter_data="webui=BraveNewTabPage">
     BRAVE VPN
   </message>
 

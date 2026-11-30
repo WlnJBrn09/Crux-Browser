@@ -111,11 +111,11 @@ currently used by that feature.
 ## ✅ Buildflag Naming Convention
 
 **Use `enable_brave_<feature>` as the naming convention for buildflags when the
-flag needs to be distinguished from a Chromium flag or is a top-level Crux
+flag needs to be distinguished from a Chromium flag or is a top-level Brave
 feature.**
 
 **NEVER require the `enable_brave_` prefix for flags that are clearly
-Crux-specific by context** (e.g., a flag scoped within a Crux component's own
+Brave-specific by context** (e.g., a flag scoped within a Brave component's own
 buildflags file).
 
 ```gn
@@ -125,7 +125,7 @@ brave_perf_predictor_enabled = true
 # ✅ CORRECT - standard prefix
 enable_brave_perf_predictor = true
 
-# ✅ ALSO OK - scoped within a Crux component's buildflags, no ambiguity with Chromium
+# ✅ ALSO OK - scoped within a Brave component's buildflags, no ambiguity with Chromium
 # (e.g., in components/ai_chat/core/common/buildflags/buildflags.gni)
 enable_tab_management_tool = !is_android
 ```
@@ -158,7 +158,7 @@ for an example.
 
 ## ✅ Use `//brave/` Deps Instead of Modifying Visibility Lists
 
-**When adding deps from Chromium targets to Crux code, use high-level
+**When adding deps from Chromium targets to Brave code, use high-level
 `//brave/` targets (e.g., `//brave/utility`) instead of modifying Chromium
 visibility lists.** Visibility lists exist to prevent exactly this kind of
 cross-boundary dependency.
@@ -193,7 +193,7 @@ logic.
 
 ## ❌ Avoid Separate Repositories
 
-**Avoid creating separate repositories for Crux features.** Separate repos are
+**Avoid creating separate repositories for Brave features.** Separate repos are
 harder to manage, code review, and maintain. Prefer keeping code within
 brave-core.
 
@@ -887,7 +887,7 @@ only headers listed in `public` can be `#include`d by dependent targets.
 
 ## ✅ Add New Endpoints to the HSTS Pin List
 
-**When adding any new Crux endpoint, it must be added to the HSTS pin list** in
+**When adding any new Brave endpoint, it must be added to the HSTS pin list** in
 `chromium_src/net/tools/transport_security_state_generator/input_file_parsers.cc`.
 New endpoints must be added to both the pins `"entries"` list and the HSTS
 `"entries"` list in that file. This applies to all new endpoints regardless of
@@ -901,7 +901,7 @@ whether they require user opt-in.
 
 **Don't add new `sources` entries to the `source_set("ui")` target in
 `brave/browser/ui/BUILD.gn`.** Adding source files here is flagged in review
-because `//chrome/browser/ui` is prone to circular dependencies, and Crux
+because `//chrome/browser/ui` is prone to circular dependencies, and Brave
 should avoid adding to that problem. Place the new files in a more specific,
 lower-level target instead.
 
@@ -935,7 +935,7 @@ To break the circular dependencies this causes, see
 
 ## ❌ Don't Use System-Absolute Paths in GN
 
-**Targets that are part of the Crux build must never use system-absolute paths
+**Targets that are part of the Brave build must never use system-absolute paths
 in GN. When calling `rebase_path()`, pass the path's expected base as
 `new_base`—usually `root_build_dir` for GN actions—so the generated Ninja file
 uses a relative, relocatable path.**
@@ -949,7 +949,7 @@ args = [ "--output=" + rebase_path(output, root_build_dir) ]
 ```
 
 One-argument `rebase_path()` produces a system-absolute, checkout-specific path,
-so never use it for a target that is part of the Crux build. Such paths can
+so never use it for a target that is part of the Brave build. Such paths can
 interfere with remote build execution and fail when build artifacts are reused
 from a cloned or relocated checkout. The exceptions are host-side tooling and
 targets that generate wrapper scripts or configuration exclusively for local

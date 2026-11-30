@@ -1,4 +1,4 @@
-// Copyright (c) 2021 The Crux Authors. All rights reserved.
+// Copyright (c) 2021 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -86,7 +86,7 @@ void FeedController::EnsureFeedIsUpdating(
 
             // Handle no publishers
             if (publishers.empty()) {
-              LOG(ERROR) << "Crux News Publisher list was empty";
+              LOG(ERROR) << "Brave News Publisher list was empty";
               controller->NotifyUpdateDone();
               return;
             }

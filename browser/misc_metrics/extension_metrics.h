@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -27,11 +27,11 @@ class ExtensionRegistry;
 namespace misc_metrics {
 
 inline constexpr char kAdblockExtensionsHistogramName[] =
-    "Crux.Extensions.AdBlock";
+    "Brave.Extensions.AdBlock";
 inline constexpr char kManifestV2ExtensionsHistogramName[] =
-    "Crux.Extensions.ManifestV2";
+    "Brave.Extensions.ManifestV2";
 inline constexpr char kSelectManifestV2ExtensionsHistogramName[] =
-    "Crux.Extensions.SelectManifestV2";
+    "Brave.Extensions.SelectManifestV2";
 
 // Monitors installation/uninstallation of third-party extensions
 // and reports relevant metrics via P3A.

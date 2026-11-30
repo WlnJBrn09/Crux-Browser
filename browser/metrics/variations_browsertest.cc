@@ -1,4 +1,4 @@
-/* Copyright (c) 2024 The Crux Authors. All rights reserved.
+/* Copyright (c) 2024 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -18,7 +18,7 @@ namespace {
 BASE_FEATURE(kVariationsTestFeature,
              base::FEATURE_DISABLED_BY_DEFAULT);
 
-// The seed is signed with the private key of the Crux variations server.
+// The seed is signed with the private key of the Brave variations server.
 SignedSeedData GetBraveSignedSeedData() {
   static const char* study_names[] = {"VariationsTestStudy"};
 
@@ -74,7 +74,7 @@ IN_PROC_BROWSER_TEST_F(VariationsBrowserTest, BraveSeedApplied) {
   EXPECT_TRUE(FieldTrialListHasAllStudiesFrom(GetBraveSignedSeedData()));
 
   EXPECT_TRUE(base::FeatureList::IsEnabled(kVariationsTestFeature));
-  EXPECT_EQ(variations::GetSeedVersion(), "Crux variations test seed");
+  EXPECT_EQ(variations::GetSeedVersion(), "Brave variations test seed");
 }
 
 }  // namespace variations

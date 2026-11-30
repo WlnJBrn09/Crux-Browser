@@ -1,4 +1,4 @@
-/* Copyright (c) 2025 The Crux Authors. All rights reserved.
+/* Copyright (c) 2025 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -16,7 +16,7 @@ namespace {
 consteval bool CheckExtensionMaps() {
   for (const auto& [brave_hosted_key, brave_hosted_value] : kBraveHosted) {
     if (brave_hosted_value.empty()) {
-      // skip Crux-hosted extension which doesn't have the WebStore
+      // skip Brave-hosted extension which doesn't have the WebStore
       // counterpart.
       continue;
     }

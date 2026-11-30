@@ -1,4 +1,4 @@
-// Copyright (c) 2023 The Crux Authors. All rights reserved.
+// Copyright (c) 2023 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -166,7 +166,7 @@ class FeedV2Builder {
 
   FeedItems raw_feed_items_;
   ETags feed_etags_;
-  // Whether the last fetch failed to reach Crux's feed server (the user
+  // Whether the last fetch failed to reach Brave's feed server (the user
   // appears to be offline). A failing direct (custom RSS) feed does not set
   // this, so it never forces the whole feed into a connection-error state.
   bool feed_connection_error_ = false;

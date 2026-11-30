@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -52,7 +52,7 @@ RequestOTRServiceFactory::BuildServiceInstanceForBrowserContext(
       Profile::FromBrowserContext(context)->GetPrefs());
   request_otr::RequestOTRComponentInstallerPolicy* component_installer =
       nullptr;
-  // Crux browser process may be null if we are being created within a unit
+  // Brave browser process may be null if we are being created within a unit
   // test.
   if (g_brave_browser_process) {
     component_installer =

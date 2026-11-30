@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -100,7 +100,7 @@ void MigrateBraveProfilePrefs(PrefService* prefs);
 // Dev/QA-only: applies a forced override of Chromium's native
 // `prefs::kVerticalTabsEnabled` pref based on the
 // `tabs::switches::kVerticalTabMigrationSwitch` command-line switch, to force
-// or reset which vertical-tab backend (Crux's or upstream's) is active for
+// or reset which vertical-tab backend (Brave's or upstream's) is active for
 // this launch. See docs/chrome/browser/ui/tabs/vertical_tab_migration.md §8.
 // Deliberately NOT part of MigrateBraveProfilePrefs() above — that function's
 // one-time/default-guarded migration semantics must stay uncontaminated by

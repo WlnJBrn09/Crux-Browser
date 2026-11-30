@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <grit-part>
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_TITLE" desc="Title for the Crux Origin startup dialog" formatter_data="webui=BraveOriginStartup">
-    Crux Origin
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_TITLE" desc="Title for the Brave Origin startup dialog" formatter_data="webui=BraveOriginStartup">
+    Brave Origin
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_DESCRIPTION" desc="First paragraph of description on the Crux Origin startup dialog" formatter_data="webui=BraveOriginStartup">
-    Welcome to Crux Origin. To continue, please buy or restore your Crux Origin purchase.
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_DESCRIPTION" desc="First paragraph of description on the Brave Origin startup dialog" formatter_data="webui=BraveOriginStartup">
+    Welcome to Brave Origin. To continue, please buy or restore your Brave Origin purchase.
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_DESCRIPTION2" desc="Second paragraph of description on the Crux Origin startup dialog" formatter_data="webui=BraveOriginStartup">
-    You need an active Crux Origin purchase to use this browser.
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_DESCRIPTION2" desc="Second paragraph of description on the Brave Origin startup dialog" formatter_data="webui=BraveOriginStartup">
+    You need an active Brave Origin purchase to use this browser.
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_RESTORE_BUTTON" desc="Button label to restore a Crux Origin purchase" formatter_data="webui=BraveOriginStartup">
-    Restore Crux Origin purchase
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_RESTORE_BUTTON" desc="Button label to restore a Brave Origin purchase" formatter_data="webui=BraveOriginStartup">
+    Restore Brave Origin purchase
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_BUY_BUTTON" desc="Button label to buy Crux Origin" formatter_data="webui=BraveOriginStartup">
-    Buy Crux Origin
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_BUY_BUTTON" desc="Button label to buy Brave Origin" formatter_data="webui=BraveOriginStartup">
+    Buy Brave Origin
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_RESTORE_TITLE" desc="Title for the restore view of the Crux Origin startup dialog" formatter_data="webui=BraveOriginStartup">
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_RESTORE_TITLE" desc="Title for the restore view of the Brave Origin startup dialog" formatter_data="webui=BraveOriginStartup">
     Restore Purchase
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_RESTORE_DESCRIPTION" desc="Description for the restore view of the Crux Origin startup dialog" formatter_data="webui=BraveOriginStartup">
-    Enter your purchase ID to activate your Crux Origin purchase.
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_RESTORE_DESCRIPTION" desc="Description for the restore view of the Brave Origin startup dialog" formatter_data="webui=BraveOriginStartup">
+    Enter your purchase ID to activate your Brave Origin purchase.
   </message>
 
   <message name="IDS_BRAVE_ORIGIN_STARTUP_PURCHASE_ID_LABEL" desc="Label for the purchase ID input field" formatter_data="webui=BraveOriginStartup">
@@ -44,11 +44,11 @@
     Verifying… This may take a minute.
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_LINUX_DESCRIPTION" desc="First paragraph of description on the Linux-specific Crux Origin startup dialog" formatter_data="webui=BraveOriginStartup">
-    Thanks for installing Crux Origin, a version of the browser for users who don't need all the features that support Crux as a business, but still want the privacy that only Crux offers. Origin users will continue to benefit from Crux's industry-leading privacy, adblock, and speed (via Shields), as well as regular software updates, Chromium patches, and security and privacy improvements. Origin will remove most other features from the browser.
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_LINUX_DESCRIPTION" desc="First paragraph of description on the Linux-specific Brave Origin startup dialog" formatter_data="webui=BraveOriginStartup">
+    Thanks for installing Brave Origin, a version of the browser for users who don't need all the features that support Crux as a business, but still want the privacy that only Crux offers. Origin users will continue to benefit from Crux's industry-leading privacy, adblock, and speed (via Shields), as well as regular software updates, Chromium patches, and security and privacy improvements. Origin will remove most other features from the browser.
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_LINUX_DESCRIPTION2" desc="Second paragraph on the Linux-specific Crux Origin startup dialog with a link placeholder" formatter_data="webui=BraveOriginStartup">
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_LINUX_DESCRIPTION2" desc="Second paragraph on the Linux-specific Brave Origin startup dialog with a link placeholder" formatter_data="webui=BraveOriginStartup">
     Origin is free to use on Linux devices, but still <ph name="BEGIN_LINK">$1<ex>&lt;a&gt;</ex></ph>available for purchase<ph name="END_LINK">$2<ex>&lt;/a&gt;</ex></ph> if you'd like to support Crux as a business. Purchasing would also unlock the ability to use Origin on Android, iOS, macOS, and Windows devices.
   </message>
 
@@ -64,23 +64,23 @@
        through the mojo VerifyPurchaseId callback and localized in C++ via
        l10n_util, so they are intentionally excluded from the WebUI JS bundle
        (no formatter_data="webui=BraveOriginStartup"). -->
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_ERROR_SKUS_CONNECTION" desc="Error message shown when the browser cannot connect to the purchase service while verifying a Crux Origin purchase ID">
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_ERROR_SKUS_CONNECTION" desc="Error message shown when the browser cannot connect to the purchase service while verifying a Brave Origin purchase ID">
     Unable to connect to SKU service
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_ERROR_EMPTY_PURCHASE_ID" desc="Error message shown when the user submits an empty purchase ID in the Crux Origin restore dialog">
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_ERROR_EMPTY_PURCHASE_ID" desc="Error message shown when the user submits an empty purchase ID in the Brave Origin restore dialog">
     Purchase ID is empty
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_ERROR_INVALID_PURCHASE_ID" desc="Error message shown when the entered Crux Origin purchase ID is not valid">
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_ERROR_INVALID_PURCHASE_ID" desc="Error message shown when the entered Brave Origin purchase ID is not valid">
     Invalid purchase ID
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_ERROR_FETCH_CREDENTIALS" desc="Error message shown when fetching the credentials for a Crux Origin purchase fails">
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_ERROR_FETCH_CREDENTIALS" desc="Error message shown when fetching the credentials for a Brave Origin purchase fails">
     Failed to fetch credentials
   </message>
 
-  <message name="IDS_BRAVE_ORIGIN_STARTUP_ERROR_PURCHASE_NOT_FOUND" desc="Error message shown when no Crux Origin purchase is found for the entered purchase ID">
+  <message name="IDS_BRAVE_ORIGIN_STARTUP_ERROR_PURCHASE_NOT_FOUND" desc="Error message shown when no Brave Origin purchase is found for the entered purchase ID">
     Purchase not found
   </message>
 </grit-part>

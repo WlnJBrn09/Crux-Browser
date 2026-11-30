@@ -1,6 +1,6 @@
 ## Testing in WebUI
 
-Upstream provides a system for creating frontend tests using Mocha. In Crux, we
+Upstream provides a system for creating frontend tests using Mocha. In Brave, we
 tend to use Jest for writing frontend tests. We introduced Jest before upstream
 had a good story for writing WebUI tests.
 
@@ -13,7 +13,7 @@ functionality.
 
 ## Jest `unit_tests`
 
-These were introduced in Crux before there was a good story for testing WebUIs
+These were introduced in Brave before there was a good story for testing WebUIs
 upstream. They are primarily used with our React pages, but there's no reason
 they can't be used to unit test Lit/Polymer functionality.
 

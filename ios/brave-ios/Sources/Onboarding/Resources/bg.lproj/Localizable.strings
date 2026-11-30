@@ -1,4 +1,4 @@
-/* A button title shown below language introducing the Crux Playlist feature. i.e. 'Discover how to use use this feature' */
+/* A button title shown below language introducing the Brave Playlist feature. i.e. 'Discover how to use use this feature' */
 "advanceInitialOnboardingButtonTitle" = "Открий как";
 
 /* A button title that when tapped will advance the onboarding to guide a user to add some content to Playlist */
@@ -13,7 +13,7 @@
 /* A text element that explains we're translating pages. */
 "BraveTranslateOnboarding.translateTitle" = "Превод на страници";
 
-/* A button title that when tapped opens Crux Playlist */
+/* A button title that when tapped opens Brave Playlist */
 "confirmationActionButtonTitle" = "Покажи ми плейлистата ми";
 
 /* Shown above a button that will let the user open the playlist feature */
@@ -25,17 +25,17 @@
 /* Guides the user to tap on an icon where the onboarding is pointing to. '%@' will be replaced with said icon. */
 "confirmationTitle" = "Браво";
 
-/* A button title that allows the user to dismiss the popup explaining the Crux Playlist feature */
+/* A button title that allows the user to dismiss the popup explaining the Brave Playlist feature */
 "dismissOnboardingButtonTitle" = "Отхвърляне";
 
-/* A button title that allows the user to dismiss the popup explaining the Crux Playlist feature */
+/* A button title that allows the user to dismiss the popup explaining the Brave Playlist feature */
 "dismissStep2OnboardingButtonTitle" = "Може би по-късно";
 
-/* A button title that allows the user to dismiss the popup explaining the Crux Playlist feature */
+/* A button title that allows the user to dismiss the popup explaining the Brave Playlist feature */
 "dismissStep4OnboardingButtonTitle" = "Затваряне";
 
-/* A title shown on the first 2 steps of onboarding for Crux Playlist. Crux Playlist is a product name */
-"introducingBravePlaylist" = "Представяме ти Crux Плейлиста";
+/* A title shown on the first 2 steps of onboarding for Brave Playlist. Brave Playlist is a product name */
+"introducingBravePlaylist" = "Представяме ти Brave Плейлиста";
 
 /* A list of features in Playlist */
 "playlistInfoFeaturePointSubtitleOne" = "Създавайте плейлисти с любимото ви съдържание. Спестете мобилни данни. И възпроизвеждайте без реклами.";
@@ -47,7 +47,7 @@
 "playlistInfoFeaturePointSubtitleTwo" = "Останете в ритъм: Добавяйте видеоклипове, докато сърфирате, за да ги гледате по-късно.";
 
 /* A list of features in Playlist */
-"playlistInfoFeaturePointTitleOne" = "Добавяй видеоклипове към Crux плейлиста.";
+"playlistInfoFeaturePointTitleOne" = "Добавяй видеоклипове към Brave плейлиста.";
 
 /* A list of features in Playlist */
 "playlistInfoFeaturePointTitleThree" = "Възпроизвеждането е по-добро в Playlist";
@@ -55,7 +55,7 @@
 /* A list of features in Playlist */
 "playlistInfoFeaturePointTitleTwo" = "Само докоснете бутона, за да добавите видеоклипове в даден плейлист";
 
-/* A body of text explaining the feature that will be displayed under a title reading 'Introducing Crux Playlist' */
+/* A body of text explaining the feature that will be displayed under a title reading 'Introducing Brave Playlist' */
 "playlistOnboardingDescription" = "Създавай плейлисти с любимото си съдържание. Добавяй мултимедия от която и да е страница.";
 
 /* %@ will be replaced by the text 'Add to Playlist' and an icon. Guides the user to tap an icon just above to add some content to the playlist feature */

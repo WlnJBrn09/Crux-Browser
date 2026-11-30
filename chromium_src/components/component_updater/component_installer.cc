@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * you can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -71,7 +71,7 @@ void ComponentInstaller::Register(
     installer_policy_->GetHash(&hash);
     const std::string id = update_client::GetCrxIdFromPublicKeyHash(hash);
     if (kDisallowedComponents.contains(id)) {
-      VLOG(1) << "Skipping registration of Crux-unsupported component " << id
+      VLOG(1) << "Skipping registration of Brave-unsupported component " << id
               << ".";
       return;
     }

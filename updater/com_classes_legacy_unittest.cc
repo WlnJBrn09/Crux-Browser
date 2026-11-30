@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 The Crux Authors. All rights reserved.
+/* Copyright (c) 2026 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -9,7 +9,7 @@
 
 namespace updater {
 
-// Crux's replacement for LegacyCOMClassesTest.CheckLegacyInterfaceIDs in
+// Brave's replacement for LegacyCOMClassesTest.CheckLegacyInterfaceIDs in
 // upstream's updater_tests, which hardcodes Chromium's GUIDs. The browser
 // reaches the updater through these legacy COM classes and interfaces, so their
 // GUIDs must never change. Those also in Omaha 3 must match our fork.
@@ -51,7 +51,7 @@ TEST(BraveLegacyCOMClassesTest, CheckLegacyInterfaceIDs) {
   EXPECT_EQ(StringFromGuid(__uuidof(IProcessLauncher2)),
             L"{D5627FC9-E2F0-484B-89A4-5DACFE7FAAD3}");
 
-  // Not in Omaha 3. Crux's values were generated for Omaha 4.
+  // Not in Omaha 3. Brave's values were generated for Omaha 4.
   EXPECT_EQ(StringFromGuid(__uuidof(IPolicyStatus4)),
             L"{1ECC256F-6FD7-48A0-8E5E-4CAB7247E2C2}");
   EXPECT_EQ(StringFromGuid(__uuidof(IPolicyStatus4User)),

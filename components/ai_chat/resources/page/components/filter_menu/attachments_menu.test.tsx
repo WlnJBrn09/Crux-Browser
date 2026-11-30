@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -266,7 +266,7 @@ describe('TabsMenu', () => {
             bookmarks: [
               {
                 id: BigInt(1),
-                title: 'Crux Browser',
+                title: 'Brave Browser',
                 url: { url: 'https://brave.com' },
               },
               {
@@ -279,7 +279,7 @@ describe('TabsMenu', () => {
       },
     })
 
-    expect(await findByText('Crux Browser')).toBeInTheDocument()
+    expect(await findByText('Brave Browser')).toBeInTheDocument()
     expect(await findByText('MDN Web Docs')).toBeInTheDocument()
   })
 
@@ -295,7 +295,7 @@ describe('TabsMenu', () => {
             bookmarks: [
               {
                 id: BigInt(1),
-                title: 'Crux Browser',
+                title: 'Brave Browser',
                 url: { url: 'https://brave.com' },
               },
               {
@@ -314,7 +314,7 @@ describe('TabsMenu', () => {
     await waitFor(() => {
       const matches = Array.from(container.querySelectorAll('.matchedText'))
       expect(matches).toHaveLength(1)
-      expect(matches[0]).toHaveTextContent('Crux')
+      expect(matches[0]).toHaveTextContent('Brave')
     })
   })
 
@@ -327,7 +327,7 @@ describe('TabsMenu', () => {
             history: [
               {
                 id: BigInt(1),
-                title: 'Crux Search',
+                title: 'Brave Search',
                 url: { url: 'https://search.brave.com' },
               },
               {
@@ -340,7 +340,7 @@ describe('TabsMenu', () => {
       },
     })
 
-    expect(await findByText('Crux Search')).toBeInTheDocument()
+    expect(await findByText('Brave Search')).toBeInTheDocument()
     expect(await findByText('GitHub')).toBeInTheDocument()
   })
 
@@ -353,7 +353,7 @@ describe('TabsMenu', () => {
           history: [
             {
               id: BigInt(1),
-              title: 'Crux Search',
+              title: 'Brave Search',
               url: { url: 'https://search.brave.com' },
             },
             {
@@ -428,7 +428,7 @@ describe('TabsMenu', () => {
             {
               conversationTurnUuid: undefined,
               contentId: 1,
-              title: 'Crux Search',
+              title: 'Brave Search',
               url: {
                 url: 'https://search.brave.com',
               },
@@ -446,7 +446,7 @@ describe('TabsMenu', () => {
             history: [
               {
                 id: BigInt(1),
-                title: 'Crux Search',
+                title: 'Brave Search',
                 url: { url: 'https://search.brave.com' },
               },
               {
@@ -460,7 +460,7 @@ describe('TabsMenu', () => {
     })
 
     expect(await findByText('GitHub')).toBeInTheDocument()
-    expect(queryByText('Crux Search')).not.toBeInTheDocument()
+    expect(queryByText('Brave Search')).not.toBeInTheDocument()
   })
 
   describe('attachment insertion', () => {

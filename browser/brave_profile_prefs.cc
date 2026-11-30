@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at http://mozilla.org/MPL/2.0/. */
@@ -187,7 +187,7 @@ void OverrideDefaultPrefValues(user_prefs::PrefRegistrySyncable* registry) {
 #if BUILDFLAG(IS_ANDROID)
   // Disable NTP suggestions.
   // On Android we want to have the enable_feed_v2 parameter enabled so the
-  // upstream feed prefs are registered (Crux News uses its own
+  // upstream feed prefs are registered (Brave News uses its own
   // `brave_news::FetchRssLinks` for RSS discovery), but kEnableSnippets and
   // kArticlesListVisible must default to false to avoid a failed assertion
   // in BraveNewTabPage.initializeMainView. So override
@@ -452,7 +452,7 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
   // F/u issue: https://github.com/brave/brave-browser/issues/7000
   registry->RegisterBooleanPref(kAskEnableWidvine, true);
 
-  // Default Crux shields
+  // Default Brave shields
   registry->RegisterBooleanPref(kAdControlType, true);
   registry->RegisterBooleanPref(kShieldsAdvancedViewEnabled, false);
 
@@ -524,7 +524,7 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
 #endif
 
 #if BUILDFLAG(ENABLE_BRAVE_WALLET)
-  // Crux Wallet
+  // Brave Wallet
   brave_wallet::RegisterProfilePrefs(registry);
 #endif
 
@@ -532,7 +532,7 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
   psst::RegisterProfilePrefs(registry);
 #endif
 
-  // Crux Search
+  // Brave Search
   if (brave_search::IsDefaultAPIEnabled()) {
     brave_search::BraveSearchDefaultHost::RegisterProfilePrefs(registry);
   }
@@ -584,7 +584,7 @@ void RegisterProfilePrefs(user_prefs::PrefRegistrySyncable* registry) {
 
 #if BUILDFLAG(ENABLE_EMAIL_ALIASES)
   // Registered unconditionally so the prefs exist even when the kEmailAliases
-  // feature is disabled at runtime. The Crux Origin settings page gates the
+  // feature is disabled at runtime. The Brave Origin settings page gates the
   // Email Aliases toggle on the build flag alone and writes
   // kEmailAliasesEnabled, which would otherwise hit an unregistered-pref
   // NOTREACHED.

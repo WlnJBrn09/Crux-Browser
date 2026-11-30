@@ -1,4 +1,4 @@
-/* Copyright (c) 2020 The Crux Authors. All rights reserved.
+/* Copyright (c) 2020 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -17,7 +17,7 @@
 
 namespace {
 
-// Returns whether `type` uses a Crux icon, setting `icon` and `badge` if so.
+// Returns whether `type` uses a Brave icon, setting `icon` and `badge` if so.
 bool BraveGetIconFromType(ContentSettingsType type,
                           bool blocked,
                           raw_ptr<const gfx::VectorIcon>* icon,
@@ -36,7 +36,7 @@ constexpr bool IsShownByBrave(ContentSettingImageModel::ImageType type) {
 }
 
 // Returns the element identifiers of `kImageOrder`, less the image models
-// Crux removes. Crux's autoplay model reuses kMediaStream's image type, so it
+// Brave removes. Brave's autoplay model reuses kMediaStream's image type, so it
 // adds no identifier of its own.
 template <const auto& kImageOrder, auto kGetElementIdentifier>
 base::span<const ui::ElementIdentifier> BraveGetAllElementIdentifiers() {

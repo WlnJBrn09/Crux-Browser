@@ -1,19 +1,19 @@
-/* A button title shown on the menu that presents the Crux News feature. */
-"ActionTitles.braveNews" = "Crux-uutiset";
+/* A button title shown on the menu that presents the Brave News feature. */
+"ActionTitles.braveNews" = "Brave-uutiset";
 
-/* A button title shown on the menu that opens a link to the Crux Talk feature. */
-"ActionTitles.braveTalk" = "Crux Talk";
+/* A button title shown on the menu that opens a link to the Brave Talk feature. */
+"ActionTitles.braveTalk" = "Brave Talk";
 
-/* A button title shown on the menu that presents the Crux Leo AI feature. */
+/* A button title shown on the menu that presents the Brave Leo AI feature. */
 "ActionTitles.leoAIChat" = "Tekoälykeskustelu";
 
-/* A button title shown on the menu that presents the Crux Playlist feature */
+/* A button title shown on the menu that presents the Brave Playlist feature */
 "ActionTitles.playlist" = "Soittolista";
 
 /* A button title shown on the menu that when tapped lets the user print the page they're viewing */
 "ActionTitles.print" = "Tulosta";
 
-/* A button title shown on the menu that presents the Crux Rewards feature. */
+/* A button title shown on the menu that presents the Brave Rewards feature. */
 "ActionTitles.rewards" = "Palkinnot";
 
 /* A button title shown on the menu that when tapped lets the user share the current URL or document they're viewing */
@@ -22,7 +22,7 @@
 /* A button title shown on the menu that translates the page into a different language. */
 "ActionTitles.translate" = "Käännä sivu";
 
-/* A button title shown on the menu that when tapped presents a Crux VPN paywall */
+/* A button title shown on the menu that when tapped presents a Brave VPN paywall */
 "ActionTitles.vpn" = "VPN";
 
 /* The title of a button that presents the settings screen */

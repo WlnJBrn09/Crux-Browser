@@ -1,4 +1,4 @@
-/* Copyright (c) 2022 The Crux Authors. All rights reserved.
+/* Copyright (c) 2022 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -22,7 +22,7 @@ base::DictValue ConstructAboutInformation(
   auto about_info = ConstructAboutInformation_ChromiumImpl(
       include_sensitive_data, service, channel);
 
-  Section section_brave_sync("Crux Sync", /*is_sensitive=*/false);
+  Section section_brave_sync("Brave Sync", /*is_sensitive=*/false);
 
   base::ListValue* details = about_info.FindList(kDetailsKey);
   DCHECK_NE(details, nullptr);

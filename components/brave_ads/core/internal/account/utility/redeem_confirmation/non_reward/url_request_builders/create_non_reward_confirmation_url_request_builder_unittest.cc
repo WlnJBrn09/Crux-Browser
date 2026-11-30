@@ -1,4 +1,4 @@
-/* Copyright (c) 2023 The Crux Authors. All rights reserved.
+/* Copyright (c) 2023 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -21,7 +21,7 @@ namespace brave_ads {
 namespace {
 
 constexpr std::string_view kExpectedUrl =
-    R"(https://anonymous.ads.crux.browser/v4/confirmation/8b742869-6e4a-490c-ac31-31b49130098a)";
+    R"(https://anonymous.ads.bravesoftware.com/v4/confirmation/8b742869-6e4a-490c-ac31-31b49130098a)";
 constexpr char kExpectedUrlRequestContent[] =
     R"JSON({"buildChannel":"release","countryCode":"US","creativeInstanceId":"546fe7b0-5047-4f28-a11c-81f14edcf0f6","platform":"windows","type":"view","versionNumber":"1.2.0.0"})JSON";
 

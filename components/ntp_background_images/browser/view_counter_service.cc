@@ -1,4 +1,4 @@
-// Copyright (c) 2020 The Crux Authors. All rights reserved.
+// Copyright (c) 2020 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // you can obtain one at http://mozilla.org/MPL/2.0/.
@@ -48,10 +48,10 @@ namespace ntp_background_images {
 
 namespace {
 
-constexpr char kNewTabsCreatedHistogramName[] = "Crux.NTP.NewTabsCreated.3";
+constexpr char kNewTabsCreatedHistogramName[] = "Brave.NTP.NewTabsCreated.3";
 constexpr int kNewTabsCreatedMetricBuckets[] = {0, 1, 2, 3, 4, 8, 15};
 constexpr char kSponsoredNewTabsHistogramName[] =
-    "Crux.NTP.SponsoredNewTabsCreated.2";
+    "Brave.NTP.SponsoredNewTabsCreated.2";
 constexpr int kSponsoredNewTabsBuckets[] = {0, 10, 20, 30, 40, 50};
 
 constexpr base::TimeDelta kP3AReportInterval = base::Hours(6);

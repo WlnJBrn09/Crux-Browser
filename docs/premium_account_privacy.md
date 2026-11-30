@@ -1,6 +1,6 @@
 # Privacy-Preserving Subscription Credentials
 
-Crux's premium services (VPN, Leo, Search Premium, etc.) use a blind token
+Brave's premium services (VPN, Leo, Search Premium, etc.) use a blind token
 protocol based on [Privacy Pass](https://privacypass.github.io/) to decouple
 **payment identity** from **service usage**. When you use a premium feature, the
 service verifies you have a valid subscription without learning who you are.
@@ -16,7 +16,7 @@ request.
 
 ```
 Payment Provider              Subscription Service            Challenge Bypass Server (CBR)
-(Stripe, Apple, Google)       (payment.bsg.crux.browser)         (blind signer)
+(Stripe, Apple, Google)       (payment.bsg.brave.com)         (blind signer)
         |                              |                              |
         |  1. User pays                |                              |
         |----------------------------->|                              |
@@ -133,15 +133,15 @@ right credential for the current time period and track usage.
 | **Unlinkability**               | Blind signing means the CBR signs tokens it cannot see; it cannot later match a presented token to a signing request.                                                                                                                                                                                         |
 | **No identity in presentation** | The credential cookie contains only the token, its HMAC, and the validity window -- no account ID, email, or payment info.                                                                                                                                                                                    |
 | **Double-spend prevention**     | The CBR records redeemed token preimages keyed per-issuer and rejects true duplicates (same token, different binding) with 409 Conflict; exact replays of a prior redemption are accepted as idempotent. Spent-token records are retained until the issuer's expiration time, after which they may be purged. |
-| **Issuer binding**              | The HMAC signature binds each token to a specific merchant and SKU (e.g. `crux.browser?sku=leo-monthly`), preventing cross-service usage.                                                                                                                                                                        |
+| **Issuer binding**              | The HMAC signature binds each token to a specific merchant and SKU (e.g. `brave.com?sku=leo-monthly`), preventing cross-service usage.                                                                                                                                                                        |
 | **Time-limited validity**       | V3 issuers create sub-issuer keys per time window; expired credentials are cryptographically unverifiable.                                                                                                                                                                                                    |
 
 ## What Each Party Knows
 
 | Party                                            | Knows                                                                 | Does not know                                                                    |
 | ------------------------------------------------ | --------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| **Payment provider** (Stripe, Apple, Google)     | Your payment identity and that you purchased a Crux subscription     | Which credentials you use or when you use services                               |
-| **Subscription service** (payment.bsg.crux.browser) | Your account, order, and that blinded tokens were requested           | The original token values; cannot link signing requests to presented credentials |
+| **Payment provider** (Stripe, Apple, Google)     | Your payment identity and that you purchased a Brave subscription     | Which credentials you use or when you use services                               |
+| **Subscription service** (payment.bsg.brave.com) | Your account, order, and that blinded tokens were requested           | The original token values; cannot link signing requests to presented credentials |
 | **Premium service** (Leo, VPN, Search, etc.)     | That a valid credential was presented                                 | Who presented it -- no account or payment info is included                       |
 | **CBR** (blind signer)                           | That it signed some blinded tokens and that some tokens were redeemed | Cannot link signing to redemption due to the blinding step                       |
 

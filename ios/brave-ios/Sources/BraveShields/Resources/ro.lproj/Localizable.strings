@@ -1,7 +1,7 @@
-/* The title of the screen explaining Crux Shields */
-"AboutBraveShields" = "Despre Crux Shields";
+/* The title of the screen explaining Brave Shields */
+"AboutBraveShields" = "Despre Brave Shields";
 
-/* The body of the screen explaining Crux Shields */
+/* The body of the screen explaining Brave Shields */
 "AboutBraveShieldsBody" = "Site-urile adesea includ cookie-uri și script-uri care încearcă să te identifice pe tine și dispozitivul tău. Vor să afle cine ești și te urmăresc pe internet, monitorizându-ți activitatea pe fiecare site.\n\nBrave le blochează astfel încât să poți naviga pe internet fără să fii urmărit.";
 
 /* A description of a section in a list that allows you to add custom filter lists found in the footer of the add custom url screen */
@@ -19,8 +19,8 @@
 /* Shields Ads Stat */
 "AdsrBlocked" = "Reclame \nBlocate";
 
-/* A discription of the Crux Player. */
-"AntiAdBlockWarningBravePlayerDescription" = "**Crux Player** este biletul tău către o experiență video fără reclame și întreruperi.";
+/* A discription of the Brave Player. */
+"AntiAdBlockWarningBravePlayerDescription" = "**Brave Player** este biletul tău către o experiență video fără reclame și întreruperi.";
 
 /* A button that disables ad-blocking and uses brave player. */
 "AntiAdBlockWarningConfirmationButton" = "Ajustează scuturile pentru mine";
@@ -29,7 +29,7 @@
 "AntiAdBlockWarningDescription" = "Acest site a început să blocheze anumite ad blockers, ceea ce înseamnă că s-ar putea să nu mai funcționeze așa cum era de așteptat.";
 
 /* A descriptive message explaining to disable shields on this site. */
-"AntiAdBlockWarningDescription2" = "Pentru a rezolva această problemă, Crux poate ajusta setările scuturilor pentru tine. Odată ajustate, poți încerca să urmărești acest conținut direct în Crux Player.";
+"AntiAdBlockWarningDescription2" = "Pentru a rezolva această problemă, Brave poate ajusta setările scuturilor pentru tine. Odată ajustate, poți încerca să urmărești acest conținut direct în Brave Player.";
 
 /* A button that dismisses the warning and does nothing. */
 "AntiAdBlockWarningDismissButton" = "Păstrează setările actuale";
@@ -80,10 +80,10 @@
 "BlockScriptsDescription" = "Blochează Javascript (poate afecta funcționarea site-urilor).";
 
 /* Title for the brave player feature */
-"BravePlayer" = "Crux Player";
+"BravePlayer" = "Brave Player";
 
 /* A label for a toggle that enables automatic launching of brave player for certain sites */
-"BravePlayerAlwaysOpenYouTubeLinks" = "Deschide întotdeauna videoclipurile de pe acest site cu Crux Player";
+"BravePlayerAlwaysOpenYouTubeLinks" = "Deschide întotdeauna videoclipurile de pe acest site cu Brave Player";
 
 /* A button that confirms to use the brave player. */
 "BravePlayerConfirmButton" = "Încearcă-l";
@@ -92,10 +92,10 @@
 "BravePlayerDismissButton" = "Nu acum";
 
 /* A description of the brave player that is presented on the info panel when clicing on the brave player icon for the first time. */
-"BravePlayerInfoMessage" = "Crux Player îți permite să vizionezi videoclipuri fără întreruperi.";
+"BravePlayerInfoMessage" = "Brave Player îți permite să vizionezi videoclipuri fără întreruperi.";
 
 /* Title for the brave player info popup which appears when clicking on the brave player icon on the navigation bar. */
-"BravePlayerInfoTitle" = "Vizionează în Crux Player";
+"BravePlayerInfoTitle" = "Vizionează în Brave Player";
 
 /* The label above / exposing the advanced controls on the Shields panel. */
 "BraveShieldsAdvancedControls" = "Controale avansate";
@@ -121,17 +121,17 @@
 /* No comment provided by engineer. */
 "BraveShieldsSiteBroken" = "Dacă site-ul pare nefuncțional, încearcă să dezactivezi Shields";
 
-/* Context: 'Crux Shields Up' or 'Crux Shields Down' */
-"BraveShieldsStatusTitle" = "Crux Shields";
+/* Context: 'Brave Shields Up' or 'Brave Shields Down' */
+"BraveShieldsStatusTitle" = "Brave Shields";
 
-/* Context: The 'Down' in 'Crux Shields Down' */
+/* Context: The 'Down' in 'Brave Shields Down' */
 "BraveShieldsStatusValueDown" = "Jos";
 
-/* Context: The 'Up' in 'Crux Shields Up' */
+/* Context: The 'Up' in 'Brave Shields Up' */
 "BraveShieldsStatusValueUp" = "Sus";
 
 /* The accessibility hint spoken when focused on the main shields toggle */
-"BraveShieldsToggleHint" = "Apasă de două ori pentru a activa sau dezactiva Crux Shields";
+"BraveShieldsToggleHint" = "Apasă de două ori pentru a activa sau dezactiva Brave Shields";
 
 /* A title to the content filtering page under global shield settings and the title on the Content filtering page */
 "ContentFiltering" = "Filtrarea conținutului";
@@ -170,10 +170,10 @@
 "DefaultFilterLists" = "Liste de filtre implicite";
 
 /* A description in the warning page that appears when a page was blocked */
-"DomainBlockedPageDescription" = "Deoarece ai solicitat blocarea în mod agresiv a urmăritorilor și reclamelor, Crux blochează acest site înainte de prima conexiune de rețea.";
+"DomainBlockedPageDescription" = "Deoarece ai solicitat blocarea în mod agresiv a urmăritorilor și reclamelor, Brave blochează acest site înainte de prima conexiune de rețea.";
 
 /* A message in the warning page that appears when a page was blocked */
-"DomainBlockedPageMessage" = "Crux a împiedicat încărcarea următorului site:";
+"DomainBlockedPageMessage" = "Brave a împiedicat încărcarea următorului site:";
 
 /* A title in the warning page that appears when a page was blocked */
 "DomainBlockedPageTitle" = "Acest site ar putea încerca să te urmărească și pe alte site-uri pe care le accesezi";
@@ -269,10 +269,10 @@
 "ReportBrokenPlaceholder" = "Selectează o opțiune";
 
 /* First part of the report a broken site copy. After the colon is a new line and then a website address */
-"ReportBrokenSiteBody1" = "Anunță-i pe dezvoltatorii Crux că acest site nu funcționează corect:";
+"ReportBrokenSiteBody1" = "Anunță-i pe dezvoltatorii Brave că acest site nu funcționează corect:";
 
 /* This is the info text that is presented when a user is submitting a web-compatibility report. */
-"ReportBrokenSiteBody2" = "Notă: Raportul transmis serverelor Crux va include adresa site-ului, numărul versiunii Crux, setările Shields, starea VPN și setările de limbă.";
+"ReportBrokenSiteBody2" = "Notă: Raportul transmis serverelor Brave va include adresa site-ului, numărul versiunii Brave, setările Shields, starea VPN și setările de limbă.";
 
 /* No comment provided by engineer. */
 "ReportBrokenSubmitButtonTitle" = "Trimite";
@@ -329,7 +329,7 @@
 "shields.siteNotWorkingCorrectly" = "Site-ul nu funcționează corect cu Shields activate?";
 
 /* A label displayed on Shields panel at the bottom. Learn more link is clickable, where `%@` will be replaced with the URL. */
-"shields.siteSeemsBroken" = "Dacă acest site nu se afișează corect, încearcă să dezactivezi Shields. Acest lucru poate diminua protecțiile de confidențialitate furnizate de Crux. [Află mai multe](%@)";
+"shields.siteSeemsBroken" = "Dacă acest site nu se afișează corect, încearcă să dezactivezi Shields. Acest lucru poate diminua protecțiile de confidențialitate furnizate de Brave. [Află mai multe](%@)";
 
 /* A label displayed above the source url of a request that was blocked in Blocked Requests view. */
 "shields.sourceURLLabel" = "URL sursă";
@@ -338,13 +338,13 @@
 "shields.trackersAdsAndMoreBlocked" = "urmăritori, reclame și multe altele blocate";
 
 /* Section title for adbblock, tracking protection, HTTPS-E, and cookies */
-"ShieldsDefaults" = "Setări globale implicite Crux Shields";
+"ShieldsDefaults" = "Setări globale implicite Brave Shields";
 
 /* Section footer for global shields defaults */
 "ShieldsDefaultsFooter" = "Acestea sunt setările implicite pentru Shields. Modificarea lor nu va afecta setările existente per site.";
 
 /* No comment provided by engineer. */
-"ShieldsDownDisclaimer" = "Navighezi pe acest site fără protecția de confidențialitate oferită de Crux. Nu este în regulă cu scuturile activate?";
+"ShieldsDownDisclaimer" = "Navighezi pe acest site fără protecția de confidențialitate oferită de Brave. Nu este în regulă cu scuturile activate?";
 
 /* Time Saved Days */
 "ShieldsTimeStatsDays" = "z";
@@ -371,7 +371,7 @@
 "ShredOnAppClose" = "La închiderea aplicației";
 
 /* The description for shredding when the app is closed */
-"ShredOnAppCloseDescription" = "Datele de navigare sunt eliminate automat când aplicația Crux este închisă / repornită";
+"ShredOnAppCloseDescription" = "Datele de navigare sunt eliminate automat când aplicația Brave este închisă / repornită";
 
 /* An option setting for automatically shredding when the site is closed */
 "ShredOnSiteTabsClosed" = "La închiderea filelor site-ului";
@@ -401,7 +401,7 @@
 "SiteIsNotSecure" = "Site-ul nu este sigur";
 
 /* No comment provided by engineer. */
-"SiteReportedBody" = "Îți mulțumim că i-ai anunțat pe dezvoltatorii Crux de problema cu acest site. Vom face tot ce ne stă în putință ca să rezolvăm!";
+"SiteReportedBody" = "Îți mulțumim că i-ai anunțat pe dezvoltatorii Brave de problema cu acest site. Vom face tot ce ne stă în putință ca să rezolvăm!";
 
 /* No comment provided by engineer. */
 "SiteReportedTitle" = "Îți mulțumim";

@@ -1,4 +1,4 @@
-# Copyright (c) 2026 The Crux Authors. All rights reserved.
+# Copyright (c) 2026 The Brave Authors. All rights reserved.
 # This Source Code Form is subject to the terms of the Mozilla Public
 # License, v. 2.0. If a copy of the MPL was not distributed with this file,
 # You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -9,10 +9,10 @@ import("//brave/chromium_src/chrome/updater/branding.gni")
 # comment in //brave/chromium_src/chrome/updater/branding.gni.
 brave_enterprise_companion_branding = {
   enterprise_companion_crash_product_name = "Brave_Enterprise_Companion"
-  enterprise_companion_crash_upload_url = "https://cr.crux.browser"
-  enterprise_companion_company_short_name = "CruxBrowser"
-  enterprise_companion_company_short_name_lowercase = "cruxbrowser"
-  enterprise_companion_company_short_name_uppercase = "CRUXBROWSER"
+  enterprise_companion_crash_upload_url = "https://cr.brave.com"
+  enterprise_companion_company_short_name = "BraveSoftware"
+  enterprise_companion_company_short_name_lowercase = "bravesoftware"
+  enterprise_companion_company_short_name_uppercase = "BRAVESOFTWARE"
 
   # The updater's tests derive this from the updater's browser_name.
   enterprise_companion_product_full_name = "BraveEnterpriseCompanion"

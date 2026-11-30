@@ -1,10 +1,10 @@
-/* A label shown above a list of icons designed by Crux */
-"altAppIcon.braveIconsHeader" = "Crux-kuvakkeet";
+/* A label shown above a list of icons designed by Brave */
+"altAppIcon.braveIconsHeader" = "Brave-kuvakkeet";
 
 /* The title for the screen that lets the user select a custom app icon */
 "altAppIcon.changeAppIcon" = "Vaihda sovelluskuvake";
 
-/* A label shown next to the default Crux app icon */
+/* A label shown next to the default Brave app icon */
 "altAppIcon.defaultAppIcon" = "Oletus";
 
 /* A title shown if some sort of error occurs while changing the app icon */
@@ -58,11 +58,11 @@
 /* A subtitle shown on the checkout button that denotes that this checkout option is discounted. The first `%@` is replaced with a promo code, the second `%@` is replaced by the discount percentage */
 "paywall.braveAccountCheckoutOptionSubtitle" = "–%2$@ alennuskoodilla **%1$@**";
 
-/* The checkout option that lets the user use Crux's own purchase flow */
-"paywall.braveAccountCheckoutOptionTitle" = "Crux-tili";
+/* The checkout option that lets the user use Brave's own purchase flow */
+"paywall.braveAccountCheckoutOptionTitle" = "Brave-tili";
 
-/* Button action text which will bring user to Crux VPN web page for more information. */
-"paywall.braveVPNLearnMoreButtonTitle" = "Lue lisää Crux-VPN:stä";
+/* Button action text which will bring user to Brave VPN web page for more information. */
+"paywall.braveVPNLearnMoreButtonTitle" = "Lue lisää Brave-VPN:stä";
 
 /* Title label text for entering a promo code. */
 "paywall.havePromoCodeTitle" = "Onko sinulla kampanjakoodi?";
@@ -109,8 +109,8 @@
 /* Label to display in the Discoverability overlay for keyboard shortcuts */
 "ShowPreviousTabTitle" = "Näytä edellinen välilehti";
 
-/* Label to display in the Discoverability overlay for keyboard shortcuts which is for Showing Crux Shields */
-"showShieldsTitle" = "Avaa Crux-suojaus";
+/* Label to display in the Discoverability overlay for keyboard shortcuts which is for Showing Brave Shields */
+"showShieldsTitle" = "Avaa Brave-suojaus";
 
 /* Hardware shortcut to open the tab tray from a tab. Shown in the Discoverability overlay when the hardware Command Key is held down. */
 "ShowTabTrayFromTabKeyCodeTitle" = "Näytä kaikki välilehdet";
@@ -119,16 +119,16 @@
 "storekitReceiptViewer.applicationVersionTitle" = "Sovelluksen versio";
 
 /* The title of the product subscription the user purchased (Monthly subscription) */
-"storekitReceiptViewer.leoMonthlySubscriptionName" = "Crux Leo (Kuukausitilaus)";
+"storekitReceiptViewer.leoMonthlySubscriptionName" = "Brave Leo (Kuukausitilaus)";
 
 /* The title of the product subscription the user purchased (Yearly subscription) */
-"storekitReceiptViewer.leoYearlySubscriptionName" = "Crux Leo (Vuotuinen tilaus)";
+"storekitReceiptViewer.leoYearlySubscriptionName" = "Brave Leo (Vuotuinen tilaus)";
 
 /* The error message when the App Store Receipt was not found in the Application Bundle */
 "storekitReceiptViewer.noReceiptFoundTitle" = "Valitettavasti App Storen kuitteja ei löytynyt.";
 
-/* The title of the Crux Origin product */
-"storekitReceiptViewer.originPurchaseName" = "Crux Origin";
+/* The title of the Brave Origin product */
+"storekitReceiptViewer.originPurchaseName" = "Brave Origin";
 
 /* The title of the label that shows the date when the product subscription was cancelled */
 "storekitReceiptViewer.receiptCancellationDate" = "Peruutuspäivä";
@@ -167,10 +167,10 @@
 "storekitReceiptViewer.shareReceiptTitle" = "Osakekuitti";
 
 /* The title of the product subscription the user purchased (Monthly subscription) */
-"storekitReceiptViewer.vpnMonthlySubscriptionName" = "Crux VPN (Kuukausitilaus)";
+"storekitReceiptViewer.vpnMonthlySubscriptionName" = "Brave VPN (Kuukausitilaus)";
 
 /* The title of the product subscription the user purchased (Yearly subscription) */
-"storekitReceiptViewer.vpnYearlySubscriptionName" = "Crux VPN (Vuotuinen tilaus)";
+"storekitReceiptViewer.vpnYearlySubscriptionName" = "Brave VPN (Vuotuinen tilaus)";
 
 /* Hardware shortcut for non-private tab or tab. Shown in the Discoverability overlay when the hardware Command Key is held down. */
 "SwitchToNonPBMKeyCodeTitle" = "Normaali selaustila";

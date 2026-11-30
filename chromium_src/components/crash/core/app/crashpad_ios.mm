@@ -1,4 +1,4 @@
-// Copyright (c) 2026 The Crux Authors. All rights reserved.
+// Copyright (c) 2026 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -14,7 +14,7 @@ namespace {
 // Update the annotations used for crash reports
 std::map<std::string, std::string> AddBraveProcessAnnotations(
     std::map<std::string, std::string> annotations) {
-  // Chromium uses CFBundleVersion in the main outer bundle but for Crux iOS
+  // Chromium uses CFBundleVersion in the main outer bundle but for Brave iOS
   // this is only the patch number which follows Apple versioning practices.
   // On other platforms the version used for backtrace is the major chromium +
   // brave verison (e.g. 151.1.95.123) so replace it to match.

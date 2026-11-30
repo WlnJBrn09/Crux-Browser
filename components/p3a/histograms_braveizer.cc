@@ -1,4 +1,4 @@
-/* Copyright (c) 2019 The Crux Authors. All rights reserved.
+/* Copyright (c) 2019 The Brave Authors. All rights reserved.
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this file,
  * You can obtain one at https://mozilla.org/MPL/2.0/. */
@@ -50,7 +50,7 @@ void HistogramsBraveizer::InitCallbacks() {
 }
 
 // TODO(iefremov): Replace a bunch of 'if's with something more elegant.
-// Records the given sample using the proper Crux way.
+// Records the given sample using the proper Brave way.
 void HistogramsBraveizer::DoHistogramBravetization(
     std::string_view histogram_name,
     uint64_t name_hash,
@@ -64,7 +64,7 @@ void HistogramsBraveizer::DoHistogramBravetization(
     else if (sample >= 5)
       answer = 3;
 
-    UMA_HISTOGRAM_EXACT_LINEAR("Crux.Core.NumberOfExtensions", answer, 3);
+    UMA_HISTOGRAM_EXACT_LINEAR("Brave.Core.NumberOfExtensions", answer, 3);
     return;
   }
 
@@ -83,7 +83,7 @@ void HistogramsBraveizer::DoHistogramBravetization(
       answer = 4;
     }
 
-    UMA_HISTOGRAM_EXACT_LINEAR("Crux.Core.TabCount", answer, 4);
+    UMA_HISTOGRAM_EXACT_LINEAR("Brave.Core.TabCount", answer, 4);
     return;
   }
 
@@ -99,7 +99,7 @@ void HistogramsBraveizer::DoHistogramBravetization(
       answer = 3;
     }
 
-    UMA_HISTOGRAM_EXACT_LINEAR("Crux.Core.WindowCount.2", answer, 3);
+    UMA_HISTOGRAM_EXACT_LINEAR("Brave.Core.WindowCount.2", answer, 3);
     return;
   }
 }

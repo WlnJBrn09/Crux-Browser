@@ -1,4 +1,4 @@
-// Copyright (c) 2025 The Crux Authors. All rights reserved.
+// Copyright (c) 2025 The Brave Authors. All rights reserved.
 // This Source Code Form is subject to the terms of the Mozilla Public
 // License, v. 2.0. If a copy of the MPL was not distributed with this file,
 // You can obtain one at https://mozilla.org/MPL/2.0/.
@@ -104,7 +104,7 @@ BraveTabFeatures::BraveTabFeatures(content::WebContents* web_contents,
     tab_data_observer_ = std::make_unique<ai_chat::TabDataWebContentsObserver>(
         TabAndroid::FromWebContents(web_contents)->GetAndroidId(),
         tab_interface);
-    // Injects Crux-provided WebMCP tools into matching pages; see
+    // Injects Brave-provided WebMCP tools into matching pages; see
     // WebMcpInjector. Null when WebMCP is disabled or has no rules.
     web_mcp_injector_ = ai_chat::WebMcpInjector::MaybeCreate(tab_interface);
   }
