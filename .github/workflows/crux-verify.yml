@@ -2,17 +2,33 @@ name: Crux Verification
 
 on:
   push:
-    branches: [crux, main]
+    branches: [main]
   pull_request:
-    branches: [crux, main]
+    branches: [main]
 
 jobs:
   verify-crux-defaults:
+    # Crux targets Arch Linux only; verify inside an Arch userland.
     runs-on: ubuntu-latest
+    container: archlinux:latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Run Crux source & buildflag policy checks
+      - name: Install tools
+        run: pacman -Syu --noconfirm --needed git python
+      - uses: actions/checkout@v5
+      - name: Run Crux verification suite
         run: python3 ./test/debloat_defaults_test.py -v
+
+  packaging-lint:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - name: Install tools
+        run: pacman -Syu --noconfirm --needed git desktop-file-utils
+      - uses: actions/checkout@v5
+      - name: Shell syntax
+        run: |
+          bash -n packaging/arch/stage-dist.sh
+          bash -n packaging/arch/crux-browser.sh
+          bash -n packaging/arch/PKGBUILD
+      - name: Desktop entry
+        run: desktop-file-validate packaging/arch/crux-browser.desktop

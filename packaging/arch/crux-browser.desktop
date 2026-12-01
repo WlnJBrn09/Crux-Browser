@@ -1,0 +1,22 @@
+[Desktop Entry]
+Version=1.0
+Name=Crux Browser
+GenericName=Web Browser
+Comment=Debloated, keyboard-first Chromium browser without crypto, ads, AI, or telemetry
+Exec=/usr/bin/crux-browser %U
+StartupNotify=true
+StartupWMClass=crux-browser
+Terminal=false
+Icon=crux-browser
+Type=Application
+Categories=Network;WebBrowser;
+MimeType=application/pdf;application/xhtml+xml;application/xhtml_xml;text/html;text/mml;text/xml;x-scheme-handler/http;x-scheme-handler/https;
+Actions=new-window;new-private-window;
+
+[Desktop Action new-window]
+Name=New Window
+Exec=/usr/bin/crux-browser
+
+[Desktop Action new-private-window]
+Name=New Private Window
+Exec=/usr/bin/crux-browser --incognito

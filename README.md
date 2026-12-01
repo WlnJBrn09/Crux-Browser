@@ -1,258 +1,228 @@
 ![Crux Browser](./docs/images/crux.svg)
 
-# Crux Core
+# Crux Browser
 
-Crux Core is a set of changes, APIs, and scripts used for customizing Chromium
-to make the Crux browser. Please also check
-https://github.com/brave/brave-browser which only holds the issues, releases and
-the wiki.
+[![Crux Verification](https://github.com/WlnJBrn09/Crux-Browser/actions/workflows/crux-verify.yml/badge.svg)](https://github.com/WlnJBrn09/Crux-Browser/actions/workflows/crux-verify.yml)
 
-## Overview
+Crux Browser is a debloated, keyboard-first, distraction-free Chromium browser
+(Chromium 159) for **Arch Linux / Wayland**. It strips out crypto, ads, AI
+assistants, news feeds, VPN/Talk/Tor/Rewards services, and telemetry at compile
+time, and replaces the default chrome with a minimalist obsidian workspace.
 
-This repository holds the build tools needed to build the Crux desktop browser
-for all platforms. In particular, it fetches and syncs code from the projects
-defined in `package.json` and `src/crux/DEPS`:
+This repository **is** the browser source: build config, UI, components,
+branding, Chromium patches, localization, and tests live at the root. Upstream
+Chromium is fetched alongside it (into the parent `src/` directory) by the
+build bootstrap, the same way [`brave/brave-core`](https://github.com/brave/brave-core)
+builds on Chromium.
 
-- [Chromium](https://chromium.googlesource.com/chromium/src.git)
-  - Fetches code via `depot_tools`.
-  - Sets the branch for Chromium (ex: 65.0.3325.181).
-- [crux-core](https://github.com/brave/brave-core)
-  - Mounted at `src/crux`.
-  - Maintains patches for 3rd party Chromium code.
-- [adblock-rust](https://github.com/brave/adblock-rust)
-  - Implements Crux's adblock engine.
-  - Linked through
-    [crux/adblock-rust-ffi](https://github.com/brave/brave-core/tree/master/components/adblock_rust_ffi).
+## Install (Arch Linux)
 
-## Resources
-
-- [Documentation and guides](https://github.com/brave/brave-core/blob/master/docs/README.md)
-- [Issues](https://github.com/brave/brave-browser/issues)
-- [Releases](https://github.com/brave/brave-browser/releases)
-- [Wiki](https://github.com/brave/brave-browser/wiki)
-
-## Downloads
-
-You can [visit our website](https://brave.com/download) to get the latest stable
-release.
-
-## Contributing
-
-Please see the [contributing guidelines](./CONTRIBUTING.md).
-
-Our [Wiki](https://github.com/brave/brave-browser/wiki) also has some useful
-technical information, especially about setting the development environment.
-
-## Security Policy
-
-Please see the [security policy](./SECURITY.md).
-
-## Community
-
-[Join the Q&A community](https://community.brave.app/) if you'd like to get more
-involved with Crux. You can
-[ask for help](https://community.brave.app/c/support-and-troubleshooting),
-[discuss features you'd like to see](https://community.brave.app/c/brave-feature-requests),
-and a lot more. We'd love to have your help so that we can continue improving
-Crux.
-
-You can also ask questions and interact in the
-[`community-guest`](https://bravesoftware.slack.com) channel on Brave Software's
-Slack.
-
-Help us translate Crux to your language by submitting translations at
-https://explore.transifex.com/brave/brave_en/.
-
-Follow [@crux](https://x.com/brave) on X for important news and announcements.
-
-## Install prerequisites
-
-Follow the instructions for your platform:
-
-- [Android](https://github.com/brave/brave-browser/wiki/Android-Development-Environment)
-- [Linux](https://github.com/brave/brave-browser/wiki/Linux-Development-Environment)
-- [iOS](https://github.com/brave/brave-browser/wiki/iOS-Development-Environment)
-- [macOS](https://github.com/brave/brave-browser/wiki/macOS-Development-Environment)
-- [Windows](https://github.com/brave/brave-browser/wiki/Windows-Development-Environment)
-
-## Clone and initialize
-
-Once you have the prerequisites installed, you can get the code and initialize
-the build environment.
-
-**Clone the repo.** `crux-core` must be checked out into `./src/crux` within a
-pre-existing project folder:
+Build the browser, then build and install the package (details in
+[`packaging/arch/README.md`](packaging/arch/README.md)):
 
 ```bash
-git clone git@github.com:brave/brave-core.git path-to-your-project-folder/src/crux
-cd path-to-your-project-folder/src/crux
+packaging/arch/stage-dist.sh        # after a Release build exists
+cd packaging/arch && makepkg -si
 ```
 
-**Initialize the build environment.** This step will download the Chromium
-source, which has a large history (10's of gigabytes of data). This might take a
-really long time to finish depending on internet speed.
+The package installs to `/opt/crux-browser`, with a launcher at
+`/usr/bin/crux-browser`, a desktop entry, and hicolor icons. Per-user flags go
+in `~/.config/crux-browser-flags.conf`.
+
+## Getting the source & building
+
+You need [`depot_tools`](https://commondatastorage.googleapis.com/chrome-infra-docs/flat/depot_tools/docs/html/depot_tools_tutorial.html#_setting_up)
+on your `PATH` and the Node.js version pinned in `package.json`. The repo must
+be checked out into `src/crux` inside a project folder; the bootstrap fetches
+Chromium into the sibling `src/` directory (tens of gigabytes — allow time).
 
 ```bash
-# Most builds:
-pnpm run init
-
-# Android builds (replace `arm` with whichever CPU type you want to build for):
-pnpm run init --target_os=android --target_arch=arm
-
-# iOS builds:
-pnpm run init --target_os=ios
+git clone https://github.com/WlnJBrn09/Crux-Browser path-to-project/src/crux
+cd path-to-project/src/crux
+pnpm run init          # fetch Chromium (pinned to 159.0.8154.18) + dependencies
+pnpm run build         # Component build by default; outputs ../out/Component/crux
 ```
 
-Additional config needed to build are documented at
-https://github.com/brave/brave-browser/wiki/Build-configuration
+For a release build (static, DCHECKs off — what users run):
 
-Internal developers can find more information at
-https://github.com/brave/internal/wiki/Build-configuration
-
-## Build Crux
-
-The default build type is component.
-
-```
-# start the component build compile
-pnpm run build
-```
-
-To do a release build:
-
-```
-# start the release compile
+```bash
 pnpm run build Release
 ```
 
-crux-core based android builds should use
-`pnpm run build --target_os=android --target_arch=arm`
-
-crux-core based iOS builds should use the Xcode project found in
-`ios/crux-ios/App`. You can open this project directly or run
-`pnpm run ios_bootstrap --open_xcodeproj` to have it opened in Xcode. See the
-[iOS Developer Environment](https://github.com/brave/brave-browser/wiki/iOS-Development-Environment#Building)
-for more information on iOS builds.
-
-### Build Configurations
-
-Running a release build with `pnpm run build Release` can be very slow and use a
-lot of RAM, especially on Linux with the Gold LLVM plugin.
-
-To run a statically linked build (takes longer to build, but starts faster):
+All build commands run from the repo root. To build a specific target directly:
 
 ```bash
-pnpm run build Static
+node ./build/commands/scripts/build.ts --target=crux:crux
+node ./build/commands/scripts/build.ts --target=crux/test:crux_defaults_unittests
 ```
 
-To run a debug build (Component build with is_debug=true):
+## Core Design & Defaults
+
+### Compile-Time Debloating (Hardened)
+All non-browser services are disabled by default **and** enforced via GN
+`assert(...)` guards in their respective `buildflags.gni` files, pinned in
+`build/args/crux_defaults.gni`, and verified via `static_assert` in
+`test/crux_defaults_unittest.cc`:
+
+| Category | Buildflags / Features |
+| --- | --- |
+| Crypto & Ads | `enable_crux_rewards = false`, `enable_crux_ads = false`, `enable_crux_wallet = false`, `deprecate_ipfs = true`, Decentralized DNS disabled |
+| AI, Feeds & Services | `enable_ai_chat = false`, `enable_local_ai = false`, `enable_crux_news = false`, `enable_crux_talk = false`, `enable_crux_vpn_v1/v2 = false`, `enable_crux_education = false`, `enable_tor = false` |
+| Telemetry & Sponsored UI | `enable_crux_stats_updater = false`, `enable_web_discovery = false`, `enable_web_discovery_native = false`, P3A disabled & notice suppressed, referrals disabled, SKUs disabled, NTP takeover wallpapers disabled |
+
+Attempting to override any of these flags back to `true` fails `gn gen`
+immediately.
+
+### Zen Chrome, Tab Modes & Keyboard-First UX
+- **Obsidian theme by default:** Dark mode (`#0E0F11` dark canvas / `#F5F5F3`
+  light canvas), `kCruxDarkerMode = true`, `BrowserColorScheme::kDark` on new
+  profiles.
+- **Five configurable Tab Modes** (`crux.tabs.crux_tab_mode`, localized under
+  *Settings → Appearance → Tabs*):
+  1. **Crux Vertical** *(default)* — auto-hiding vertical tab rail on left,
+     collapsed & hidden completely when idle, expands on hover.
+  2. **Crux Horizontal** — classic horizontal strip with focus-mode auto-hide.
+  3. **Safari** — compact horizontal tab strip.
+  4. **Classic** — standard horizontal tabs.
+  5. **Classic Vertical** — always-visible vertical tab rail.
+- **Minimal Toolbar & Bookmark Bar:** Extensions puzzle button hidden from the
+  top toolbar (accessible via Settings), share/bookmarks/side-panel buttons
+  hidden, sidebar set to `kShowNever`, wide location bar enabled, and bookmark
+  bar set to `BookmarkBarVisibilityState::kAlwaysHide` via a tracked Chromium
+  patch (`patches/components-bookmarks-browser-bookmark_utils.cc.patch`).
+- **Zen New Tab Page:** Centered monospace date/clock, full-width search/URL
+  box, keyboard shortcut bar, and top sites (no news feed, stats, rewards, or
+  sponsored backgrounds). All UI text goes through GRDP localization
+  (`crux_settings_strings.grdp` and `crux_new_tab_page_strings.grdp`).
+- **Keyboard Accelerators:**
+  - `Ctrl+Space` — Command Palette (`IDC_COMMANDER`)
+  - `Ctrl+L` — Focus URL bar
+  - `Ctrl+Alt+T` — Split View (`IDC_NEW_SPLIT_TAB`)
+  - `Ctrl+Alt+V` — Toggle Vertical Tab Rail (`IDC_TOGGLE_VERTICAL_TABS_EXPANDED`)
+  - `Ctrl+B` — Toggle Sidebar
+  - `Ctrl+M` — Mute Tab
+  - `Ctrl+Shift+S` — Screenshot
+
+### Crux Mouse (keyboard-driven real cursor)
+Spec: [`CRUXMOUSE.md`](CRUXMOUSE.md). Settings: `crux://settings/cruxMouse`.
+
+| Keys | Action |
+| --- | --- |
+| `Ctrl+Alt+Arrows` | Move the real cursor (diagonals normalized, accelerates while held) |
+| `Ctrl+Alt+Space` | Left press/release; double-tap double-clicks |
+| `Ctrl+Alt+Shift+Space` | Right-click |
+| `Ctrl+Alt+Space` + arrows | Drag; releasing `Space`, `Ctrl` or `Alt`, `Esc`, focus loss or the pointer leaving drops at once |
+
+Holding plain `Up`/`Down` on a page ramps the scroll step from
+`crux.scroll.arrow_base_speed` to `crux.scroll.arrow_max_speed`; text fields,
+`<select>`, ARIA widgets and pages that `preventDefault()` arrows are left alone.
+See the spec for isolation, the Wayland protocols used, and known limits.
+
+## Repository layout
+
+- **This repo (`src/crux` at build time):** all Crux customizations — build
+  config, browser UI, components, branding, patches, localization, and tests.
+- **Chromium (`../`, i.e. `src/`):** upstream checkout pinned to tag
+  `159.0.8154.18`. Do not commit direct edits there; keep all Chromium changes
+  as patches in `patches/`.
+
+## Toolchain & Configuration
+
+- **Node.js:** `>=26.13.1 <27.0.0` (enforced with `"onFail": "error"` in
+  `package.json`).
+- **Local build config (`.env`):**
+  ```dotenv
+  target_os=linux
+  target_arch=x64
+  default_build_config=Component
+  ignore_patch_version_number=false
+  ```
+
+### Version Scheme
+Crux uses a dual-version convention managed by `build/util/version.py`:
+- `../chrome/VERSION.chromium` holds the upstream Chromium version
+  (`159.0.8154.18`).
+- `../chrome/VERSION` holds `MAJOR=159` (Chromium milestone) plus the Crux
+  product version from `package.json` (`1.102.28`) in
+  `MINOR=1 / BUILD=102 / PATCH=28`.
+- `build/version.gni` is generated from both files and exposes
+  `crux_version = "1.102.28"` and `chrome_version_string = "159.0.8154.18"`.
+
+To resync versions after bumping `package.json`:
+```bash
+python3 build/util/version.py update --crux-version 1.102.28 ../chrome/VERSION
+python3 build/util/version.py gen ../chrome/VERSION
+```
+
+## Verification & Testing
+
+1. **Policy, Branding, Patch, Localization & Build-Artifact Suite (Python):**
+   ```bash
+   python3 test/debloat_defaults_test.py -v
+   # or via package.json script:
+   pnpm run test:crux
+   ```
+2. **Compiled C++ Unit Tests (`crux_defaults_unittests`):**
+   Verifies all 16 buildflag `static_assert` invariants, live runtime pref /
+   feature / theme / bookmark defaults, and the Crux Mouse defaults plus its
+   motion, clamping, drag state machine, click counting and arrow-scroll ramp.
+3. **CI:** `.github/workflows/crux-verify.yml` runs the verification suite and
+   a packaging lint on pushes and pull requests.
+
+## Platform Scope (Arch Linux only)
+
+The tree is pruned to what a Linux desktop build needs: macOS, Windows,
+Android and iOS code, installers, updaters and signing, Chromium patches for
+files only those platforms use, and the deb/rpm (Ubuntu/Fedora/openSUSE)
+installer branding are gone. Arch packaging lives in `packaging/arch`.
+Upstream keeps editing the removed files, so merges show modify/delete
+conflicts; resolve them by re-running (after a Linux build exists):
 
 ```bash
-pnpm run build Debug
+python3 script/crux_prune_platforms.py --out-dir ../out/Release --apply
 ```
 
-NOTE: the build will take a while to complete. Depending on your processor and
-memory, it could potentially take a few hours.
+The script only removes a file if the Linux build neither compiles, includes
+nor GN-loads it. The verification suite fails if prunable files reappear.
+Chromium's own tree (`../`) is an upstream checkout and is left intact.
 
-## Run Crux
+## Naming
 
-To start the build:
+Every path, identifier and string inherited from upstream carries the Crux
+name. The upstream name survives only where it names something external:
+licence notices (MPL-2.0 requires keeping them), hostnames/URLs of servers and
+sites run by others, third-party npm/crate names, and header/SKU/app-id values
+those servers expect. After an upstream merge, run
+`python3 script/crux_rename_upstream.py apply`, then regenerate patches;
+`check` (run by the verification suite) lists anything left over.
 
-`pnpm start [Release|Component|Static|Debug]`
+## Patch Management
 
-## Update Crux
-
-`pnpm run sync [--force] [--init] [--create] [crux_core_ref]`
-
-**This will attempt to stash your local changes in crux-core, but it's safer to
-commit local changes before running this**
-
-`pnpm run sync` will (depending on the below flags):
-
-1. 📥 Update sub-projects (chromium, crux-core) to latest commit of a git ref
-   (e.g. tag or branch)
-2. 🤕 Apply patches
-3. 🔄 Update gclient DEPS dependencies
-4. ⏩ Run hooks
-
-| flag                           | Description                                                                                                                                                                                                                                                                                                                                                                |
-| ------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `[no flags]`                   | updates chromium if needed and re-applies patches. If the chromium version did not change, it will only re-apply patches that have changed. Will update child dependencies **only if any project needed updating during this script run**. <br> **Use this if you want the script to manage keeping you up to date instead of pulling or switching branches manually. **   |
-| `--force`                      | updates both _Chromium_ and _crux-core_ to the latest remote commit for the current crux-core branch and the _Chromium_ ref specified in crux-core/package.json (e.g. `master` or `74.0.0.103`). Will re-apply all patches. Will force update all child dependencies. <br> **Use this if you're having trouble and want to force the branches back to a known state. ** |
-| `--init`                       | force update both _Chromium_ and _crux-core_ to the versions specified in crux-core/package.json and force updates all dependent repos - same as `pnpm run init`                                                                                                                                                                                                         |
-| `--sync_chromium (true/false)` | Will force or skip the chromium version update when applicable. Useful if you want to avoid a minor update when not ready for the larger build time a chromium update may result in. A warning will be output about the current code state expecting a different chromium version. Your build may fail as a result.                                                        |
-| `-D, --delete_unused_deps`     | Will delete from the working copy any dependencies that have been removed since the last sync. Mimics `gclient sync -D`.                                                                                                                                                                                                                                                   |
-
-Run `pnpm run sync crux_core_ref` to checkout the specified _crux-core_ ref
-and update all dependent repos including chromium if needed.
-
-## Scenarios
-
-#### Create a new branch:
+Any change to files in the Chromium tree (`../`, outside this repo) must be
+recorded as a patch in `patches/`:
 
 ```bash
-> cd src/crux
-src/crux> git checkout -b branch_name
+node ./build/commands/scripts/commands.js update_patches <path-relative-to-src>
 ```
 
-#### Checkout an existing branch or tag:
+For example, the default bookmark bar visibility override is stored at
+`patches/components-bookmarks-browser-bookmark_utils.cc.patch`.
 
-```bash
-src/crux> git fetch origin
-src/crux> git checkout [-b] branch_name
-src/crux> pnpm run sync
-...Updating 2 patches...
-...Updating child dependencies...
-...Running hooks...
-```
+## Contributing
 
-#### Update the current branch to the latest remote:
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the patch workflow, naming rules,
+and how to run the verification suite before opening a pull request.
 
-```bash
-src/crux> git pull
-src/crux> pnpm run sync
-...Updating 2 patches...
-...Updating child dependencies...
-...Running hooks...
-```
+## License & attribution
 
-#### Reset to latest crux-core master (via `init`, will always result in a longer build and will remove any pending changes in your crux-core working directory):
+Crux Browser is licensed under the **Mozilla Public License 2.0**
+([`LICENSE`](LICENSE)).
 
-```bash
-src/crux> git checkout master
-src/crux> git pull
-src/crux> pnpm run sync --init
-```
-
-#### When you know that DEPS didn't change, but .patch files did (quickest attempt to perform a mini-sync before a build):
-
-```bash
-src/crux> git checkout featureB
-src/crux> git pull
-src/crux> pnpm run apply_patches
-...Applying 2 patches...
-```
-
-## Enabling third-party APIs
-
-1. **Google Safe Browsing**: Get an API key with SafeBrowsing API enabled from
-   https://console.developers.google.com/. Update the `GOOGLE_API_KEY`
-   environment variable with your key as per
-   https://www.chromium.org/developers/how-tos/api-keys to enable Google
-   SafeBrowsing.
-
-## Development
-
-- [Security rules from Chromium](https://chromium.googlesource.com/chromium/src/+/refs/heads/main/docs/security/rules.md)
-- [IPC review guidelines](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/security/ipc-reviews.md)
-  (in particular
-  [this reference](https://docs.google.com/document/d/1Kw4aTuISF7csHnjOpDJGc7JYIjlvOAKRprCTBVWw_E4/edit#heading=h.84bpc1e9z1bg))
-- [Crux's internal security guidelines](https://github.com/brave/internal/wiki/Pull-request-security-audit-checklist)
-  (for employees only)
-- [Rust usage](https://github.com/brave/brave-core/blob/master/docs/rust.md)
-
-## Troubleshooting
-
-See
-[Troubleshooting](https://github.com/brave/brave-browser/wiki/Troubleshooting)
-for solutions to common problems.
+It is a derivative of Brave Software's
+[`brave/brave-core`](https://github.com/brave/brave-core) (MPL-2.0) and
+[Chromium](https://www.chromium.org) (BSD-3-Clause). Upstream copyright and
+licence notices are preserved throughout the tree, as the MPL requires. The
+Crux name replaces the upstream product name only in branding, paths, and
+identifiers — never in licence notices, third-party package names, or the
+hostnames and protocol values that external servers expect (see
+[Naming](#naming)).

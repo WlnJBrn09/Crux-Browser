@@ -1,0 +1,68 @@
+# Maintainer: Crux Browser Project
+# Arch Linux package for Crux Browser.
+# Build the browser and stage the dist tarball first (from the Chromium
+# checkout, the parent of this repo):
+#   (cd .. && PYTHONPATH=$PWD/crux/script third_party/siso/cipd/siso ninja -C out/Release crux:crux)
+#   packaging/arch/stage-dist.sh
+#   (cd packaging/arch && makepkg -si)
+
+pkgname=crux-browser
+pkgver=1.102.28
+pkgrel=1
+pkgdesc="Debloated, keyboard-first Chromium browser without crypto, ads, AI, or telemetry"
+arch=('x86_64')
+url="https://github.com/WlnJBrn09/Crux-Browser"
+license=('BSD-3-Clause' 'MPL-2.0' 'LGPL-2.1-or-later')
+depends=('alsa-lib' 'gtk3' 'libcups' 'libxkbcommon' 'libxslt' 'mesa' 'nss'
+         'pango' 'xdg-utils')
+optdepends=('libnotify: desktop notifications'
+            'libva: VA-API hardware video acceleration'
+            'pipewire: WebRTC screen sharing under Wayland')
+conflicts=('crux-browser-git')
+# Keep binaries unstripped (symbol_level=1) so crash backtraces stay readable;
+# a split debug package of a Chromium binary is impractically large.
+options=('!strip' '!debug' '!emptydirs')
+source=("$pkgname-$pkgver-linux-x64.tar.gz"
+        'crux-browser.sh'
+        'crux-browser.desktop')
+sha256sums=('SKIP'
+            'SKIP'
+            'SKIP')
+
+package() {
+  local _dist="$srcdir/$pkgname-$pkgver-linux-x64"
+
+  # Runtime payload under /opt/crux-browser
+  install -d "$pkgdir/opt/$pkgname"
+  cp -a "$_dist/." "$pkgdir/opt/$pkgname/"
+
+  # The SUID sandbox must be root-owned with mode 4755.
+  if [[ -f "$pkgdir/opt/$pkgname/chrome-sandbox" ]]; then
+    chmod 4755 "$pkgdir/opt/$pkgname/chrome-sandbox"
+  fi
+
+  # Launcher
+  install -Dm755 "$srcdir/crux-browser.sh" "$pkgdir/usr/bin/$pkgname"
+
+  # Desktop entry
+  install -Dm644 "$srcdir/crux-browser.desktop" \
+    "$pkgdir/usr/share/applications/$pkgname.desktop"
+
+  # Icons
+  local size
+  for size in 24 48 64 128 256; do
+    install -Dm644 "$_dist/icons/product_logo_$size.png" \
+      "$pkgdir/usr/share/icons/hicolor/${size}x${size}/apps/$pkgname.png"
+  done
+
+  # Licenses
+  [[ -f "$_dist/LICENSE.chromium" ]] && install -Dm644 "$_dist/LICENSE.chromium" \
+    "$pkgdir/usr/share/licenses/$pkgname/LICENSE.chromium"
+  [[ -f "$_dist/LICENSE.crux-core" ]] && install -Dm644 "$_dist/LICENSE.crux-core" \
+    "$pkgdir/usr/share/licenses/$pkgname/LICENSE.crux-core"
+
+  # Remove staging-only leftovers from the payload
+  rm -rf "$pkgdir/opt/$pkgname/icons" \
+         "$pkgdir/opt/$pkgname/LICENSE.chromium" \
+         "$pkgdir/opt/$pkgname/LICENSE.crux-core"
+}

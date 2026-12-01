@@ -128,3 +128,10 @@ agents/**/__pycache__/
 /.ignore/
 
 .ruff_cache/
+
+# Arch packaging build artifacts (packaging/arch/)
+/packaging/arch/dist/
+/packaging/arch/pkg/
+/packaging/arch/src/
+/packaging/arch/*.tar.gz
+/packaging/arch/*.pkg.tar.*

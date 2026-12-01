@@ -1,7 +1,7 @@
 {
   "name": "crux-core",
   "version": "1.102.28",
-  "description": "Crux Browser — debloated, keyboard-first Chromium browser built on crux-core",
+  "description": "Debloated, keyboard-first, distraction-free Chromium browser for Arch Linux / Wayland",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -54,14 +54,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/brave/brave-core.git"
+    "url": "git+https://github.com/WlnJBrn09/Crux-Browser.git"
   },
   "author": {
     "name": "Brave Software <support@brave.com>"
   },
   "license": "MPL-2.0",
   "bugs": {
-    "url": "https://github.com/brave/brave-browser/issues"
+    "url": "https://github.com/WlnJBrn09/Crux-Browser/issues"
   },
   "devEngines": {
     "runtime": {
@@ -75,7 +75,7 @@
       "onFail": "error"
     }
   },
-  "homepage": "https:/github.com/brave/brave-core#readme",
+  "homepage": "https://github.com/WlnJBrn09/Crux-Browser#readme",
   "config": {
     "projects": {
       "chrome": {
