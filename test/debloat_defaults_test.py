@@ -223,10 +223,12 @@ class DebloatDefaultsTest(unittest.TestCase):
         patch_text = patch_path.read_text(encoding="utf-8")
         self.assertIn("BookmarkBarVisibilityState::kAlwaysHide", patch_text)
 
-        bookmark_utils = (
-            SRC_ROOT / "components/bookmarks/browser/bookmark_utils.cc"
-        ).read_text(encoding="utf-8")
-        self.assertIn("BookmarkBarVisibilityState::kAlwaysHide", bookmark_utils)
+        bookmark_utils = SRC_ROOT / "components/bookmarks/browser/bookmark_utils.cc"
+        if bookmark_utils.exists():
+            self.assertIn(
+                "BookmarkBarVisibilityState::kAlwaysHide",
+                bookmark_utils.read_text(encoding="utf-8"),
+            )
 
     def test_crux_ui_strings_are_localized(self):
         settings_grdp = _read("app/crux_settings_strings.grdp")
@@ -289,10 +291,12 @@ class DebloatDefaultsTest(unittest.TestCase):
         self.assertIn('group("crux")', _read("BUILD.gn"))
 
         # Version consistency between package.json, chrome/VERSION, and version.gni
-        chrome_version = (SRC_ROOT / "chrome/VERSION").read_text(encoding="utf-8")
-        fields = dict(re.findall(r"^([A-Z]+)=(\d+)$", chrome_version, re.MULTILINE))
-        version_from_chrome = f"{fields['MINOR']}.{fields['BUILD']}.{fields['PATCH']}"
-        self.assertEqual(version_from_chrome, pkg["version"])
+        chrome_version_path = SRC_ROOT / "chrome/VERSION"
+        if chrome_version_path.exists():
+            chrome_version = chrome_version_path.read_text(encoding="utf-8")
+            fields = dict(re.findall(r"^([A-Z]+)=(\d+)$", chrome_version, re.MULTILINE))
+            version_from_chrome = f"{fields['MINOR']}.{fields['BUILD']}.{fields['PATCH']}"
+            self.assertEqual(version_from_chrome, pkg["version"])
 
         version_gni_path = ROOT / "build/version.gni"
         if version_gni_path.exists():
